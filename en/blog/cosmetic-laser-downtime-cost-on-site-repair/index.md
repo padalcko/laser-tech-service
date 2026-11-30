@@ -136,8 +136,6 @@ Replacement of the diode module was not required.
 
 Read the complete repair report and view the photographic documentation: [1200 W Diode Laser Handpiece Repair in Poznan.](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
 
-Link to the new EN repair case.
-
 ## Why should laser energy be measured after repair?
 
 Successfully switching on a laser does not confirm that its operating parameters are correct.

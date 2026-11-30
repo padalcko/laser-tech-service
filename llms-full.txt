@@ -32342,8 +32342,6 @@ Replacement of the diode module was not required.
 
 Read the complete repair report and view the photographic documentation: [1200 W Diode Laser Handpiece Repair in Poznan.](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
 
-Link to the new EN repair case.
-
 #### Why should laser energy be measured after repair?
 
 Successfully switching on a laser does not confirm that its operating parameters are correct.
@@ -45686,8 +45684,6 @@ Laser Tech Service занимается диагностикой, ремонто
 Замена диодного модуля не потребовалась.
 
 Подробное описание ремонта и фотографии доступны в нашей реализации: [Ремонт манипулы диодного лазера 1200 Вт в Познани.](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)
-
-Добавить ссылку на новую реализацию RU.
 
 #### Почему после ремонта необходимо измерять энергию лазера?
 
