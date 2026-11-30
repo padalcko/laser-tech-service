@@ -45,6 +45,7 @@ def strip_dimensions(node):
  if 'style' in node.attrs:
   node.set('style',re.sub(r'(?:max-width|min-width|width|max-height|min-height|height|aspect-ratio|object-fit|transform|margin-left)\s*:[^;]+;?','',node.attrs['style']).strip())
 def transform(source):
+ if 'data-poznan-downtime' in source: return source
  author,signature=authorship(source)
  lang=re.search(r'<html[^>]+lang="([^"]+)"',source)[1]
  match=re.search(r'<main\b.*?</main>',source,re.S);tree=Tree(match[0]);main=tree.root.all(tag='main')[0]

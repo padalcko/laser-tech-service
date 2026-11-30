@@ -16,6 +16,16 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![Poznan](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
+
+Poznan
+
+## [Diode laser repair in Poznan](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
+
+On-site diode laser handpiece repair in Poznan. Power cable replacement, button repair and laser energy testing in 2.5 hours.
+
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
+
 ![LONGER CNC laser engraver during calibration at Laser Tech Service](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-engraver-calibration.webp)
 
 Technical Lasers
@@ -408,6 +418,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [1200 W Diode Laser Handpiece Repair in Poznan](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
 - [LONGER Laser Engraver Calibration for Cutting and Engraving](https://lasertechservice.pl/en/case-studies/longer-laser-engraver-calibration/)
 - [Primelase HR Excellence Cooling Fan Bearing Replacement in Wrocław](https://lasertechservice.pl/en/case-studies/primelase-hr-excellence-fan-repair-wroclaw/)
 - [Aragon Diode Laser Maintenance in Wrocław — Cooling Filter and Water Replacement](https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/)

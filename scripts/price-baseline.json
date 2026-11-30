@@ -1,8 +1,14 @@
 {
   "index.html": [],
   "ru/index.html": [],
-  "blog/index.html": [],
-  "ru/blog/index.html": [],
+  "blog/index.html": [
+    "504 zł",
+    "4 800 zł"
+  ],
+  "ru/blog/index.html": [
+    "504 zł",
+    "4 800 zł"
+  ],
   "blog/3000-nain-laser-historia-konstrukcja-serwis/index.html": [],
   "ru/blog/3000-nain-lazer-istoriya-konstrukciya-servis/index.html": [],
   "blog/5-oznak-wymiany-diody-w-laserze/index.html": [],

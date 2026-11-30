@@ -10,6 +10,12 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/), [
 
 Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń laserowych oraz kosmetycznych.
 
+Koszty serwisu2026-11-30
+
+## [Ile kosztuje przestój lasera?](https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/)
+
+504 zł za dojazd zamiast ryzyka utraty 4 800 zł przychodu. Realny przypadek z Poznania i kalkulator kosztów przestoju lasera.
+
 Lista kontrolna konserwacji2026-11-25
 
 ## [Konserwacja laserów: poradnik i checklista](https://lasertechservice.pl/blog/konserwacja-laserow-kosmetycznych/)
@@ -282,6 +288,7 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [Ile kosztuje przestój lasera kosmetycznego? Kiedy serwis z dojazdem jest bardziej opłacalny?](https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/)
 - [Konserwacja laserów kosmetycznych: kompletny poradnik i interaktywna lista kontrolna](https://lasertechservice.pl/blog/konserwacja-laserow-kosmetycznych/)
 - [Serwis laserów przemysłowych i technicznych – nie tylko kosmetologia](https://lasertechservice.pl/blog/serwis-laserow-przemyslowych-i-technicznych/)
 - [Układ chłodzenia Primelase HR Excellence. Dlaczego stan wentylatora ma znaczenie dla całego urządzenia?](https://lasertechservice.pl/blog/system-chlodzenia-primelase-hr-excellence/)

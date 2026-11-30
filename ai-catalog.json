@@ -1426,6 +1426,22 @@
       ]
     },
     {
+      "id": "article:blog:koszt-przestoju-lasera-serwis-z-dojazdem",
+      "title": "Ile kosztuje przestój lasera kosmetycznego? Kiedy serwis z dojazdem jest bardziej opłacalny?",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/",
+      "description": "Ile kosztuje przestój lasera? Przykład z Poznania: 4 800 zł zagrożonego przychodu, 504 zł za dojazd i naprawa w 2,5 godziny. Sprawdź kalkulator.",
+      "topics": [
+        "Serwis laserów"
+      ],
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
       "id": "article:blog:laser-co2-nie-reaguje-na-pedal-diagnostyka",
       "title": "Laser CO₂ nie reaguje na pedał? Objaw to jeszcze nie diagnoza",
       "language": "pl",
@@ -1835,6 +1851,22 @@
       "datePublished": "2026-10-06",
       "dateModified": "2026-10-06",
       "related_services": []
+    },
+    {
+      "id": "article:en:blog:cosmetic-laser-downtime-cost-on-site-repair",
+      "title": "How Much Does Cosmetic Laser Downtime Cost? When Is On-Site Repair More Cost-Effective?",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/",
+      "description": "Calculate cosmetic laser downtime costs. A real Poznan case: PLN 4,800 in revenue at risk, PLN 504 travel charge and a 2.5-hour on-site repair.",
+      "topics": [
+        "Laser service"
+      ],
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
     },
     {
       "id": "article:en:blog:damaged-handpiece-cable",
@@ -3025,6 +3057,22 @@
       ]
     },
     {
+      "id": "article:ru:blog:stoimost-prostoya-lazera-vyezdnoy-remont",
+      "title": "Сколько стоит простой косметологического лазера? Когда выездной ремонт выгоднее?",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/",
+      "description": "Сколько стоит простой лазера? Реальный случай в Познани: 4 800 zł потенциально потерянной выручки, 504 zł за выезд и ремонт за 2,5 часа. Калькулятор.",
+      "topics": [
+        "Сервис лазеров"
+      ],
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
       "id": "article:ru:blog:water-flow-error-lazer-cirkulyacionnaya-pompa",
       "title": "В лазере есть вода, но охлаждение не работает. Почему останавливается циркуляционная помпа?",
       "language": "ru",
@@ -3219,6 +3267,33 @@
         "RF + IR + ultrasound"
       ],
       "performed_work": [],
+      "result": []
+    },
+    {
+      "id": "case:en:case-studies:diode-laser-handpiece-repair-poznan",
+      "title": "1200 W Diode Laser Handpiece Repair in Poznan",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/",
+      "description": "On-site diode laser handpiece repair in Poznan. Power cable replacement, activation button repair and laser energy testing completed in 2.5 hours.",
+      "city": "Poznan, Poland",
+      "equipment_type": "diode hair removal laser · marked 1200 W",
+      "equipment": null,
+      "fault": [],
+      "performed_work": [
+        "Equipment and handpiece diagnostics.",
+        "Handpiece housing disassembly.",
+        "Electrical connection testing.",
+        "Identification of both damaged wires.",
+        "Complete replacement of the damaged diode module power cable.",
+        "Restoration of the electrical connection near the activation button.",
+        "Handpiece reassembly.",
+        "Functional testing.",
+        "Laser energy measurement using a LaserPoint meter.",
+        "The activation button and diode module power supply were restored to proper operation.",
+        "The repair was completed directly at the customer's beauty clinic in Poznan and took approximately 2.5 hours.",
+        "The technician travel charge was PLN 504. On-site repair avoided the estimated four-day downtime associated with shipping the handpiece to a service workshop.",
+        "Read more about the financial impact of equipment downtime in our article: How much does cosmetic laser downtime cost?"
+      ],
       "result": []
     },
     {
@@ -3955,6 +4030,24 @@
       "result": [
         "Po wymianie przewodów i płynu przywróciliśmy cyrkulację. Układ chłodzenia działa prawidłowo, aparat przeszedł sprawdzenie i wrócił do eksploatacji. Klient był zadowolony z wyniku i został stałym klientem Laser Tech Service.",
         "Serwis laserów, regeneracja laserów i naprawa laserów to usługi dobierane do rzeczywistego stanu urządzenia. W tym przypadku naprawa Lumenis LightSheer dotyczyła układu chłodzenia, a nie regeneracji modułu diodowego. Nasz serwis laserów diodowych rozpoczął pracę od ustalenia przyczyny objawów."
+      ]
+    },
+    {
+      "id": "case:realizacje:naprawa-glowicy-lasera-diodowego-poznan",
+      "title": "Naprawa głowicy lasera diodowego 1200 W w Poznaniu",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/",
+      "description": "Naprawa głowicy lasera diodowego w Poznaniu. Wymiana przewodu zasilającego, naprawa przycisku i pomiar energii laserowej. Serwis z dojazdem w 2,5 godziny.",
+      "city": "Poznań",
+      "equipment_type": "laser diodowy do depilacji · oznaczenie 1200 W",
+      "equipment": null,
+      "fault": [],
+      "performed_work": [],
+      "result": [
+        "Przywróciliśmy prawidłowe działanie przycisku aktywacji oraz zasilania modułu diodowego.",
+        "Cała naprawa została wykonana bezpośrednio w gabinecie klientki w Poznaniu i trwała około 2,5 godziny.",
+        "Koszt dojazdu wyniósł 504 zł. Dzięki naprawie na miejscu klientka uniknęła przewidywanego czterodniowego przestoju związanego z naprawą wysyłkową.",
+        "Więcej informacji o kosztach przestoju urządzenia i opłacalności serwisu z dojazdem przedstawiamy w naszym artykule: Ile kosztuje przestój lasera kosmetycznego?"
       ]
     },
     {
@@ -5032,6 +5125,38 @@
       ]
     },
     {
+      "id": "case:ru:realizacje:remont-manipuly-diodnogo-lazera-poznan",
+      "title": "Ремонт манипулы диодного лазера 1200 Вт в Познани",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/",
+      "description": "Ремонт манипулы диодного лазера в Познани. Замена силового кабеля, восстановление кнопки и измерение энергии лазера. Выездной ремонт за 2,5 часа.",
+      "city": "Познань",
+      "equipment_type": "диодный лазер для эпиляции · маркировка 1200 Вт",
+      "equipment": null,
+      "fault": [],
+      "performed_work": [
+        "Диагностика аппарата и манипулы.",
+        "Демонтаж корпуса манипулы.",
+        "Проверка электрических соединений.",
+        "Обнаружение двух повреждённых проводов.",
+        "Полная замена повреждённого силового кабеля диодного модуля.",
+        "Восстановление электрического соединения возле кнопки активации.",
+        "Сборка манипулы.",
+        "Проверка работоспособности оборудования.",
+        "Измерение энергии лазерного излучения прибором LaserPoint.",
+        "Laser Tech Service выполняет диагностику, ремонт и восстановление манипул лазерных аппаратов в Познани и по всей Польше.",
+        "Если манипула работает нестабильно, кнопка реагирует через раз или аппарат не выдаёт ожидаемую энергию, обратитесь в наш сервис.",
+        "Доступен платный выезд технических специалистов непосредственно в косметологический кабинет.",
+        "Телефон и WhatsApp: +48 790 402 597."
+      ],
+      "result": [
+        "Работа кнопки активации и питание диодного модуля были восстановлены.",
+        "Ремонт выполнен непосредственно в косметологическом кабинете клиентки в Познани. Продолжительность работ составила около 2,5 часа.",
+        "Стоимость выезда специалистов составила 504 злотых. Ремонт на месте позволил избежать предполагаемого четырёхдневного простоя, связанного с отправкой манипулы в сервис.",
+        "Подробнее об экономике выездного ремонта читайте в нашей статье: Сколько стоит простой косметологического лазера?"
+      ]
+    },
+    {
       "id": "case:ru:realizacje:remont-ohlazhdeniya-lightsheer-desire-vrotslav",
       "title": "Ремонт системы охлаждения Lumenis LightSheer DESIRE — замена трубок и восстановление циркуляции",
       "language": "ru",
@@ -5488,6 +5613,7 @@
       "https://lasertechservice.pl/blog/jaka-woda-do-lasera-diodowego/": "https://lasertechservice.pl/blog/jaka-woda-do-lasera-diodowego/index.md",
       "https://lasertechservice.pl/blog/konserwacja-laserow-kosmetycznych/": "https://lasertechservice.pl/blog/konserwacja-laserow-kosmetycznych/index.md",
       "https://lasertechservice.pl/blog/kontrola-uzywanego-lasera-przed-zakupem/": "https://lasertechservice.pl/blog/kontrola-uzywanego-lasera-przed-zakupem/index.md",
+      "https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/": "https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/index.md",
       "https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/": "https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/index.md",
       "https://lasertechservice.pl/blog/laser-nie-dziala-czujnik-przeplywu-wody/": "https://lasertechservice.pl/blog/laser-nie-dziala-czujnik-przeplywu-wody/index.md",
       "https://lasertechservice.pl/blog/laser-po-roku-przestoju-uklad-chlodzenia/": "https://lasertechservice.pl/blog/laser-po-roku-przestoju-uklad-chlodzenia/index.md",
@@ -5519,6 +5645,7 @@
       "https://lasertechservice.pl/en/blog/beauty-planet-3d-contour-features-service/": "https://lasertechservice.pl/en/blog/beauty-planet-3d-contour-features-service/index.md",
       "https://lasertechservice.pl/en/blog/burned-out-laser-diode-handpiece-repair/": "https://lasertechservice.pl/en/blog/burned-out-laser-diode-handpiece-repair/index.md",
       "https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/": "https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/index.md",
+      "https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/": "https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/index.md",
       "https://lasertechservice.pl/en/blog/damaged-handpiece-cable/": "https://lasertechservice.pl/en/blog/damaged-handpiece-cable/index.md",
       "https://lasertechservice.pl/en/blog/dinosaur-lasers-age-technical-condition/": "https://lasertechservice.pl/en/blog/dinosaur-lasers-age-technical-condition/index.md",
       "https://lasertechservice.pl/en/blog/diode-laser-cooling-filter-maintenance/": "https://lasertechservice.pl/en/blog/diode-laser-cooling-filter-maintenance/index.md",
@@ -5567,6 +5694,7 @@
       "https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/": "https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/index.md",
       "https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/": "https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/index.md",
+      "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/": "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/index.md",
       "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/": "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/": "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/index.md",
       "https://lasertechservice.pl/en/case-studies/diode-laser-overheating-gliwice-water-filter/": "https://lasertechservice.pl/en/case-studies/diode-laser-overheating-gliwice-water-filter/index.md",
@@ -5626,6 +5754,7 @@
       "https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/": "https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/index.md",
+      "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/": "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/": "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/": "https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/index.md",
@@ -5700,6 +5829,7 @@
       "https://lasertechservice.pl/ru/blog/sgorel-lazernyy-diod-remont-manipuly/": "https://lasertechservice.pl/ru/blog/sgorel-lazernyy-diod-remont-manipuly/index.md",
       "https://lasertechservice.pl/ru/blog/sistema-ohlazhdeniya-primelase-hr-excellence/": "https://lasertechservice.pl/ru/blog/sistema-ohlazhdeniya-primelase-hr-excellence/index.md",
       "https://lasertechservice.pl/ru/blog/smartpuls-ipl-linux-30000-vspyshek/": "https://lasertechservice.pl/ru/blog/smartpuls-ipl-linux-30000-vspyshek/index.md",
+      "https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/": "https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/index.md",
       "https://lasertechservice.pl/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/": "https://lasertechservice.pl/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/index.md",
       "https://lasertechservice.pl/ru/blog/zachem-obsluzhivat-diodnyj-lazer-kazhdye-6-mesyatsev/": "https://lasertechservice.pl/ru/blog/zachem-obsluzhivat-diodnyj-lazer-kazhdye-6-mesyatsev/index.md",
       "https://lasertechservice.pl/ru/blog/zamena-vody-v-lazere-dlya-epilyacii/": "https://lasertechservice.pl/ru/blog/zamena-vody-v-lazere-dlya-epilyacii/index.md",
@@ -5727,6 +5857,7 @@
       "https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/": "https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/": "https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/index.md",
+      "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/": "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/": "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-pompy-lazera-e808-praga/": "https://lasertechservice.pl/ru/realizacje/remont-pompy-lazera-e808-praga/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-protechki-ohlazhdeniya-manipuly-klient-praga/": "https://lasertechservice.pl/ru/realizacje/remont-protechki-ohlazhdeniya-manipuly-klient-praga/index.md",
@@ -5782,5 +5913,5 @@
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
     }
   },
-  "generated_at": "2026-11-25T16:25:16Z"
+  "generated_at": "2026-11-30T10:55:56Z"
 }

@@ -20,16 +20,21 @@ def build(check=False):
             card = match[0]
             for cls in ['blog-card__top', 'blog-card__content', 'blog-card__title', 'blog-card__description', 'blog-card__footer', 'blog-card__link']:
                 assert re.search(r'class="[^"]*\b' + re.escape(cls) + r'(?: |")', card), (filename, cls)
-            if 'class="blog-card__reading-time"' in card:
+            existing = re.search(r'<span class="blog-card__reading-time">(.*?)</span>', card, re.S)
+            if existing:
                 assert card.count('class="blog-card__reading-time"') == 1
-                return card
+                if existing[1].strip():
+                    return card
             url = re.search(r'href="([^"]+)"', card)[1]
             article = (ROOT / url.strip('/') / 'index.html').read_text()
             main = re.search(r'<main\b[^>]*>(.*?)</main>', article, re.S)[1]
             text = html.unescape(re.sub(r'<[^>]+>', ' ', main))
             minutes = max(1, math.ceil(len(re.findall(r'\b\w+\b', text)) / 200))
             missing.append((lang, url, minutes))
-            return card.replace('<footer class="blog-card__footer">', '<footer class="blog-card__footer"><span class="blog-card__reading-time">' + LABELS[lang].format(minutes) + '</span>', 1)
+            label = LABELS[lang].format(minutes)
+            if existing:
+                return card[:existing.start(1)] + label + card[existing.end(1):]
+            return card.replace('<footer class="blog-card__footer">', '<footer class="blog-card__footer"><span class="blog-card__reading-time">' + label + '</span>', 1)
         updated = CARD.sub(update, source)
         if updated != source and not check:
             path.write_text(updated)

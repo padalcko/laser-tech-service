@@ -10,6 +10,12 @@ Other language version: [Polski](https://lasertechservice.pl/blog/), [Русск
 
 Practical knowledge about servicing, diagnostics, repairs and operation of laser and aesthetic equipment.
 
+Service costs2026-11-30
+
+## [What does laser downtime cost?](https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/)
+
+PLN 504 in travel charges versus PLN 4,800 in revenue at risk. A real Poznan repair case and an interactive downtime calculator.
+
 Maintenance checklist2026-11-25
 
 ## [Laser maintenance: guide and checklist](https://lasertechservice.pl/en/blog/aesthetic-laser-maintenance/)
@@ -282,6 +288,7 @@ Warranty, work documentation, service history, prompt on-site visits and respons
 
 ## Related articles
 
+- [How Much Does Cosmetic Laser Downtime Cost? When Is On-Site Repair More Cost-Effective?](https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/)
 - [Aesthetic Laser Maintenance: Complete Guide and Interactive Checklist](https://lasertechservice.pl/en/blog/aesthetic-laser-maintenance/)
 - [Industrial and Technical Laser Service: Beyond Aesthetic Equipment](https://lasertechservice.pl/en/blog/industrial-and-technical-laser-service/)
 - [Primelase HR Excellence Cooling System: Why Cooling Fan Condition Matters](https://lasertechservice.pl/en/blog/primelase-hr-excellence-cooling-system/)

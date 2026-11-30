@@ -2086,6 +2086,44 @@
           "status": "published"
         }
       }
+    },
+    {
+      "id": "realizacje:naprawa-glowicy-lasera-diodowego-poznan",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-glowicy-lasera-diodowego-poznan/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-glowicy-lasera-diodowego-poznan/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/diode-laser-handpiece-repair-poznan/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:koszt-przestoju-lasera-serwis-z-dojazdem",
+      "type": "article",
+      "x_default": "/blog/koszt-przestoju-lasera-serwis-z-dojazdem/",
+      "routes": {
+        "pl": {
+          "url": "/blog/koszt-przestoju-lasera-serwis-z-dojazdem/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/cosmetic-laser-downtime-cost-on-site-repair/",
+          "status": "published"
+        }
+      }
     }
   ]
 }

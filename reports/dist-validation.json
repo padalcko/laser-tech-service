@@ -1,14 +1,14 @@
 {
   "status": "PASS",
-  "source_pages": 316,
-  "dist_pages": 316,
+  "source_pages": 322,
+  "dist_pages": 322,
   "languages": {
-    "pl": 106,
-    "en": 105,
-    "ru": 105
+    "pl": 108,
+    "en": 107,
+    "ru": 107
   },
-  "public_files": 1982,
-  "sitemap_urls": 315,
+  "public_files": 2003,
+  "sitemap_urls": 321,
   "missing_pages": [],
   "dist_only_pages": [],
   "pages": [
@@ -236,6 +236,16 @@
       "source": "blog/kontrola-uzywanego-lasera-przed-zakupem/index.html",
       "dist": true,
       "url": "/blog/kontrola-uzywanego-lasera-przed-zakupem/",
+      "language": "pl",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
+      "source": "blog/koszt-przestoju-lasera-serwis-z-dojazdem/index.html",
+      "dist": true,
+      "url": "/blog/koszt-przestoju-lasera-serwis-z-dojazdem/",
       "language": "pl",
       "seo_preserved": true,
       "noindex": false,
@@ -526,6 +536,16 @@
       "source": "en/blog/co2-laser-not-responding-to-foot-pedal/index.html",
       "dist": true,
       "url": "/en/blog/co2-laser-not-responding-to-foot-pedal/",
+      "language": "en",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
+      "source": "en/blog/cosmetic-laser-downtime-cost-on-site-repair/index.html",
+      "dist": true,
+      "url": "/en/blog/cosmetic-laser-downtime-cost-on-site-repair/",
       "language": "en",
       "seo_preserved": true,
       "noindex": false,
@@ -1006,6 +1026,16 @@
       "source": "en/case-studies/cavi-shape-advanced-service-wroclaw/index.html",
       "dist": true,
       "url": "/en/case-studies/cavi-shape-advanced-service-wroclaw/",
+      "language": "en",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
+      "source": "en/case-studies/diode-laser-handpiece-repair-poznan/index.html",
+      "dist": true,
+      "url": "/en/case-studies/diode-laser-handpiece-repair-poznan/",
       "language": "en",
       "seo_preserved": true,
       "noindex": false,
@@ -1626,6 +1656,16 @@
       "source": "realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/index.html",
       "dist": true,
       "url": "/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/",
+      "language": "pl",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
+      "source": "realizacje/naprawa-glowicy-lasera-diodowego-poznan/index.html",
+      "dist": true,
+      "url": "/realizacje/naprawa-glowicy-lasera-diodowego-poznan/",
       "language": "pl",
       "seo_preserved": true,
       "noindex": false,
@@ -2363,6 +2403,16 @@
       "status": "ready"
     },
     {
+      "source": "ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/index.html",
+      "dist": true,
+      "url": "/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/",
+      "language": "ru",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
       "source": "ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/index.html",
       "dist": true,
       "url": "/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/",
@@ -2636,6 +2686,16 @@
       "source": "ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/index.html",
       "dist": true,
       "url": "/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/",
+      "language": "ru",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
+      "source": "ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/index.html",
+      "dist": true,
+      "url": "/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/",
       "language": "ru",
       "seo_preserved": true,
       "noindex": false,

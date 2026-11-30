@@ -590,6 +590,16 @@ We explain the proposed work, available solutions and applicable warranty condit
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![Poznan](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
+
+Poznan
+
+##### [Diode laser repair in Poznan](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
+
+On-site diode laser handpiece repair in Poznan. Power cable replacement, button repair and laser energy testing in 2.5 hours.
+
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
+
 ![LONGER CNC laser engraver during calibration at Laser Tech Service](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-engraver-calibration.webp)
 
 Technical Lasers
@@ -609,16 +619,6 @@ WrocławPrimelase
 Cooling fan bearing replacement, radiator cleaning and comprehensive maintenance of a Primelase HR Excellence diode laser in Wrocław.
 
 [View case study](https://lasertechservice.pl/en/case-studies/primelase-hr-excellence-fan-repair-wroclaw/)
-
-![Aragon Beauty Planet laser handpiece and display during servicing](https://lasertechservice.pl/img/realizacje/aragon-wroclaw/laser-aragon-beauty-planet-diagnostyka.webp)
-
-WrocławAragon / Beauty Planet
-
-##### [Aragon — cooling maintenance in Wrocław](https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/)
-
-Aragon Beauty Planet diode laser maintenance in Wrocław. Cooling filter replacement, coolant renewal and cooling system inspection.
-
-[View case study](https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/)
 
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
@@ -663,9 +663,9 @@ Warranty duration and conditions depend on the type of repair and the agreed ter
 
 #### Related repairs
 
+- [1200 W Diode Laser Handpiece Repair in Poznan](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
 - [LONGER Laser Engraver Calibration for Cutting and Engraving](https://lasertechservice.pl/en/case-studies/longer-laser-engraver-calibration/)
 - [Primelase HR Excellence Cooling Fan Bearing Replacement in Wrocław](https://lasertechservice.pl/en/case-studies/primelase-hr-excellence-fan-repair-wroclaw/)
-- [Aragon Diode Laser Maintenance in Wrocław — Cooling Filter and Water Replacement](https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/)
 
 ### Poznaj Laser Tech Service
 
@@ -825,6 +825,16 @@ Wyjaśniamy zakres prac, możliwe rozwiązania i warunki gwarancji.
 
 Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczne. Zobacz wybrane realizacje Laser Tech Service.
 
+![Poznań](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
+
+Poznań
+
+##### [Naprawa głowicy lasera w Poznaniu](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/)
+
+Naprawa głowicy lasera diodowego w Poznaniu. Wymiana przewodu zasilającego, regeneracja przycisku i pomiar energii laserowej w 2,5 godziny.
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/)
+
 ![Ploter laserowy CNC LONGER podczas kalibracji w Laser Tech Service](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-engraver-calibration.webp)
 
 Lasery techniczne
@@ -844,16 +854,6 @@ WrocławPrimelase
 Wymiana łożyska wentylatora lasera Primelase HR Excellence, czyszczenie chłodnicy i kompleksowy przegląd techniczny we Wrocławiu.
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-wentylatora-primelase-hr-excellence-wroclaw/)
-
-![Głowica i ekran lasera Aragon Beauty Planet podczas serwisu](https://lasertechservice.pl/img/realizacje/aragon-wroclaw/laser-aragon-beauty-planet-diagnostyka.webp)
-
-WrocławAragon / Beauty Planet
-
-##### [Aragon — serwis chłodzenia we Wrocławiu](https://lasertechservice.pl/realizacje/serwis-lasera-aragon-wroclaw/)
-
-Serwis lasera diodowego Aragon Beauty Planet we Wrocławiu. Wymiana filtra, wody chłodzącej i kontrola układu chłodzenia. Laser Tech Service.
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-lasera-aragon-wroclaw/)
 
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
@@ -898,9 +898,9 @@ Czas trwania i warunki gwarancji zależą od rodzaju naprawy oraz uzgodnionych w
 
 #### Powiązane realizacje
 
+- [Naprawa głowicy lasera diodowego 1200 W w Poznaniu](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/)
 - [Kalibracja plotera laserowego LONGER do cięcia i grawerowania](https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/)
 - [Naprawa wentylatora Primelase HR Excellence i wymiana łożyska we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-wentylatora-primelase-hr-excellence-wroclaw/)
-- [Serwis lasera diodowego Aragon we Wrocławiu. Wymiana filtra i konserwacja układu chłodzenia](https://lasertechservice.pl/realizacje/serwis-lasera-aragon-wroclaw/)
 
 ### Ремонт диодных лазеров и косметологического оборудования
 
@@ -1274,6 +1274,16 @@ Frontend Developer & SEO Engineer
 
 Каждый ремонт — отдельная техническая задача. Посмотрите реальные примеры неисправностей и выполненных работ.
 
+![Познань](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
+
+Познань
+
+##### [Ремонт манипулы лазера в Познани](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)
+
+Ремонт манипулы диодного лазера в Познани. Замена силового кабеля, восстановление кнопки и измерение энергии за 2,5 часа.
+
+[Посмотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)
+
 ![Лазерный гравер CNC LONGER во время калибровки в Laser Tech Service](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-engraver-calibration.webp)
 
 Технические лазеры
@@ -1293,16 +1303,6 @@ WrocławPrimelase
 Замена подшипника вентилятора Primelase HR Excellence, очистка радиатора и полное техническое обслуживание лазера во Вроцлаве.
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-ventilyatora-primelase-hr-excellence-wroclaw/)
-
-![Манипула и экран лазера Aragon Beauty Planet во время обслуживания](https://lasertechservice.pl/img/realizacje/aragon-wroclaw/laser-aragon-beauty-planet-diagnostyka.webp)
-
-WrocławAragon / Beauty Planet
-
-##### [Aragon — сервис охлаждения во Вроцлаве](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-lasera-aragon-vrotslav/)
-
-Обслуживание диодного лазера Aragon Beauty Planet во Вроцлаве. Замена фильтра, охлаждающей воды и проверка системы охлаждения.
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-lasera-aragon-vrotslav/)
 
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
@@ -1347,9 +1347,9 @@ ul. Marszałka Józefa Piłsudskiego 74, lok. 320
 
 #### Связанные работы
 
+- [Ремонт манипулы диодного лазера 1200 Вт в Познани](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)
 - [Калибровка лазерного гравера LONGER для резки и гравировки](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/)
 - [Ремонт вентилятора Primelase HR Excellence и замена подшипника во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ventilyatora-primelase-hr-excellence-wroclaw/)
-- [Техническое обслуживание диодного лазера Aragon во Вроцлаве. Замена фильтра и охлаждающей жидкости](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-lasera-aragon-vrotslav/)
 
 ## Services
 
@@ -12423,6 +12423,134 @@ Our service centre is in Wrocław, and we also handle requests from customers th
 - [Cavi Shape Advanced main board servicing](https://www.youtube.com/embed/-K_yNHS_me0)
 - [Cavi Shape Advanced after repair](https://www.youtube.com/embed/gFV7yQUg8kA)
 
+### 1200 W Diode Laser Handpiece Repair in Poznan
+
+HTML source: [1200 W Diode Laser Handpiece Repair in Poznan](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/), [Русский](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)
+
+> On-site diode laser handpiece repair in Poznan. Power cable replacement, activation button repair and laser energy testing completed in 2.5 hours.
+
+diode hair removal laser
+
+The owner of a beauty clinic in Poznan contacted Laser Tech Service because her diode laser handpiece was malfunctioning. The activation button responded intermittently, and the device did not operate correctly.
+
+![Diode hair removal laser during servicing in Poznan.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
+
+- Equipment: diode hair removal laser · marked 1200 W
+
+- Location: Poznan, Poland
+
+- Service: on-site laser handpiece repair
+
+- Repair duration: approximately 2.5 hours
+
+![Diode laser module marked 1200 W.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/modul-diodowy-1200w.webp)
+
+#### Customer report
+
+Due to a busy appointment schedule, the customer arranged and paid for an on-site visit by our service technicians.
+
+![Electrical cable diagnostics using a multimeter.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/diagnostyka-przewodow-glowicy.webp)
+
+#### Equipment and handpiece diagnostics
+
+After arriving in Poznan, our technicians inspected the equipment, opened the handpiece housing and examined its electrical connections.
+
+Two separate faults were identified:
+
+- A damaged signal wire near the laser activation button.
+
+- A broken power cable supplying the diode module inside the flexible protective conduit connecting the handpiece to the device.
+
+The damaged signal connection caused intermittent button response. The broken power cable affected the operation of the diode module.
+
+Repeated bending during everyday use can contribute to internal cable damage, even when the outer protective conduit appears intact.
+
+![Damaged electrical wire inside the laser handpiece.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/uszkodzone-przewody-glowicy.webp)
+
+#### Work performed
+
+- Equipment and handpiece diagnostics.
+
+- Handpiece housing disassembly.
+
+- Electrical connection testing.
+
+- Identification of both damaged wires.
+
+- Complete replacement of the damaged diode module power cable.
+
+- Restoration of the electrical connection near the activation button.
+
+- Handpiece reassembly.
+
+- Functional testing.
+
+- Laser energy measurement using a LaserPoint meter.
+
+![Laser energy measurement using a LaserPoint meter after repair.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/pomiar-energii-laserpoint.webp)
+
+#### Laser energy testing after repair
+
+After completing the repair, we tested the handpiece and measured the actual energy of the laser pulses.
+
+Measurements using a LaserPoint meter confirmed that the handpiece delivered the specified energy under the tested device settings.
+
+Replacement of the diode module was not required.
+
+![Repair of laser handpiece electrical connections.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/naprawa-przewodu-zasilajacego.webp)
+
+#### Diode laser repair in Poznan
+
+Laser Tech Service provides diagnostics, repairs and refurbishment of laser handpieces in Poznan and throughout Poland.
+
+If your laser handpiece operates intermittently, fails to respond correctly to its activation button or delivers unexpected energy levels, contact our technical service team.
+
+Paid on-site technician visits are available throughout Poland.
+
+Phone and WhatsApp: +48 790 402 597.
+
+#### Repair result
+
+The activation button and diode module power supply were restored to proper operation.
+
+The repair was completed directly at the customer's beauty clinic in Poznan and took approximately 2.5 hours.
+
+The technician travel charge was PLN 504. On-site repair avoided the estimated four-day downtime associated with shipping the handpiece to a service workshop.
+
+Read more about the financial impact of equipment downtime in our article: [How much does cosmetic laser downtime cost?](https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/)
+
+#### Related services and articles
+
+- [Handpiece repair](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+
+- [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
+
+- [Price list](https://lasertechservice.pl/en/pricing/)
+
+- [Contact](https://lasertechservice.pl/en/contact/)
+
+- [LaserPoint](https://lasertechservice.pl/en/blog/laser-power-measurement-laserpoint/)
+
+- [Regular maintenance](https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/)
+
+#### Service offerings
+
+- [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
+- [Service pricing](https://lasertechservice.pl/en/pricing/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Laser handpiece and applicator refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+- [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
+
+#### Related articles
+
+- [How Much Does Cosmetic Laser Downtime Cost? When Is On-Site Repair More Cost-Effective?](https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/)
+- [How Much Power Does Your Laser Really Deliver? Laser Tech Service Expands Its Diagnostic Capabilities](https://lasertechservice.pl/en/blog/laser-power-measurement-laserpoint/)
+- [Scheduled diode laser maintenance – why does it matter and what does it cover?](https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/)
+
 ### Diode laser servicing — handpiece replacement and maintenance
 
 HTML source: [Diode laser servicing — handpiece replacement and maintenance](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/)
@@ -16166,6 +16294,134 @@ Serwis laserów, regeneracja laserów i naprawa laserów to usługi dobierane do
 #### Powiązane artykuły
 
 - [Laser nie pracował przez rok? Dlaczego długi przestój może doprowadzić do kosztownej naprawy układu chłodzenia](https://lasertechservice.pl/blog/laser-po-roku-przestoju-uklad-chlodzenia/)
+
+### Naprawa głowicy lasera diodowego 1200 W w Poznaniu
+
+Źródło HTML: [Naprawa głowicy lasera diodowego 1200 W w Poznaniu](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/), [English](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
+
+> Naprawa głowicy lasera diodowego w Poznaniu. Wymiana przewodu zasilającego, naprawa przycisku i pomiar energii laserowej. Serwis z dojazdem w 2,5 godziny.
+
+laser diodowy do depilacji
+
+Właścicielka gabinetu kosmetologicznego w Poznaniu zgłosiła problem z działaniem głowicy lasera diodowego. Przycisk aktywacji reagował nieregularnie na naciskanie, a urządzenie nie pracowało prawidłowo.
+
+![Laser diodowy do depilacji podczas serwisu w Poznaniu.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
+
+- Urządzenie: laser diodowy do depilacji · oznaczenie 1200 W
+
+- Lokalizacja: Poznań
+
+- Usługa: naprawa głowicy z dojazdem do klienta
+
+- Czas realizacji: około 2,5 godziny
+
+![Moduł diodowy z oznaczeniem 1200 W.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/modul-diodowy-1200w.webp)
+
+#### Zgłoszenie klienta
+
+Ze względu na zaplanowane zabiegi klientka zdecydowała się zamówić odpłatny dojazd techników Laser Tech Service. Naprawa bezpośrednio w gabinecie pozwoliła ograniczyć czas przestoju urządzenia.
+
+![Diagnostyka przewodów głowicy laserowej multimetrem.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/diagnostyka-przewodow-glowicy.webp)
+
+#### Diagnostyka urządzenia i głowicy
+
+Po przyjeździe do Poznania przeprowadziliśmy diagnostykę urządzenia, zdemontowaliśmy obudowę głowicy oraz sprawdziliśmy jej połączenia elektryczne.
+
+Wykryliśmy dwie niezależne usterki:
+
+- Uszkodzony cienki przewód sygnałowy przy przycisku aktywacji lasera.
+
+- Przerwany przewód zasilający moduł diodowy, znajdujący się wewnątrz elastycznej osłony przewodów łączącej głowicę z urządzeniem.
+
+Nieprawidłowy kontakt przy przycisku powodował nieregularną reakcję na naciskanie. Uszkodzenie przewodu zasilającego zakłócało prawidłową pracę modułu diodowego.
+
+Tego rodzaju uszkodzenia mogą powstawać wskutek wielokrotnego zginania przewodów podczas codziennego użytkowania głowicy.
+
+![Uszkodzony przewód elektryczny wewnątrz głowicy.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/uszkodzone-przewody-glowicy.webp)
+
+#### Zakres wykonanych prac
+
+- Diagnostyka urządzenia i głowicy laserowej.
+
+- Demontaż obudowy głowicy.
+
+- Sprawdzenie połączeń elektrycznych.
+
+- Lokalizacja dwóch uszkodzonych przewodów.
+
+- Wymiana całego uszkodzonego przewodu zasilającego moduł diodowy.
+
+- Regeneracja połączenia elektrycznego przy przycisku aktywacji.
+
+- Ponowny montaż głowicy.
+
+- Kontrola działania urządzenia.
+
+- Pomiar energii laserowej miernikiem LaserPoint.
+
+![Pomiar energii laserowej miernikiem LaserPoint po naprawie.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/pomiar-energii-laserpoint.webp)
+
+#### Kontrola energii laserowej po naprawie
+
+Po zakończeniu prac sprawdziliśmy działanie głowicy oraz rzeczywistą energię generowanych impulsów laserowych.
+
+Pomiar przy użyciu miernika LaserPoint potwierdził uzyskanie deklarowanej energii dla sprawdzonych ustawień urządzenia.
+
+Moduł diodowy nie wymagał wymiany.
+
+![Naprawa połączeń elektrycznych głowicy laserowej.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/naprawa-przewodu-zasilajacego.webp)
+
+#### Serwis laserów diodowych w Poznaniu
+
+Laser Tech Service oferuje diagnostykę, naprawę i regenerację głowic laserowych w Poznaniu oraz na terenie całej Polski.
+
+Jeżeli głowica Twojego lasera przerywa pracę, nie reaguje prawidłowo na przycisk lub nie generuje oczekiwanej energii, skontaktuj się z naszym serwisem.
+
+Oferujemy również odpłatny dojazd techników do gabinetów kosmetologicznych.
+
+Telefon i WhatsApp: +48 790 402 597.
+
+#### Wynik naprawy
+
+Przywróciliśmy prawidłowe działanie przycisku aktywacji oraz zasilania modułu diodowego.
+
+Cała naprawa została wykonana bezpośrednio w gabinecie klientki w Poznaniu i trwała około 2,5 godziny.
+
+Koszt dojazdu wyniósł 504 zł. Dzięki naprawie na miejscu klientka uniknęła przewidywanego czterodniowego przestoju związanego z naprawą wysyłkową.
+
+Więcej informacji o kosztach przestoju urządzenia i opłacalności serwisu z dojazdem przedstawiamy w naszym artykule: [Ile kosztuje przestój lasera kosmetycznego?](https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/)
+
+#### Powiązane usługi i materiały
+
+- [Regeneracja głowic](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+
+- [Diagnostyka laserów](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
+
+- [Cennik](https://lasertechservice.pl/uslugi/cennik/)
+
+- [Kontakt](https://lasertechservice.pl/kontakt/)
+
+- [LaserPoint](https://lasertechservice.pl/blog/pomiar-mocy-lasera-laserpoint/)
+
+- [Regularny serwis](https://lasertechservice.pl/blog/planowy-przeglad-lasera-diodowego-dlaczego-to-wazne/)
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
+- [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Regeneracja głowic i manipulatorów laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+- [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
+
+#### Powiązane artykuły
+
+- [Ile kosztuje przestój lasera kosmetycznego? Kiedy serwis z dojazdem jest bardziej opłacalny?](https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/)
+- [Ile mocy naprawdę ma Twój laser? Laser Tech Service rozszerza możliwości diagnostyczne](https://lasertechservice.pl/blog/pomiar-mocy-lasera-laserpoint/)
+- [Planowy przegląd lasera diodowego – dlaczego jest ważny i co obejmuje?](https://lasertechservice.pl/blog/planowy-przeglad-lasera-diodowego-dlaczego-to-wazne/)
 
 ### Naprawa lasera diodowego w Zielonej Górze. Wymiana czujnika przepływu wody
 
@@ -21658,6 +21914,134 @@ Lumenis LightSheer DESIRE
 #### Связанные работы
 
 - [Замена вентиляторов охлаждения лазерного аппарата и техническое обслуживание во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/)
+
+### Ремонт манипулы диодного лазера 1200 Вт в Познани
+
+Источник HTML: [Ремонт манипулы диодного лазера 1200 Вт в Познани](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/), [English](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
+
+> Ремонт манипулы диодного лазера в Познани. Замена силового кабеля, восстановление кнопки и измерение энергии лазера. Выездной ремонт за 2,5 часа.
+
+диодный лазер для эпиляции
+
+Владелица косметологического кабинета в Познани обратилась в Laser Tech Service с проблемой в работе манипулы диодного лазера. Кнопка активации реагировала на нажатие через раз, а аппарат работал некорректно.
+
+![Диодный лазер во время сервисного обслуживания в Познани.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
+
+- Оборудование: диодный лазер для эпиляции · маркировка 1200 Вт
+
+- Город: Познань
+
+- Услуга: ремонт манипулы с выездом к клиенту
+
+- Продолжительность ремонта: около 2,5 часа
+
+![Диодный модуль с маркировкой 1200 Вт.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/modul-diodowy-1200w.webp)
+
+#### Обращение клиента
+
+Из-за плотного графика процедур клиентка заказала и оплатила выезд наших технических специалистов непосредственно в кабинет.
+
+![Диагностика проводов манипулы мультиметром.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/diagnostyka-przewodow-glowicy.webp)
+
+#### Диагностика оборудования
+
+После приезда в Познань мы провели диагностику аппарата, разобрали корпус манипулы и проверили электрические соединения.
+
+Были обнаружены две независимые неисправности:
+
+- Повреждённый тонкий сигнальный провод возле кнопки активации лазера.
+
+- Переломанный силовой кабель питания диодного модуля внутри гибкого защитного рукава, соединяющего манипулу с аппаратом.
+
+Нарушение контакта возле кнопки приводило к нестабильной реакции на нажатие. Повреждение силового кабеля нарушало работу диодного модуля.
+
+Подобные неисправности могут возникать вследствие многократного изгибания кабелей во время ежедневной эксплуатации оборудования.
+
+![Повреждённый электрический провод внутри манипулы.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/uszkodzone-przewody-glowicy.webp)
+
+#### Выполненные работы
+
+- Диагностика аппарата и манипулы.
+
+- Демонтаж корпуса манипулы.
+
+- Проверка электрических соединений.
+
+- Обнаружение двух повреждённых проводов.
+
+- Полная замена повреждённого силового кабеля диодного модуля.
+
+- Восстановление электрического соединения возле кнопки активации.
+
+- Сборка манипулы.
+
+- Проверка работоспособности оборудования.
+
+- Измерение энергии лазерного излучения прибором LaserPoint.
+
+![Измерение энергии лазера прибором LaserPoint после ремонта.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/pomiar-energii-laserpoint.webp)
+
+#### Измерение энергии лазера после ремонта
+
+После завершения ремонта мы проверили работу манипулы и фактическую энергию лазерных импульсов.
+
+Измерения прибором LaserPoint подтвердили достижение заявленной энергии при проверенных настройках аппарата.
+
+Замена диодного модуля не потребовалась.
+
+![Восстановление электрических соединений манипулы.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/naprawa-przewodu-zasilajacego.webp)
+
+#### Ремонт диодных лазеров в Познани
+
+Laser Tech Service выполняет диагностику, ремонт и восстановление манипул лазерных аппаратов в Познани и по всей Польше.
+
+Если манипула работает нестабильно, кнопка реагирует через раз или аппарат не выдаёт ожидаемую энергию, обратитесь в наш сервис.
+
+Доступен платный выезд технических специалистов непосредственно в косметологический кабинет.
+
+Телефон и WhatsApp: +48 790 402 597.
+
+#### Результат ремонта
+
+Работа кнопки активации и питание диодного модуля были восстановлены.
+
+Ремонт выполнен непосредственно в косметологическом кабинете клиентки в Познани. Продолжительность работ составила около 2,5 часа.
+
+Стоимость выезда специалистов составила 504 злотых. Ремонт на месте позволил избежать предполагаемого четырёхдневного простоя, связанного с отправкой манипулы в сервис.
+
+Подробнее об экономике выездного ремонта читайте в нашей статье: [Сколько стоит простой косметологического лазера?](https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/)
+
+#### Связанные услуги и материалы
+
+- [Ремонт манипул](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+
+- [Диагностика лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
+
+- [Прайс](https://lasertechservice.pl/ru/uslugi/cennik/)
+
+- [Контакты](https://lasertechservice.pl/ru/kontakt/)
+
+- [LaserPoint](https://lasertechservice.pl/ru/blog/izmerenie-moshchnosti-lazera-laserpoint/)
+
+- [Регулярное обслуживание](https://lasertechservice.pl/ru/blog/planovoe-obsluzhivanie-diodnogo-lazera-pochemu-eto-vazhno/)
+
+#### Услуги сервиса
+
+- [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Восстановление головок и манипул лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+- [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
+
+#### Связанные статьи
+
+- [Сколько стоит простой косметологического лазера? Когда выездной ремонт выгоднее?](https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/)
+- [Сколько мощности на самом деле выдаёт ваш лазер? Laser Tech Service расширяет возможности диагностики](https://lasertechservice.pl/ru/blog/izmerenie-moshchnosti-lazera-laserpoint/)
+- [Плановое обслуживание диодного лазера — почему это важно и что оно включает?](https://lasertechservice.pl/ru/blog/planovoe-obsluzhivanie-diodnogo-lazera-pochemu-eto-vazhno/)
 
 ### Ремонт системы охлаждения Lumenis LightSheer DESIRE — замена трубок и восстановление циркуляции
 
@@ -27411,6 +27795,253 @@ Laser Tech Service — diagnostyka, serwis i naprawa laserów kosmetycznych w Po
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 
+### Ile kosztuje przestój lasera kosmetycznego? Kiedy serwis z dojazdem jest bardziej opłacalny?
+
+Źródło HTML: [Ile kosztuje przestój lasera kosmetycznego? Kiedy serwis z dojazdem jest bardziej opłacalny?](https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/), [English](https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/)
+
+> Ile kosztuje przestój lasera? Przykład z Poznania: 4 800 zł zagrożonego przychodu, 504 zł za dojazd i naprawa w 2,5 godziny. Sprawdź kalkulator.
+
+Klientka Laser Tech Service z Poznania zamówiła i opłaciła dojazd naszych techników, dzięki czemu ograniczyła czas naprawy lasera diodowego do około 2,5 godziny. Przy czterech klientach dziennie i minimalnej cenie zabiegu wynoszącej 300 zł czterodniowy przestój oznaczałby ryzyko utraty co najmniej 4 800 zł zaplanowanego przychodu. Koszt dojazdu na łącznym dystansie 360 km, według stawki 1,40 zł/km, wyniósł 504 zł. Różnica pomiędzy zagrożonym przychodem a kosztem dojazdu wynosiła 4 296 zł. Jeżeli zależy Ci na szybkim przywróceniu sprawności urządzenia, Laser Tech Service oferuje odpłatny dojazd techników na terenie całej Polski.
+
+#### Najważniejsze informacje
+
+- Koszt dojazdu Laser Tech Service wynosi 1,40 zł/km.
+
+- Cztery zabiegi dziennie po 300 zł oznaczają 1 200 zł dziennego przychodu.
+
+- Czterodniowy przestój oznacza 4 800 zł przychodu zagrożonego utratą.
+
+- Dojazd techników do klientki w Poznaniu kosztował 504 zł.
+
+- Naprawa na miejscu trwała około 2,5 godziny.
+
+- Nie każda usterka wymaga transportu urządzenia do warsztatu.
+
+#### Ile kosztuje dojazd serwisu laserów kosmetycznych?
+
+Koszt dojazdu techników Laser Tech Service wynosi 1,40 zł za kilometr. Całkowita kwota zależy od uzgodnionego dystansu.
+
+Przykładowe koszty:
+
+- 100 km: 140 zł.
+
+- 200 km: 280 zł.
+
+- 300 km: 420 zł.
+
+- 360 km: 504 zł.
+
+- 500 km: 700 zł.
+
+Dojazd rozliczany jest oddzielnie od kosztów diagnostyki, naprawy i części zamiennych.
+
+Termin wizyty oraz możliwość wykonania naprawy na miejscu ustalamy indywidualnie.
+
+#### Ile kosztują cztery dni przestoju lasera?
+
+Potencjalnie utracony przychód można obliczyć, mnożąc liczbę zaplanowanych zabiegów dziennie przez cenę zabiegu oraz liczbę dni przestoju.
+
+**Potencjalnie utracony przychód = liczba zabiegów dziennie × cena zabiegu × liczba dni przestoju.**
+
+W przypadku gabinetu w Poznaniu:
+
+- Cztery zabiegi dziennie.
+
+- Minimalna cena zabiegu: 300 zł.
+
+- Dzienny przychód: 1 200 zł.
+
+- Przewidywany przestój przy naprawie wysyłkowej: cztery dni.
+
+- Liczba zaplanowanych zabiegów: 16.
+
+- Przychód zagrożony utratą: 4 800 zł.
+
+- Koszt dojazdu: 504 zł.
+
+- Różnica: 4 296 zł.
+
+Koszt dojazdu stanowił tylko 10,5% przychodu zagrożonego utratą.
+
+Kwota 4 296 zł nie jest potwierdzonym zyskiem netto ani gwarantowaną oszczędnością. Jest różnicą pomiędzy potencjalnie utraconym przychodem a kosztem dojazdu, przy założeniu zachowania wszystkich wizyt i porównywalnych kosztów naprawy.
+
+Część klientów może przełożyć wizytę, jednak przy pełnym grafiku oznacza to ograniczenie możliwości przyjmowania kolejnych osób.
+
+#### Kalkulator kosztów przestoju lasera
+
+Przed zamówieniem serwisu warto porównać koszt dojazdu techników z potencjalnym przychodem zagrożonym utratą podczas przestoju.
+
+Liczba klientów dziennieŚrednia cena zabiegu (zł)Czas przestoju (dni)Łączny dystans dojazdu (km)
+
+Dzienny przychód**1 200 zł**
+
+Potencjalnie utracony przychód**4 800 zł**
+
+Koszt dojazdu serwisu**504 zł**
+
+Różnica między przychodem zagrożonym utratą a kosztem dojazdu**4 296 zł**
+
+Udział kosztu dojazdu**10,5%**
+
+Kalkulacja orientacyjna. Nie uwzględnia kosztów naprawy, części zamiennych, kosztów wykonywania zabiegów ani możliwości przełożenia wizyt.
+
+#### Dlaczego klientka z Poznania wybrała naprawę na miejscu?
+
+Właścicielka gabinetu miała zaplanowane cztery zabiegi dziennie. Wysłanie uszkodzonej głowicy do serwisu, wykonanie naprawy oraz transport powrotny zajęłyby w tym przypadku około czterech dni.
+
+Klientka zdecydowała się pokryć koszt dojazdu techników Laser Tech Service.
+
+Naprawę wykonaliśmy bezpośrednio w gabinecie. Po około 2,5 godziny urządzenie odzyskało sprawność.
+
+![Wyjazdowy serwis lasera diodowego w Poznaniu.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/serwis-lasera-z-dojazdem-poznan.webp)
+
+#### Dlaczego głowica lasera diodowego przerywa pracę?
+
+Jedną z możliwych przyczyn nieregularnej pracy głowicy jest uszkodzenie przewodów elektrycznych znajdujących się wewnątrz jej obudowy lub elastycznej osłony przewodów.
+
+Podczas zabiegów głowica jest wielokrotnie podnoszona, obracana i przesuwana. Przewody są narażone na powtarzające się obciążenia mechaniczne.
+
+Może dojść do uszkodzenia przewodu sygnałowego lub zasilającego, nawet gdy zewnętrzna osłona wygląda prawidłowo.
+
+Typowe objawy:
+
+- Przycisk aktywacji reaguje nieregularnie.
+
+- Urządzenie przerywa pracę podczas poruszania głowicą.
+
+- Laser nie generuje impulsów.
+
+- Działanie głowicy zależy od położenia przewodu.
+
+Podobne objawy mogą mieć również inne przyczyny. Dlatego przed wymianą części konieczna jest diagnostyka.
+
+#### Jak naprawiliśmy laser diodowy w Poznaniu?
+
+Podczas diagnostyki wykryliśmy dwa uszkodzone przewody.
+
+Pierwszy znajdował się przy przycisku aktywacji lasera. Drugi był przewodem zasilającym moduł diodowy oznaczony jako 1200 W, znajdującym się wewnątrz elastycznej osłony przewodów.
+
+Wymieniliśmy cały uszkodzony przewód zasilający i zregenerowaliśmy połączenie przy przycisku.
+
+Nie było konieczności wymiany modułu diodowego.
+
+Szczegółowy opis prac wraz z dokumentacją fotograficzną znajduje się w realizacji: [Naprawa głowicy lasera diodowego 1200 W w Poznaniu.](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/)
+
+#### Dlaczego po naprawie należy zmierzyć energię lasera?
+
+Samo uruchomienie urządzenia nie potwierdza poprawności parametrów jego pracy.
+
+Pomiar energii laserowej pozwala sprawdzić, czy głowica generuje oczekiwaną energię dla określonych ustawień.
+
+W Poznaniu wykorzystaliśmy miernik LaserPoint. Wyniki potwierdziły uzyskanie deklarowanej energii dla sprawdzonych parametrów.
+
+Ocena pomiaru powinna uwzględniać ustawienia urządzenia, warunki pomiarowe oraz specyfikację techniczną.
+
+![Pomiar energii laserowej miernikiem LaserPoint po naprawie.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/pomiar-energii-laserpoint.webp)
+
+#### Kiedy warto zamówić serwis lasera z dojazdem?
+
+Naprawa na miejscu jest szczególnie uzasadniona, gdy:
+
+- Gabinet posiada tylko jedno urządzenie do wykonywania danego rodzaju zabiegów.
+
+- Grafik klientów jest wypełniony.
+
+- Potencjalny koszt przestoju przewyższa koszt dojazdu.
+
+- Transport urządzenia jest trudny.
+
+- Charakter usterki pozwala na naprawę w gabinecie.
+
+Nie każdą awarię można usunąć podczas jednej wizyty. Niektóre naprawy wymagają specjalistycznego stanowiska warsztatowego lub dodatkowych części.
+
+#### Kiedy lepiej wysłać głowicę do serwisu?
+
+Naprawa wysyłkowa może być korzystniejsza, jeżeli gabinet posiada urządzenie zastępcze, nie ma zaplanowanych zabiegów lub może pozwolić sobie na kilkudniowy przestój.
+
+Sprawdza się również w przypadku napraw wymagających specjalistycznego wyposażenia warsztatowego.
+
+Przed podjęciem decyzji należy porównać koszty transportu, naprawy i potencjalnie utraconego przychodu.
+
+#### Najczęściej zadawane pytania
+
+##### Czy Laser Tech Service dojeżdża do klientów w całej Polsce?
+
+Tak. Oferujemy odpłatny dojazd techników do gabinetów kosmetologicznych na terenie całej Polski, po wcześniejszym uzgodnieniu terminu.
+
+##### Ile kosztuje dojazd technika?
+
+Stawka wynosi 1,40 zł za kilometr uzgodnionej trasy.
+
+##### Czy dojazd jest wliczony w cenę naprawy?
+
+Nie. Koszt dojazdu rozliczany jest oddzielnie.
+
+##### Czy można naprawić głowicę lasera bez wysyłania jej do serwisu?
+
+Tak, jeżeli charakter usterki i dostępność części pozwalają na wykonanie naprawy na miejscu.
+
+##### Ile trwa naprawa lasera u klienta?
+
+Czas zależy od rodzaju usterki. W przypadku opisanej naprawy w Poznaniu prace trwały około 2,5 godziny.
+
+##### Czy uszkodzony przewód oznacza konieczność wymiany diody?
+
+Nie. Jeżeli moduł diodowy jest sprawny, naprawa instalacji elektrycznej może przywrócić prawidłową pracę głowicy bez wymiany diody.
+
+#### Potrzebujesz szybkiej naprawy lasera kosmetycznego?
+
+Jeżeli masz wypełniony grafik i nie możesz pozwolić sobie na kilkudniowy przestój, skontaktuj się z Laser Tech Service.
+
+Sprawdzimy możliwość wykonania naprawy bezpośrednio w Twoim gabinecie.
+
+Diagnostyka, naprawa i regeneracja laserów kosmetycznych na terenie całej Polski.
+
+Telefon i WhatsApp: +48 790 402 597.
+
+Dmitrij Zajcew
+
+Laser Tech Service
+
+Główny specjalista techniczny
+
+Jeżeli rozważasz zakup dodatkowego urządzenia, sprawdź ofertę nowych i używanych laserów na [LTS Market](https://ltsmarket.pl/). Używane urządzenia oferowane przez LTS Market posiadają sześciomiesięczną gwarancję oraz książkę serwisową.
+
+#### Powiązane usługi i materiały
+
+- [Regeneracja głowic](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+
+- [Diagnostyka laserów](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
+
+- [Cennik](https://lasertechservice.pl/uslugi/cennik/)
+
+- [Kontakt](https://lasertechservice.pl/kontakt/)
+
+- [LaserPoint](https://lasertechservice.pl/blog/pomiar-mocy-lasera-laserpoint/)
+
+- [Regularny serwis](https://lasertechservice.pl/blog/planowy-przeglad-lasera-diodowego-dlaczego-to-wazne/)
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
+- [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Regeneracja głowic i manipulatorów laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+- [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
+
+#### Powiązane realizacje
+
+- [Naprawa głowicy lasera diodowego 1200 W w Poznaniu](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/)
+
+#### Powiązane artykuły
+
+- [Ile mocy naprawdę ma Twój laser? Laser Tech Service rozszerza możliwości diagnostyczne](https://lasertechservice.pl/blog/pomiar-mocy-lasera-laserpoint/)
+- [Planowy przegląd lasera diodowego – dlaczego jest ważny i co obejmuje?](https://lasertechservice.pl/blog/planowy-przeglad-lasera-diodowego-dlaczego-to-wazne/)
+
 ### Laser CO₂ nie reaguje na pedał? Objaw to jeszcze nie diagnoza
 
 Źródło HTML: [Laser CO₂ nie reaguje na pedał? Objaw to jeszcze nie diagnoza](https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/)
@@ -31572,6 +32203,257 @@ This is our approach to [laser equipment diagnostics and repair](https://laserte
 #### Related articles
 
 - [Why does a small cable cause big problems?](https://lasertechservice.pl/en/blog/why-a-small-cable-causes-big-problems/)
+
+### How Much Does Cosmetic Laser Downtime Cost? When Is On-Site Repair More Cost-Effective?
+
+HTML source: [How Much Does Cosmetic Laser Downtime Cost? When Is On-Site Repair More Cost-Effective?](https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/), [Русский](https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/)
+
+> Calculate cosmetic laser downtime costs. A real Poznan case: PLN 4,800 in revenue at risk, PLN 504 travel charge and a 2.5-hour on-site repair.
+
+A Laser Tech Service customer in Poznan, Poland, arranged and paid for an on-site technician visit, allowing her diode laser to be repaired in approximately 2.5 hours. With four customers per day and a minimum treatment price of PLN 300, four days of equipment downtime would have placed at least PLN 4,800 in scheduled revenue at risk. The travel charge for a total distance of 360 km at PLN 1.40 per kilometre was PLN 504. The difference between potential lost revenue and the travel charge was PLN 4,296. For businesses that need to restore equipment operation quickly, Laser Tech Service offers paid on-site technician visits throughout Poland.
+
+#### Key facts
+
+- Technician travel costs PLN 1.40 per kilometre.
+
+- Four daily treatments at PLN 300 generate PLN 1,200 in daily revenue.
+
+- Four days of downtime place PLN 4,800 in scheduled revenue at risk.
+
+- The travel charge for the Poznan service visit was PLN 504.
+
+- The on-site repair took approximately 2.5 hours.
+
+- Not every equipment fault requires workshop repair.
+
+#### How much does an on-site cosmetic laser service visit cost?
+
+Laser Tech Service charges PLN 1.40 per kilometre for the agreed technician travel distance.
+
+Example travel charges:
+
+- 100 km: PLN 140.
+
+- 200 km: PLN 280.
+
+- 300 km: PLN 420.
+
+- 360 km: PLN 504.
+
+- 500 km: PLN 700.
+
+Travel charges are calculated separately from diagnostics, repair labour and replacement parts.
+
+Visit availability and the feasibility of on-site repairs are assessed individually.
+
+#### How much revenue can a beauty clinic lose during four days of laser downtime?
+
+Potential lost revenue can be estimated by multiplying the number of scheduled daily treatments by the treatment price and the number of downtime days.
+
+**Potential lost revenue = daily treatments × treatment price × downtime days.**
+
+In the Poznan case:
+
+- Four treatments per day.
+
+- Minimum treatment price: PLN 300.
+
+- Daily treatment revenue: PLN 1,200.
+
+- Estimated downtime for mail-in repair: four days.
+
+- Scheduled treatments: 16.
+
+- Revenue at risk: PLN 4,800.
+
+- Technician travel charge: PLN 504.
+
+- Difference: PLN 4,296.
+
+The travel charge represented only 10.5% of the scheduled revenue at risk.
+
+PLN 4,296 is not confirmed net profit or guaranteed savings. It represents the difference between potential lost revenue and the travel charge, assuming all scheduled appointments are retained and repair costs are comparable.
+
+Some customers may reschedule their appointments. However, rescheduling can also reduce the clinic's capacity to accept new customers.
+
+#### Cosmetic laser downtime cost calculator
+
+Compare the potential revenue impact of equipment downtime with the cost of an on-site technician visit.
+
+Customers per dayAverage treatment price (PLN)Downtime duration (days)Total travel distance (km)
+
+Daily revenue**1,200 PLN**
+
+Potential lost revenue**4,800 PLN**
+
+Technician travel charge**504 PLN**
+
+Difference between revenue at risk and travel cost**4,296 PLN**
+
+Travel cost percentage**10.5%**
+
+This estimate excludes repair costs, replacement parts, treatment operating expenses and the possibility of rescheduling appointments.
+
+#### Why did the Poznan customer choose on-site repair?
+
+The clinic owner had four treatments scheduled each day.
+
+Shipping the damaged handpiece to a workshop, completing the repair and returning it would have taken approximately four days in this case.
+
+The customer decided to pay for a Laser Tech Service technician visit.
+
+The repair was completed directly at her clinic. The device was restored to operation after approximately 2.5 hours.
+
+![On-site diode laser repair in Poznan.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/serwis-lasera-z-dojazdem-poznan.webp)
+
+#### Why does a diode laser handpiece operate intermittently?
+
+One possible cause is damaged electrical wiring inside the handpiece housing or the flexible protective conduit connecting it to the device.
+
+During daily treatments, handpieces are repeatedly lifted, rotated and moved. Internal cables are exposed to repeated bending and mechanical stress.
+
+Signal or power cables can become damaged even when the outer protective conduit appears intact.
+
+Possible symptoms include:
+
+- Intermittent activation button response.
+
+- Interrupted operation when moving the handpiece.
+
+- Failure to generate laser pulses.
+
+- Operation that changes depending on cable position.
+
+These symptoms can also have other causes, making professional diagnostics important before replacing components.
+
+#### How did we repair the diode laser in Poznan?
+
+Laser Tech Service technicians identified two damaged wires.
+
+The first was a signal wire near the activation button. The second was a broken power cable supplying the diode module marked 1200 W, located inside the flexible protective conduit.
+
+We replaced the entire damaged power cable and restored the electrical connection near the activation button.
+
+Replacement of the diode module was not required.
+
+Read the complete repair report and view the photographic documentation: [1200 W Diode Laser Handpiece Repair in Poznan.](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
+
+Link to the new EN repair case.
+
+#### Why should laser energy be measured after repair?
+
+Successfully switching on a laser does not confirm that its operating parameters are correct.
+
+Laser energy measurements help determine whether the handpiece delivers the expected energy under specific device settings.
+
+During the Poznan repair, we used a LaserPoint meter. The measurements confirmed that the specified energy was achieved under the tested settings.
+
+Measurement results must be assessed in relation to device settings, measurement conditions and technical specifications.
+
+![Laser energy measurement using a LaserPoint meter after repair.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/pomiar-energii-laserpoint.webp)
+
+#### When is on-site laser repair worth considering?
+
+On-site repair can be particularly useful when:
+
+- The clinic has only one device for the relevant treatments.
+
+- The appointment schedule is full.
+
+- Potential lost revenue exceeds technician travel costs.
+
+- Equipment transportation is difficult.
+
+- The fault can be repaired at the customer's premises.
+
+Not every fault can be resolved during a single visit. Some repairs require specialist workshop equipment or additional replacement parts.
+
+#### When is workshop repair a better option?
+
+Mail-in or workshop repair may be more economical when the clinic has backup equipment, has no upcoming appointments or can accommodate several days of downtime.
+
+It may also be necessary for repairs requiring specialised workshop equipment.
+
+The decision should consider transport charges, repair costs and potential lost revenue.
+
+#### Frequently asked questions
+
+##### Does Laser Tech Service provide on-site repairs throughout Poland?
+
+Yes. Paid technician visits are available throughout Poland, subject to prior arrangements.
+
+##### How much does technician travel cost?
+
+The travel charge is PLN 1.40 per kilometre of the agreed route.
+
+##### Is travel included in the repair price?
+
+No. Travel charges are calculated separately.
+
+##### Can a laser handpiece be repaired without shipping it to a workshop?
+
+Yes, provided the type of fault and availability of replacement parts allow an on-site repair.
+
+##### How long does an on-site laser repair take?
+
+Repair duration depends on the fault. The Poznan repair described in this article took approximately 2.5 hours.
+
+##### Does a broken power cable mean the diode module must be replaced?
+
+Not necessarily. If the diode module remains functional, restoring its electrical connections may resolve the fault without module replacement.
+
+#### Need a fast cosmetic laser repair in Poland?
+
+If your appointment schedule is full and several days of downtime would affect your business, contact Laser Tech Service.
+
+We will assess whether the repair can be performed directly at your clinic.
+
+Diagnostics, repair and refurbishment of cosmetic laser equipment throughout Poland.
+
+Phone and WhatsApp: +48 790 402 597.
+
+Dmitry Zaitsev
+
+Laser Tech Service
+
+Chief Technical Specialist
+
+If you are considering purchasing additional equipment, explore the range of new and used lasers at [LTS Market](https://ltsmarket.pl/). Used equipment is offered with a six-month warranty and a service book.
+
+#### Related services and articles
+
+- [Handpiece repair](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+
+- [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
+
+- [Price list](https://lasertechservice.pl/en/pricing/)
+
+- [Contact](https://lasertechservice.pl/en/contact/)
+
+- [LaserPoint](https://lasertechservice.pl/en/blog/laser-power-measurement-laserpoint/)
+
+- [Regular maintenance](https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/)
+
+#### Service offerings
+
+- [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
+- [Service pricing](https://lasertechservice.pl/en/pricing/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Laser handpiece and applicator refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+- [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
+
+#### Related repairs
+
+- [1200 W Diode Laser Handpiece Repair in Poznan](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
+
+#### Related articles
+
+- [How Much Power Does Your Laser Really Deliver? Laser Tech Service Expands Its Diagnostic Capabilities](https://lasertechservice.pl/en/blog/laser-power-measurement-laserpoint/)
+- [Scheduled diode laser maintenance – why does it matter and what does it cover?](https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/)
 
 ### A small cable, a big problem. Why is the handpiece connection so important?
 
@@ -44667,6 +45549,257 @@ Laser Tech Service занимается диагностикой, ремонто
 
 - [smartPULS — восстановление работы IPL-манипулы в Свиднице](https://lasertechservice.pl/ru/realizacje/smartpuls-ipl-svidnica/)
 
+### Сколько стоит простой косметологического лазера? Когда выездной ремонт выгоднее?
+
+Источник HTML: [Сколько стоит простой косметологического лазера? Когда выездной ремонт выгоднее?](https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/), [English](https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/)
+
+> Сколько стоит простой лазера? Реальный случай в Познани: 4 800 zł потенциально потерянной выручки, 504 zł за выезд и ремонт за 2,5 часа. Калькулятор.
+
+Клиентка Laser Tech Service из Познани заказала и оплатила выезд наших специалистов, благодаря чему ремонт диодного лазера занял около 2,5 часа. При четырёх клиентах в день и минимальной стоимости процедуры 300 злотых четырёхдневный простой создавал риск потери как минимум 4 800 злотых запланированной выручки. Стоимость выезда на общее расстояние 360 км по тарифу 1,40 zł/км составила 504 злотых. Разница между потенциально потерянной выручкой и стоимостью выезда составила 4 296 злотых. Если оборудование необходимо восстановить в короткие сроки, Laser Tech Service предлагает платный выезд специалистов по всей Польше.
+
+#### Коротко о главном
+
+- Стоимость выезда составляет 1,40 zł/км.
+
+- Четыре процедуры по 300 zł приносят 1 200 zł дневной выручки.
+
+- Четыре дня простоя создают риск потери 4 800 zł выручки.
+
+- Выезд специалистов в Познань обошёлся клиентке в 504 zł.
+
+- Ремонт на месте занял около 2,5 часа.
+
+- Не каждую неисправность необходимо устранять в сервисной мастерской.
+
+#### Сколько стоит выезд специалистов по ремонту лазеров?
+
+Тариф Laser Tech Service составляет 1,40 злотого за километр согласованного маршрута.
+
+Примеры стоимости выезда:
+
+- 100 км: 140 zł.
+
+- 200 км: 280 zł.
+
+- 300 км: 420 zł.
+
+- 360 км: 504 zł.
+
+- 500 км: 700 zł.
+
+Выезд оплачивается отдельно от диагностики, ремонта и запасных частей.
+
+Возможность ремонта непосредственно в кабинете и время визита согласовываются индивидуально.
+
+#### Сколько денег теряет салон за четыре дня простоя?
+
+Потенциально потерянную выручку можно рассчитать, умножив количество запланированных процедур в день на стоимость процедуры и количество дней простоя.
+
+**Потенциально потерянная выручка = количество процедур в день × стоимость процедуры × дни простоя.**
+
+В случае клиентки из Познани:
+
+- Четыре процедуры в день.
+
+- Минимальная стоимость процедуры: 300 zł.
+
+- Дневная выручка: 1 200 zł.
+
+- Предполагаемый простой при отправке манипулы в сервис: четыре дня.
+
+- Количество запланированных процедур: 16.
+
+- Выручка под угрозой потери: 4 800 zł.
+
+- Стоимость выезда: 504 zł.
+
+- Разница: 4 296 zł.
+
+Стоимость выезда составила всего 10,5% от выручки, которая могла быть потеряна за четыре дня.
+
+Сумма 4 296 zł не является подтверждённой чистой прибылью или гарантированной экономией. Это разница между потенциально потерянной выручкой и стоимостью выезда при условии сохранения всех записей и сопоставимой стоимости ремонта.
+
+Часть клиентов может перенести процедуры, однако при плотном графике это ограничивает возможность принимать новых клиентов.
+
+#### Калькулятор стоимости простоя лазера
+
+Рассчитайте потенциально потерянную выручку и сравните её со стоимостью выезда технических специалистов.
+
+Количество клиентов в деньСредняя стоимость процедуры (zł)Продолжительность простоя (дни)Общее расстояние выезда (км)
+
+Дневная выручка**1 200 zł**
+
+Потенциально потерянная выручка**4 800 zł**
+
+Стоимость выезда специалистов**504 zł**
+
+Разница между потенциально потерянной выручкой и стоимостью выезда**4 296 zł**
+
+Доля стоимости выезда**10,5%**
+
+Расчёт ориентировочный. Не учитывает стоимость ремонта, запасных частей, расходы на проведение процедур и возможность переноса записей.
+
+#### Почему клиентка из Познани выбрала ремонт на месте?
+
+У владелицы косметологического кабинета было запланировано по четыре процедуры ежедневно.
+
+Отправка манипулы в сервис, выполнение ремонта и обратная доставка заняли бы около четырёх дней.
+
+Клиентка решила оплатить выезд специалистов Laser Tech Service.
+
+Работы были выполнены непосредственно в кабинете. Примерно через 2,5 часа аппарат снова был работоспособен.
+
+![Выездной ремонт диодного лазера в Познани.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/serwis-lasera-z-dojazdem-poznan.webp)
+
+#### Почему манипула диодного лазера работает нестабильно?
+
+Одной из возможных причин является повреждение электрических проводов внутри корпуса манипулы или гибкого защитного рукава.
+
+Во время процедур манипулу постоянно поднимают, поворачивают и перемещают. Провода подвергаются многократному изгибанию и механическим нагрузкам.
+
+Сигнальный или силовой кабель может повредиться даже при отсутствии видимых дефектов внешнего защитного рукава.
+
+Возможные симптомы:
+
+- Кнопка активации реагирует через раз.
+
+- Аппарат прерывает работу при движении манипулы.
+
+- Лазер не генерирует импульсы.
+
+- Работа оборудования зависит от положения кабеля.
+
+Такие симптомы могут иметь и другие причины, поэтому перед заменой деталей необходимо провести диагностику.
+
+#### Как мы отремонтировали лазер в Познани?
+
+Во время диагностики специалисты Laser Tech Service обнаружили два повреждённых провода.
+
+Первый находился возле кнопки активации. Второй представлял собой силовой кабель питания диодного модуля с маркировкой 1200 Вт, расположенный внутри гибкого защитного рукава.
+
+Мы полностью заменили повреждённый силовой кабель и восстановили электрическое соединение возле кнопки.
+
+Замена диодного модуля не потребовалась.
+
+Подробное описание ремонта и фотографии доступны в нашей реализации: [Ремонт манипулы диодного лазера 1200 Вт в Познани.](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)
+
+Добавить ссылку на новую реализацию RU.
+
+#### Почему после ремонта необходимо измерять энергию лазера?
+
+Сам факт включения аппарата не подтверждает правильность его рабочих параметров.
+
+Измерение энергии лазерных импульсов позволяет определить, выдаёт ли манипула ожидаемую энергию при выбранных настройках.
+
+В Познани мы использовали измерительный прибор LaserPoint. Результаты подтвердили достижение заявленной энергии при проверенных параметрах.
+
+При оценке результатов необходимо учитывать настройки оборудования, условия измерения и техническую спецификацию.
+
+![Измерение энергии лазера прибором LaserPoint после ремонта.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/pomiar-energii-laserpoint.webp)
+
+#### Когда стоит заказать выездной ремонт лазера?
+
+Выездной ремонт особенно актуален, если:
+
+- В салоне имеется только один аппарат для соответствующих процедур.
+
+- График клиентов заполнен.
+
+- Потенциальные потери выручки превышают стоимость выезда.
+
+- Транспортировка оборудования затруднена.
+
+- Характер неисправности позволяет устранить её на месте.
+
+Не каждую неисправность можно устранить за один визит. Некоторые виды ремонта требуют специального оборудования мастерской или дополнительных запасных частей.
+
+#### Когда выгоднее отправить манипулу в сервис?
+
+Отправка оборудования может быть выгоднее, если в салоне имеется запасной аппарат, отсутствуют записи на ближайшие дни или бизнес может позволить себе временный простой.
+
+Некоторые виды ремонта также требуют специализированного оборудования мастерской.
+
+При выборе способа ремонта необходимо учитывать стоимость транспортировки, ремонтных работ и потенциально потерянную выручку.
+
+#### Часто задаваемые вопросы
+
+##### Выезжает ли Laser Tech Service к клиентам по всей Польше?
+
+Да. Мы предлагаем платный выезд технических специалистов по всей Польше по предварительному согласованию.
+
+##### Сколько стоит выезд мастера?
+
+Стоимость составляет 1,40 zł за километр согласованного маршрута.
+
+##### Входит ли выезд в стоимость ремонта?
+
+Нет. Выезд оплачивается отдельно.
+
+##### Можно ли отремонтировать манипулу без отправки в сервис?
+
+Да, если характер неисправности и наличие запасных частей позволяют выполнить ремонт непосредственно у клиента.
+
+##### Сколько времени занимает выездной ремонт?
+
+Продолжительность зависит от неисправности. В описанном случае в Познани ремонт занял около 2,5 часа.
+
+##### Нужно ли менять диод при повреждении силового кабеля?
+
+Не обязательно. Если диодный модуль исправен, восстановление электрических соединений может устранить неисправность без его замены.
+
+#### Нужен срочный ремонт косметологического лазера?
+
+Если у вас заполнен график процедур и вы не можете позволить себе несколько дней простоя, обратитесь в Laser Tech Service.
+
+Мы оценим возможность выполнения ремонта непосредственно в вашем косметологическом кабинете.
+
+Диагностика, ремонт и восстановление косметологических лазеров по всей Польше.
+
+Телефон и WhatsApp: +48 790 402 597.
+
+Дмитрий Зайцев
+
+Laser Tech Service
+
+Главный технический специалист
+
+Если вы рассматриваете покупку дополнительного аппарата, ознакомьтесь с предложением нового и подержанного оборудования на [LTS Market](https://ltsmarket.pl/). Подержанные аппараты предлагаются с шестимесячной гарантией и сервисной книжкой.
+
+#### Связанные услуги и материалы
+
+- [Ремонт манипул](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+
+- [Диагностика лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
+
+- [Прайс](https://lasertechservice.pl/ru/uslugi/cennik/)
+
+- [Контакты](https://lasertechservice.pl/ru/kontakt/)
+
+- [LaserPoint](https://lasertechservice.pl/ru/blog/izmerenie-moshchnosti-lazera-laserpoint/)
+
+- [Регулярное обслуживание](https://lasertechservice.pl/ru/blog/planovoe-obsluzhivanie-diodnogo-lazera-pochemu-eto-vazhno/)
+
+#### Услуги сервиса
+
+- [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Восстановление головок и манипул лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+- [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
+
+#### Связанные работы
+
+- [Ремонт манипулы диодного лазера 1200 Вт в Познани](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)
+
+#### Связанные статьи
+
+- [Сколько мощности на самом деле выдаёт ваш лазер? Laser Tech Service расширяет возможности диагностики](https://lasertechservice.pl/ru/blog/izmerenie-moshchnosti-lazera-laserpoint/)
+- [Плановое обслуживание диодного лазера — почему это важно и что оно включает?](https://lasertechservice.pl/ru/blog/planovoe-obsluzhivanie-diodnogo-lazera-pochemu-eto-vazhno/)
+
 ### В лазере есть вода, но охлаждение не работает. Почему останавливается циркуляционная помпа?
 
 Источник HTML: [В лазере есть вода, но охлаждение не работает. Почему останавливается циркуляционная помпа?](https://lasertechservice.pl/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/)
@@ -45914,6 +47047,7 @@ lok. 320
 - [Naprawa Alma Accent – wymiana przewodu układu chłodzenia głowicy RF](https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/): Lokalizacja Görlitz, Niemcy
 - [Naprawa Beauty Planet 3D Contour – vacuum i RF](https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/): Lokalizacja Wrocław
 - [Naprawa układu chłodzenia Lumenis LightSheer DESIRE – wymiana przewodów i przywrócenie cyrkulacji](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/): MiastoWrocław
+- [Naprawa głowicy lasera diodowego 1200 W w Poznaniu](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/): LokalizacjaPoznań
 - [Naprawa urządzenia Multipolar RF w Lublinie](https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/): Lokalizacja Lublin
 - [Naprawa NUBWAY NBW-VSIII – serwis RF i układu podciśnienia](https://lasertechservice.pl/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/): Lokalizacja Wrocław
 - [Naprawa pompy chłodzenia lasera Unique Light System E808 w Pradze](https://lasertechservice.pl/realizacje/naprawa-pompy-lasera-e808-praga/): MiastoPraga, Czechy
@@ -45959,6 +47093,7 @@ lok. 320
 - [Polski: Jaka woda do lasera diodowego? Woda destylowana, dejonizowana i przewodność elektryczna](https://lasertechservice.pl/blog/jaka-woda-do-lasera-diodowego/) — [Русский](https://lasertechservice.pl/ru/blog/kakuyu-vodu-zalivat-v-diodnyy-lazer/) — [English](https://lasertechservice.pl/en/blog/diode-laser-cooling-water-guide/)
 - [Polski: Konserwacja laserów kosmetycznych: kompletny poradnik i interaktywna lista kontrolna](https://lasertechservice.pl/blog/konserwacja-laserow-kosmetycznych/) — [Русский](https://lasertechservice.pl/ru/blog/obsluzhivanie-kosmetologicheskih-lazerov/) — [English](https://lasertechservice.pl/en/blog/aesthetic-laser-maintenance/)
 - [Polski: Kupujesz używany laser kosmetyczny? Sprawdź, ile może kosztować pozorna oszczędność](https://lasertechservice.pl/blog/kontrola-uzywanego-lasera-przed-zakupem/) — [Русский](https://lasertechservice.pl/ru/blog/proverka-bu-lazera-pered-pokupkoy/) — [English](https://lasertechservice.pl/en/blog/used-aesthetic-laser-pre-purchase-inspection/)
+- [Polski: Ile kosztuje przestój lasera kosmetycznego? Kiedy serwis z dojazdem jest bardziej opłacalny?](https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/) — [Русский](https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/) — [English](https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/)
 - [Polski: Laser CO₂ nie reaguje na pedał? Objaw to jeszcze nie diagnoza](https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/) — [Русский](https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/) — [English](https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/)
 - [Polski: Laser nie działa? Czasami winny jest mały czujnik, a nie drogi moduł laserowy](https://lasertechservice.pl/blog/laser-nie-dziala-czujnik-przeplywu-wody/) — [Русский](https://lasertechservice.pl/ru/blog/lazer-ne-zapuskaetsya-datchik-potoka-vody/) — [English](https://lasertechservice.pl/en/blog/diode-laser-not-starting-water-flow-sensor/)
 - [Polski: Laser nie pracował przez rok? Dlaczego długi przestój może doprowadzić do kosztownej naprawy układu chłodzenia](https://lasertechservice.pl/blog/laser-po-roku-przestoju-uklad-chlodzenia/) — [Русский](https://lasertechservice.pl/ru/blog/lazer-posle-goda-prostoya-sistema-ohlazhdeniya/) — [English](https://lasertechservice.pl/en/blog/laser-unused-for-a-year-cooling-system/)
@@ -45992,6 +47127,7 @@ lok. 320
 - [Polski: Naprawa Alma Accent – wymiana przewodu układu chłodzenia głowicy RF](https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/) — [Русский](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/) — [English](https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/)
 - [Polski: Naprawa Beauty Planet 3D Contour – vacuum i RF](https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/)
 - [Polski: Naprawa układu chłodzenia Lumenis LightSheer DESIRE – wymiana przewodów i przywrócenie cyrkulacji](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/) — [English](https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/)
+- [Polski: Naprawa głowicy lasera diodowego 1200 W w Poznaniu](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/) — [English](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
 - [Polski: Naprawa lasera diodowego w Zielonej Górze. Wymiana czujnika przepływu wody](https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/) — [English](https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/)
 - [Polski: Naprawa Lumenis LightSheer DESIRE w Oleśnicy – wyciek płynu i awaria układu chłodzenia](https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/) — [English](https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/)
 - [Polski: Naprawa urządzenia Multipolar RF w Lublinie](https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/) — [Русский](https://lasertechservice.pl/ru/realizacje/naprawa-multipolar-rf-lublin/) — [English](https://lasertechservice.pl/en/case-studies/multipolar-rf-repair-lublin/)

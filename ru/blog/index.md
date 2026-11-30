@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Стоимость сервиса2026-11-30
+
+## [Сколько стоит простой лазера?](https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/)
+
+504 zł за выезд вместо риска потери 4 800 zł выручки. Реальный случай в Познани и калькулятор стоимости простоя лазера.
+
 Чек-лист обслуживания2026-11-25
 
 ## [Обслуживание лазеров: руководство и чек-лист](https://lasertechservice.pl/ru/blog/obsluzhivanie-kosmetologicheskih-lazerov/)
@@ -282,6 +288,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Сколько стоит простой косметологического лазера? Когда выездной ремонт выгоднее?](https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/)
 - [Техническое обслуживание косметологических лазеров: полное руководство и интерактивный чек-лист](https://lasertechservice.pl/ru/blog/obsluzhivanie-kosmetologicheskih-lazerov/)
 - [Сервис промышленных и технических лазеров: не только косметология](https://lasertechservice.pl/ru/blog/servis-promyshlennyh-i-tehnicheskih-lazerov/)
 - [Система охлаждения Primelase HR Excellence. Почему состояние вентилятора влияет на работу всего аппарата?](https://lasertechservice.pl/ru/blog/sistema-ohlazhdeniya-primelase-hr-excellence/)

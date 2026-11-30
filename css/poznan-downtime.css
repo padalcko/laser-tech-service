@@ -1,0 +1,21 @@
+.downtime-calculator{margin:2rem 0;padding:clamp(1rem,4vw,2rem);border:1px solid #b99247;border-radius:16px;background:#171717;color:#fff}
+.downtime-calculator *{box-sizing:border-box}
+.downtime-calculator__fields,.downtime-calculator__results{display:grid;gap:1rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.downtime-calculator label,.downtime-calculator__result{display:grid;gap:.45rem;min-width:0}
+.downtime-calculator input{width:100%;min-width:0;min-height:48px;padding:.7rem;border:1px solid #c9ad70;border-radius:8px;background:#fff;color:#171717;font:inherit}
+.downtime-calculator__results{margin:1.5rem 0}
+.downtime-calculator__result{padding:1rem;border:1px solid #5b5036;border-radius:10px}
+.downtime-calculator__result strong{font-size:clamp(1.25rem,4vw,1.8rem);overflow-wrap:normal;white-space:normal}
+.downtime-calculator__result--travel strong{color:#d8ae5a}
+.downtime-calculator button{min-height:44px;padding:.75rem 1rem;border:1px solid #d8ae5a;border-radius:8px;background:transparent;color:#d8ae5a;font:inherit;cursor:pointer}
+.downtime-calculator__note{margin-top:1rem;font-size:.9rem}
+.poznan-photo{display:block;width:100%;max-width:none;margin:2rem 0}
+.poznan-photo img{display:block;width:100%;max-width:100%;height:auto;border:0;border-radius:0;box-shadow:none;object-fit:contain}
+.article-content .poznan-photo{width:100%;max-width:none;margin:2rem 0;transform:none}
+.poznan-related{list-style:none;padding:0}
+.article-content .poznan-related li{padding-left:0}
+.article-content .poznan-related li::before{content:none}
+.poznan-related a{display:inline-flex;align-items:flex-start;gap:12px;min-height:44px;padding:8px 0;text-decoration:none}
+.poznan-related svg{flex:0 0 22px;margin-top:2px;color:#b99247}
+.poznan-related a:hover span,.poznan-related a:focus-visible span{text-decoration:underline}
+@media(max-width:600px){.downtime-calculator__fields,.downtime-calculator__results{grid-template-columns:minmax(0,1fr)}}
