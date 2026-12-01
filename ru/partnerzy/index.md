@@ -16,6 +16,40 @@
 
 > Laser Tech Service рекомендует тех, чью работу и оборудование знает изнутри.
 
+![LALI Skin – эстетический уход за кожей и лазерная эпиляция в Познани](https://lasertechservice.pl/img/partnerzy/lali-skin-poznan.webp)
+
+## LALI Skin
+
+Познань
+
+## LALI Skin
+
+Косметологический кабинет в Познани, специализирующийся на эстетическом уходе за кожей и лазерной эпиляции.
+
+ul. Mylna 32/34a
+Познань, Польша
+
+[Позвонить](tel:+48516580498)[Построить маршрут](https://www.google.com/maps/search/?api=1&query=Mylna+32%2F34a+Poznan+Polska)[Instagram](https://www.instagram.com/lali.skin_poznan/)
+
+Партнёр Laser Tech Service
+
+![VELORA Studio – студия лазерной эпиляции](https://lasertechservice.pl/img/partnerzy/velora-studio-logo.svg)
+
+## VELORA Studio
+
+Wrocław
+
+## VELORA Studio
+
+Современная студия лазерной эпиляции, использующая диодный лазер LUMOS с четырьмя длинами волн, системой охлаждения ICE Flow и оптикой FAC. Студия уделяет особое внимание индивидуальному подходу к клиентам и комфорту процедур.
+
+Jurija Gagarina 66
+54-620 Wrocław, Польша
+
+[Позвонить](tel:+48501833129)[Построить маршрут](https://www.google.com/maps/search/?api=1&query=Jurija%20Gagarina%2066%2C%2054-620%20Wroc%C5%82aw%2C%20Polska)[Веб-сайт](https://velora-studio.pl/)
+
+Партнёр Laser Tech Service
+
 ![Pracownia Urody Anna Ratajek — логотип салона красоты во Вроцлаве](https://lasertechservice.pl/img/partnerzy/pracownia-urody-anna-ratajek-logo.webp)
 
 ## Pracownia Urody Anna Ratajek

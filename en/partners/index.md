@@ -16,6 +16,40 @@ We know the equipment they use because we maintain and repair it. This gives us 
 
 > Laser Tech Service recommends businesses whose work and equipment we know first-hand.
 
+![LALI Skin – skin aesthetics and laser hair removal in Poznań](https://lasertechservice.pl/img/partnerzy/lali-skin-poznan.webp)
+
+## LALI Skin
+
+Poznań
+
+## LALI Skin
+
+A beauty studio in Poznań specialising in skin aesthetics and laser hair removal.
+
+ul. Mylna 32/34a
+Poznań, Poland
+
+[Call](tel:+48516580498)[Get directions](https://www.google.com/maps/search/?api=1&query=Mylna+32%2F34a+Poznan+Polska)[Instagram](https://www.instagram.com/lali.skin_poznan/)
+
+Laser Tech Service Partner
+
+![VELORA Studio – laser hair removal studio](https://lasertechservice.pl/img/partnerzy/velora-studio-logo.svg)
+
+## VELORA Studio
+
+Wrocław
+
+## VELORA Studio
+
+A modern laser hair removal studio using the LUMOS diode laser with four wavelengths, ICE Flow cooling technology and FAC optics. The studio focuses on personalised client care and treatment comfort.
+
+Jurija Gagarina 66
+54-620 Wrocław, Poland
+
+[Call](tel:+48501833129)[Get directions](https://www.google.com/maps/search/?api=1&query=Jurija%20Gagarina%2066%2C%2054-620%20Wroc%C5%82aw%2C%20Polska)[Website](https://velora-studio.pl/)
+
+Laser Tech Service Partner
+
 ![Pracownia Urody Anna Ratajek – beauty salon logo in Wrocław](https://lasertechservice.pl/img/partnerzy/pracownia-urody-anna-ratajek-logo.webp)
 
 ## Pracownia Urody Anna Ratajek

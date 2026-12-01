@@ -40,12 +40,15 @@ def render(partner, lang):
     if partner.get('phone'):
         actions.append(f'<a href="tel:{escape(partner["phone"])}">{labels[5]}</a>')
     if partner.get('address'):
-        actions.append(f'<a href="https://www.google.com/maps/search/?api=1&amp;query={quote(partner["address"], safe="")}" data-map-address="{escape(partner["address"], quote=True)}" target="_blank" rel="noopener noreferrer">{labels[6]}</a>')
+        if partner.get('map_url'):
+            actions.append(f'<a href="{escape(partner["map_url"], quote=True)}" target="_blank" rel="noopener noreferrer">{labels[6]}</a>')
+        else:
+            actions.append(f'<a href="https://www.google.com/maps/search/?api=1&amp;query={quote(partner["address"], safe="")}" data-map-address="{escape(partner["address"], quote=True)}" target="_blank" rel="noopener noreferrer">{labels[6]}</a>')
     link_label = 'Instagram' if 'instagram.com/' in partner['url'] else labels[7]
     actions.append(f'<a href="{escape(partner["url"], quote=True)}" target="_blank" rel="noopener noreferrer">{link_label}</a>')
     return f'''            <article class="partner-card" data-category="{escape(partner.get('category', ''))}">
               <div class="partner-card__image">{c['image_html']}</div>
-              <div class="partner-card__content"><h2 id="title-{ident}" class="partner-card__title">{title}</h2><span class="partner-card__city">{escape(partner.get('city', ''))}</span></div>
+              <div class="partner-card__content"><h2 id="title-{ident}" class="partner-card__title">{title}</h2><span class="partner-card__city">{escape(partner.get('city_localized', {}).get(lang, partner.get('city', '')))}</span></div>
               <button class="partner-card__open" type="button" data-partner="{ident}" aria-labelledby="title-{ident}" aria-haspopup="dialog" aria-controls="partner-dialog"></button>
               <template id="partner-{ident}">
                 <div class="partner-card__image">{c['image_html']}</div>

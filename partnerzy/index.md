@@ -16,6 +16,40 @@ Znamy urządzenia, na których pracują — dbamy o ich serwis i naprawy. Dzięk
 
 > Laser Tech Service poleca tych, których pracę i sprzęt zna od podszewki.
 
+![LALI Skin – estetyka skóry i depilacja laserowa w Poznaniu](https://lasertechservice.pl/img/partnerzy/lali-skin-poznan.webp)
+
+## LALI Skin
+
+Poznań
+
+## LALI Skin
+
+Gabinet kosmetyczny w Poznaniu specjalizujący się w estetyce skóry i depilacji laserowej.
+
+ul. Mylna 32/34a
+Poznań, Polska
+
+[Zadzwoń](tel:+48516580498)[Wyznacz trasę](https://www.google.com/maps/search/?api=1&query=Mylna+32%2F34a+Poznan+Polska)[Instagram](https://www.instagram.com/lali.skin_poznan/)
+
+Partner Laser Tech Service
+
+![VELORA Studio – studio depilacji laserowej](https://lasertechservice.pl/img/partnerzy/velora-studio-logo.svg)
+
+## VELORA Studio
+
+Wrocław
+
+## VELORA Studio
+
+Nowoczesne studio depilacji laserowej wykorzystujące laser diodowy LUMOS z czterema długościami fal, systemem chłodzenia ICE Flow oraz optyką FAC. Studio stawia na indywidualne podejście do klienta i komfort zabiegów.
+
+Jurija Gagarina 66
+54-620 Wrocław
+
+[Zadzwoń](tel:+48501833129)[Wyznacz trasę](https://www.google.com/maps/search/?api=1&query=Jurija%20Gagarina%2066%2C%2054-620%20Wroc%C5%82aw%2C%20Polska)[Strona internetowa](https://velora-studio.pl/)
+
+Partner Laser Tech Service
+
 ![Pracownia Urody Anna Ratajek – logo salonu kosmetycznego we Wrocławiu](https://lasertechservice.pl/img/partnerzy/pracownia-urody-anna-ratajek-logo.webp)
 
 ## Pracownia Urody Anna Ratajek

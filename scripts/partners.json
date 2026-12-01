@@ -461,6 +461,88 @@
       "city": "Wrocław",
       "address": "ul. Żeromskiego 62, Wrocław, Polska",
       "phone": "+48605959187"
+    },
+    {
+      "id": "velora-studio",
+      "priority": 130,
+      "url": "https://velora-studio.pl/",
+      "content": {
+        "pl": {
+          "title": "VELORA Studio",
+          "image_html": "<img src=\"/img/partnerzy/velora-studio-logo.svg\" alt=\"VELORA Studio – studio depilacji laserowej\" width=\"211\" height=\"50\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "Nowoczesne studio depilacji laserowej wykorzystujące laser diodowy LUMOS z czterema długościami fal, systemem chłodzenia ICE Flow oraz optyką FAC. Studio stawia na indywidualne podejście do klienta i komfort zabiegów.",
+            "Jurija Gagarina 66<br />54-620 Wrocław"
+          ],
+          "badge": "Partner Laser Tech Service"
+        },
+        "ru": {
+          "title": "VELORA Studio",
+          "image_html": "<img src=\"/img/partnerzy/velora-studio-logo.svg\" alt=\"VELORA Studio – студия лазерной эпиляции\" width=\"211\" height=\"50\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "Современная студия лазерной эпиляции, использующая диодный лазер LUMOS с четырьмя длинами волн, системой охлаждения ICE Flow и оптикой FAC. Студия уделяет особое внимание индивидуальному подходу к клиентам и комфорту процедур.",
+            "Jurija Gagarina 66<br />54-620 Wrocław, Польша"
+          ],
+          "badge": "Партнёр Laser Tech Service"
+        },
+        "en": {
+          "title": "VELORA Studio",
+          "image_html": "<img src=\"/img/partnerzy/velora-studio-logo.svg\" alt=\"VELORA Studio – laser hair removal studio\" width=\"211\" height=\"50\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "A modern laser hair removal studio using the LUMOS diode laser with four wavelengths, ICE Flow cooling technology and FAC optics. The studio focuses on personalised client care and treatment comfort.",
+            "Jurija Gagarina 66<br />54-620 Wrocław, Poland"
+          ],
+          "badge": "Laser Tech Service Partner"
+        }
+      },
+      "category": "salons",
+      "city": "Wrocław",
+      "address": "Jurija Gagarina 66, 54-620 Wrocław, Polska",
+      "phone": "+48501833129"
+    },
+    {
+      "id": "lali-skin-poznan",
+      "priority": 140,
+      "url": "https://www.instagram.com/lali.skin_poznan/",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Mylna+32%2F34a+Poznan+Polska",
+      "content": {
+        "pl": {
+          "title": "LALI Skin",
+          "image_html": "<img src=\"/img/partnerzy/lali-skin-poznan.webp\" alt=\"LALI Skin – estetyka skóry i depilacja laserowa w Poznaniu\" width=\"804\" height=\"402\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "Gabinet kosmetyczny w Poznaniu specjalizujący się w estetyce skóry i depilacji laserowej.",
+            "ul. Mylna 32/34a<br />Poznań, Polska"
+          ],
+          "badge": "Partner Laser Tech Service"
+        },
+        "ru": {
+          "title": "LALI Skin",
+          "image_html": "<img src=\"/img/partnerzy/lali-skin-poznan.webp\" alt=\"LALI Skin – эстетический уход за кожей и лазерная эпиляция в Познани\" width=\"804\" height=\"402\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "Косметологический кабинет в Познани, специализирующийся на эстетическом уходе за кожей и лазерной эпиляции.",
+            "ul. Mylna 32/34a<br />Познань, Польша"
+          ],
+          "badge": "Партнёр Laser Tech Service"
+        },
+        "en": {
+          "title": "LALI Skin",
+          "image_html": "<img src=\"/img/partnerzy/lali-skin-poznan.webp\" alt=\"LALI Skin – skin aesthetics and laser hair removal in Poznań\" width=\"804\" height=\"402\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "A beauty studio in Poznań specialising in skin aesthetics and laser hair removal.",
+            "ul. Mylna 32/34a<br />Poznań, Poland"
+          ],
+          "badge": "Laser Tech Service Partner"
+        }
+      },
+      "category": "salons",
+      "city": "Poznań",
+      "city_localized": {
+        "pl": "Poznań",
+        "ru": "Познань",
+        "en": "Poznań"
+      },
+      "address": "ul. Mylna 32/34a, Poznań, Polska",
+      "phone": "+48516580498"
     }
   ]
 }
