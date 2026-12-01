@@ -19,12 +19,14 @@ def authorship(source):
  canonical=re.search(r'<link\b[^>]*rel="canonical"[^>]*href="([^"]+)"',source)[1]
  group,lang,_=ROUTES[canonical.removeprefix(REGISTRY['base_url'])]
  # New publications retain their existing default until explicitly classified.
- key=BLOG_AUTHORS.get(group['id'],'oleksandr')
+ entry=BLOG_AUTHORS.get(group['id'],'oleksandr')
+ key=entry.get('author','oleksandr') if isinstance(entry,dict) else entry
  assert key in ('dmytro','oleksandr'),group['id']
  if key=='oleksandr':return AUTHOR.copy(),SIGNATURE
  home=next(p for p in REGISTRY['pages'] if p['id']=='home')['routes'][lang]['url']
  url=REGISTRY['base_url']+home
- name='Дмитрий Зайцев' if lang=='ru' else 'Dmytro Zaitsev'
+ names=entry.get('names',{}) if isinstance(entry,dict) else {}
+ name=names.get(lang,'Дмитрий Зайцев' if lang=='ru' else 'Dmytro Zaitsev')
  title=TECHNICAL_TITLES[lang]
  author={'@type':'Person','name':name,'jobTitle':title,'worksFor':{'@type':'Organization','@id':REGISTRY['base_url']+'/#organization','name':'Laser Tech Service','url':REGISTRY['base_url']+'/'}}
  signature=f'<div class="article-signature">{name}<br /><a href="{url}" target="_blank" rel="noopener noreferrer">Laser Tech Service</a><br />{title}</div>'

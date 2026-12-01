@@ -1,14 +1,14 @@
 {
   "status": "PASS",
-  "source_pages": 322,
-  "dist_pages": 322,
+  "source_pages": 325,
+  "dist_pages": 325,
   "languages": {
-    "pl": 108,
-    "en": 107,
-    "ru": 107
+    "pl": 109,
+    "en": 108,
+    "ru": 108
   },
-  "public_files": 2003,
-  "sitemap_urls": 321,
+  "public_files": 2016,
+  "sitemap_urls": 324,
   "missing_pages": [],
   "dist_only_pages": [],
   "pages": [
@@ -473,6 +473,16 @@
       "status": "ready"
     },
     {
+      "source": "blog/woda-filtry-serwis-lasera-diodowego/index.html",
+      "dist": true,
+      "url": "/blog/woda-filtry-serwis-lasera-diodowego/",
+      "language": "pl",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
       "source": "blog/wymiana-wody-w-laserze-do-depilacji/index.html",
       "dist": true,
       "url": "/blog/wymiana-wody-w-laserze-do-depilacji/",
@@ -896,6 +906,16 @@
       "source": "en/blog/used-diode-laser-service-history/index.html",
       "dist": true,
       "url": "/en/blog/used-diode-laser-service-history/",
+      "language": "en",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
+      "source": "en/blog/water-filters-diode-laser-maintenance/index.html",
+      "dist": true,
+      "url": "/en/blog/water-filters-diode-laser-maintenance/",
       "language": "en",
       "seo_preserved": true,
       "noindex": false,
@@ -2406,6 +2426,16 @@
       "source": "ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/index.html",
       "dist": true,
       "url": "/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/",
+      "language": "ru",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
+      "source": "ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/index.html",
+      "dist": true,
+      "url": "/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/",
       "language": "ru",
       "seo_preserved": true,
       "noindex": false,

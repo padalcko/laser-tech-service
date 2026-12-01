@@ -314,6 +314,8 @@ Where can I arrange laser cooling system repairs in Poland?
 
 Laser Tech Service provides diagnostics, repairs and maintenance of aesthetic laser cooling systems in Wrocław and throughout Poland.
 
+[5 Mistakes That Damage Diode Lasers](https://lasertechservice.pl/en/blog/water-filters-diode-laser-maintenance/)
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
@@ -338,3 +340,4 @@ Laser Tech Service provides diagnostics, repairs and maintenance of aesthetic la
 - [How Much Power Does Your Laser Really Deliver? Laser Tech Service Expands Its Diagnostic Capabilities](https://lasertechservice.pl/en/blog/laser-power-measurement-laserpoint/)
 - [Professional Laser Hair Removal Handpiece Cleaning: Why Disinfection Alone Is Not Enough](https://lasertechservice.pl/en/blog/laser-handpiece-cleaning/)
 - [How Often Should a Laser Hair Removal Machine Be Serviced? A Practical Guide for Clinic Owners](https://lasertechservice.pl/en/blog/laser-hair-removal-maintenance-schedule/)
+- [Water, Filters and Voltage Stabilizers: 5 Mistakes That Damage Diode Laser Stacks](https://lasertechservice.pl/en/blog/water-filters-diode-laser-maintenance/)

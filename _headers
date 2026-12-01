@@ -231,6 +231,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/blog/water-flow-error-laser-pompa-obiegowa/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/blog/woda-filtry-serwis-lasera-diodowego/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/blog/woda-filtry-serwis-lasera-diodowego/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /blog/wymiana-wody-w-laserze-do-depilacji/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -450,6 +455,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/blog/used-diode-laser-service-history/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/en/blog/water-filters-diode-laser-maintenance/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/blog/water-filters-diode-laser-maintenance/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /en/blog/why-a-small-cable-causes-big-problems/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -1200,6 +1210,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/index.md
   Content-Type: text/markdown; charset=utf-8

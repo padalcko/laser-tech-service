@@ -2124,6 +2124,25 @@
           "status": "published"
         }
       }
+    },
+    {
+      "id": "blog:woda-filtry-serwis-lasera-diodowego",
+      "type": "article",
+      "x_default": "/blog/woda-filtry-serwis-lasera-diodowego/",
+      "routes": {
+        "pl": {
+          "url": "/blog/woda-filtry-serwis-lasera-diodowego/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/water-filters-diode-laser-maintenance/",
+          "status": "published"
+        }
+      }
     }
   ]
 }

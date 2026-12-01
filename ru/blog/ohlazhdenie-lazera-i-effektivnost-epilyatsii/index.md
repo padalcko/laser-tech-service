@@ -314,6 +314,8 @@ Laser Tech Service выполняет диагностику, ремонт и т
 
 Laser Tech Service выполняет диагностику, ремонт и техническое обслуживание систем охлаждения косметологических лазеров во Вроцлаве и на территории всей Польши.
 
+[5 ошибок, которые разрушают диодный лазер](https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -338,3 +340,4 @@ Laser Tech Service выполняет диагностику, ремонт и т
 - [Сколько мощности на самом деле выдаёт ваш лазер? Laser Tech Service расширяет возможности диагностики](https://lasertechservice.pl/ru/blog/izmerenie-moshchnosti-lazera-laserpoint/)
 - [Профессиональная чистка манипулы лазера для эпиляции. Почему одной дезинфекции недостаточно?](https://lasertechservice.pl/ru/blog/chistka-manipuly-lazera/)
 - [Как часто необходимо обслуживать лазер для эпиляции? Практическое руководство для владельцев салонов](https://lasertechservice.pl/ru/blog/kak-chasto-obsluzhivat-lazer/)
+- [Вода, фильтры и стабилизатор напряжения: 5 ошибок, которые разрушают диодный стек лазера](https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/)

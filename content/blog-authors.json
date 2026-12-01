@@ -43,5 +43,13 @@
   "blog:system-chlodzenia-primelase-hr-excellence": "dmytro",
   "blog:serwis-laserow-przemyslowych-i-technicznych": "dmytro",
   "blog:konserwacja-laserow-kosmetycznych": "dmytro",
+  "blog:woda-filtry-serwis-lasera-diodowego": {
+    "author": "dmytro",
+    "names": {
+      "pl": "Dmitrij Zajcew",
+      "ru": "Дмитрий Зайцев",
+      "en": "Dmitry Zaitsev"
+    }
+  },
   "blog:koszt-przestoju-lasera-serwis-z-dojazdem": "dmytro"
 }

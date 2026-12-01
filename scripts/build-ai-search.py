@@ -209,7 +209,13 @@ def markdown(page, pages):
         if schema.get('@type') in ('Article','BlogPosting'):
             author=schema.get('author',{})
             if isinstance(author,dict) and author.get('name'):
-                out+=('Author: ' if en else 'Автор: ' if ru else 'Autor: ')+author['name']+'\n\n'
+                author_line=author['name']
+                if page['group_id']=='blog:woda-filtry-serwis-lasera-diodowego':
+                    title={'pl':'Główny specjalista techniczny',
+                           'ru':'Главный технический специалист',
+                           'en':'Chief Technical Specialist'}[page['lang']]
+                    author_line+=' — Laser Tech Service — '+title
+                out+=('Author: ' if en else 'Автор: ' if ru else 'Autor: ')+author_line+'\n\n'
             if schema.get('datePublished'):
                 out+=('Publication date: ' if en else 'Дата публикации: ' if ru else 'Data publikacji: ')+schema['datePublished']+'\n\n'
     out+=clean(''.join(render(n,page,set()) for n in content_roots(page)))+'\n'

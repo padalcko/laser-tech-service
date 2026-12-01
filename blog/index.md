@@ -10,6 +10,12 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/), [
 
 Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń laserowych oraz kosmetycznych.
 
+Konserwacja laserów2026-12-01
+
+## [5 błędów, które niszczą laser diodowy](https://lasertechservice.pl/blog/woda-filtry-serwis-lasera-diodowego/)
+
+Brudne filtry, niewłaściwa woda i przegrzewanie mogą prowadzić do kosztownych awarii. Sprawdź, jak chronić swój laser.
+
 Koszty serwisu2026-11-30
 
 ## [Ile kosztuje przestój lasera?](https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/)
@@ -288,6 +294,7 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [Woda, filtry i stabilizator napięcia: 5 błędów, które niszczą moduł diodowy lasera](https://lasertechservice.pl/blog/woda-filtry-serwis-lasera-diodowego/)
 - [Ile kosztuje przestój lasera kosmetycznego? Kiedy serwis z dojazdem jest bardziej opłacalny?](https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/)
 - [Konserwacja laserów kosmetycznych: kompletny poradnik i interaktywna lista kontrolna](https://lasertechservice.pl/blog/konserwacja-laserow-kosmetycznych/)
 - [Serwis laserów przemysłowych i technicznych – nie tylko kosmetologia](https://lasertechservice.pl/blog/serwis-laserow-przemyslowych-i-technicznych/)

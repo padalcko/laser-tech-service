@@ -1766,6 +1766,21 @@
       ]
     },
     {
+      "id": "article:blog:woda-filtry-serwis-lasera-diodowego",
+      "title": "Woda, filtry i stabilizator napięcia: 5 błędów, które niszczą moduł diodowy lasera",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/woda-filtry-serwis-lasera-diodowego/",
+      "description": "Brudne filtry, niewłaściwa woda i przegrzewanie mogą uszkodzić laser diodowy. Sprawdź, jak chronić urządzenie i uniknąć kosztownych napraw.",
+      "topics": [
+        "Konserwacja laserów"
+      ],
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych"
+      ]
+    },
+    {
       "id": "article:blog:wymiana-wody-w-laserze-do-depilacji",
       "title": "Woda w laserze do depilacji – dlaczego jej wymiana i regularny serwis są tak ważne?",
       "language": "pl",
@@ -2368,6 +2383,21 @@
       "datePublished": "2026-09-09",
       "dateModified": "2026-09-09",
       "related_services": []
+    },
+    {
+      "id": "article:en:blog:water-filters-diode-laser-maintenance",
+      "title": "Water, Filters and Voltage Stabilizers: 5 Mistakes That Damage Diode Laser Stacks",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/water-filters-diode-laser-maintenance/",
+      "description": "Dirty filters, unsuitable cooling water and overheating can damage diode lasers. Learn how preventive maintenance helps avoid expensive repairs.",
+      "topics": [
+        "Laser Maintenance"
+      ],
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych"
+      ]
     },
     {
       "id": "article:en:blog:why-a-small-cable-causes-big-problems",
@@ -3070,6 +3100,21 @@
       "related_services": [
         "service:uslugi:diagnostyka-laserow-diodowych",
         "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
+      "id": "article:ru:blog:voda-filtry-obsluzhivanie-diodnogo-lazera",
+      "title": "Вода, фильтры и стабилизатор напряжения: 5 ошибок, которые разрушают диодный стек лазера",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/",
+      "description": "Грязные фильтры, неправильная вода и перегрев могут вывести из строя диодный лазер. Как защитить оборудование и избежать дорогостоящего ремонта.",
+      "topics": [
+        "Обслуживание лазеров"
+      ],
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych"
       ]
     },
     {
@@ -5636,6 +5681,7 @@
       "https://lasertechservice.pl/blog/uszkodzony-przewod-manipulatora/": "https://lasertechservice.pl/blog/uszkodzony-przewod-manipulatora/index.md",
       "https://lasertechservice.pl/blog/uzywany-laser-diodowy-z-historia-serwisowa/": "https://lasertechservice.pl/blog/uzywany-laser-diodowy-z-historia-serwisowa/index.md",
       "https://lasertechservice.pl/blog/water-flow-error-laser-pompa-obiegowa/": "https://lasertechservice.pl/blog/water-flow-error-laser-pompa-obiegowa/index.md",
+      "https://lasertechservice.pl/blog/woda-filtry-serwis-lasera-diodowego/": "https://lasertechservice.pl/blog/woda-filtry-serwis-lasera-diodowego/index.md",
       "https://lasertechservice.pl/blog/wymiana-wody-w-laserze-do-depilacji/": "https://lasertechservice.pl/blog/wymiana-wody-w-laserze-do-depilacji/index.md",
       "https://lasertechservice.pl/en/": "https://lasertechservice.pl/en/index.md",
       "https://lasertechservice.pl/en/about-us/": "https://lasertechservice.pl/en/about-us/index.md",
@@ -5680,6 +5726,7 @@
       "https://lasertechservice.pl/en/blog/smartpuls-ipl-linux-30000-pulses/": "https://lasertechservice.pl/en/blog/smartpuls-ipl-linux-30000-pulses/index.md",
       "https://lasertechservice.pl/en/blog/used-aesthetic-laser-pre-purchase-inspection/": "https://lasertechservice.pl/en/blog/used-aesthetic-laser-pre-purchase-inspection/index.md",
       "https://lasertechservice.pl/en/blog/used-diode-laser-service-history/": "https://lasertechservice.pl/en/blog/used-diode-laser-service-history/index.md",
+      "https://lasertechservice.pl/en/blog/water-filters-diode-laser-maintenance/": "https://lasertechservice.pl/en/blog/water-filters-diode-laser-maintenance/index.md",
       "https://lasertechservice.pl/en/blog/why-a-small-cable-causes-big-problems/": "https://lasertechservice.pl/en/blog/why-a-small-cable-causes-big-problems/index.md",
       "https://lasertechservice.pl/en/blog/why-diode-laser-maintenance-every-six-months-matters/": "https://lasertechservice.pl/en/blog/why-diode-laser-maintenance-every-six-months-matters/index.md",
       "https://lasertechservice.pl/en/blog/why-handpiece-cooling-tubes-leak/": "https://lasertechservice.pl/en/blog/why-handpiece-cooling-tubes-leak/index.md",
@@ -5830,6 +5877,7 @@
       "https://lasertechservice.pl/ru/blog/sistema-ohlazhdeniya-primelase-hr-excellence/": "https://lasertechservice.pl/ru/blog/sistema-ohlazhdeniya-primelase-hr-excellence/index.md",
       "https://lasertechservice.pl/ru/blog/smartpuls-ipl-linux-30000-vspyshek/": "https://lasertechservice.pl/ru/blog/smartpuls-ipl-linux-30000-vspyshek/index.md",
       "https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/": "https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/index.md",
+      "https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/": "https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/": "https://lasertechservice.pl/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/index.md",
       "https://lasertechservice.pl/ru/blog/zachem-obsluzhivat-diodnyj-lazer-kazhdye-6-mesyatsev/": "https://lasertechservice.pl/ru/blog/zachem-obsluzhivat-diodnyj-lazer-kazhdye-6-mesyatsev/index.md",
       "https://lasertechservice.pl/ru/blog/zamena-vody-v-lazere-dlya-epilyacii/": "https://lasertechservice.pl/ru/blog/zamena-vody-v-lazere-dlya-epilyacii/index.md",
@@ -5913,5 +5961,5 @@
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
     }
   },
-  "generated_at": "2026-11-30T10:55:56Z"
+  "generated_at": "2026-12-01T08:14:36Z"
 }

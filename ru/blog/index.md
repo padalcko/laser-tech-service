@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Обслуживание лазеров2026-12-01
+
+## [5 ошибок, которые разрушают диодный лазер](https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/)
+
+Грязные фильтры, неправильная вода и перегрев могут привести к дорогому ремонту. Узнайте, как защитить свой лазер.
+
 Стоимость сервиса2026-11-30
 
 ## [Сколько стоит простой лазера?](https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/)
@@ -288,6 +294,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Вода, фильтры и стабилизатор напряжения: 5 ошибок, которые разрушают диодный стек лазера](https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/)
 - [Сколько стоит простой косметологического лазера? Когда выездной ремонт выгоднее?](https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/)
 - [Техническое обслуживание косметологических лазеров: полное руководство и интерактивный чек-лист](https://lasertechservice.pl/ru/blog/obsluzhivanie-kosmetologicheskih-lazerov/)
 - [Сервис промышленных и технических лазеров: не только косметология](https://lasertechservice.pl/ru/blog/servis-promyshlennyh-i-tehnicheskih-lazerov/)

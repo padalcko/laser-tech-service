@@ -10,6 +10,12 @@ Other language version: [Polski](https://lasertechservice.pl/blog/), [Русск
 
 Practical knowledge about servicing, diagnostics, repairs and operation of laser and aesthetic equipment.
 
+Laser Maintenance2026-12-01
+
+## [5 Mistakes That Damage Diode Lasers](https://lasertechservice.pl/en/blog/water-filters-diode-laser-maintenance/)
+
+Dirty filters, unsuitable coolant and overheating can lead to expensive failures. Learn how to protect your diode laser.
+
 Service costs2026-11-30
 
 ## [What does laser downtime cost?](https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/)
@@ -288,6 +294,7 @@ Warranty, work documentation, service history, prompt on-site visits and respons
 
 ## Related articles
 
+- [Water, Filters and Voltage Stabilizers: 5 Mistakes That Damage Diode Laser Stacks](https://lasertechservice.pl/en/blog/water-filters-diode-laser-maintenance/)
 - [How Much Does Cosmetic Laser Downtime Cost? When Is On-Site Repair More Cost-Effective?](https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/)
 - [Aesthetic Laser Maintenance: Complete Guide and Interactive Checklist](https://lasertechservice.pl/en/blog/aesthetic-laser-maintenance/)
 - [Industrial and Technical Laser Service: Beyond Aesthetic Equipment](https://lasertechservice.pl/en/blog/industrial-and-technical-laser-service/)

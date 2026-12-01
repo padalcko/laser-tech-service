@@ -314,6 +314,8 @@ Gdzie można naprawić układ chłodzenia lasera w Polsce?
 
 Laser Tech Service wykonuje diagnostykę, naprawy i konserwację układów chłodzenia laserów kosmetologicznych we Wrocławiu oraz na terenie całej Polski.
 
+[5 błędów, które niszczą laser diodowy](https://lasertechservice.pl/blog/woda-filtry-serwis-lasera-diodowego/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
@@ -338,3 +340,4 @@ Laser Tech Service wykonuje diagnostykę, naprawy i konserwację układów chło
 - [Ile mocy naprawdę ma Twój laser? Laser Tech Service rozszerza możliwości diagnostyczne](https://lasertechservice.pl/blog/pomiar-mocy-lasera-laserpoint/)
 - [Profesjonalne czyszczenie głowicy lasera do depilacji. Dlaczego sama dezynfekcja nie wystarcza?](https://lasertechservice.pl/blog/czyszczenie-glowicy-lasera/)
 - [Jak często należy serwisować laser do depilacji? Praktyczny poradnik dla właścicieli salonów](https://lasertechservice.pl/blog/jak-czesto-serwisowac-laser-do-depilacji/)
+- [Woda, filtry i stabilizator napięcia: 5 błędów, które niszczą moduł diodowy lasera](https://lasertechservice.pl/blog/woda-filtry-serwis-lasera-diodowego/)
