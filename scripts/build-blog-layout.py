@@ -29,7 +29,12 @@ def authorship(source):
  name=names.get(lang,'Дмитрий Зайцев' if lang=='ru' else 'Dmytro Zaitsev')
  title=TECHNICAL_TITLES[lang]
  author={'@type':'Person','name':name,'jobTitle':title,'worksFor':{'@type':'Organization','@id':REGISTRY['base_url']+'/#organization','name':'Laser Tech Service','url':REGISTRY['base_url']+'/'}}
- signature=f'<div class="article-signature">{name}<br /><a href="{url}" target="_blank" rel="noopener noreferrer">Laser Tech Service</a><br />{title}</div>'
+ signature=f'<div class="article-signature">{name}<br /><a href="{url}" target="_blank" rel="noopener noreferrer">Laser Tech Service</a><br />{title}'
+ if isinstance(entry,dict) and entry.get('show_publication_date'):
+  published=re.search(r'<time datetime="(\d{4}-\d{2}-\d{2})">',source)[1]
+  year,month,day=published.split('-')
+  signature+=f'<br /><time datetime="{published}">{day}.{month}.{year}</time>'
+ signature+='</div>'
  return author,signature
 LABELS={
  'pl':('Potrzebujesz serwisu urządzenia?', 'Prześlij model urządzenia, zdjęcia i krótki opis problemu, aby omówić dalszy sposób działania.', 'Skontaktuj się z serwisem','/kontakt/'),

@@ -1543,6 +1543,33 @@
       "related_services": []
     },
     {
+      "id": "article:blog:naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego",
+      "title": "Naprawiać stare urządzenie kosmetyczne czy kupić nowe?",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/",
+      "description": "Czy warto naprawiać starsze urządzenia kosmetyczne? Dostępność części, koszty serwisu, przestoje oraz leasing nowego sprzętu.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        }
+      },
+      "topics": [
+        "Koszty serwisu"
+      ],
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "related_services": [
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:serwis-ipl"
+      ]
+    },
+    {
       "id": "article:blog:nubway-nbw-vsiii-dzialanie-serwis",
       "title": "NUBWAY NBW-VSIII – jak działa urządzenie do masażu próżniowego i dlaczego warto o nie dbać?",
       "language": "pl",
@@ -2317,6 +2344,33 @@
       "related_services": []
     },
     {
+      "id": "article:en:blog:repair-old-aesthetic-equipment-or-buy-new",
+      "title": "Should You Repair Older Aesthetic Equipment or Buy a New Device?",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/repair-old-aesthetic-equipment-or-buy-new/",
+      "description": "When is repairing older aesthetic equipment worthwhile? Spare parts, repair costs, downtime and leasing options for new devices.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        }
+      },
+      "topics": [
+        "Service costs"
+      ],
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "related_services": [
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:serwis-ipl"
+      ]
+    },
+    {
       "id": "article:en:blog:risks-of-replacing-laser-seals-yourself",
       "title": "Why should you avoid replacing laser seals yourself?",
       "language": "en",
@@ -3024,6 +3078,33 @@
       "related_services": []
     },
     {
+      "id": "article:ru:blog:remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo",
+      "title": "Ремонтировать старый косметологический аппарат или купить новый?",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/",
+      "description": "Когда стоит ремонтировать старое косметологическое оборудование, а когда выгоднее приобрести новое. Запчасти, простои, расходы и лизинг.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        }
+      },
+      "topics": [
+        "Стоимость сервиса"
+      ],
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "related_services": [
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:serwis-ipl"
+      ]
+    },
+    {
       "id": "article:ru:blog:servis-promyshlennyh-i-tehnicheskih-lazerov",
       "title": "Сервис промышленных и технических лазеров: не только косметология",
       "language": "ru",
@@ -3470,6 +3551,28 @@
         "Filled the cooling system with coolant.",
         "Started the device and checked its operation.",
         "Repairing the pump restored coolant circulation and the device is working again. Reusing the repaired assembly saved the customer the expense of buying a new pump."
+      ],
+      "result": []
+    },
+    {
+      "id": "case:en:case-studies:elight-10-ipl-repair-wroclaw",
+      "title": "E-Light 10 IPL Mainboard and Handpiece Repair in Wrocław",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/",
+      "description": "Mainboard and IPL handpiece repair for the E-Light 10 HW-IPL-B3 at the Laser Tech Service headquarters in Wrocław, Poland.",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "city": "Laser Tech Service headquarters, Wrocław, Poland",
+      "equipment_type": "E-Light 10 · HW-IPL-B3",
+      "equipment": {
+        "@type": "Thing",
+        "name": "E-Light 10",
+        "identifier": "HW-IPL-B3"
+      },
+      "fault": [],
+      "performed_work": [
+        "The device combines IPL and RF technologies. The repair included work on the main control board and the IPL treatment handpiece.",
+        "Older-generation aesthetic devices are still used in beauty clinics. However, repairing them requires an individual approach, particularly when spare parts and electronic components are difficult to obtain."
       ],
       "result": []
     },
@@ -4094,6 +4197,35 @@
         "Koszt dojazdu wyniósł 504 zł. Dzięki naprawie na miejscu klientka uniknęła przewidywanego czterodniowego przestoju związanego z naprawą wysyłkową.",
         "Więcej informacji o kosztach przestoju urządzenia i opłacalności serwisu z dojazdem przedstawiamy w naszym artykule: Ile kosztuje przestój lasera kosmetycznego?"
       ]
+    },
+    {
+      "id": "case:realizacje:naprawa-ipl-elight-10-wroclaw",
+      "title": "Naprawa płyty głównej i głowicy IPL E-Light 10 we Wrocławiu",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/",
+      "description": "Naprawa płyty głównej i głowicy IPL urządzenia E-Light 10 HW-IPL-B3 w centralnym serwisie Laser Tech Service we Wrocławiu.",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "city": "centralny serwis Laser Tech Service, Wrocław",
+      "equipment_type": "E-Light 10 · HW-IPL-B3",
+      "equipment": {
+        "@type": "Thing",
+        "name": "E-Light 10",
+        "identifier": "HW-IPL-B3"
+      },
+      "fault": [
+        "Wyślij nam nazwę i model urządzenia, zdjęcia oraz krótki opis problemu. Na tej podstawie ustalimy dalszy sposób działania."
+      ],
+      "performed_work": [
+        "Zakres prac obejmował naprawę płyty głównej sterującej urządzeniem oraz naprawę głowicy zabiegowej IPL.",
+        "Urządzenia starszej generacji nadal znajdują zastosowanie w gabinetach kosmetycznych. Ich naprawa wymaga jednak indywidualnego podejścia, szczególnie ze względu na dostępność części zamiennych i komponentów elektronicznych.",
+        "Płyta główna odpowiada za sterowanie pracą urządzenia oraz komunikację pomiędzy jego poszczególnymi podzespołami.",
+        "W przypadku starszych urządzeń zakup kompletnej płyty zamiennej nie zawsze jest możliwy. Dlatego istotną rolę odgrywa możliwość naprawy istniejącej elektroniki.",
+        "W ramach tej realizacji wykonaliśmy naprawę płyty głównej urządzenia E-Light 10.",
+        "Drugim elementem realizacji była naprawa głowicy zabiegowej IPL.",
+        "Głowica stanowi jeden z najważniejszych podzespołów urządzenia. Jej stan techniczny ma znaczenie dla prawidłowej pracy sprzętu."
+      ],
+      "result": []
     },
     {
       "id": "case:realizacje:naprawa-lasera-diodowego-zielona-gora",
@@ -5143,6 +5275,35 @@
       ]
     },
     {
+      "id": "case:ru:realizacje:remont-ipl-elight-10-wroclaw",
+      "title": "Ремонт платы управления и манипулы IPL E-Light 10 во Вроцлаве",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/",
+      "description": "Ремонт основной платы управления и манипулы IPL аппарата E-Light 10 HW-IPL-B3 в центральном сервисе Laser Tech Service во Вроцлаве.",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "city": "центральный сервис Laser Tech Service, Вроцлав",
+      "equipment_type": null,
+      "equipment": {
+        "@type": "Thing",
+        "name": "E-Light 10",
+        "identifier": "HW-IPL-B3"
+      },
+      "fault": [
+        "Отправьте название и модель аппарата, фотографии и краткое описание проблемы. На этой основе определим дальнейшие действия."
+      ],
+      "performed_work": [
+        "В рамках данной реализации были выполнены ремонт основной платы управления и ремонт рабочей манипулы IPL.",
+        "Аппараты предыдущих поколений продолжают использоваться в косметологических кабинетах. Однако их ремонт требует индивидуального подхода, особенно при ограниченной доступности запасных частей и электронных компонентов.",
+        "Основная плата отвечает за управление аппаратом и взаимодействие его отдельных узлов.",
+        "Для оборудования предыдущих поколений приобретение новой платы не всегда возможно. В таких случаях важную роль играет возможность восстановления существующей электроники.",
+        "В рамках данной реализации мы выполнили ремонт основной платы аппарата E-Light 10.",
+        "Вторым этапом работ стал ремонт рабочей манипулы IPL.",
+        "Манипула является одним из ключевых компонентов косметологического аппарата. Её техническое состояние имеет значение для корректной работы оборудования."
+      ],
+      "result": []
+    },
+    {
       "id": "case:ru:realizacje:remont-lumenis-lightsheer-desire-olesnica",
       "title": "Ремонт Lumenis LightSheer DESIRE в Олеснице — утечка жидкости и неисправность системы охлаждения",
       "language": "ru",
@@ -5666,6 +5827,7 @@
       "https://lasertechservice.pl/blog/lasery-dinozaury-wiek-stan-techniczny/": "https://lasertechservice.pl/blog/lasery-dinozaury-wiek-stan-techniczny/index.md",
       "https://lasertechservice.pl/blog/lightsheer-desire-chlodzenie-niezawodnosc/": "https://lasertechservice.pl/blog/lightsheer-desire-chlodzenie-niezawodnosc/index.md",
       "https://lasertechservice.pl/blog/modul-peltiera-chlodzenie-glowicy-lasera/": "https://lasertechservice.pl/blog/modul-peltiera-chlodzenie-glowicy-lasera/index.md",
+      "https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/": "https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/index.md",
       "https://lasertechservice.pl/blog/nubway-nbw-vsiii-dzialanie-serwis/": "https://lasertechservice.pl/blog/nubway-nbw-vsiii-dzialanie-serwis/index.md",
       "https://lasertechservice.pl/blog/pharaon-1470-historia-technologia-lasera/": "https://lasertechservice.pl/blog/pharaon-1470-historia-technologia-lasera/index.md",
       "https://lasertechservice.pl/blog/planowy-przeglad-lasera-diodowego-dlaczego-to-wazne/": "https://lasertechservice.pl/blog/planowy-przeglad-lasera-diodowego-dlaczego-to-wazne/index.md",
@@ -5721,6 +5883,7 @@
       "https://lasertechservice.pl/en/blog/pharaon-1470-laser-history-technology/": "https://lasertechservice.pl/en/blog/pharaon-1470-laser-history-technology/index.md",
       "https://lasertechservice.pl/en/blog/primelase-hr-excellence-cooling-system/": "https://lasertechservice.pl/en/blog/primelase-hr-excellence-cooling-system/index.md",
       "https://lasertechservice.pl/en/blog/professional-aesthetic-equipment-service/": "https://lasertechservice.pl/en/blog/professional-aesthetic-equipment-service/index.md",
+      "https://lasertechservice.pl/en/blog/repair-old-aesthetic-equipment-or-buy-new/": "https://lasertechservice.pl/en/blog/repair-old-aesthetic-equipment-or-buy-new/index.md",
       "https://lasertechservice.pl/en/blog/risks-of-replacing-laser-seals-yourself/": "https://lasertechservice.pl/en/blog/risks-of-replacing-laser-seals-yourself/index.md",
       "https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/": "https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/index.md",
       "https://lasertechservice.pl/en/blog/smartpuls-ipl-linux-30000-pulses/": "https://lasertechservice.pl/en/blog/smartpuls-ipl-linux-30000-pulses/index.md",
@@ -5748,6 +5911,7 @@
       "https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/": "https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/index.md",
       "https://lasertechservice.pl/en/case-studies/diode-laser-service-pure-studio-wroclaw/": "https://lasertechservice.pl/en/case-studies/diode-laser-service-pure-studio-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/e808-laser-cooling-pump-repair-prague/": "https://lasertechservice.pl/en/case-studies/e808-laser-cooling-pump-repair-prague/index.md",
+      "https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/estelase-power-p808l-maintenance/": "https://lasertechservice.pl/en/case-studies/estelase-power-p808l-maintenance/index.md",
       "https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/": "https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/index.md",
       "https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/": "https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/index.md",
@@ -5802,6 +5966,7 @@
       "https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/": "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/index.md",
+      "https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/": "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/": "https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/index.md",
@@ -5872,6 +6037,7 @@
       "https://lasertechservice.pl/ru/blog/podklyuchenie-manipul-peregrev-kalibrovka-nd-yag/": "https://lasertechservice.pl/ru/blog/podklyuchenie-manipul-peregrev-kalibrovka-nd-yag/index.md",
       "https://lasertechservice.pl/ru/blog/povrezhdennyj-kabel-manipuly/": "https://lasertechservice.pl/ru/blog/povrezhdennyj-kabel-manipuly/index.md",
       "https://lasertechservice.pl/ru/blog/proverka-bu-lazera-pered-pokupkoy/": "https://lasertechservice.pl/ru/blog/proverka-bu-lazera-pered-pokupkoy/index.md",
+      "https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/": "https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/index.md",
       "https://lasertechservice.pl/ru/blog/servis-promyshlennyh-i-tehnicheskih-lazerov/": "https://lasertechservice.pl/ru/blog/servis-promyshlennyh-i-tehnicheskih-lazerov/index.md",
       "https://lasertechservice.pl/ru/blog/sgorel-lazernyy-diod-remont-manipuly/": "https://lasertechservice.pl/ru/blog/sgorel-lazernyy-diod-remont-manipuly/index.md",
       "https://lasertechservice.pl/ru/blog/sistema-ohlazhdeniya-primelase-hr-excellence/": "https://lasertechservice.pl/ru/blog/sistema-ohlazhdeniya-primelase-hr-excellence/index.md",
@@ -5904,6 +6070,7 @@
       "https://lasertechservice.pl/ru/realizacje/przeglad-serwis-pharaon-1470-wroclaw/": "https://lasertechservice.pl/ru/realizacje/przeglad-serwis-pharaon-1470-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/": "https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/": "https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/index.md",
+      "https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/": "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/": "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/index.md",
@@ -5961,5 +6128,5 @@
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
     }
   },
-  "generated_at": "2026-12-01T08:14:36Z"
+  "generated_at": "2026-12-02T08:14:25Z"
 }

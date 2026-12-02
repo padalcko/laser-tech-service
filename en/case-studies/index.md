@@ -16,6 +16,16 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![E-Light 10 IPL RF device control panel](https://lasertechservice.pl/img/realizacje/elight-10/elight-10-panel-sterowania.webp)
+
+Wrocław
+
+## [E-Light 10 IPL Repair in Wrocław](https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/)
+
+Mainboard and IPL handpiece repair for the E-Light 10 HW-IPL-B3 at the Laser Tech Service headquarters in Wrocław, Poland.
+
+[View case study](https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/)
+
 ![Poznan](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
 
 Poznan
@@ -418,6 +428,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [E-Light 10 IPL Mainboard and Handpiece Repair in Wrocław](https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/)
 - [1200 W Diode Laser Handpiece Repair in Poznan](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
 - [LONGER Laser Engraver Calibration for Cutting and Engraving](https://lasertechservice.pl/en/case-studies/longer-laser-engraver-calibration/)
 - [Primelase HR Excellence Cooling Fan Bearing Replacement in Wrocław](https://lasertechservice.pl/en/case-studies/primelase-hr-excellence-fan-repair-wroclaw/)

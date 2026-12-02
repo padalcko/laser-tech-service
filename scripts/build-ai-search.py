@@ -273,16 +273,18 @@ The website is published in Polish and Russian. HTML pages are the canonical sou
                 target = p['canonical']
                 description = (p['meta']['description'] if p['lang']=='en' else 'Orientacyjne ceny diagnostyki, naprawy i konserwacji. Koszt części może być rozliczany osobno; końcowa wycena po diagnostyce.' if p['lang'] == 'pl' else 'Ориентировочные цены диагностики, ремонта и обслуживания. Запчасти могут рассчитываться отдельно; окончательная стоимость после диагностики.')
             out+=f'- [{p["title"]}]({target}): {description}\n'
+    publication_index = [p for p in pages if p['lang'] == 'pl' or (
+        p['lang'] == 'ru' and p['route_group'].get('include_publication_metadata'))]
     out+='\n## Repair Cases\n\n'
     out+=item('/realizacje/','Polish catalogue; each case has a Markdown version. Russian translations are linked where available.',True)
     out+=item('/ru/realizacje/','Russian catalogue of translated repair cases.',True)
-    for p in pages:
-        if p['kind']=='case' and p['lang']=='pl':out+=f'- [{p["title"]}]({p["canonical"]}): {p["meta"]["description"]}\n'
+    for p in publication_index:
+        if p['kind']=='case':out+=f'- [{p["title"]}]({p["canonical"]}): {p["meta"]["description"]}\n'
     out+='\n## Knowledge Base / Blog\n\n'
     out+=item('/blog/','Polish article catalogue; use article Markdown for full text and related cases.',True)
     out+=item('/ru/blog/','Russian article catalogue.',True)
-    for p in pages:
-        if p['kind']=='article' and p['lang']=='pl':out+=f'- [{p["title"]}]({p["canonical"]}): {p["meta"]["description"]}\n'
+    for p in publication_index:
+        if p['kind']=='article':out+=f'- [{p["title"]}]({p["canonical"]}): {p["meta"]["description"]}\n'
     out+='\n## Partners\n\n'+item('/partnerzy/','Partners: LALI Skin (skin aesthetics and laser hair removal, Poznań), VELORA Studio (laser hair removal, Wrocław), Pracownia Urody Anna Ratajek (beauty salon, Wrocław), AnnVi (cosmetology and podology, Wrocław), Magia Kosmetyczna (beauty salon, Bydgoszcz), Cuprum Laser Tech (laser surface cleaning) and Cuprum Beauty Lab (diode laser hair removal, Lubin).',True)
     out+='\n## Contact\n\n'+item('/kontakt/','Marsz. Józefa Piłsudskiego 74 lok. 320, 50-020 Wrocław, Poland; +48 790 402 597; contact@lasertechservice.pl.',True)
     out+='\n## Languages\n\n'+item('/','Polish website.')+item('/ru/','Russian website.')

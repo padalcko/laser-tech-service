@@ -2143,6 +2143,46 @@
           "status": "published"
         }
       }
+    },
+    {
+      "id": "realizacje:naprawa-ipl-elight-10-wroclaw",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-ipl-elight-10-wroclaw/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-ipl-elight-10-wroclaw/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-ipl-elight-10-wroclaw/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/elight-10-ipl-repair-wroclaw/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego",
+      "type": "article",
+      "x_default": "/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/repair-old-aesthetic-equipment-or-buy-new/",
+          "status": "published"
+        }
+      }
     }
   ]
 }

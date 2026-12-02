@@ -145,13 +145,18 @@ def build(pages):
         meta = schema(p, {'Article', 'BlogPosting'})
         record = {'id': identifier(p['kind'], p['canonical']), 'title': p['title'], 'language': p['lang'],
                   'canonical_url': p['canonical'], 'description': meta.get('description', p['meta'].get('description', ''))}
+        include_metadata = p['route_group'].get('include_publication_metadata')
+        if include_metadata and meta.get('author'):
+            record['author'] = meta['author']
         if p['kind'] == 'article':
             record['topics'] = meta.get('articleSection', meta.get('keywords', [])) or list(dict.fromkeys(n.text() for n in body_nodes(p) if n.has('article-category')))
             if isinstance(record['topics'], str):
                 record['topics'] = [record['topics']]
+        if include_metadata or p['kind'] == 'article':
             for key in ('datePublished', 'dateModified'):
                 if meta.get(key):
                     record[key] = meta[key]
+        if p['kind'] == 'article':
             links = {urljoin(p['canonical'], n.attrs.get('href', '')).split('#')[0] for n in body_nodes(p) if n.tag == 'a'}
             record['related_services'] = sorted({service_ids[u] for u in links if u in service_ids})
             articles.append(record)

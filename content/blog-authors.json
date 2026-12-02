@@ -51,5 +51,14 @@
       "en": "Dmitry Zaitsev"
     }
   },
-  "blog:koszt-przestoju-lasera-serwis-z-dojazdem": "dmytro"
+  "blog:koszt-przestoju-lasera-serwis-z-dojazdem": "dmytro",
+  "blog:naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego": {
+    "author": "dmytro",
+    "names": {
+      "pl": "Dmitrij Zajcew",
+      "ru": "Дмитрий Зайцев",
+      "en": "Dmitry Zaytsev"
+    },
+    "show_publication_date": true
+  }
 }

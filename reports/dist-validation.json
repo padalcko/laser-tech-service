@@ -1,14 +1,14 @@
 {
   "status": "PASS",
-  "source_pages": 325,
-  "dist_pages": 325,
+  "source_pages": 331,
+  "dist_pages": 331,
   "languages": {
-    "pl": 109,
-    "en": 108,
-    "ru": 108
+    "pl": 111,
+    "en": 110,
+    "ru": 110
   },
-  "public_files": 2018,
-  "sitemap_urls": 324,
+  "public_files": 2036,
+  "sitemap_urls": 330,
   "missing_pages": [],
   "dist_only_pages": [],
   "pages": [
@@ -316,6 +316,16 @@
       "source": "blog/modul-peltiera-chlodzenie-glowicy-lasera/index.html",
       "dist": true,
       "url": "/blog/modul-peltiera-chlodzenie-glowicy-lasera/",
+      "language": "pl",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
+      "source": "blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/index.html",
+      "dist": true,
+      "url": "/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/",
       "language": "pl",
       "seo_preserved": true,
       "noindex": false,
@@ -863,6 +873,16 @@
       "status": "ready"
     },
     {
+      "source": "en/blog/repair-old-aesthetic-equipment-or-buy-new/index.html",
+      "dist": true,
+      "url": "/en/blog/repair-old-aesthetic-equipment-or-buy-new/",
+      "language": "en",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
       "source": "en/blog/risks-of-replacing-laser-seals-yourself/index.html",
       "dist": true,
       "url": "/en/blog/risks-of-replacing-laser-seals-yourself/",
@@ -1116,6 +1136,16 @@
       "source": "en/case-studies/e808-laser-cooling-pump-repair-prague/index.html",
       "dist": true,
       "url": "/en/case-studies/e808-laser-cooling-pump-repair-prague/",
+      "language": "en",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
+      "source": "en/case-studies/elight-10-ipl-repair-wroclaw/index.html",
+      "dist": true,
+      "url": "/en/case-studies/elight-10-ipl-repair-wroclaw/",
       "language": "en",
       "seo_preserved": true,
       "noindex": false,
@@ -1686,6 +1716,16 @@
       "source": "realizacje/naprawa-glowicy-lasera-diodowego-poznan/index.html",
       "dist": true,
       "url": "/realizacje/naprawa-glowicy-lasera-diodowego-poznan/",
+      "language": "pl",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
+      "source": "realizacje/naprawa-ipl-elight-10-wroclaw/index.html",
+      "dist": true,
+      "url": "/realizacje/naprawa-ipl-elight-10-wroclaw/",
       "language": "pl",
       "seo_preserved": true,
       "noindex": false,
@@ -2383,6 +2423,16 @@
       "status": "ready"
     },
     {
+      "source": "ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/index.html",
+      "dist": true,
+      "url": "/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/",
+      "language": "ru",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
       "source": "ru/blog/servis-promyshlennyh-i-tehnicheskih-lazerov/index.html",
       "dist": true,
       "url": "/ru/blog/servis-promyshlennyh-i-tehnicheskih-lazerov/",
@@ -2706,6 +2756,16 @@
       "source": "ru/realizacje/remont-diodnogo-lazera-zelena-gura/index.html",
       "dist": true,
       "url": "/ru/realizacje/remont-diodnogo-lazera-zelena-gura/",
+      "language": "ru",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
+      "source": "ru/realizacje/remont-ipl-elight-10-wroclaw/index.html",
+      "dist": true,
+      "url": "/ru/realizacje/remont-ipl-elight-10-wroclaw/",
       "language": "ru",
       "seo_preserved": true,
       "noindex": false,

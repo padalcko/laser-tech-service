@@ -12,6 +12,12 @@
 - Preserve design, content, navigation, SEO, analytics and consent integrations. Packaging preserves HTML and asset bytes.
 - Do not commit, push or deploy without explicit user permission. Report local checks separately from remote CI and actual Netlify deployment.
 
+## Еталон оформлення реалізацій
+
+- Єдиний еталон для всіх нових реалізацій PL/RU/EN — `ru/realizacje/przeglad-serwis-pharaon-1470-wroclaw/index.html` (Pharaon 1470).
+- Повторювати структуру, компоненти, CSS-класи, відступи, оформлення галереї, блоку технічної інформації та стандартного CTA еталона. Зберігати власні тексти й фотографії реалізації.
+- Авторські підписи, рекламні блоки партнерів та окремі списки SEO-посилань додавати в реалізації лише за прямою вказівкою користувача.
+
 ## Shared blog and case card standard (PL/RU/EN)
 
 - Every blog/case card, including About and service-page excerpts, uses the shared `lts-card` component in `css/publication-cards.css`. `scripts/build-publication-cards.py` discovers and normalizes all public cards during the existing build, after content generators. Do not add per-card geometry or locale-specific style fixes.

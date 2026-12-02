@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Стоимость сервиса2026-12-02
+
+## [Ремонт аппарата или покупка нового?](https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/)
+
+Когда стоит ремонтировать старое косметологическое оборудование, а когда выгоднее приобрести новое. Запчасти, простои, расходы и лизинг.
+
 Обслуживание лазеров2026-12-01
 
 ## [5 ошибок, которые разрушают диодный лазер](https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/)
@@ -294,6 +300,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Ремонтировать старый косметологический аппарат или купить новый?](https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/)
 - [Вода, фильтры и стабилизатор напряжения: 5 ошибок, которые разрушают диодный стек лазера](https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/)
 - [Сколько стоит простой косметологического лазера? Когда выездной ремонт выгоднее?](https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/)
 - [Техническое обслуживание косметологических лазеров: полное руководство и интерактивный чек-лист](https://lasertechservice.pl/ru/blog/obsluzhivanie-kosmetologicheskih-lazerov/)

@@ -10,6 +10,12 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/), [
 
 Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń laserowych oraz kosmetycznych.
 
+Koszty serwisu2026-12-02
+
+## [Naprawa urządzenia czy zakup nowego?](https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/)
+
+Czy warto naprawiać starsze urządzenia kosmetyczne? Dostępność części, koszty serwisu, przestoje oraz leasing nowego sprzętu.
+
 Konserwacja laserów2026-12-01
 
 ## [5 błędów, które niszczą laser diodowy](https://lasertechservice.pl/blog/woda-filtry-serwis-lasera-diodowego/)
@@ -294,6 +300,7 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [Naprawiać stare urządzenie kosmetyczne czy kupić nowe?](https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/)
 - [Woda, filtry i stabilizator napięcia: 5 błędów, które niszczą moduł diodowy lasera](https://lasertechservice.pl/blog/woda-filtry-serwis-lasera-diodowego/)
 - [Ile kosztuje przestój lasera kosmetycznego? Kiedy serwis z dojazdem jest bardziej opłacalny?](https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/)
 - [Konserwacja laserów kosmetycznych: kompletny poradnik i interaktywna lista kontrolna](https://lasertechservice.pl/blog/konserwacja-laserow-kosmetycznych/)
