@@ -711,6 +711,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/contact/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/en/error-codes/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/error-codes/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /en/partners/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -805,6 +810,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/services/touchscreen-control-panel-repair/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/kody-bledow/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/kody-bledow/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /kontakt/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -1270,6 +1280,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/ru/blog/zamena-vody-v-lazere-dlya-epilyacii/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/ru/kody-oshibok/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/ru/kody-oshibok/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /ru/kontakt/index.md
   Content-Type: text/markdown; charset=utf-8

@@ -4222,7 +4222,10 @@ button.btn {
 .nav-services { position: relative; }
 .nav-services__row { display: flex; align-items: center; }
 .nav-services__row > .nav-list__link { flex: 1; }
-.nav-submenu-toggle { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 44px; min-height: 44px; padding: 0; border: 0; border-radius: var(--radius-sm); background: transparent; color: var(--gold-light); font: inherit; cursor: pointer; }
+.nav-submenu-toggle { border: 0; border-radius: var(--radius-sm); background: transparent; cursor: pointer; }
+.nav-submenu-toggle:not(.nav-list__link) { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 44px; min-height: 44px; padding: 0; color: var(--gold-light); font: inherit; }
+.nav-work .nav-submenu-toggle { flex: 1 1 auto; justify-content: flex-start; gap: 8px; }
+.nav-work .nav-submenu-toggle span { font-size: 0.8em; }
 .nav-submenu-toggle[aria-expanded="true"] span { transform: rotate(180deg); }
 .nav-submenu { margin: 0; padding: 0 0 10px 16px; list-style: none; }
 .nav-submenu a { display: block; padding: 14px 10px; color: var(--gold-light); font-size: 14px; line-height: 1.5; }

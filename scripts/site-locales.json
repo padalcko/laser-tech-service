@@ -8,6 +8,25 @@
   },
   "pages": [
     {
+      "id": "error-codes",
+      "type": "error-codes",
+      "x_default": "/kody-bledow/",
+      "routes": {
+        "pl": {
+          "url": "/kody-bledow/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/kody-oshibok/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/error-codes/",
+          "status": "published"
+        }
+      }
+    },
+    {
       "id": "home",
       "type": "home",
       "x_default": "/",

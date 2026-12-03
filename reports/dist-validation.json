@@ -1,14 +1,14 @@
 {
   "status": "PASS",
-  "source_pages": 334,
-  "dist_pages": 334,
+  "source_pages": 337,
+  "dist_pages": 337,
   "languages": {
-    "pl": 112,
-    "en": 111,
-    "ru": 111
+    "pl": 113,
+    "en": 112,
+    "ru": 112
   },
-  "public_files": 2044,
-  "sitemap_urls": 333,
+  "public_files": 2052,
+  "sitemap_urls": 336,
   "missing_pages": [],
   "dist_only_pages": [],
   "pages": [
@@ -1423,6 +1423,16 @@
       "status": "ready"
     },
     {
+      "source": "en/error-codes/index.html",
+      "dist": true,
+      "url": "/en/error-codes/",
+      "language": "en",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
       "source": "en/index.html",
       "dist": true,
       "url": "/en/",
@@ -1626,6 +1636,16 @@
       "source": "index.html",
       "dist": true,
       "url": "/",
+      "language": "pl",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
+      "source": "kody-bledow/index.html",
+      "dist": true,
+      "url": "/kody-bledow/",
       "language": "pl",
       "seo_preserved": true,
       "noindex": false,
@@ -2556,6 +2576,16 @@
       "source": "ru/index.html",
       "dist": true,
       "url": "/ru/",
+      "language": "ru",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
+      "source": "ru/kody-oshibok/index.html",
+      "dist": true,
+      "url": "/ru/kody-oshibok/",
       "language": "ru",
       "seo_preserved": true,
       "noindex": false,

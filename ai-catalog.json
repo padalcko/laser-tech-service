@@ -5869,6 +5869,41 @@
       "result": []
     }
   ],
+  "error_codes": [
+    {
+      "id": "error-codes:en:error-codes",
+      "title": "Cosmetic laser and beauty equipment error codes",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/error-codes/",
+      "description": "Find cosmetic laser and beauty equipment error codes, possible causes, troubleshooting guidance and technical references from Laser Tech Service.",
+      "markdown_url": "https://lasertechservice.pl/en/error-codes/index.md",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "entry_count": 107
+    },
+    {
+      "id": "error-codes:kody-bledow",
+      "title": "Kody błędów laserów i urządzeń kosmetologicznych",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/kody-bledow/",
+      "description": "Sprawdź kody błędów laserów diodowych, IPL, CO2, Nd:YAG i urządzeń RF. Przyczyny usterek, diagnostyka i dokumentacja techniczna Laser Tech Service.",
+      "markdown_url": "https://lasertechservice.pl/kody-bledow/index.md",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "entry_count": 107
+    },
+    {
+      "id": "error-codes:ru:kody-oshibok",
+      "title": "Коды ошибок лазеров и косметологического оборудования",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/kody-oshibok/",
+      "description": "Расшифровка кодов ошибок диодных лазеров, IPL, CO2, Nd:YAG и RF. Причины неисправностей, диагностика и техническая база Laser Tech Service.",
+      "markdown_url": "https://lasertechservice.pl/ru/kody-oshibok/index.md",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "entry_count": 107
+    }
+  ],
   "resources": {
     "sitemap": "https://lasertechservice.pl/sitemap.xml",
     "llms": "https://lasertechservice.pl/llms.txt",
@@ -6016,6 +6051,7 @@
       "https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/": "https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/index.md",
       "https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/": "https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/index.md",
       "https://lasertechservice.pl/en/contact/": "https://lasertechservice.pl/en/contact/index.md",
+      "https://lasertechservice.pl/en/error-codes/": "https://lasertechservice.pl/en/error-codes/index.md",
       "https://lasertechservice.pl/en/partners/": "https://lasertechservice.pl/en/partners/index.md",
       "https://lasertechservice.pl/en/pricing/": "https://lasertechservice.pl/en/pricing/index.md",
       "https://lasertechservice.pl/en/services/": "https://lasertechservice.pl/en/services/index.md",
@@ -6035,6 +6071,7 @@
       "https://lasertechservice.pl/en/services/rf-equipment-repair/": "https://lasertechservice.pl/en/services/rf-equipment-repair/index.md",
       "https://lasertechservice.pl/en/services/service-for-salon-chains/": "https://lasertechservice.pl/en/services/service-for-salon-chains/index.md",
       "https://lasertechservice.pl/en/services/touchscreen-control-panel-repair/": "https://lasertechservice.pl/en/services/touchscreen-control-panel-repair/index.md",
+      "https://lasertechservice.pl/kody-bledow/": "https://lasertechservice.pl/kody-bledow/index.md",
       "https://lasertechservice.pl/kontakt/": "https://lasertechservice.pl/kontakt/index.md",
       "https://lasertechservice.pl/o-nas/": "https://lasertechservice.pl/o-nas/index.md",
       "https://lasertechservice.pl/partnerzy/": "https://lasertechservice.pl/partnerzy/index.md",
@@ -6128,6 +6165,7 @@
       "https://lasertechservice.pl/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/": "https://lasertechservice.pl/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/index.md",
       "https://lasertechservice.pl/ru/blog/zachem-obsluzhivat-diodnyj-lazer-kazhdye-6-mesyatsev/": "https://lasertechservice.pl/ru/blog/zachem-obsluzhivat-diodnyj-lazer-kazhdye-6-mesyatsev/index.md",
       "https://lasertechservice.pl/ru/blog/zamena-vody-v-lazere-dlya-epilyacii/": "https://lasertechservice.pl/ru/blog/zamena-vody-v-lazere-dlya-epilyacii/index.md",
+      "https://lasertechservice.pl/ru/kody-oshibok/": "https://lasertechservice.pl/ru/kody-oshibok/index.md",
       "https://lasertechservice.pl/ru/kontakt/": "https://lasertechservice.pl/ru/kontakt/index.md",
       "https://lasertechservice.pl/ru/o-nas/": "https://lasertechservice.pl/ru/o-nas/index.md",
       "https://lasertechservice.pl/ru/partnerzy/": "https://lasertechservice.pl/ru/partnerzy/index.md",
@@ -6209,5 +6247,5 @@
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
     }
   },
-  "generated_at": "2026-12-03T11:40:07Z"
+  "generated_at": "2026-12-03T12:17:17Z"
 }

@@ -20,6 +20,12 @@ The website is published in Polski, English, Русский. HTML pages are the 
 - [Nasi partnerzy](https://lasertechservice.pl/partnerzy/): Partners presented on the website.
 - [Kontakt](https://lasertechservice.pl/kontakt/): Business contact information and address.
 
+## Error Codes
+
+- [Cosmetic laser and beauty equipment error codes](https://lasertechservice.pl/en/error-codes/index.md): Find cosmetic laser and beauty equipment error codes, possible causes, troubleshooting guidance and technical references from Laser Tech Service.
+- [Kody błędów laserów i urządzeń kosmetologicznych](https://lasertechservice.pl/kody-bledow/index.md): Sprawdź kody błędów laserów diodowych, IPL, CO2, Nd:YAG i urządzeń RF. Przyczyny usterek, diagnostyka i dokumentacja techniczna Laser Tech Service.
+- [Коды ошибок лазеров и косметологического оборудования](https://lasertechservice.pl/ru/kody-oshibok/index.md): Расшифровка кодов ошибок диодных лазеров, IPL, CO2, Nd:YAG и RF. Причины неисправностей, диагностика и техническая база Laser Tech Service.
+
 ## Services
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/index.md): Diagnostics, diode replacement, handpieces, cooling, power supplies, electronics and preventive maintenance; Wrocław and Poland.

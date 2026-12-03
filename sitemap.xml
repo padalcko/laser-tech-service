@@ -2451,4 +2451,28 @@
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/sanitary-inspection-mdr-laser-documentation/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/sanepid-mdr-dokumentacja-lasera/" />
   </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://lasertechservice.pl/en/error-codes/</ns0:loc>
+    <ns0:lastmod>2026-12-03</ns0:lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/kody-bledow/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/kody-oshibok/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/error-codes/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/kody-bledow/" />
+  </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://lasertechservice.pl/kody-bledow/</ns0:loc>
+    <ns0:lastmod>2026-12-03</ns0:lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/kody-bledow/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/kody-oshibok/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/error-codes/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/kody-bledow/" />
+  </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://lasertechservice.pl/ru/kody-oshibok/</ns0:loc>
+    <ns0:lastmod>2026-12-03</ns0:lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/kody-bledow/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/kody-oshibok/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/error-codes/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/kody-bledow/" />
+  </ns0:url>
 </ns0:urlset>

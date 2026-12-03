@@ -1,0 +1,3177 @@
+{
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03",
+  "sources": {
+    "primelase": {
+      "title": "Primelase HR Excellence — Manual de usuario",
+      "sourceId": "MAN00424",
+      "sourceSection": "Alertas del sistema, pp. 42–43",
+      "sourceUrl": "https://es.scribd.com/document/715050237/MAN00424-MAN-USUARIO-PHRE-es-dig-copia"
+    },
+    "duet-service": {
+      "title": "LightSheer DUET — Service Manual",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A"
+    },
+    "duet-en": {
+      "title": "LightSheer DUET — Operator Manual",
+      "sourceId": "UM-1080310",
+      "sourceSection": "p. 113",
+      "sourceUrl": "https://irp-cdn.multiscreensite.com/403e9b37/files/uploaded/LightSheer%20Duet%20-%20Manual.pdf#page=113",
+      "sourceRevision": "B"
+    },
+    "duet-ru": {
+      "title": "LightSheer DUET — Руководство по эксплуатации",
+      "sourceId": "UM-1080310_RU",
+      "sourceSection": "pp. 123–129",
+      "sourceUrl": "https://ru.scribd.com/document/820421481/21836-m",
+      "sourceRevision": "D"
+    },
+    "accent-xl": {
+      "title": "Accent XL — Operator’s Manual",
+      "sourceId": "AAAP11090601",
+      "sourceSection": "Table 8-1, p. 8-3",
+      "sourceUrl": "https://acmerevival.com/wp-content/uploads/2021/01/lasers_accent_xl.pdf#page=81",
+      "sourceRevision": "1"
+    },
+    "accent-prime": {
+      "title": "Accent Prime — Operator’s Manual",
+      "sourceId": "OMRF16091501",
+      "sourceSection": "Table 8-1, p. 8-3",
+      "sourceUrl": "https://www.scribd.com/document/824538658/user-manual-om-accent-prime-row-1",
+      "sourceRevision": "8"
+    }
+  },
+  "diagnostics": {
+    "cooling": {
+      "pl": {
+        "possibleCauses": "Możliwe przyczyny obejmują ograniczenie przepływu chłodziwa, nieprawidłowy poziom płynu, problemy z pompą, czujnikami lub odprowadzaniem ciepła.",
+        "operatorAction": "Operator może sprawdzić dostępne wskaźniki i elementy przewidziane do obsługi użytkownika zgodnie z instrukcją producenta.",
+        "serviceAction": "Serwis sprawdza rzeczywistą cyrkulację, szczelność i działanie układu kontroli temperatury."
+      },
+      "ru": {
+        "possibleCauses": "Возможные причины включают ограничение циркуляции, неправильный уровень теплоносителя, неисправности помпы, датчиков или системы отвода тепла.",
+        "operatorAction": "Оператор может проверить доступные показатели и элементы, предусмотренные для пользовательского обслуживания.",
+        "serviceAction": "Сервис проверяет фактическую циркуляцию, герметичность и систему контроля температуры."
+      },
+      "en": {
+        "possibleCauses": "Possible causes include restricted coolant circulation, incorrect coolant level, pump or sensor faults and impaired heat dissipation.",
+        "operatorAction": "Operators may inspect accessible indicators and user-serviceable components according to the manufacturer's instructions.",
+        "serviceAction": "Technical servicing includes assessment of circulation, leakage and temperature monitoring."
+      }
+    },
+    "temperature": {
+      "pl": {
+        "possibleCauses": "Komunikat może wskazywać rzeczywiste przekroczenie temperatury lub problem z jej pomiarem.",
+        "operatorAction": "Należy przerwać zabieg i postępować zgodnie z instrukcją urządzenia.",
+        "serviceAction": "Diagnostyka obejmuje układ chłodzenia, czujniki oraz ich obwody."
+      },
+      "ru": {
+        "possibleCauses": "Сообщение может указывать на фактический перегрев или ошибку измерения температуры.",
+        "operatorAction": "Необходимо прекратить процедуру и действовать согласно инструкции аппарата.",
+        "serviceAction": "Диагностика включает систему охлаждения, датчики и их цепи."
+      },
+      "en": {
+        "possibleCauses": "The message may indicate actual overheating or a temperature measurement fault.",
+        "operatorAction": "Stop treatment and follow the equipment instructions.",
+        "serviceAction": "Diagnostics include the cooling system, sensors and associated circuits."
+      }
+    },
+    "power": {
+      "pl": {
+        "possibleCauses": "Błąd może dotyczyć zasilania, obciążenia lub układu monitorującego.",
+        "safetyNotice": "Nie należy otwierać urządzenia.",
+        "serviceAction": "Diagnostyka wewnętrznych obwodów elektrycznych wymaga odpowiednich kwalifikacji."
+      },
+      "ru": {
+        "possibleCauses": "Ошибка может быть связана с питанием, нагрузкой или системой контроля.",
+        "safetyNotice": "Не следует вскрывать аппарат.",
+        "serviceAction": "Диагностика внутренних электрических цепей требует соответствующей квалификации."
+      },
+      "en": {
+        "possibleCauses": "The fault may involve the power supply, electrical load or monitoring circuitry.",
+        "safetyNotice": "Do not open the equipment.",
+        "serviceAction": "Internal electrical diagnostics require appropriately qualified personnel."
+      }
+    },
+    "handpiece": {
+      "pl": {
+        "possibleCauses": "Możliwe przyczyny zależą od komunikatu i obejmują połączenie głowicy, przewód, identyfikację lub wewnętrzne podzespoły.",
+        "operatorAction": "Należy sprawdzić wyłącznie elementy dostępne dla operatora zgodnie z instrukcją."
+      },
+      "ru": {
+        "possibleCauses": "Возможные причины зависят от сообщения и могут включать подключение манипулы, кабель, идентификацию или внутренние компоненты.",
+        "operatorAction": "Проверять следует только элементы, доступные оператору согласно инструкции."
+      },
+      "en": {
+        "possibleCauses": "Possible causes depend on the message and may involve handpiece connections, cables, identification or internal components.",
+        "operatorAction": "Inspect only operator-accessible components in accordance with the instructions."
+      }
+    },
+    "electronics": {
+      "pl": {
+        "possibleCauses": "Komunikat może dotyczyć komunikacji, oprogramowania lub elektroniki sterującej.",
+        "operatorAction": "Jeżeli problem powraca, należy przekazać serwisowi dokładny komunikat, model i okoliczności wystąpienia błędu."
+      },
+      "ru": {
+        "possibleCauses": "Сообщение может относиться к связи между модулями, программному обеспечению или управляющей электронике.",
+        "operatorAction": "При повторении ошибки передайте сервису точное сообщение, модель и обстоятельства появления неисправности."
+      },
+      "en": {
+        "possibleCauses": "The message may concern communication, software or control electronics.",
+        "operatorAction": "If the fault recurs, provide the service team with the exact message, equipment model and circumstances of the event."
+      }
+    },
+    "safety": {
+      "pl": {
+        "safetyNotice": "Nie wolno omijać blokad ani wyłączać zabezpieczeń.",
+        "serviceAction": "Przed ponownym użyciem należy ustalić przyczynę komunikatu i przywrócić prawidłowe działanie systemu bezpieczeństwa."
+      },
+      "ru": {
+        "safetyNotice": "Запрещается обходить блокировки или отключать защитные системы.",
+        "serviceAction": "Перед дальнейшим использованием необходимо установить причину сообщения и восстановить нормальную работу системы безопасности."
+      },
+      "en": {
+        "safetyNotice": "Do not bypass interlocks or disable protective systems.",
+        "serviceAction": "Identify the cause of the message and restore correct safety system operation before further use."
+      }
+    },
+    "emission": {
+      "pl": {
+        "possibleCauses": "Błąd może dotyczyć kontroli parametrów impulsu, emisji lub kalibracji.",
+        "operatorAction": "Nie należy kontynuować zabiegów do czasu ustalenia przyczyny.",
+        "serviceAction": "Diagnostyka wymaga odpowiednich przyrządów pomiarowych i dokumentacji urządzenia."
+      },
+      "ru": {
+        "possibleCauses": "Ошибка может относиться к контролю параметров импульса, излучения или калибровки.",
+        "operatorAction": "Не продолжайте процедуры до выяснения причины.",
+        "serviceAction": "Диагностика требует соответствующих измерительных приборов и документации аппарата."
+      },
+      "en": {
+        "possibleCauses": "The fault may concern pulse parameters, optical emission or calibration.",
+        "operatorAction": "Do not continue treatments until the cause has been established.",
+        "serviceAction": "Diagnostics require appropriate measuring instruments and equipment documentation."
+      }
+    },
+    "lamp": {
+      "pl": {
+        "possibleCauses": "W urządzeniach wykorzystujących lampy impulsowe komunikat może dotyczyć zapłonu, podtrzymania wyładowania lub zasilania lampy.",
+        "safetyNotice": "Układy te mogą zawierać niebezpieczne napięcia.",
+        "serviceAction": "Diagnostykę należy powierzyć wykwalifikowanemu serwisowi."
+      },
+      "ru": {
+        "possibleCauses": "В аппаратах с импульсными лампами сообщение может относиться к поджигу, поддержанию разряда или питанию лампы.",
+        "safetyNotice": "Такие системы могут содержать опасное напряжение.",
+        "serviceAction": "Диагностику следует поручить квалифицированному сервису."
+      },
+      "en": {
+        "possibleCauses": "In flashlamp-based equipment, the message may concern lamp ignition, discharge maintenance or power delivery.",
+        "safetyNotice": "These systems may contain hazardous voltages.",
+        "serviceAction": "Diagnostics should be performed by qualified service personnel."
+      }
+    },
+    "vacuum": {
+      "pl": {
+        "possibleCauses": "Możliwe przyczyny obejmują nieszczelność, nieprawidłowe połączenie elementów, ograniczenie przepływu lub problem z pompą i czujnikiem podciśnienia."
+      },
+      "ru": {
+        "possibleCauses": "Возможные причины включают негерметичность, неправильное подключение элементов, ограничение потока или неисправность помпы и датчика вакуума."
+      },
+      "en": {
+        "possibleCauses": "Possible causes include leakage, incorrect component connections, restricted flow or a fault affecting the vacuum pump or pressure sensor."
+      }
+    },
+    "rf-hifu": {
+      "pl": {
+        "possibleCauses": "Znaczenie komunikatu zależy od konstrukcji urządzenia i zastosowanej głowicy.",
+        "operatorAction": "Nie należy kontynuować zabiegu przy nieprawidłowym działaniu systemu emisji energii."
+      },
+      "ru": {
+        "possibleCauses": "Значение сообщения зависит от конструкции аппарата и используемой манипулы.",
+        "operatorAction": "Не следует продолжать процедуру при неправильной работе системы передачи энергии."
+      },
+      "en": {
+        "possibleCauses": "The meaning depends on the equipment design and handpiece in use.",
+        "operatorAction": "Do not continue treatment if the energy delivery system is operating incorrectly."
+      }
+    },
+    "counters": {
+      "pl": {
+        "possibleCauses": "Komunikat może dotyczyć limitu eksploatacyjnego, wymaganego przeglądu lub stanu licznika.",
+        "operatorAction": "Należy ustalić jego znaczenie na podstawie dokumentacji konkretnego urządzenia."
+      },
+      "ru": {
+        "possibleCauses": "Сообщение может относиться к эксплуатационному лимиту, необходимому обслуживанию или состоянию счётчика.",
+        "operatorAction": "Его значение следует определять по документации конкретного аппарата."
+      },
+      "en": {
+        "possibleCauses": "The notification may concern an operating limit, required maintenance or counter status.",
+        "operatorAction": "Its meaning must be established using the documentation for the specific device."
+      }
+    }
+  },
+  "records": [
+    {
+      "id": "primelase-hr-excellence-05",
+      "category": "cooling",
+      "sourceType": "manufacturer",
+      "manufacturer": "Cocoon Medical",
+      "model": "Primelase HR Excellence",
+      "technology": "diode",
+      "code": "05",
+      "sourceId": "MAN00424",
+      "sourceSection": "Alertas del sistema, pp. 42–43",
+      "sourceUrl": "https://es.scribd.com/document/715050237/MAN00424-MAN-USUARIO-PHRE-es-dig-copia",
+      "sources": [
+        "primelase"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Niewystarczający przepływ chłodziwa w obiegu diody",
+          "meaning": "Niewystarczający przepływ chłodziwa w obiegu diody"
+        },
+        "ru": {
+          "title": "Недостаточный поток теплоносителя в контуре диода",
+          "meaning": "Недостаточный поток теплоносителя в контуре диода"
+        },
+        "en": {
+          "title": "Insufficient coolant flow in the diode circuit",
+          "meaning": "Insufficient coolant flow in the diode circuit"
+        }
+      }
+    },
+    {
+      "id": "primelase-hr-excellence-06",
+      "category": "cooling",
+      "sourceType": "manufacturer",
+      "manufacturer": "Cocoon Medical",
+      "model": "Primelase HR Excellence",
+      "technology": "diode",
+      "code": "06",
+      "sourceId": "MAN00424",
+      "sourceSection": "Alertas del sistema, pp. 42–43",
+      "sourceUrl": "https://es.scribd.com/document/715050237/MAN00424-MAN-USUARIO-PHRE-es-dig-copia",
+      "sources": [
+        "primelase"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Przeciążenie pompy obiegu diody",
+          "meaning": "Przeciążenie pompy obiegu diody"
+        },
+        "ru": {
+          "title": "Перегрузка помпы контура диода",
+          "meaning": "Перегрузка помпы контура диода"
+        },
+        "en": {
+          "title": "Diode circuit pump overload",
+          "meaning": "Diode circuit pump overload"
+        }
+      }
+    },
+    {
+      "id": "primelase-hr-excellence-07",
+      "category": "cooling",
+      "sourceType": "manufacturer",
+      "manufacturer": "Cocoon Medical",
+      "model": "Primelase HR Excellence",
+      "technology": "diode",
+      "code": "07",
+      "sourceId": "MAN00424",
+      "sourceSection": "Alertas del sistema, pp. 42–43",
+      "sourceUrl": "https://es.scribd.com/document/715050237/MAN00424-MAN-USUARIO-PHRE-es-dig-copia",
+      "sources": [
+        "primelase"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Przeciążenie pompy chłodzenia końcówki",
+          "meaning": "Przeciążenie pompy chłodzenia końcówki"
+        },
+        "ru": {
+          "title": "Перегрузка помпы охлаждения наконечника",
+          "meaning": "Перегрузка помпы охлаждения наконечника"
+        },
+        "en": {
+          "title": "Tip cooling pump overload",
+          "meaning": "Tip cooling pump overload"
+        }
+      }
+    },
+    {
+      "id": "primelase-hr-excellence-08",
+      "category": "cooling",
+      "sourceType": "manufacturer",
+      "manufacturer": "Cocoon Medical",
+      "model": "Primelase HR Excellence",
+      "technology": "diode",
+      "code": "08",
+      "sourceId": "MAN00424",
+      "sourceSection": "Alertas del sistema, pp. 42–43",
+      "sourceUrl": "https://es.scribd.com/document/715050237/MAN00424-MAN-USUARIO-PHRE-es-dig-copia",
+      "sources": [
+        "primelase"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Przeciążenie pompy obiegu chłodnicy",
+          "meaning": "Przeciążenie pompy obiegu chłodnicy"
+        },
+        "ru": {
+          "title": "Перегрузка помпы контура радиатора",
+          "meaning": "Перегрузка помпы контура радиатора"
+        },
+        "en": {
+          "title": "Radiator circuit pump overload",
+          "meaning": "Radiator circuit pump overload"
+        }
+      }
+    },
+    {
+      "id": "primelase-hr-excellence-09",
+      "category": "electronics",
+      "sourceType": "manufacturer",
+      "manufacturer": "Cocoon Medical",
+      "model": "Primelase HR Excellence",
+      "technology": "diode",
+      "code": "09",
+      "sourceId": "MAN00424",
+      "sourceSection": "Alertas del sistema, pp. 42–43",
+      "sourceUrl": "https://es.scribd.com/document/715050237/MAN00424-MAN-USUARIO-PHRE-es-dig-copia",
+      "sources": [
+        "primelase"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd komunikacji między procesorami",
+          "meaning": "Błąd komunikacji między procesorami"
+        },
+        "ru": {
+          "title": "Ошибка связи между процессорами",
+          "meaning": "Ошибка связи между процессорами"
+        },
+        "en": {
+          "title": "Interprocessor communication fault",
+          "meaning": "Interprocessor communication fault"
+        }
+      }
+    },
+    {
+      "id": "primelase-hr-excellence-10",
+      "category": "emission",
+      "sourceType": "manufacturer",
+      "manufacturer": "Cocoon Medical",
+      "model": "Primelase HR Excellence",
+      "technology": "diode",
+      "code": "10",
+      "sourceId": "MAN00424",
+      "sourceSection": "Alertas del sistema, pp. 42–43",
+      "sourceUrl": "https://es.scribd.com/document/715050237/MAN00424-MAN-USUARIO-PHRE-es-dig-copia",
+      "sources": [
+        "primelase"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Nieprawidłowy odstęp między impulsami",
+          "meaning": "Nieprawidłowy odstęp między impulsami"
+        },
+        "ru": {
+          "title": "Ошибка интервала между импульсами",
+          "meaning": "Ошибка интервала между импульсами"
+        },
+        "en": {
+          "title": "Incorrect pulse interval",
+          "meaning": "Incorrect pulse interval"
+        }
+      }
+    },
+    {
+      "id": "primelase-hr-excellence-11",
+      "category": "emission",
+      "sourceType": "manufacturer",
+      "manufacturer": "Cocoon Medical",
+      "model": "Primelase HR Excellence",
+      "technology": "diode",
+      "code": "11",
+      "sourceId": "MAN00424",
+      "sourceSection": "Alertas del sistema, pp. 42–43",
+      "sourceUrl": "https://es.scribd.com/document/715050237/MAN00424-MAN-USUARIO-PHRE-es-dig-copia",
+      "sources": [
+        "primelase"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Zbyt krótki impuls",
+          "meaning": "Zbyt krótki impuls"
+        },
+        "ru": {
+          "title": "Слишком короткий импульс",
+          "meaning": "Слишком короткий импульс"
+        },
+        "en": {
+          "title": "Pulse duration too short",
+          "meaning": "Pulse duration too short"
+        }
+      }
+    },
+    {
+      "id": "primelase-hr-excellence-12",
+      "category": "emission",
+      "sourceType": "manufacturer",
+      "manufacturer": "Cocoon Medical",
+      "model": "Primelase HR Excellence",
+      "technology": "diode",
+      "code": "12",
+      "sourceId": "MAN00424",
+      "sourceSection": "Alertas del sistema, pp. 42–43",
+      "sourceUrl": "https://es.scribd.com/document/715050237/MAN00424-MAN-USUARIO-PHRE-es-dig-copia",
+      "sources": [
+        "primelase"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Zbyt długi impuls",
+          "meaning": "Zbyt długi impuls"
+        },
+        "ru": {
+          "title": "Слишком длинный импульс",
+          "meaning": "Слишком длинный импульс"
+        },
+        "en": {
+          "title": "Pulse duration too long",
+          "meaning": "Pulse duration too long"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e21",
+      "category": "safety",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E21",
+      "originalMessage": "Remote Interlock Open",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.2",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service",
+        "duet-en"
+      ],
+      "aliases": [
+        "E021"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Otwarty obwód blokady bezpieczeństwa",
+          "meaning": "Otwarty obwód blokady bezpieczeństwa"
+        },
+        "ru": {
+          "title": "Разомкнутая цепь защитной блокировки",
+          "meaning": "Разомкнутая цепь защитной блокировки"
+        },
+        "en": {
+          "title": "Open safety interlock circuit",
+          "meaning": "Open safety interlock circuit"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e32",
+      "category": "electronics",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E32",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.3",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service"
+      ],
+      "aliases": [
+        "E032"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd układu nadzorującego procesor",
+          "meaning": "Błąd układu nadzorującego procesor"
+        },
+        "ru": {
+          "title": "Ошибка сторожевого таймера",
+          "meaning": "Ошибка сторожевого таймера"
+        },
+        "en": {
+          "title": "Processor watchdog fault",
+          "meaning": "Processor watchdog fault"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e43",
+      "category": "handpiece",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E43",
+      "originalMessage": "HS handpiece trigger error",
+      "sourceId": "UM-1080310",
+      "sourceSection": "p. 113",
+      "sourceUrl": "https://irp-cdn.multiscreensite.com/403e9b37/files/uploaded/LightSheer%20Duet%20-%20Manual.pdf#page=113",
+      "sourceRevision": "B",
+      "sources": [
+        "duet-en"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd przycisku wyzwalania HS",
+          "meaning": "Błąd przycisku wyzwalania HS"
+        },
+        "ru": {
+          "title": "Ошибка кнопки запуска HS",
+          "meaning": "Ошибка кнопки запуска HS"
+        },
+        "en": {
+          "title": "HS trigger fault",
+          "meaning": "HS trigger fault"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e44",
+      "category": "handpiece",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E44",
+      "originalMessage": "HS handpiece trigger error",
+      "sourceId": "UM-1080310",
+      "sourceSection": "p. 113",
+      "sourceUrl": "https://irp-cdn.multiscreensite.com/403e9b37/files/uploaded/LightSheer%20Duet%20-%20Manual.pdf#page=113",
+      "sourceRevision": "B",
+      "sources": [
+        "duet-en"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd przycisku wyzwalania HS",
+          "meaning": "Błąd przycisku wyzwalania HS"
+        },
+        "ru": {
+          "title": "Ошибка кнопки запуска HS",
+          "meaning": "Ошибка кнопки запуска HS"
+        },
+        "en": {
+          "title": "HS trigger fault",
+          "meaning": "HS trigger fault"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e45",
+      "category": "handpiece",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E45",
+      "originalMessage": "HS Handpiece tip error",
+      "sourceId": "UM-1080310",
+      "sourceSection": "p. 113",
+      "sourceUrl": "https://irp-cdn.multiscreensite.com/403e9b37/files/uploaded/LightSheer%20Duet%20-%20Manual.pdf#page=113",
+      "sourceRevision": "B",
+      "sources": [
+        "duet-en"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd końcówki HS",
+          "meaning": "Błąd końcówki HS"
+        },
+        "ru": {
+          "title": "Ошибка наконечника HS",
+          "meaning": "Ошибка наконечника HS"
+        },
+        "en": {
+          "title": "HS tip fault",
+          "meaning": "HS tip fault"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e46",
+      "category": "handpiece",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E46",
+      "originalMessage": "HS Handpiece tip error",
+      "sourceId": "UM-1080310",
+      "sourceSection": "p. 113",
+      "sourceUrl": "https://irp-cdn.multiscreensite.com/403e9b37/files/uploaded/LightSheer%20Duet%20-%20Manual.pdf#page=113",
+      "sourceRevision": "B",
+      "sources": [
+        "duet-en"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd końcówki HS",
+          "meaning": "Błąd końcówki HS"
+        },
+        "ru": {
+          "title": "Ошибка наконечника HS",
+          "meaning": "Ошибка наконечника HS"
+        },
+        "en": {
+          "title": "HS tip fault",
+          "meaning": "HS tip fault"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e49",
+      "category": "handpiece",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E49",
+      "originalMessage": "HS Handpiece tip not installed",
+      "sourceId": "UM-1080310",
+      "sourceSection": "p. 113",
+      "sourceUrl": "https://irp-cdn.multiscreensite.com/403e9b37/files/uploaded/LightSheer%20Duet%20-%20Manual.pdf#page=113",
+      "sourceRevision": "B",
+      "sources": [
+        "duet-en"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Brak końcówki HS",
+          "meaning": "Brak końcówki HS"
+        },
+        "ru": {
+          "title": "Наконечник HS не установлен",
+          "meaning": "Наконечник HS не установлен"
+        },
+        "en": {
+          "title": "Missing HS tip",
+          "meaning": "Missing HS tip"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e51",
+      "category": "handpiece",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E51",
+      "originalMessage": "HS H.P. SPI flash memory error",
+      "sourceId": "UM-1080310",
+      "sourceSection": "p. 113",
+      "sourceUrl": "https://irp-cdn.multiscreensite.com/403e9b37/files/uploaded/LightSheer%20Duet%20-%20Manual.pdf#page=113",
+      "sourceRevision": "B",
+      "sources": [
+        "duet-en"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd pamięci głowicy HS",
+          "meaning": "Błąd pamięci głowicy HS"
+        },
+        "ru": {
+          "title": "Ошибка памяти манипулы HS",
+          "meaning": "Ошибка памяти манипулы HS"
+        },
+        "en": {
+          "title": "HS handpiece memory fault",
+          "meaning": "HS handpiece memory fault"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e54",
+      "category": "handpiece",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E54",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.4",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service"
+      ],
+      "aliases": [
+        "E054"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Odłączona głowica HS",
+          "meaning": "Odłączona głowica HS"
+        },
+        "ru": {
+          "title": "Манипула HS отсоединена",
+          "meaning": "Манипула HS отсоединена"
+        },
+        "en": {
+          "title": "HS handpiece disconnected",
+          "meaning": "HS handpiece disconnected"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e63",
+      "category": "handpiece",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E63",
+      "originalMessage": "ET handpiece trigger error",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.5",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service",
+        "duet-en"
+      ],
+      "aliases": [
+        "E063"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd przycisku wyzwalania ET",
+          "meaning": "Błąd przycisku wyzwalania ET"
+        },
+        "ru": {
+          "title": "Ошибка кнопки запуска ET",
+          "meaning": "Ошибка кнопки запуска ET"
+        },
+        "en": {
+          "title": "ET trigger fault",
+          "meaning": "ET trigger fault"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e64",
+      "category": "handpiece",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E64",
+      "originalMessage": "ET handpiece trigger error",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.5",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service",
+        "duet-en"
+      ],
+      "aliases": [
+        "E064"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd przycisku wyzwalania ET",
+          "meaning": "Błąd przycisku wyzwalania ET"
+        },
+        "ru": {
+          "title": "Ошибка кнопки запуска ET",
+          "meaning": "Ошибка кнопки запуска ET"
+        },
+        "en": {
+          "title": "ET trigger fault",
+          "meaning": "ET trigger fault"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e68",
+      "category": "handpiece",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E68",
+      "originalMessage": "ET H.P. SPI flash memory error",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.5",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service",
+        "duet-en"
+      ],
+      "aliases": [
+        "E068"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd pamięci głowicy ET",
+          "meaning": "Błąd pamięci głowicy ET"
+        },
+        "ru": {
+          "title": "Ошибка памяти манипулы ET",
+          "meaning": "Ошибка памяти манипулы ET"
+        },
+        "en": {
+          "title": "ET handpiece memory fault",
+          "meaning": "ET handpiece memory fault"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e70",
+      "category": "handpiece",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E70",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.5",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service"
+      ],
+      "aliases": [
+        "E070"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Odłączona głowica ET",
+          "meaning": "Odłączona głowica ET"
+        },
+        "ru": {
+          "title": "Манипула ET отсоединена",
+          "meaning": "Манипула ET отсоединена"
+        },
+        "en": {
+          "title": "ET handpiece disconnected",
+          "meaning": "ET handpiece disconnected"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e81",
+      "category": "emission",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E81",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.6",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service"
+      ],
+      "aliases": [
+        "E081"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Nadmierny prąd diody, kanał A",
+          "meaning": "Nadmierny prąd diody, kanał A"
+        },
+        "ru": {
+          "title": "Превышение тока диода, канал A",
+          "meaning": "Превышение тока диода, канал A"
+        },
+        "en": {
+          "title": "Excessive diode current, channel A",
+          "meaning": "Excessive diode current, channel A"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e83",
+      "category": "emission",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E83",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.6",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service"
+      ],
+      "aliases": [
+        "E083"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Nadmierny prąd diody, kanał B",
+          "meaning": "Nadmierny prąd diody, kanał B"
+        },
+        "ru": {
+          "title": "Превышение тока диода, канал B",
+          "meaning": "Превышение тока диода, канал B"
+        },
+        "en": {
+          "title": "Excessive diode current, channel B",
+          "meaning": "Excessive diode current, channel B"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e86",
+      "category": "power",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E86",
+      "sourceId": "UM-1080310_RU",
+      "sourceSection": "p. 125",
+      "sourceUrl": "https://ru.scribd.com/document/820421481/21836-m",
+      "sourceRevision": "D",
+      "sources": [
+        "duet-ru"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd zasilania",
+          "meaning": "Błąd zasilania"
+        },
+        "ru": {
+          "title": "Неисправность питания",
+          "meaning": "Неисправность питания"
+        },
+        "en": {
+          "title": "Power supply fault",
+          "meaning": "Power supply fault"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e90",
+      "category": "emission",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E90",
+      "sourceId": "UM-1080310_RU",
+      "sourceSection": "p. 125",
+      "sourceUrl": "https://ru.scribd.com/document/820421481/21836-m",
+      "sourceRevision": "D",
+      "sources": [
+        "duet-ru"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Czas impulsu poza zakresem",
+          "meaning": "Czas impulsu poza zakresem"
+        },
+        "ru": {
+          "title": "Длительность импульса вне диапазона",
+          "meaning": "Длительность импульса вне диапазона"
+        },
+        "en": {
+          "title": "Pulse duration outside permitted range",
+          "meaning": "Pulse duration outside permitted range"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e104",
+      "category": "power",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E104",
+      "sourceId": "UM-1080310_RU",
+      "sourceSection": "p. 123",
+      "sourceUrl": "https://ru.scribd.com/document/820421481/21836-m",
+      "sourceRevision": "D",
+      "sources": [
+        "duet-ru"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Nieprawidłowe napięcie 5 V",
+          "meaning": "Nieprawidłowe napięcie 5 V"
+        },
+        "ru": {
+          "title": "Отклонение напряжения 5 V",
+          "meaning": "Отклонение напряжения 5 V"
+        },
+        "en": {
+          "title": "5 V supply outside permitted range",
+          "meaning": "5 V supply outside permitted range"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e105",
+      "category": "power",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E105",
+      "sourceId": "UM-1080310_RU",
+      "sourceSection": "p. 123",
+      "sourceUrl": "https://ru.scribd.com/document/820421481/21836-m",
+      "sourceRevision": "D",
+      "sources": [
+        "duet-ru"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Nieprawidłowe napięcie 3,3 V",
+          "meaning": "Nieprawidłowe napięcie 3,3 V"
+        },
+        "ru": {
+          "title": "Отклонение напряжения 3,3 V",
+          "meaning": "Отклонение напряжения 3,3 V"
+        },
+        "en": {
+          "title": "3.3 V supply outside permitted range",
+          "meaning": "3.3 V supply outside permitted range"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e112",
+      "category": "cooling",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E112",
+      "sourceId": "UM-1080310_RU",
+      "sourceSection": "p. 126",
+      "sourceUrl": "https://ru.scribd.com/document/820421481/21836-m",
+      "sourceRevision": "D",
+      "sources": [
+        "duet-ru"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Nadmierny prąd głównego TEC",
+          "meaning": "Nadmierny prąd głównego TEC"
+        },
+        "ru": {
+          "title": "Превышение тока основного TEC",
+          "meaning": "Превышение тока основного TEC"
+        },
+        "en": {
+          "title": "Main TEC overcurrent",
+          "meaning": "Main TEC overcurrent"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e113",
+      "category": "cooling",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E113",
+      "sourceId": "UM-1080310_RU",
+      "sourceSection": "p. 126",
+      "sourceUrl": "https://ru.scribd.com/document/820421481/21836-m",
+      "sourceRevision": "D",
+      "sources": [
+        "duet-ru"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Nadmierny prąd TEC EPI",
+          "meaning": "Nadmierny prąd TEC EPI"
+        },
+        "ru": {
+          "title": "Превышение тока TEC EPI",
+          "meaning": "Превышение тока TEC EPI"
+        },
+        "en": {
+          "title": "EPI TEC overcurrent",
+          "meaning": "EPI TEC overcurrent"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e114",
+      "category": "safety",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E114",
+      "sourceId": "UM-1080310_RU",
+      "sourceSection": "p. 126",
+      "sourceUrl": "https://ru.scribd.com/document/820421481/21836-m",
+      "sourceRevision": "D",
+      "sources": [
+        "duet-ru"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd elektronicznej migawki",
+          "meaning": "Błąd elektronicznej migawki"
+        },
+        "ru": {
+          "title": "Ошибка электронного затвора",
+          "meaning": "Ошибка электронного затвора"
+        },
+        "en": {
+          "title": "Electronic shutter fault",
+          "meaning": "Electronic shutter fault"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e115",
+      "category": "safety",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E115",
+      "sourceId": "UM-1080310_RU",
+      "sourceSection": "p. 126",
+      "sourceUrl": "https://ru.scribd.com/document/820421481/21836-m",
+      "sourceRevision": "D",
+      "sources": [
+        "duet-ru"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd elektronicznej migawki",
+          "meaning": "Błąd elektronicznej migawki"
+        },
+        "ru": {
+          "title": "Ошибка электронного затвора",
+          "meaning": "Ошибка электронного затвора"
+        },
+        "en": {
+          "title": "Electronic shutter fault",
+          "meaning": "Electronic shutter fault"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e122",
+      "category": "power",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E122",
+      "sourceId": "UM-1080310_RU",
+      "sourceSection": "p. 126",
+      "sourceUrl": "https://ru.scribd.com/document/820421481/21836-m",
+      "sourceRevision": "D",
+      "sources": [
+        "duet-ru"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd bezpiecznika pompy chłodziwa",
+          "meaning": "Błąd bezpiecznika pompy chłodziwa"
+        },
+        "ru": {
+          "title": "Неисправность предохранителя помпы",
+          "meaning": "Неисправность предохранителя помпы"
+        },
+        "en": {
+          "title": "Coolant pump fuse fault",
+          "meaning": "Coolant pump fuse fault"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e123",
+      "category": "power",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E123",
+      "sourceId": "UM-1080310_RU",
+      "sourceSection": "p. 124",
+      "sourceUrl": "https://ru.scribd.com/document/820421481/21836-m",
+      "sourceRevision": "D",
+      "sources": [
+        "duet-ru"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd bezpiecznika pompy EPI",
+          "meaning": "Błąd bezpiecznika pompy EPI"
+        },
+        "ru": {
+          "title": "Неисправность предохранителя помпы EPI",
+          "meaning": "Неисправность предохранителя помпы EPI"
+        },
+        "en": {
+          "title": "EPI pump fuse fault",
+          "meaning": "EPI pump fuse fault"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e131",
+      "category": "temperature",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E131",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.9",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Zbyt wysoka temperatura otoczenia",
+          "meaning": "Zbyt wysoka temperatura otoczenia"
+        },
+        "ru": {
+          "title": "Слишком высокая температура окружающей среды",
+          "meaning": "Слишком высокая температура окружающей среды"
+        },
+        "en": {
+          "title": "Excessive ambient temperature",
+          "meaning": "Excessive ambient temperature"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e132",
+      "category": "temperature",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E132",
+      "originalMessage": "Heat sink over temperature",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.9",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service",
+        "duet-en"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Przegrzanie radiatora",
+          "meaning": "Przegrzanie radiatora"
+        },
+        "ru": {
+          "title": "Перегрев радиатора",
+          "meaning": "Перегрев радиатора"
+        },
+        "en": {
+          "title": "Heat sink overheating",
+          "meaning": "Heat sink overheating"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e133",
+      "category": "temperature",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E133",
+      "originalMessage": "EPI over temperature",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.9",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service",
+        "duet-en"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Przegrzanie EPI",
+          "meaning": "Przegrzanie EPI"
+        },
+        "ru": {
+          "title": "Перегрев EPI",
+          "meaning": "Перегрев EPI"
+        },
+        "en": {
+          "title": "EPI overheating",
+          "meaning": "EPI overheating"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e134",
+      "category": "temperature",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E134",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.9",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Przegrzanie tylnej płyty ET",
+          "meaning": "Przegrzanie tylnej płyty ET"
+        },
+        "ru": {
+          "title": "Перегрев задней пластины ET",
+          "meaning": "Перегрев задней пластины ET"
+        },
+        "en": {
+          "title": "ET backplane overheating",
+          "meaning": "ET backplane overheating"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e135",
+      "category": "temperature",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E135",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.9",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Przegrzanie tylnej płyty HS",
+          "meaning": "Przegrzanie tylnej płyty HS"
+        },
+        "ru": {
+          "title": "Перегрев задней пластины HS",
+          "meaning": "Перегрев задней пластины HS"
+        },
+        "en": {
+          "title": "HS backplane overheating",
+          "meaning": "HS backplane overheating"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e136",
+      "category": "temperature",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E136",
+      "originalMessage": "Coolant over temperature",
+      "sourceId": "UM-1080310",
+      "sourceSection": "p. 113",
+      "sourceUrl": "https://irp-cdn.multiscreensite.com/403e9b37/files/uploaded/LightSheer%20Duet%20-%20Manual.pdf#page=113",
+      "sourceRevision": "B",
+      "sources": [
+        "duet-en"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Przegrzanie chłodziwa",
+          "meaning": "Przegrzanie chłodziwa"
+        },
+        "ru": {
+          "title": "Перегрев теплоносителя",
+          "meaning": "Перегрев теплоносителя"
+        },
+        "en": {
+          "title": "Coolant overheating",
+          "meaning": "Coolant overheating"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e137",
+      "category": "temperature",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E137",
+      "originalMessage": "ET diode temperature out of range",
+      "sourceId": "UM-1080310",
+      "sourceSection": "p. 113",
+      "sourceUrl": "https://irp-cdn.multiscreensite.com/403e9b37/files/uploaded/LightSheer%20Duet%20-%20Manual.pdf#page=113",
+      "sourceRevision": "B",
+      "sources": [
+        "duet-en"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Temperatura diody ET poza zakresem",
+          "meaning": "Temperatura diody ET poza zakresem"
+        },
+        "ru": {
+          "title": "Температура диода ET вне диапазона",
+          "meaning": "Температура диода ET вне диапазона"
+        },
+        "en": {
+          "title": "ET diode temperature outside range",
+          "meaning": "ET diode temperature outside range"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e138",
+      "category": "temperature",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E138",
+      "originalMessage": "HS diode temperature out of range",
+      "sourceId": "UM-1080310",
+      "sourceSection": "p. 113",
+      "sourceUrl": "https://irp-cdn.multiscreensite.com/403e9b37/files/uploaded/LightSheer%20Duet%20-%20Manual.pdf#page=113",
+      "sourceRevision": "B",
+      "sources": [
+        "duet-en"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Temperatura diody HS poza zakresem",
+          "meaning": "Temperatura diody HS poza zakresem"
+        },
+        "ru": {
+          "title": "Температура диода HS вне диапазона",
+          "meaning": "Температура диода HS вне диапазона"
+        },
+        "en": {
+          "title": "HS diode temperature outside range",
+          "meaning": "HS diode temperature outside range"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e141",
+      "category": "temperature",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E141",
+      "sourceId": "UM-1080310_RU",
+      "sourceSection": "p. 124",
+      "sourceUrl": "https://ru.scribd.com/document/820421481/21836-m",
+      "sourceRevision": "D",
+      "sources": [
+        "duet-ru"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Temperatura EPI poza zakresem",
+          "meaning": "Temperatura EPI poza zakresem"
+        },
+        "ru": {
+          "title": "Температура EPI вне диапазона",
+          "meaning": "Температура EPI вне диапазона"
+        },
+        "en": {
+          "title": "EPI temperature outside range",
+          "meaning": "EPI temperature outside range"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e142",
+      "category": "temperature",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E142",
+      "sourceId": "UM-1080310_RU",
+      "sourceSection": "p. 123",
+      "sourceUrl": "https://ru.scribd.com/document/820421481/21836-m",
+      "sourceRevision": "D",
+      "sources": [
+        "duet-ru"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd czujnika temperatury TEC",
+          "meaning": "Błąd czujnika temperatury TEC"
+        },
+        "ru": {
+          "title": "Ошибка датчика температуры TEC",
+          "meaning": "Ошибка датчика температуры TEC"
+        },
+        "en": {
+          "title": "TEC temperature sensor fault",
+          "meaning": "TEC temperature sensor fault"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e145",
+      "category": "temperature",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E145",
+      "sourceId": "UM-1080310_RU",
+      "sourceSection": "p. 124",
+      "sourceUrl": "https://ru.scribd.com/document/820421481/21836-m",
+      "sourceRevision": "D",
+      "sources": [
+        "duet-ru"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd czujnika temperatury tylnej płyty ET",
+          "meaning": "Błąd czujnika temperatury tylnej płyty ET"
+        },
+        "ru": {
+          "title": "Ошибка датчика температуры объединительной платы ET",
+          "meaning": "Ошибка датчика температуры объединительной платы ET"
+        },
+        "en": {
+          "title": "ET backplane temperature sensor fault",
+          "meaning": "ET backplane temperature sensor fault"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e147",
+      "category": "temperature",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E147",
+      "sourceId": "UM-1080310_RU",
+      "sourceSection": "p. 123",
+      "sourceUrl": "https://ru.scribd.com/document/820421481/21836-m",
+      "sourceRevision": "D",
+      "sources": [
+        "duet-ru"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd czujnika temperatury chłodziwa",
+          "meaning": "Błąd czujnika temperatury chłodziwa"
+        },
+        "ru": {
+          "title": "Ошибка датчика температуры теплоносителя",
+          "meaning": "Ошибка датчика температуры теплоносителя"
+        },
+        "en": {
+          "title": "Coolant temperature sensor fault",
+          "meaning": "Coolant temperature sensor fault"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e151",
+      "category": "vacuum",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E151",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.10",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Nieprawidłowe podciśnienie w zbiorniku",
+          "meaning": "Nieprawidłowe podciśnienie w zbiorniku. Instrukcja serwisowa opisuje ten kod jako zdarzenie."
+        },
+        "ru": {
+          "title": "Давление в вакуумном резервуаре вне диапазона",
+          "meaning": "Давление в вакуумном резервуаре вне диапазона. В сервисном руководстве этот код описан как событие."
+        },
+        "en": {
+          "title": "Reservoir vacuum pressure outside range",
+          "meaning": "Reservoir vacuum pressure outside range. The service manual describes this code as an event."
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e152",
+      "category": "vacuum",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E152",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.10",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Nieprawidłowe podciśnienie w głowicy",
+          "meaning": "Nieprawidłowe podciśnienie w głowicy. Instrukcja serwisowa opisuje ten kod jako zdarzenie."
+        },
+        "ru": {
+          "title": "Давление в манипуле вне диапазона",
+          "meaning": "Давление в манипуле вне диапазона. В сервисном руководстве этот код описан как событие."
+        },
+        "en": {
+          "title": "Handpiece vacuum pressure outside range",
+          "meaning": "Handpiece vacuum pressure outside range. The service manual describes this code as an event."
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e153",
+      "category": "vacuum",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E153",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.10",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Nie osiągnięto wymaganego podciśnienia",
+          "meaning": "Nie osiągnięto wymaganego podciśnienia. Instrukcja serwisowa opisuje ten kod jako zdarzenie."
+        },
+        "ru": {
+          "title": "Не достигнуто требуемое разрежение",
+          "meaning": "Не достигнуто требуемое разрежение. В сервисном руководстве этот код описан как событие."
+        },
+        "en": {
+          "title": "Required treatment vacuum not reached",
+          "meaning": "Required treatment vacuum not reached. The service manual describes this code as an event."
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e154",
+      "category": "vacuum",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E154",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.10",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Podciśnienie nie zostało zwolnione",
+          "meaning": "Podciśnienie nie zostało zwolnione. Instrukcja serwisowa opisuje ten kod jako zdarzenie."
+        },
+        "ru": {
+          "title": "Вакуум не сброшен",
+          "meaning": "Вакуум не сброшен. В сервисном руководстве этот код описан как событие."
+        },
+        "en": {
+          "title": "Treatment vacuum not released",
+          "meaning": "Treatment vacuum not released. The service manual describes this code as an event."
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e161",
+      "category": "cooling",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E161",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.11",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Zbyt niski poziom chłodziwa",
+          "meaning": "Zbyt niski poziom chłodziwa"
+        },
+        "ru": {
+          "title": "Низкий уровень теплоносителя",
+          "meaning": "Низкий уровень теплоносителя"
+        },
+        "en": {
+          "title": "Low coolant level",
+          "meaning": "Low coolant level"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e171",
+      "category": "electronics",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E171",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.12",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd układu FPGA",
+          "meaning": "Błąd układu FPGA"
+        },
+        "ru": {
+          "title": "Ошибка FPGA",
+          "meaning": "Ошибка FPGA"
+        },
+        "en": {
+          "title": "FPGA fault",
+          "meaning": "FPGA fault"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e194",
+      "category": "electronics",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E194",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.13",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd kontroli integralności komunikacji",
+          "meaning": "Błąd kontroli integralności komunikacji. To zdarzenie może występować w dzienniku i nie być wyświetlane operatorowi."
+        },
+        "ru": {
+          "title": "Ошибка контроля целостности данных",
+          "meaning": "Ошибка контроля целостности данных. Это событие может быть записано в журнале без отображения оператору."
+        },
+        "en": {
+          "title": "Communication data integrity fault",
+          "meaning": "Communication data integrity fault. This event may appear in the log without being shown to the operator."
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e320",
+      "category": "emission",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E320",
+      "sourceId": "UM-1080310_RU",
+      "sourceSection": "p. 126",
+      "sourceUrl": "https://ru.scribd.com/document/820421481/21836-m",
+      "sourceRevision": "D",
+      "sources": [
+        "duet-ru"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Kalibracja ET poza zakresem",
+          "meaning": "Kalibracja ET poza zakresem"
+        },
+        "ru": {
+          "title": "Калибровка ET вне диапазона",
+          "meaning": "Калибровка ET вне диапазона"
+        },
+        "en": {
+          "title": "ET calibration outside range",
+          "meaning": "ET calibration outside range"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e321",
+      "category": "emission",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E321",
+      "sourceId": "UM-1080310_RU",
+      "sourceSection": "p. 126",
+      "sourceUrl": "https://ru.scribd.com/document/820421481/21836-m",
+      "sourceRevision": "D",
+      "sources": [
+        "duet-ru"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Niespójność kalibracji ET",
+          "meaning": "Niespójność kalibracji ET"
+        },
+        "ru": {
+          "title": "Несогласованность калибровки ET",
+          "meaning": "Несогласованность калибровки ET"
+        },
+        "en": {
+          "title": "ET calibration inconsistency",
+          "meaning": "ET calibration inconsistency"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e340",
+      "category": "emission",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E340",
+      "sourceId": "UM-1080310_RU",
+      "sourceSection": "p. 127",
+      "sourceUrl": "https://ru.scribd.com/document/820421481/21836-m",
+      "sourceRevision": "D",
+      "sources": [
+        "duet-ru"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Kalibracja HS poza zakresem",
+          "meaning": "Kalibracja HS poza zakresem"
+        },
+        "ru": {
+          "title": "Калибровка HS вне диапазона",
+          "meaning": "Калибровка HS вне диапазона"
+        },
+        "en": {
+          "title": "HS calibration outside range",
+          "meaning": "HS calibration outside range"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e341",
+      "category": "emission",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E341",
+      "sourceId": "UM-1080310_RU",
+      "sourceSection": "p. 127",
+      "sourceUrl": "https://ru.scribd.com/document/820421481/21836-m",
+      "sourceRevision": "D",
+      "sources": [
+        "duet-ru"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Niespójność kalibracji HS",
+          "meaning": "Niespójność kalibracji HS"
+        },
+        "ru": {
+          "title": "Несогласованность калибровки HS",
+          "meaning": "Несогласованность калибровки HS"
+        },
+        "en": {
+          "title": "HS calibration inconsistency",
+          "meaning": "HS calibration inconsistency"
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-duet-e400",
+      "category": "electronics",
+      "sourceType": "manufacturer",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DUET",
+      "technology": "diode",
+      "code": "E400",
+      "sourceId": "SM-0035630",
+      "sourceSection": "§ 8.3.15",
+      "sourceUrl": "https://www.scribd.com/document/611864925/LightSheer-DuetServManRevA-3Mar09-LATEST",
+      "sourceRevision": "A",
+      "sources": [
+        "duet-service"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Brak komunikacji z procesorem sterującym",
+          "meaning": "Brak komunikacji z procesorem sterującym"
+        },
+        "ru": {
+          "title": "Нет связи с управляющим процессором",
+          "meaning": "Нет связи с управляющим процессором"
+        },
+        "en": {
+          "title": "Control processor communication failure",
+          "meaning": "Control processor communication failure"
+        }
+      }
+    },
+    {
+      "id": "alma-accent-xl-water-level-low",
+      "category": "cooling",
+      "sourceType": "manufacturer",
+      "manufacturer": "Alma Lasers",
+      "model": "Accent XL",
+      "technology": "rf",
+      "originalMessage": "Water Level Low",
+      "sourceId": "AAAP11090601",
+      "sourceSection": "Table 8-1, p. 8-3",
+      "sourceUrl": "https://acmerevival.com/wp-content/uploads/2021/01/lasers_accent_xl.pdf#page=81",
+      "sourceRevision": "1",
+      "sources": [
+        "accent-xl"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Niski poziom chłodziwa",
+          "meaning": "Niski poziom chłodziwa"
+        },
+        "ru": {
+          "title": "Низкий уровень теплоносителя",
+          "meaning": "Низкий уровень теплоносителя"
+        },
+        "en": {
+          "title": "Low coolant level",
+          "meaning": "Low coolant level"
+        }
+      }
+    },
+    {
+      "id": "alma-accent-xl-flowsw-off-error",
+      "category": "cooling",
+      "sourceType": "manufacturer",
+      "manufacturer": "Alma Lasers",
+      "model": "Accent XL",
+      "technology": "rf",
+      "originalMessage": "FlowSW OFF Error",
+      "sourceId": "AAAP11090601",
+      "sourceSection": "Table 8-1, p. 8-3",
+      "sourceUrl": "https://acmerevival.com/wp-content/uploads/2021/01/lasers_accent_xl.pdf#page=81",
+      "sourceRevision": "1",
+      "sources": [
+        "accent-xl"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd układu kontroli przepływu",
+          "meaning": "Błąd układu kontroli przepływu"
+        },
+        "ru": {
+          "title": "Ошибка системы контроля потока",
+          "meaning": "Ошибка системы контроля потока"
+        },
+        "en": {
+          "title": "Flow monitoring system fault",
+          "meaning": "Flow monitoring system fault"
+        }
+      }
+    },
+    {
+      "id": "alma-accent-xl-head-error-ibutton-fail",
+      "category": "handpiece",
+      "sourceType": "manufacturer",
+      "manufacturer": "Alma Lasers",
+      "model": "Accent XL",
+      "technology": "rf",
+      "originalMessage": "Head Error Ibutton Fail",
+      "sourceId": "AAAP11090601",
+      "sourceSection": "Table 8-1, p. 8-3",
+      "sourceUrl": "https://acmerevival.com/wp-content/uploads/2021/01/lasers_accent_xl.pdf#page=81",
+      "sourceRevision": "1",
+      "sources": [
+        "accent-xl"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd identyfikacji głowicy",
+          "meaning": "Błąd identyfikacji głowicy"
+        },
+        "ru": {
+          "title": "Ошибка идентификации манипулы",
+          "meaning": "Ошибка идентификации манипулы"
+        },
+        "en": {
+          "title": "Handpiece identification fault",
+          "meaning": "Handpiece identification fault"
+        }
+      }
+    },
+    {
+      "id": "alma-accent-xl-rs232-error",
+      "category": "electronics",
+      "sourceType": "manufacturer",
+      "manufacturer": "Alma Lasers",
+      "model": "Accent XL",
+      "technology": "rf",
+      "originalMessage": "RS232 Error",
+      "sourceId": "AAAP11090601",
+      "sourceSection": "Table 8-1, p. 8-3",
+      "sourceUrl": "https://acmerevival.com/wp-content/uploads/2021/01/lasers_accent_xl.pdf#page=81",
+      "sourceRevision": "1",
+      "sources": [
+        "accent-xl"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd komunikacji szeregowej",
+          "meaning": "Błąd komunikacji szeregowej"
+        },
+        "ru": {
+          "title": "Ошибка последовательной связи",
+          "meaning": "Ошибка последовательной связи"
+        },
+        "en": {
+          "title": "Serial communication fault",
+          "meaning": "Serial communication fault"
+        }
+      }
+    },
+    {
+      "id": "alma-accent-xl-date-time-error",
+      "category": "electronics",
+      "sourceType": "manufacturer",
+      "manufacturer": "Alma Lasers",
+      "model": "Accent XL",
+      "technology": "rf",
+      "originalMessage": "Date Time Error",
+      "sourceId": "AAAP11090601",
+      "sourceSection": "Table 8-1, p. 8-3",
+      "sourceUrl": "https://acmerevival.com/wp-content/uploads/2021/01/lasers_accent_xl.pdf#page=81",
+      "sourceRevision": "1",
+      "sources": [
+        "accent-xl"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd daty i czasu",
+          "meaning": "Błąd daty i czasu"
+        },
+        "ru": {
+          "title": "Ошибка даты и времени",
+          "meaning": "Ошибка даты и времени"
+        },
+        "en": {
+          "title": "Date and time fault",
+          "meaning": "Date and time fault"
+        }
+      }
+    },
+    {
+      "id": "alma-accent-xl-system-data-input-overload",
+      "category": "electronics",
+      "sourceType": "manufacturer",
+      "manufacturer": "Alma Lasers",
+      "model": "Accent XL",
+      "technology": "rf",
+      "originalMessage": "System Data Input Overload",
+      "sourceId": "AAAP11090601",
+      "sourceSection": "Table 8-1, p. 8-3",
+      "sourceUrl": "https://acmerevival.com/wp-content/uploads/2021/01/lasers_accent_xl.pdf#page=81",
+      "sourceRevision": "1",
+      "sources": [
+        "accent-xl"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd wprowadzania danych systemowych",
+          "meaning": "Błąd wprowadzania danych systemowych"
+        },
+        "ru": {
+          "title": "Ошибка ввода системных данных",
+          "meaning": "Ошибка ввода системных данных"
+        },
+        "en": {
+          "title": "System data input fault",
+          "meaning": "System data input fault"
+        }
+      }
+    },
+    {
+      "id": "alma-accent-xl-left-handpiece-not-connected",
+      "category": "handpiece",
+      "sourceType": "manufacturer",
+      "manufacturer": "Alma Lasers",
+      "model": "Accent XL",
+      "technology": "rf",
+      "originalMessage": "Left Handpiece Not Connected",
+      "sourceId": "AAAP11090601",
+      "sourceSection": "Table 8-1, p. 8-3",
+      "sourceUrl": "https://acmerevival.com/wp-content/uploads/2021/01/lasers_accent_xl.pdf#page=81",
+      "sourceRevision": "1",
+      "sources": [
+        "accent-xl"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Lewa głowica nie jest podłączona",
+          "meaning": "Lewa głowica nie jest podłączona"
+        },
+        "ru": {
+          "title": "Левая манипула не подключена",
+          "meaning": "Левая манипула не подключена"
+        },
+        "en": {
+          "title": "Left handpiece disconnected",
+          "meaning": "Left handpiece disconnected"
+        }
+      }
+    },
+    {
+      "id": "alma-accent-xl-right-handpiece-not-connected",
+      "category": "handpiece",
+      "sourceType": "manufacturer",
+      "manufacturer": "Alma Lasers",
+      "model": "Accent XL",
+      "technology": "rf",
+      "originalMessage": "Right Handpiece Not Connected",
+      "sourceId": "AAAP11090601",
+      "sourceSection": "Table 8-1, p. 8-3",
+      "sourceUrl": "https://acmerevival.com/wp-content/uploads/2021/01/lasers_accent_xl.pdf#page=81",
+      "sourceRevision": "1",
+      "sources": [
+        "accent-xl"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Prawa głowica nie jest podłączona",
+          "meaning": "Prawa głowica nie jest podłączona"
+        },
+        "ru": {
+          "title": "Правая манипула не подключена",
+          "meaning": "Правая манипула не подключена"
+        },
+        "en": {
+          "title": "Right handpiece disconnected",
+          "meaning": "Right handpiece disconnected"
+        }
+      }
+    },
+    {
+      "id": "alma-accent-xl-handpiece-relay-error",
+      "category": "handpiece",
+      "sourceType": "manufacturer",
+      "manufacturer": "Alma Lasers",
+      "model": "Accent XL",
+      "technology": "rf",
+      "originalMessage": "Handpiece Relay Error",
+      "sourceId": "AAAP11090601",
+      "sourceSection": "Table 8-1, p. 8-3",
+      "sourceUrl": "https://acmerevival.com/wp-content/uploads/2021/01/lasers_accent_xl.pdf#page=81",
+      "sourceRevision": "1",
+      "sources": [
+        "accent-xl"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd przekaźnika głowicy",
+          "meaning": "Błąd przekaźnika głowicy"
+        },
+        "ru": {
+          "title": "Ошибка реле манипулы",
+          "meaning": "Ошибка реле манипулы"
+        },
+        "en": {
+          "title": "Handpiece relay fault",
+          "meaning": "Handpiece relay fault"
+        }
+      }
+    },
+    {
+      "id": "alma-accent-prime-level-switch-error",
+      "category": "cooling",
+      "sourceType": "manufacturer",
+      "manufacturer": "Alma Lasers",
+      "model": "Accent Prime",
+      "technology": "rf-ultrasound",
+      "originalMessage": "Level Switch Error",
+      "sourceId": "OMRF16091501",
+      "sourceSection": "Table 8-1, p. 8-3",
+      "sourceUrl": "https://www.scribd.com/document/824538658/user-manual-om-accent-prime-row-1",
+      "sourceRevision": "8",
+      "sources": [
+        "accent-prime"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd kontroli poziomu chłodziwa",
+          "meaning": "Błąd kontroli poziomu chłodziwa"
+        },
+        "ru": {
+          "title": "Ошибка контроля уровня теплоносителя",
+          "meaning": "Ошибка контроля уровня теплоносителя"
+        },
+        "en": {
+          "title": "Coolant level monitoring fault",
+          "meaning": "Coolant level monitoring fault"
+        }
+      }
+    },
+    {
+      "id": "alma-accent-prime-flow-switch-off-error",
+      "category": "cooling",
+      "sourceType": "manufacturer",
+      "manufacturer": "Alma Lasers",
+      "model": "Accent Prime",
+      "technology": "rf-ultrasound",
+      "originalMessage": "Flow Switch OFF Error",
+      "sourceId": "OMRF16091501",
+      "sourceSection": "Table 8-1, p. 8-3",
+      "sourceUrl": "https://www.scribd.com/document/824538658/user-manual-om-accent-prime-row-1",
+      "sourceRevision": "8",
+      "sources": [
+        "accent-prime"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Nieprawidłowy stan czujnika przepływu przy uruchomieniu",
+          "meaning": "Nieprawidłowy stan czujnika przepływu przy uruchomieniu"
+        },
+        "ru": {
+          "title": "Некорректное состояние датчика потока при запуске",
+          "meaning": "Некорректное состояние датчика потока при запуске"
+        },
+        "en": {
+          "title": "Incorrect flow switch state at startup",
+          "meaning": "Incorrect flow switch state at startup"
+        }
+      }
+    },
+    {
+      "id": "alma-accent-prime-flow-switch-error",
+      "category": "cooling",
+      "sourceType": "manufacturer",
+      "manufacturer": "Alma Lasers",
+      "model": "Accent Prime",
+      "technology": "rf-ultrasound",
+      "originalMessage": "Flow Switch Error",
+      "sourceId": "OMRF16091501",
+      "sourceSection": "Table 8-1, p. 8-3",
+      "sourceUrl": "https://www.scribd.com/document/824538658/user-manual-om-accent-prime-row-1",
+      "sourceRevision": "8",
+      "sources": [
+        "accent-prime"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Brak lub niewystarczający przepływ chłodziwa",
+          "meaning": "Brak lub niewystarczający przepływ chłodziwa"
+        },
+        "ru": {
+          "title": "Отсутствующий или недостаточный поток теплоносителя",
+          "meaning": "Отсутствующий или недостаточный поток теплоносителя"
+        },
+        "en": {
+          "title": "Missing or insufficient coolant flow",
+          "meaning": "Missing or insufficient coolant flow"
+        }
+      }
+    },
+    {
+      "id": "alma-accent-prime-calibration-table-error",
+      "category": "rf-hifu",
+      "sourceType": "manufacturer",
+      "manufacturer": "Alma Lasers",
+      "model": "Accent Prime",
+      "technology": "rf-ultrasound",
+      "originalMessage": "Calibration Table Error",
+      "sourceId": "OMRF16091501",
+      "sourceSection": "Table 8-1, p. 8-3",
+      "sourceUrl": "https://www.scribd.com/document/824538658/user-manual-om-accent-prime-row-1",
+      "sourceRevision": "8",
+      "sources": [
+        "accent-prime"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd tabeli kalibracji RF",
+          "meaning": "Błąd tabeli kalibracji RF"
+        },
+        "ru": {
+          "title": "Ошибка таблицы калибровки RF",
+          "meaning": "Ошибка таблицы калибровки RF"
+        },
+        "en": {
+          "title": "RF calibration table fault",
+          "meaning": "RF calibration table fault"
+        }
+      }
+    },
+    {
+      "id": "alma-accent-prime-rs232-error",
+      "category": "electronics",
+      "sourceType": "manufacturer",
+      "manufacturer": "Alma Lasers",
+      "model": "Accent Prime",
+      "technology": "rf-ultrasound",
+      "originalMessage": "RS232 Error",
+      "sourceId": "OMRF16091501",
+      "sourceSection": "Table 8-1, p. 8-3",
+      "sourceUrl": "https://www.scribd.com/document/824538658/user-manual-om-accent-prime-row-1",
+      "sourceRevision": "8",
+      "sources": [
+        "accent-prime"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd komunikacji systemowej",
+          "meaning": "Błąd komunikacji systemowej"
+        },
+        "ru": {
+          "title": "Ошибка системной связи",
+          "meaning": "Ошибка системной связи"
+        },
+        "en": {
+          "title": "System communication fault",
+          "meaning": "System communication fault"
+        }
+      }
+    },
+    {
+      "id": "alma-accent-prime-date-time-error",
+      "category": "electronics",
+      "sourceType": "manufacturer",
+      "manufacturer": "Alma Lasers",
+      "model": "Accent Prime",
+      "technology": "rf-ultrasound",
+      "originalMessage": "Date Time Error",
+      "sourceId": "OMRF16091501",
+      "sourceSection": "Table 8-1, p. 8-3",
+      "sourceUrl": "https://www.scribd.com/document/824538658/user-manual-om-accent-prime-row-1",
+      "sourceRevision": "8",
+      "sources": [
+        "accent-prime"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Błąd związany ze zmianą daty systemowej",
+          "meaning": "Błąd związany ze zmianą daty systemowej"
+        },
+        "ru": {
+          "title": "Ошибка изменения системной даты",
+          "meaning": "Ошибка изменения системной даты"
+        },
+        "en": {
+          "title": "System date modification fault",
+          "meaning": "System date modification fault"
+        }
+      }
+    },
+    {
+      "id": "alma-accent-prime-shutting-down",
+      "category": "electronics",
+      "sourceType": "manufacturer",
+      "manufacturer": "Alma Lasers",
+      "model": "Accent Prime",
+      "technology": "rf-ultrasound",
+      "originalMessage": "Shutting Down…",
+      "sourceId": "OMRF16091501",
+      "sourceSection": "Table 8-1, p. 8-3",
+      "sourceUrl": "https://www.scribd.com/document/824538658/user-manual-om-accent-prime-row-1",
+      "sourceRevision": "8",
+      "sources": [
+        "accent-prime"
+      ],
+      "localized": {
+        "pl": {
+          "title": "Wyłączanie systemu po wykryciu błędu",
+          "meaning": "Wyłączanie systemu po wykryciu błędu"
+        },
+        "ru": {
+          "title": "Выключение системы после обнаружения ошибки",
+          "meaning": "Выключение системы после обнаружения ошибки"
+        },
+        "en": {
+          "title": "System shutdown following a fault",
+          "meaning": "System shutdown following a fault"
+        }
+      }
+    },
+    {
+      "id": "unique-light-system-e808-water-flow-error",
+      "category": "cooling",
+      "sourceType": "service",
+      "manufacturer": "Unique Light System",
+      "model": "E808",
+      "technology": "diode",
+      "originalMessage": "Water flow error",
+      "sourceId": "realizacje:naprawa-pompy-lasera-e808-praga",
+      "sourceUrl": {
+        "pl": "/realizacje/naprawa-pompy-lasera-e808-praga/",
+        "ru": "/ru/realizacje/remont-pompy-lazera-e808-praga/",
+        "en": "/en/case-studies/e808-laser-cooling-pump-repair-prague/"
+      },
+      "relatedCaseUrl": {
+        "pl": "/realizacje/naprawa-pompy-lasera-e808-praga/",
+        "ru": "/ru/realizacje/remont-pompy-lazera-e808-praga/",
+        "en": "/en/case-studies/e808-laser-cooling-pump-repair-prague/"
+      },
+      "localized": {
+        "pl": {
+          "title": "Awaria silnika pompy w udokumentowanej naprawie",
+          "meaning": "Podczas diagnostyki urządzenia Unique Light System E808 stwierdzono nieprawidłową pracę układu chłodzenia. Przyczyną usterki w tym konkretnym przypadku była awaria silnika pompy. Komunikat Water flow error nie oznacza jednak, że pompa jest uszkodzona w każdym urządzeniu wyświetlającym ten błąd."
+        },
+        "ru": {
+          "title": "Неисправность двигателя помпы в описанном ремонте",
+          "meaning": "При диагностике Unique Light System E808 обнаружена неисправность системы охлаждения. Причиной в данном конкретном случае стала неисправность двигателя помпы. Однако сообщение Water flow error не означает, что во всех аппаратах с такой ошибкой неисправна именно помпа."
+        },
+        "en": {
+          "title": "Pump motor failure in the documented repair",
+          "meaning": "Diagnostics of the Unique Light System E808 identified a cooling system fault caused by a failed pump motor in this particular case. A water flow error does not necessarily indicate pump failure in every affected device."
+        }
+      }
+    },
+    {
+      "id": "lumenis-lightsheer-desire-et-bp-over-temperature",
+      "category": "temperature",
+      "sourceType": "service",
+      "manufacturer": "Lumenis",
+      "model": "LightSheer DESIRE",
+      "technology": "diode",
+      "originalMessage": "ET BP over temperature",
+      "sourceId": "realizacje:naprawa-chlodzenia-lightsheer-desire-wroclaw",
+      "sourceUrl": {
+        "pl": "/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/",
+        "ru": "/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/",
+        "en": "/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/"
+      },
+      "relatedCaseUrl": {
+        "pl": "/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/",
+        "ru": "/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/",
+        "en": "/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/"
+      },
+      "localized": {
+        "pl": {
+          "title": "Przegrzanie tylnej płyty głowicy ET",
+          "meaning": "W serwisowanym urządzeniu LightSheer DESIRE komunikat dotyczący przegrzania tylnej płyty głowicy ET był związany z nieprawidłową cyrkulacją chłodziwa, jego niewystarczającą ilością oraz zanieczyszczeniem przewodów układu chłodzenia."
+        },
+        "ru": {
+          "title": "Перегрев задней пластины манипулы ET",
+          "meaning": "В обслуживаемом аппарате LightSheer DESIRE сообщение о перегреве задней пластины манипулы ET было связано с нарушением циркуляции теплоносителя, его недостаточным количеством и загрязнением трубок системы охлаждения."
+        },
+        "en": {
+          "title": "ET handpiece backplane overheating",
+          "meaning": "In the serviced LightSheer DESIRE system, the ET backplane overheating message was associated with impaired coolant circulation, insufficient coolant and contamination inside the cooling lines."
+        }
+      }
+    },
+    {
+      "id": "general-water-flow-error",
+      "category": "cooling",
+      "sourceType": "general",
+      "searchMessage": "Water Flow Error",
+      "localized": {
+        "pl": {
+          "title": "Nieprawidłowy przepływ chłodziwa",
+          "meaning": "Nieprawidłowy przepływ chłodziwa"
+        },
+        "ru": {
+          "title": "Нарушение циркуляции теплоносителя",
+          "meaning": "Нарушение циркуляции теплоносителя"
+        },
+        "en": {
+          "title": "Coolant circulation fault",
+          "meaning": "Coolant circulation fault"
+        }
+      }
+    },
+    {
+      "id": "general-low-flow",
+      "category": "cooling",
+      "sourceType": "general",
+      "searchMessage": "Low Flow",
+      "localized": {
+        "pl": {
+          "title": "Zbyt mały przepływ",
+          "meaning": "Zbyt mały przepływ"
+        },
+        "ru": {
+          "title": "Недостаточный поток",
+          "meaning": "Недостаточный поток"
+        },
+        "en": {
+          "title": "Insufficient flow",
+          "meaning": "Insufficient flow"
+        }
+      }
+    },
+    {
+      "id": "general-flow-switch-error",
+      "category": "cooling",
+      "sourceType": "general",
+      "searchMessage": "Flow Switch Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd kontroli przepływu",
+          "meaning": "Błąd kontroli przepływu"
+        },
+        "ru": {
+          "title": "Ошибка контроля потока",
+          "meaning": "Ошибка контроля потока"
+        },
+        "en": {
+          "title": "Flow monitoring fault",
+          "meaning": "Flow monitoring fault"
+        }
+      }
+    },
+    {
+      "id": "general-water-level-error",
+      "category": "cooling",
+      "sourceType": "general",
+      "searchMessage": "Water Level Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd kontroli poziomu chłodziwa",
+          "meaning": "Błąd kontroli poziomu chłodziwa"
+        },
+        "ru": {
+          "title": "Ошибка контроля уровня теплоносителя",
+          "meaning": "Ошибка контроля уровня теплоносителя"
+        },
+        "en": {
+          "title": "Coolant level monitoring fault",
+          "meaning": "Coolant level monitoring fault"
+        }
+      }
+    },
+    {
+      "id": "general-water-temp-error",
+      "category": "temperature",
+      "sourceType": "general",
+      "searchMessage": "Water Temp Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd kontroli temperatury chłodziwa",
+          "meaning": "Błąd kontroli temperatury chłodziwa"
+        },
+        "ru": {
+          "title": "Ошибка контроля температуры теплоносителя",
+          "meaning": "Ошибка контроля температуры теплоносителя"
+        },
+        "en": {
+          "title": "Coolant temperature monitoring fault",
+          "meaning": "Coolant temperature monitoring fault"
+        }
+      }
+    },
+    {
+      "id": "general-temp-sensor-error",
+      "category": "temperature",
+      "sourceType": "general",
+      "searchMessage": "Temp Sensor Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd czujnika temperatury",
+          "meaning": "Błąd czujnika temperatury"
+        },
+        "ru": {
+          "title": "Ошибка датчика температуры",
+          "meaning": "Ошибка датчика температуры"
+        },
+        "en": {
+          "title": "Temperature sensor fault",
+          "meaning": "Temperature sensor fault"
+        }
+      }
+    },
+    {
+      "id": "general-overheat",
+      "category": "temperature",
+      "sourceType": "general",
+      "searchMessage": "Overheat",
+      "localized": {
+        "pl": {
+          "title": "Przegrzanie",
+          "meaning": "Przegrzanie"
+        },
+        "ru": {
+          "title": "Перегрев",
+          "meaning": "Перегрев"
+        },
+        "en": {
+          "title": "Overheating",
+          "meaning": "Overheating"
+        }
+      }
+    },
+    {
+      "id": "general-cooling-error",
+      "category": "cooling",
+      "sourceType": "general",
+      "searchMessage": "Cooling Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd układu chłodzenia",
+          "meaning": "Błąd układu chłodzenia"
+        },
+        "ru": {
+          "title": "Ошибка системы охлаждения",
+          "meaning": "Ошибка системы охлаждения"
+        },
+        "en": {
+          "title": "Cooling system fault",
+          "meaning": "Cooling system fault"
+        }
+      }
+    },
+    {
+      "id": "general-tec-error",
+      "category": "cooling",
+      "sourceType": "general",
+      "searchMessage": "TEC Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd chłodzenia termoelektrycznego",
+          "meaning": "Błąd chłodzenia termoelektrycznego"
+        },
+        "ru": {
+          "title": "Ошибка термоэлектрического охлаждения",
+          "meaning": "Ошибка термоэлектрического охлаждения"
+        },
+        "en": {
+          "title": "Thermoelectric cooling fault",
+          "meaning": "Thermoelectric cooling fault"
+        }
+      }
+    },
+    {
+      "id": "general-chiller-error",
+      "category": "cooling",
+      "sourceType": "general",
+      "searchMessage": "Chiller Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd agregatu chłodniczego",
+          "meaning": "Błąd agregatu chłodniczego"
+        },
+        "ru": {
+          "title": "Ошибка холодильного блока",
+          "meaning": "Ошибка холодильного блока"
+        },
+        "en": {
+          "title": "Chiller fault",
+          "meaning": "Chiller fault"
+        }
+      }
+    },
+    {
+      "id": "general-power-supply-error",
+      "category": "power",
+      "sourceType": "general",
+      "searchMessage": "Power Supply Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd zasilania",
+          "meaning": "Błąd zasilania"
+        },
+        "ru": {
+          "title": "Ошибка блока питания",
+          "meaning": "Ошибка блока питания"
+        },
+        "en": {
+          "title": "Power supply fault",
+          "meaning": "Power supply fault"
+        }
+      }
+    },
+    {
+      "id": "general-charging-error",
+      "category": "power",
+      "sourceType": "general",
+      "searchMessage": "Charging Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd układu ładowania",
+          "meaning": "Błąd układu ładowania"
+        },
+        "ru": {
+          "title": "Ошибка системы заряда",
+          "meaning": "Ошибка системы заряда"
+        },
+        "en": {
+          "title": "Charging circuit fault",
+          "meaning": "Charging circuit fault"
+        }
+      }
+    },
+    {
+      "id": "general-voltage-error",
+      "category": "power",
+      "sourceType": "general",
+      "searchMessage": "Voltage Error",
+      "localized": {
+        "pl": {
+          "title": "Nieprawidłowe napięcie",
+          "meaning": "Nieprawidłowe napięcie"
+        },
+        "ru": {
+          "title": "Отклонение напряжения",
+          "meaning": "Отклонение напряжения"
+        },
+        "en": {
+          "title": "Voltage fault",
+          "meaning": "Voltage fault"
+        }
+      }
+    },
+    {
+      "id": "general-simmer-error",
+      "category": "lamp",
+      "sourceType": "general",
+      "searchMessage": "Simmer Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd podtrzymania wyładowania lampy",
+          "meaning": "Błąd podtrzymania wyładowania lampy"
+        },
+        "ru": {
+          "title": "Ошибка поддержания разряда лампы",
+          "meaning": "Ошибка поддержания разряда лампы"
+        },
+        "en": {
+          "title": "Lamp simmer circuit fault",
+          "meaning": "Lamp simmer circuit fault"
+        }
+      }
+    },
+    {
+      "id": "general-lamp-error",
+      "category": "lamp",
+      "sourceType": "general",
+      "searchMessage": "Lamp Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd układu lampy",
+          "meaning": "Błąd układu lampy"
+        },
+        "ru": {
+          "title": "Ошибка системы лампы",
+          "meaning": "Ошибка системы лампы"
+        },
+        "en": {
+          "title": "Lamp system fault",
+          "meaning": "Lamp system fault"
+        }
+      }
+    },
+    {
+      "id": "general-trigger-error",
+      "category": "emission",
+      "sourceType": "general",
+      "searchMessage": "Trigger Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd wyzwalania",
+          "meaning": "Błąd wyzwalania"
+        },
+        "ru": {
+          "title": "Ошибка запуска импульса",
+          "meaning": "Ошибка запуска импульса"
+        },
+        "en": {
+          "title": "Triggering fault",
+          "meaning": "Triggering fault"
+        }
+      }
+    },
+    {
+      "id": "general-handpiece-error",
+      "category": "handpiece",
+      "sourceType": "general",
+      "searchMessage": "Handpiece Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd głowicy zabiegowej",
+          "meaning": "Błąd głowicy zabiegowej"
+        },
+        "ru": {
+          "title": "Ошибка манипулы",
+          "meaning": "Ошибка манипулы"
+        },
+        "en": {
+          "title": "Handpiece fault",
+          "meaning": "Handpiece fault"
+        }
+      }
+    },
+    {
+      "id": "general-handpiece-not-connected",
+      "category": "handpiece",
+      "sourceType": "general",
+      "searchMessage": "Handpiece Not Connected",
+      "localized": {
+        "pl": {
+          "title": "Brak połączenia z głowicą",
+          "meaning": "Brak połączenia z głowicą"
+        },
+        "ru": {
+          "title": "Манипула не подключена",
+          "meaning": "Манипула не подключена"
+        },
+        "en": {
+          "title": "Handpiece connection missing",
+          "meaning": "Handpiece connection missing"
+        }
+      }
+    },
+    {
+      "id": "general-footswitch-error",
+      "category": "safety",
+      "sourceType": "general",
+      "searchMessage": "Footswitch Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd pedału sterującego",
+          "meaning": "Błąd pedału sterującego"
+        },
+        "ru": {
+          "title": "Ошибка педали управления",
+          "meaning": "Ошибка педали управления"
+        },
+        "en": {
+          "title": "Footswitch fault",
+          "meaning": "Footswitch fault"
+        }
+      }
+    },
+    {
+      "id": "general-interlock-error",
+      "category": "safety",
+      "sourceType": "general",
+      "searchMessage": "Interlock Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd blokady bezpieczeństwa",
+          "meaning": "Błąd blokady bezpieczeństwa"
+        },
+        "ru": {
+          "title": "Ошибка защитной блокировки",
+          "meaning": "Ошибка защитной блокировки"
+        },
+        "en": {
+          "title": "Safety interlock fault",
+          "meaning": "Safety interlock fault"
+        }
+      }
+    },
+    {
+      "id": "general-emergency-stop",
+      "category": "safety",
+      "sourceType": "general",
+      "searchMessage": "Emergency Stop",
+      "localized": {
+        "pl": {
+          "title": "Aktywne zatrzymanie awaryjne",
+          "meaning": "Aktywne zatrzymanie awaryjne"
+        },
+        "ru": {
+          "title": "Активирована аварийная остановка",
+          "meaning": "Активирована аварийная остановка"
+        },
+        "en": {
+          "title": "Emergency stop activated",
+          "meaning": "Emergency stop activated"
+        }
+      }
+    },
+    {
+      "id": "general-communication-error",
+      "category": "electronics",
+      "sourceType": "general",
+      "searchMessage": "Communication Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd komunikacji modułów",
+          "meaning": "Błąd komunikacji modułów"
+        },
+        "ru": {
+          "title": "Ошибка связи модулей",
+          "meaning": "Ошибка связи модулей"
+        },
+        "en": {
+          "title": "Module communication fault",
+          "meaning": "Module communication fault"
+        }
+      }
+    },
+    {
+      "id": "general-can-error",
+      "category": "electronics",
+      "sourceType": "general",
+      "searchMessage": "CAN Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd magistrali CAN",
+          "meaning": "Błąd magistrali CAN"
+        },
+        "ru": {
+          "title": "Ошибка шины CAN",
+          "meaning": "Ошибка шины CAN"
+        },
+        "en": {
+          "title": "CAN communication fault",
+          "meaning": "CAN communication fault"
+        }
+      }
+    },
+    {
+      "id": "general-calibration-error",
+      "category": "emission",
+      "sourceType": "general",
+      "searchMessage": "Calibration Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd kalibracji",
+          "meaning": "Błąd kalibracji"
+        },
+        "ru": {
+          "title": "Ошибка калибровки",
+          "meaning": "Ошибка калибровки"
+        },
+        "en": {
+          "title": "Calibration fault",
+          "meaning": "Calibration fault"
+        }
+      }
+    },
+    {
+      "id": "general-energy-error",
+      "category": "emission",
+      "sourceType": "general",
+      "searchMessage": "Energy Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd kontroli energii",
+          "meaning": "Błąd kontroli energii"
+        },
+        "ru": {
+          "title": "Ошибка контроля энергии",
+          "meaning": "Ошибка контроля энергии"
+        },
+        "en": {
+          "title": "Energy monitoring fault",
+          "meaning": "Energy monitoring fault"
+        }
+      }
+    },
+    {
+      "id": "general-laser-output-error",
+      "category": "emission",
+      "sourceType": "general",
+      "searchMessage": "Laser Output Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd kontroli emisji",
+          "meaning": "Błąd kontroli emisji"
+        },
+        "ru": {
+          "title": "Ошибка контроля излучения",
+          "meaning": "Ошибка контроля излучения"
+        },
+        "en": {
+          "title": "Laser output monitoring fault",
+          "meaning": "Laser output monitoring fault"
+        }
+      }
+    },
+    {
+      "id": "general-vacuum-error",
+      "category": "vacuum",
+      "sourceType": "general",
+      "searchMessage": "Vacuum Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd układu podciśnienia",
+          "meaning": "Błąd układu podciśnienia"
+        },
+        "ru": {
+          "title": "Ошибка вакуумной системы",
+          "meaning": "Ошибка вакуумной системы"
+        },
+        "en": {
+          "title": "Vacuum system fault",
+          "meaning": "Vacuum system fault"
+        }
+      }
+    },
+    {
+      "id": "general-rf-error",
+      "category": "rf-hifu",
+      "sourceType": "general",
+      "searchMessage": "RF Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd układu RF",
+          "meaning": "Błąd układu RF"
+        },
+        "ru": {
+          "title": "Ошибка системы RF",
+          "meaning": "Ошибка системы RF"
+        },
+        "en": {
+          "title": "RF system fault",
+          "meaning": "RF system fault"
+        }
+      }
+    },
+    {
+      "id": "general-hifu-cartridge-error",
+      "category": "rf-hifu",
+      "sourceType": "general",
+      "searchMessage": "HIFU Cartridge Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd kartridża HIFU",
+          "meaning": "Błąd kartridża HIFU"
+        },
+        "ru": {
+          "title": "Ошибка картриджа HIFU",
+          "meaning": "Ошибка картриджа HIFU"
+        },
+        "en": {
+          "title": "HIFU cartridge fault",
+          "meaning": "HIFU cartridge fault"
+        }
+      }
+    },
+    {
+      "id": "general-shot-limit",
+      "category": "counters",
+      "sourceType": "general",
+      "searchMessage": "Shot Limit",
+      "localized": {
+        "pl": {
+          "title": "Osiągnięty limit impulsów",
+          "meaning": "Osiągnięty limit impulsów"
+        },
+        "ru": {
+          "title": "Достигнут лимит импульсов",
+          "meaning": "Достигнут лимит импульсов"
+        },
+        "en": {
+          "title": "Pulse limit reached",
+          "meaning": "Pulse limit reached"
+        }
+      }
+    },
+    {
+      "id": "general-counter-error",
+      "category": "counters",
+      "sourceType": "general",
+      "searchMessage": "Counter Error",
+      "localized": {
+        "pl": {
+          "title": "Błąd licznika impulsów",
+          "meaning": "Błąd licznika impulsów"
+        },
+        "ru": {
+          "title": "Ошибка счётчика импульсов",
+          "meaning": "Ошибка счётчика импульсов"
+        },
+        "en": {
+          "title": "Pulse counter fault",
+          "meaning": "Pulse counter fault"
+        }
+      }
+    },
+    {
+      "id": "general-lamp-life",
+      "category": "counters",
+      "sourceType": "general",
+      "searchMessage": "Lamp Life",
+      "localized": {
+        "pl": {
+          "title": "Informacja o zasobie lampy",
+          "meaning": "Informacja o zasobie lampy"
+        },
+        "ru": {
+          "title": "Информация о ресурсе лампы",
+          "meaning": "Информация о ресурсе лампы"
+        },
+        "en": {
+          "title": "Lamp lifetime notification",
+          "meaning": "Lamp lifetime notification"
+        }
+      }
+    }
+  ],
+  "equipment": {
+    "Cocoon Medical Primelase HR Excellence": "naprawa-wentylatora-primelase-hr-excellence-wroclaw",
+    "Lumenis LightSheer DESIRE": "naprawa-chlodzenia-lightsheer-desire-wroclaw",
+    "LSO Medical Pharaon 1470": "przeglad-serwis-pharaon-1470-wroclaw",
+    "Beauty Planet Aragon": "serwis-lasera-aragon-wroclaw",
+    "Unique Light System E808": "naprawa-pompy-lasera-e808-praga",
+    "ESTELASE POWER P-808L": "przeglad-estelase-power-p808l",
+    "HS-A0406": "serwis-lasera-diodowego-808nm-warszawa",
+    "Sapphire": "serwis-lasera-sapphire-wymiana-plynu",
+    "ESTETECH": "wymiana-modulu-peltiera-estetech-poznan",
+    "smartPULS": "smartpuls-ipl-swidnica",
+    "3000 NAIN": "naprawa-3000-nain-bloku-zasilania",
+    "GME ExSys 308": "serwis-gme-exsys-308",
+    "Alma Accent": "naprawa-alma-accent-gorlitz",
+    "NUBWAY NBW-VSIII 5D": "naprawa-nubway-nbw-vsiii-wroclaw",
+    "Beauty Planet 3D Contour": "naprawa-beauty-planet-3d-contour-wroclaw",
+    "Cavi Shape Advanced": "serwis-cavi-shape-advanced-wroclaw",
+    "KIMED K1-W1601": "serwis-hifu-kimed-k1-w1601-gorlitz",
+    "Multipolar RF": "naprawa-multipolar-rf-lublin",
+    "RSL": "naprawa-rsl-masaz-warszawa",
+    "LONGER": "kalibracja-plotera-laserowego-longer"
+  }
+}

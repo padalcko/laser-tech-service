@@ -1,0 +1,377 @@
+{
+  "pl": {
+    "title": "Kody błędów laserów kosmetycznych i urządzeń | LTS",
+    "description": "Sprawdź kody błędów laserów diodowych, IPL, CO2, Nd:YAG i urządzeń RF. Przyczyny usterek, diagnostyka i dokumentacja techniczna Laser Tech Service.",
+    "h1": "Kody błędów laserów i urządzeń kosmetologicznych",
+    "eyebrow": "Baza wiedzy Laser Tech Service",
+    "lead": "Sprawdź, co oznacza komunikat wyświetlany przez Twoje urządzenie. Zebraliśmy informacje z dokumentacji technicznej producentów oraz doświadczeń naszego serwisu.",
+    "prompt": "Wybierz producenta, model urządzenia lub wpisz kod błędu.",
+    "intro": "Kody błędów urządzeń kosmetologicznych nie są uniwersalne. Ten sam kod może oznaczać różne usterki w zależności od producenta, modelu i wersji oprogramowania. Komunikat błędu pomaga zidentyfikować obszar wymagający diagnostyki, ale nie zawsze wskazuje konkretny uszkodzony podzespół.",
+    "unknown": [
+      "Co oznaczają błędy E01, E02, E03 lub Code 19?",
+      "Nie istnieje uniwersalna tabela tych kodów dla wszystkich laserów kosmetologicznych. Do prawidłowej interpretacji potrzebna jest nazwa producenta, dokładny model urządzenia oraz, w niektórych przypadkach, wersja oprogramowania."
+    ],
+    "steps": [
+      "Przerwij wykonywanie zabiegu.",
+      "Zapisz dokładny kod lub komunikat.",
+      "Zrób zdjęcie ekranu.",
+      "Ustal producenta, model i numer seryjny urządzenia.",
+      "Zanotuj moment wystąpienia błędu.",
+      "Sprawdź zalecenia dla operatora w instrukcji producenta.",
+      "Jeżeli błąd powraca lub dotyczy bezpieczeństwa, skontaktuj się z serwisem."
+    ],
+    "faq": [
+      [
+        "Czy kody błędów laserów są uniwersalne?",
+        "Nie. Ich znaczenie zależy od producenta, modelu i wersji urządzenia."
+      ],
+      [
+        "Co oznacza Water Flow Error?",
+        "Zwykle wskazuje problem z cyrkulacją chłodziwa lub jej monitorowaniem. Dokładne znaczenie zależy od modelu."
+      ],
+      [
+        "Czy Water Flow Error zawsze oznacza uszkodzenie pompy?",
+        "Nie. Przyczyną może być również ograniczenie przepływu, niski poziom płynu, czujnik lub inny element układu."
+      ],
+      [
+        "Czy Temp Error zawsze oznacza przegrzanie?",
+        "Nie. Komunikat może również wynikać z nieprawidłowego pomiaru temperatury."
+      ],
+      [
+        "Co oznacza Simmer Error?",
+        "W urządzeniach wykorzystujących lampy impulsowe może oznaczać problem z podtrzymaniem wyładowania lampy."
+      ],
+      [
+        "Czy można kontynuować zabieg po wystąpieniu błędu?",
+        "Nie należy kontynuować zabiegu bez ustalenia znaczenia komunikatu i postępowania zgodnie z instrukcją producenta."
+      ],
+      [
+        "Czy ponowne uruchomienie usuwa przyczynę usterki?",
+        "Nie zawsze. Zniknięcie komunikatu nie potwierdza usunięcia przyczyny problemu."
+      ],
+      [
+        "Czy ten sam kod ma identyczne znaczenie w różnych modelach jednego producenta?",
+        "Nie zawsze. Znaczenie może różnić się pomiędzy modelami i wersjami oprogramowania."
+      ],
+      [
+        "Czy kod błędu pozwala wskazać uszkodzoną część?",
+        "Nie zawsze. Kod często wskazuje obszar wymagający dalszej diagnostyki."
+      ],
+      [
+        "Co zrobić, jeśli kodu nie ma w bazie?",
+        "Przekaż serwisowi zdjęcie komunikatu, producenta, model i opis okoliczności wystąpienia błędu."
+      ]
+    ],
+    "cta": [
+      "Nie znalazłeś kodu błędu?",
+      "Prześlij zdjęcie komunikatu, model urządzenia i krótki opis problemu. Laser Tech Service zajmuje się diagnostyką i naprawą urządzeń kosmetologicznych na terenie Polski.",
+      "Skontaktuj się z serwisem"
+    ],
+    "catalog": "Katalog kodów i komunikatów",
+    "search": "Kod, komunikat, producent lub model",
+    "manufacturer": "Producent",
+    "model": "Model",
+    "technology": "Technologia",
+    "category": "Układ urządzenia",
+    "sourceType": "Typ źródła",
+    "all": "Wszystkie",
+    "reset": "Wyczyść filtry",
+    "found": "Znalezione wpisy",
+    "empty": "Brak wpisów pasujących do wybranych kryteriów.",
+    "stats": {
+      "total": "Wpisy w bazie",
+      "models": "Modele z kodami",
+      "manufacturer": "Dokumentacja",
+      "service": "Praktyka LTS",
+      "general": "Diagnostyka ogólna"
+    },
+    "manufacturerType": "Dokumentacja producenta",
+    "serviceType": "Praktyka serwisowa LTS",
+    "generalType": "Ogólna diagnostyka",
+    "generalNote": "Ogólne komunikaty są hasłami wyszukiwania. Ich brzmienie i znaczenie mogą zależeć od modelu.",
+    "equipment": "Urządzenia z naszej praktyki serwisowej",
+    "stepsTitle": "Co zrobić, gdy urządzenie wyświetli błąd?",
+    "faqTitle": "Najczęstsze pytania",
+    "sourceTitle": "Dokumentacja techniczna i realizacje",
+    "sourceNote": "Linki zewnętrzne prowadzą do kopii dokumentacji producentów udostępnionych w serwisach zewnętrznych.",
+    "published": "Data publikacji",
+    "updated": "Ostatnia aktualizacja bazy",
+    "possibleCauses": "Możliwe przyczyny",
+    "operatorAction": "Dla operatora",
+    "serviceAction": "Diagnostyka serwisowa",
+    "safetyNotice": "Bezpieczeństwo",
+    "operatorDefault": "Przerwij zabieg, zapisz komunikat i postępuj zgodnie z instrukcją operatora urządzenia.",
+    "serviceDefault": "Serwis dobiera diagnostykę do komunikatu, modelu i dokumentacji urządzenia.",
+    "safetyDefault": "Nie otwieraj obudowy ani nie omijaj zabezpieczeń.",
+    "serviceLink": "Diagnostyka i naprawa urządzeń",
+    "caseLink": "Udokumentowana naprawa",
+    "crumbs": "Ścieżka nawigacji",
+    "home": "Strona główna",
+    "nav": "Kody błędów",
+    "cooling": "Chłodzenie",
+    "temperature": "Temperatura",
+    "power": "Zasilanie",
+    "handpiece": "Głowica",
+    "electronics": "Elektronika",
+    "safety": "Zabezpieczenia",
+    "emission": "Emisja i kalibracja",
+    "lamp": "Lampa i podtrzymanie wyładowania",
+    "vacuum": "Podciśnienie",
+    "rf-hifu": "RF / HIFU",
+    "counters": "Liczniki serwisowe",
+    "diode": "Laser diodowy",
+    "rf": "RF",
+    "rf-ultrasound": "RF / ultradźwięki",
+    "details": "Szczegóły diagnostyki"
+  },
+  "ru": {
+    "title": "Коды ошибок косметологических лазеров и аппаратов | LTS",
+    "description": "Расшифровка кодов ошибок диодных лазеров, IPL, CO2, Nd:YAG и RF. Причины неисправностей, диагностика и техническая база Laser Tech Service.",
+    "h1": "Коды ошибок лазеров и косметологического оборудования",
+    "eyebrow": "База знаний Laser Tech Service",
+    "lead": "Узнайте, что означает сообщение на экране вашего аппарата. Мы собрали информацию из технической документации производителей и практики нашего сервиса.",
+    "prompt": "Выберите производителя, модель аппарата или введите код ошибки.",
+    "intro": "Коды ошибок косметологического оборудования не являются универсальными. Один и тот же код может означать разные неисправности в зависимости от производителя, модели и версии программного обеспечения. Сообщение об ошибке помогает определить направление диагностики, но не всегда указывает на конкретную неисправную деталь.",
+    "unknown": [
+      "Что означают ошибки E01, E02, E03 или Code 19?",
+      "Универсальной таблицы этих кодов для всех косметологических лазеров не существует. Для правильной расшифровки необходимы производитель, точная модель аппарата и в некоторых случаях версия программного обеспечения."
+    ],
+    "steps": [
+      "Прекратите выполнение процедуры.",
+      "Запишите точный код или сообщение.",
+      "Сделайте фотографию экрана.",
+      "Установите производителя, модель и серийный номер аппарата.",
+      "Запишите, в какой момент появилась ошибка.",
+      "Ознакомьтесь с рекомендациями для оператора в инструкции производителя.",
+      "Если ошибка повторяется или связана с безопасностью, обратитесь в сервис."
+    ],
+    "faq": [
+      [
+        "Универсальны ли коды ошибок лазеров?",
+        "Нет. Их значение зависит от производителя, модели и версии оборудования."
+      ],
+      [
+        "Что означает Water Flow Error?",
+        "Обычно это сообщение о проблеме циркуляции теплоносителя или её контроля. Точное значение зависит от модели."
+      ],
+      [
+        "Всегда ли Water Flow Error означает поломку помпы?",
+        "Нет. Причиной могут быть ограничение потока, низкий уровень жидкости, датчик или другой элемент системы."
+      ],
+      [
+        "Всегда ли Temp Error означает перегрев?",
+        "Нет. Сообщение может быть связано с неправильным измерением температуры."
+      ],
+      [
+        "Что означает Simmer Error?",
+        "В оборудовании с импульсными лампами сообщение может указывать на проблему поддержания разряда лампы."
+      ],
+      [
+        "Можно ли продолжать процедуру после появления ошибки?",
+        "Не следует продолжать процедуру без определения значения сообщения и соблюдения инструкции производителя."
+      ],
+      [
+        "Устраняет ли перезапуск причину неисправности?",
+        "Не всегда. Исчезновение сообщения не подтверждает устранение причины."
+      ],
+      [
+        "Одинаково ли значение кода в разных моделях одного производителя?",
+        "Не всегда. Значения могут различаться в зависимости от модели и версии программного обеспечения."
+      ],
+      [
+        "Можно ли определить неисправную деталь по коду ошибки?",
+        "Не всегда. Код часто указывает лишь направление дальнейшей диагностики."
+      ],
+      [
+        "Что делать, если кода нет в базе?",
+        "Передайте сервису фотографию сообщения, производителя, модель и описание обстоятельств появления ошибки."
+      ]
+    ],
+    "cta": [
+      "Не нашли код ошибки?",
+      "Отправьте фотографию сообщения, модель аппарата и краткое описание проблемы. Laser Tech Service занимается диагностикой и ремонтом косметологического оборудования по всей Польше.",
+      "Связаться с сервисом"
+    ],
+    "catalog": "Каталог кодов и сообщений",
+    "search": "Код, сообщение, производитель или модель",
+    "manufacturer": "Производитель",
+    "model": "Модель",
+    "technology": "Технология",
+    "category": "Система оборудования",
+    "sourceType": "Тип источника",
+    "all": "Все",
+    "reset": "Сбросить фильтры",
+    "found": "Найдено записей",
+    "empty": "Записей по выбранным критериям нет.",
+    "stats": {
+      "total": "Записей в базе",
+      "models": "Модели с кодами",
+      "manufacturer": "Документация",
+      "service": "Практика LTS",
+      "general": "Общая диагностика"
+    },
+    "manufacturerType": "Документация производителя",
+    "serviceType": "Сервисная практика LTS",
+    "generalType": "Общая диагностика",
+    "generalNote": "Общие сообщения приведены как поисковые термины. Их формулировка и значение могут зависеть от модели.",
+    "equipment": "Оборудование из нашей сервисной практики",
+    "stepsTitle": "Что делать, если аппарат показал ошибку?",
+    "faqTitle": "Частые вопросы",
+    "sourceTitle": "Техническая документация и ремонты",
+    "sourceNote": "Внешние ссылки ведут на копии документации производителей на сторонних сайтах.",
+    "published": "Дата публикации",
+    "updated": "Последнее обновление базы",
+    "possibleCauses": "Возможные причины",
+    "operatorAction": "Для оператора",
+    "serviceAction": "Сервисная диагностика",
+    "safetyNotice": "Безопасность",
+    "operatorDefault": "Прекратите процедуру, запишите сообщение и следуйте руководству оператора аппарата.",
+    "serviceDefault": "Сервис определяет направление диагностики по сообщению, модели и документации аппарата.",
+    "safetyDefault": "Не вскрывайте корпус и не обходите защитные системы.",
+    "serviceLink": "Диагностика и ремонт оборудования",
+    "caseLink": "Описание ремонта",
+    "crumbs": "Навигационная цепочка",
+    "home": "Главная",
+    "nav": "Коды ошибок",
+    "cooling": "Охлаждение",
+    "temperature": "Температура",
+    "power": "Питание",
+    "handpiece": "Манипула",
+    "electronics": "Электроника",
+    "safety": "Системы безопасности",
+    "emission": "Излучение и калибровка",
+    "lamp": "Лампа и поддержание разряда",
+    "vacuum": "Вакуум",
+    "rf-hifu": "RF / HIFU",
+    "counters": "Сервисные счётчики",
+    "diode": "Диодный лазер",
+    "rf": "RF",
+    "rf-ultrasound": "RF / ультразвук",
+    "details": "Подробнее о диагностике"
+  },
+  "en": {
+    "title": "Cosmetic Laser and Beauty Equipment Error Codes | LTS",
+    "description": "Find cosmetic laser and beauty equipment error codes, possible causes, troubleshooting guidance and technical references from Laser Tech Service.",
+    "h1": "Cosmetic laser and beauty equipment error codes",
+    "eyebrow": "Laser Tech Service Knowledge Base",
+    "lead": "Find out what the message displayed by your equipment means. Our knowledge base combines manufacturer documentation with practical technical service experience.",
+    "prompt": "Select a manufacturer, equipment model or enter an error code.",
+    "intro": "Beauty equipment error codes are not universal. The same code may indicate different faults depending on the manufacturer, model and software version. An error message identifies an area requiring investigation but does not necessarily identify the failed component.",
+    "unknown": [
+      "What do E01, E02, E03 or Code 19 mean?",
+      "There is no universal interpretation of these codes across all cosmetic lasers. Accurate identification requires the manufacturer, exact equipment model and, in some cases, software version."
+    ],
+    "steps": [
+      "Stop the treatment.",
+      "Record the exact error code or message.",
+      "Photograph the display.",
+      "Identify the manufacturer, model and serial number.",
+      "Record when the error occurred.",
+      "Consult the manufacturer's operator instructions.",
+      "Contact technical service if the fault recurs or concerns safety."
+    ],
+    "faq": [
+      [
+        "Are laser error codes universal?",
+        "No. Their meaning depends on the manufacturer, model and equipment version."
+      ],
+      [
+        "What does Water Flow Error mean?",
+        "It generally indicates a coolant circulation or monitoring problem. The exact meaning depends on the model."
+      ],
+      [
+        "Does Water Flow Error always indicate pump failure?",
+        "No. Restricted flow, low coolant level, sensor faults and other components may be involved."
+      ],
+      [
+        "Does Temp Error always mean overheating?",
+        "No. It may also indicate an incorrect temperature measurement."
+      ],
+      [
+        "What does Simmer Error mean?",
+        "In flashlamp-based equipment, it may indicate a problem maintaining the lamp discharge."
+      ],
+      [
+        "Can I continue treatment after an error appears?",
+        "Do not continue treatment without establishing the meaning of the message and following the manufacturer's instructions."
+      ],
+      [
+        "Does restarting the device eliminate the cause?",
+        "Not necessarily. Clearing the message does not establish that the underlying fault has been resolved."
+      ],
+      [
+        "Do different models from the same manufacturer use identical codes?",
+        "Not always. Meanings may vary between models and software versions."
+      ],
+      [
+        "Can an error code identify the failed component?",
+        "Not always. It often identifies an area requiring further diagnostics."
+      ],
+      [
+        "What if my error code is not listed?",
+        "Send the service team a photograph of the message, manufacturer, model and details of when the error occurred."
+      ]
+    ],
+    "cta": [
+      "Can't find your error code?",
+      "Send us a photograph of the message, equipment model and a brief description of the problem. Laser Tech Service provides diagnostics and repairs of beauty equipment throughout Poland.",
+      "Contact technical service"
+    ],
+    "catalog": "Code and message catalogue",
+    "search": "Code, message, manufacturer or model",
+    "manufacturer": "Manufacturer",
+    "model": "Model",
+    "technology": "Technology",
+    "category": "Equipment system",
+    "sourceType": "Source type",
+    "all": "All",
+    "reset": "Clear filters",
+    "found": "Matching entries",
+    "empty": "No entries match the selected criteria.",
+    "stats": {
+      "total": "Database entries",
+      "models": "Models with codes",
+      "manufacturer": "Documentation",
+      "service": "LTS experience",
+      "general": "General diagnostics"
+    },
+    "manufacturerType": "Manufacturer documentation",
+    "serviceType": "LTS service experience",
+    "generalType": "General troubleshooting",
+    "generalNote": "General messages are search terms. Their wording and meaning may vary by model.",
+    "equipment": "Equipment from our service experience",
+    "stepsTitle": "What to do when equipment displays an error",
+    "faqTitle": "Frequently asked questions",
+    "sourceTitle": "Technical documentation and repair cases",
+    "sourceNote": "External links point to copies of manufacturer documentation hosted on third-party websites.",
+    "published": "Published",
+    "updated": "Catalogue updated",
+    "possibleCauses": "Possible causes",
+    "operatorAction": "Operator action",
+    "serviceAction": "Professional diagnostics",
+    "safetyNotice": "Safety",
+    "operatorDefault": "Stop treatment, record the message and follow the equipment operator manual.",
+    "serviceDefault": "Technical service determines the diagnostic scope from the message, model and equipment documentation.",
+    "safetyDefault": "Do not open the housing or bypass safety systems.",
+    "serviceLink": "Equipment diagnostics and repair",
+    "caseLink": "Documented repair",
+    "crumbs": "Breadcrumbs",
+    "home": "Home",
+    "nav": "Error Codes",
+    "cooling": "Cooling",
+    "temperature": "Temperature",
+    "power": "Power supply",
+    "handpiece": "Handpiece",
+    "electronics": "Electronics",
+    "safety": "Safety",
+    "emission": "Emission and calibration",
+    "lamp": "Lamp and simmer",
+    "vacuum": "Vacuum",
+    "rf-hifu": "RF / HIFU",
+    "counters": "Service counters",
+    "diode": "Diode laser",
+    "rf": "RF",
+    "rf-ultrasound": "RF / ultrasound",
+    "details": "Diagnostic details"
+  }
+}

@@ -173,22 +173,41 @@ def build(pages):
                 fault = field(info, ['problem', 'usterka', 'проблема', 'неисправность', 'fault', 'symptom'])
                 record['fault'] = [fault] if fault else []
             cases.append(record)
+    error_codes = []
+    for p in pages:
+        if p['page_type'] != 'error-codes':
+            continue
+        collection = schema(p, {'CollectionPage'})
+        items = schema(p, {'ItemList'})
+        error_codes.append({
+            'id': identifier('error-codes', p['canonical']),
+            'title': p['title'], 'language': p['lang'], 'canonical_url': p['canonical'],
+            'description': collection['description'], 'markdown_url': p['md'],
+            'datePublished': collection['datePublished'], 'dateModified': collection['dateModified'],
+            'entry_count': items['numberOfItems'],
+        })
     resources = {'sitemap': BASE + '/sitemap.xml', 'llms': BASE + '/llms.txt', 'llms_full': BASE + '/llms-full.txt',
                  'markdown': {p['canonical']: p['md'] for p in pages}}
     return {'schema_version': '1.0', 'catalog_type': 'business_content_catalog', 'business': business, 'languages': [lang for lang in homepage['languages'] if any(p['lang'] == lang for p in pages)],
             'services': sorted(services, key=lambda x:x['id']), 'articles': sorted(articles, key=lambda x:x['id']),
-            'case_studies': sorted(cases, key=lambda x:x['id']), 'resources': resources}
+            'case_studies': sorted(cases, key=lambda x:x['id']), 'error_codes': error_codes, 'resources': resources}
 
 
 def validate(catalog, pages):
     published = {p['canonical']: p for p in pages}
-    ids = [r['id'] for group in ('services', 'articles', 'case_studies') for r in catalog[group]]
+    ids = [r['id'] for group in ('services', 'articles', 'case_studies', 'error_codes') for r in catalog[group]]
     assert len(ids) == len(set(ids)), 'Duplicate IDs'
     for group in ('articles', 'case_studies'):
         expected = {p['canonical'] for p in pages if p['kind'] == ('article' if group == 'articles' else 'case')}
         assert {r['canonical_url'] for r in catalog[group]} == expected
         for r in catalog[group]:
             assert published[r['canonical_url']]['lang'] == r['language']
+    expected = {p['canonical'] for p in pages if p['page_type'] == 'error-codes'}
+    assert {r['canonical_url'] for r in catalog['error_codes']} == expected
+    for r in catalog['error_codes']:
+        page = published[r['canonical_url']]
+        entries = [n for n in page['tags'] if n.has('error-card')]
+        assert r['language'] == page['lang'] and r['entry_count'] == len(entries), page['canonical']
     for r in catalog['services']:
         for lang, loc in r['localizations'].items():
             assert published[loc['url']]['lang'] == lang

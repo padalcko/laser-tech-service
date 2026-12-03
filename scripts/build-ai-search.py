@@ -262,6 +262,10 @@ The website is published in Polish and Russian. HTML pages are the canonical sou
             out += item(p['route_group']['routes'][p['lang']]['url'], p['meta']['description'], True)
     out+='\n## Main Pages\n\n'
     for path,desc in [('/uslugi/','Service scope and equipment categories.'),('/realizacje/','Index of documented repairs and maintenance.'),('/blog/','Technical knowledge and company articles.'),('/partnerzy/','Partners presented on the website.'),('/kontakt/','Business contact information and address.')]:out+=item(path,desc)
+    out+='\n## Error Codes\n\n'
+    for p in pages:
+        if p['page_type'] == 'error-codes':
+            out += item(p['route_group']['routes'][p['lang']]['url'], p['meta']['description'], True)
     out+='\n## Services\n\n'
     out+=item('/uslugi/','Diagnostics, diode replacement, handpieces, cooling, power supplies, electronics and preventive maintenance; Wrocław and Poland.',True)
     out+=item('/ru/uslugi/','Russian representation of the services page.',True)
@@ -296,8 +300,8 @@ The website is published in Polish and Russian. HTML pages are the canonical sou
         out = out.replace('published in Polish and Russian.', 'published in ' + ', '.join(dict.fromkeys(p['languages'][p['lang']] for p in pages)) + '.')
         out += '\n## Additional published language pages\n\n'
         for p in extra:
-            if p['kind'] == 'service' and p['page_type'] != 'services':
-                continue  # Already included in Services above.
+            if p['page_type'] == 'error-codes' or p['kind'] == 'service' and p['page_type'] != 'services':
+                continue  # Already included above.
             out += f'- [{p["title"]}]({p["md"]}): {p["meta"].get("description", "")}\n'
     return out
 
@@ -307,6 +311,7 @@ def full_text(pages, representations):
               ('Services',lambda p:p['kind']=='service'),
               ('Repair Cases',lambda p:p['kind']=='case'),
               ('Knowledge Articles',lambda p:p['kind']=='article'),
+              ('Error Codes',lambda p:p['page_type']=='error-codes'),
               ('Partners',lambda p:p['page_type']=='partners'),
               ('Contact',lambda p:p['page_type']=='contact')]
     for heading,predicate in sections:
