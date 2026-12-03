@@ -10,6 +10,12 @@ Other language version: [Polski](https://lasertechservice.pl/blog/), [Русск
 
 Practical knowledge about servicing, diagnostics, repairs and operation of laser and aesthetic equipment.
 
+Regulations and safety.2026-12-03
+
+## [Sanepid, CE and MDR: laser documentation.](https://lasertechservice.pl/en/blog/sanitary-inspection-mdr-laser-documentation/)
+
+Prepare your laser hair removal clinic for a sanitary inspection in Poland. Learn about CE marking, MDR documentation, servicing and equipment safety.
+
 Service costs2026-12-02
 
 ## [Repair or Replace Aesthetic Equipment?](https://lasertechservice.pl/en/blog/repair-old-aesthetic-equipment-or-buy-new/)
@@ -300,6 +306,7 @@ Warranty, work documentation, service history, prompt on-site visits and respons
 
 ## Related articles
 
+- [Sanitary inspections of laser hair removal clinics in Poland: legal requirements, CE and MDR documentation](https://lasertechservice.pl/en/blog/sanitary-inspection-mdr-laser-documentation/)
 - [Should You Repair Older Aesthetic Equipment or Buy a New Device?](https://lasertechservice.pl/en/blog/repair-old-aesthetic-equipment-or-buy-new/)
 - [Water, Filters and Voltage Stabilizers: 5 Mistakes That Damage Diode Laser Stacks](https://lasertechservice.pl/en/blog/water-filters-diode-laser-maintenance/)
 - [How Much Does Cosmetic Laser Downtime Cost? When Is On-Site Repair More Cost-Effective?](https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/)

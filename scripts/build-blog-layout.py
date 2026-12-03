@@ -34,6 +34,8 @@ def authorship(source):
   published=re.search(r'<time datetime="(\d{4}-\d{2}-\d{2})">',source)[1]
   year,month,day=published.split('-')
   signature+=f'<br /><time datetime="{published}">{day}.{month}.{year}</time>'
+ if isinstance(entry,dict) and entry.get('signature_location'):
+  signature+=f'<br />{entry["signature_location"]}'
  signature+='</div>'
  return author,signature
 LABELS={

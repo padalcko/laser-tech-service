@@ -25,3 +25,66 @@
 - Preserve the existing brand, original photos and complete descriptions. Shared grid/subgrid tracks align images, categories, titles and descriptions; cards have equal height per row and CTA controls align at the bottom. Service excerpt cards share the same component with their existing symptom/cause/result rows.
 - Every CTA must have visible, localized text and a valid destination; an arrow alone is invalid. Check Primelase and all other cards, not only recent publications.
 - For new publications run the build and `python3 scripts/build-publication-cards.py --check`, then verify all card layouts with `scripts/check-publication-cards.cjs` on desktop, tablet and mobile. Titles must actually fit within three lines without clipping; check row alignment, photos, CTA visibility and horizontal overflow. Keep short titles separate from full article titles.
+
+### Mandatory UI and Design System Rules
+
+All new pages, blog articles, case studies and interactive components must follow the existing Laser Tech Service design system.
+
+Before implementing any visual component, read docs/DESIGN_SYSTEM.md and inspect the relevant existing reusable component.
+
+Existing visual patterns and shared CSS classes are the primary source of truth.
+
+The following rules are mandatory:
+
+1. Never introduce an independent visual style inside an existing page.
+2. Never place a light-themed component inside a dark-themed article unless explicitly requested.
+3. Never introduce arbitrary colors, typography, spacing, shadows or border radii when existing design tokens are available.
+4. Always reuse existing buttons, CTA components, tables, forms and layout patterns.
+5. Calculators, checklists, quizzes, charts and interactive tools must inherit the visual theme of their parent page.
+6. All language versions must share the same component structure and styles.
+7. Do not duplicate component CSS across articles or language versions.
+8. Do not introduce inline styling for new components.
+9. New reusable UI patterns must be documented in the design system.
+10. Maintain readable text contrast and accessible interactive controls.
+11. Preserve consistent component widths and alignment.
+12. Use compact spacing and avoid unnecessary vertical whitespace.
+13. Ensure long translated text can wrap without breaking the layout.
+14. Preserve the existing responsive design.
+15. Do not create alternative CTA designs inside individual articles.
+16. Do not redesign unrelated pages or components without explicit instructions.
+17. Do not add developer instructions, placeholders or TODO text to published content.
+18. If a design decision is not explicitly specified, follow the nearest existing approved component.
+19. If an individual task conflicts with the existing design system, follow explicit user instructions and report the exception.
+20. Do not perform full-site audits or unrelated visual refactoring as part of article integration.
+
+The design system is a permanent project requirement, not an optional recommendation.
+
+### Mandatory Editorial Link Styling
+
+Laser Tech Service uses two distinct editorial link patterns: inline links and resource links.
+
+1. Inline links inside paragraphs, sentences, tables, FAQ answers and ordinary editorial content must never display globe icons or decorative external-link icons.
+
+2. Inline links must preserve the existing brand color, underline, hover state and focus state.
+
+3. Links in dedicated resource lists, official sources, references, bibliographies, useful links and additional resource sections must display the existing Laser Tech Service globe icon before the link text.
+
+4. Link appearance is determined by its editorial context, not by whether the destination is internal or external.
+
+5. Never add globe icons globally to all article links.
+
+6. Always reuse the shared resource-list component when creating dedicated lists of links.
+
+7. Multiline resource links must use consistent hanging indentation, with subsequent lines aligned to the link text rather than the icon.
+
+8. Use the existing SVG globe icon. Do not use emoji or alternative icon styles.
+
+9. All PL, RU and EN versions must share identical link components and styling.
+
+10. Navigation, breadcrumbs, CTA buttons, cards, header and footer links must retain their existing approved design.
+
+11. Visual link styling must not alter destination URLs or SEO-related link attributes.
+
+12. These rules apply to all future blog articles, case studies and editorial pages.
+
+These rules are mandatory and must be followed whenever new editorial content is integrated.

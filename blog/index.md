@@ -10,6 +10,12 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/), [
 
 Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń laserowych oraz kosmetycznych.
 
+Prawo i bezpieczeństwo.2026-12-03
+
+## [Sanepid, CE i MDR: dokumentacja lasera.](https://lasertechservice.pl/blog/sanepid-mdr-dokumentacja-lasera/)
+
+Jak przygotować gabinet depilacji laserowej do kontroli Sanepidu? Dokumentacja CE i MDR, wymagania prawne, serwis urządzeń oraz praktyczna lista kontrolna.
+
 Koszty serwisu2026-12-02
 
 ## [Naprawa urządzenia czy zakup nowego?](https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/)
@@ -300,6 +306,7 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [Kontrola Sanepidu w gabinecie depilacji laserowej: wymagania prawne, dokumentacja CE i MDR oraz przygotowanie urządzenia](https://lasertechservice.pl/blog/sanepid-mdr-dokumentacja-lasera/)
 - [Naprawiać stare urządzenie kosmetyczne czy kupić nowe?](https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/)
 - [Woda, filtry i stabilizator napięcia: 5 błędów, które niszczą moduł diodowy lasera](https://lasertechservice.pl/blog/woda-filtry-serwis-lasera-diodowego/)
 - [Ile kosztuje przestój lasera kosmetycznego? Kiedy serwis z dojazdem jest bardziej opłacalny?](https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/)

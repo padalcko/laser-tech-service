@@ -1,14 +1,14 @@
 {
   "status": "PASS",
-  "source_pages": 331,
-  "dist_pages": 331,
+  "source_pages": 334,
+  "dist_pages": 334,
   "languages": {
-    "pl": 111,
-    "en": 110,
-    "ru": 110
+    "pl": 112,
+    "en": 111,
+    "ru": 111
   },
-  "public_files": 2036,
-  "sitemap_urls": 330,
+  "public_files": 2044,
+  "sitemap_urls": 333,
   "missing_pages": [],
   "dist_only_pages": [],
   "pages": [
@@ -396,6 +396,16 @@
       "source": "blog/przegrzewanie-glowicy-lasera-zbyt-dlugie-przewody/index.html",
       "dist": true,
       "url": "/blog/przegrzewanie-glowicy-lasera-zbyt-dlugie-przewody/",
+      "language": "pl",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
+      "source": "blog/sanepid-mdr-dokumentacja-lasera/index.html",
+      "dist": true,
+      "url": "/blog/sanepid-mdr-dokumentacja-lasera/",
       "language": "pl",
       "seo_preserved": true,
       "noindex": false,
@@ -886,6 +896,16 @@
       "source": "en/blog/risks-of-replacing-laser-seals-yourself/index.html",
       "dist": true,
       "url": "/en/blog/risks-of-replacing-laser-seals-yourself/",
+      "language": "en",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
+      "source": "en/blog/sanitary-inspection-mdr-laser-documentation/index.html",
+      "dist": true,
+      "url": "/en/blog/sanitary-inspection-mdr-laser-documentation/",
       "language": "en",
       "seo_preserved": true,
       "noindex": false,
@@ -2426,6 +2446,16 @@
       "source": "ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/index.html",
       "dist": true,
       "url": "/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/",
+      "language": "ru",
+      "seo_preserved": true,
+      "noindex": false,
+      "assets_and_links": true,
+      "status": "ready"
+    },
+    {
+      "source": "ru/blog/sanepid-mdr-dokumentatsiya-lazera/index.html",
+      "dist": true,
+      "url": "/ru/blog/sanepid-mdr-dokumentatsiya-lazera/",
       "language": "ru",
       "seo_preserved": true,
       "noindex": false,

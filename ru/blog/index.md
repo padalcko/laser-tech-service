@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Законодательство и безопасность.2026-12-03
+
+## [Sanepid, CE и MDR: документы на лазер.](https://lasertechservice.pl/ru/blog/sanepid-mdr-dokumentatsiya-lazera/)
+
+Как подготовить кабинет лазерной эпиляции к проверке Sanepid в Польше. Документация CE и MDR, законодательство, обслуживание оборудования и чек-лист.
+
 Стоимость сервиса2026-12-02
 
 ## [Ремонт аппарата или покупка нового?](https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/)
@@ -300,6 +306,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Проверка Sanepid в кабинете лазерной эпиляции в Польше: требования законодательства, документация CE и MDR](https://lasertechservice.pl/ru/blog/sanepid-mdr-dokumentatsiya-lazera/)
 - [Ремонтировать старый косметологический аппарат или купить новый?](https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/)
 - [Вода, фильтры и стабилизатор напряжения: 5 ошибок, которые разрушают диодный стек лазера](https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/)
 - [Сколько стоит простой косметологического лазера? Когда выездной ремонт выгоднее?](https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/)

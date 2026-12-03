@@ -60,5 +60,14 @@
       "en": "Dmitry Zaytsev"
     },
     "show_publication_date": true
+  },
+  "blog:sanepid-mdr-dokumentacja-lasera": {
+    "author": "dmytro",
+    "names": {
+      "pl": "Dmitrij Zajcew",
+      "ru": "Дмитрий Зайцев",
+      "en": "Dmitry Zaytsev"
+    },
+    "signature_location": "Wrocław, 2026"
   }
 }

@@ -2183,6 +2183,26 @@
           "status": "published"
         }
       }
+    },
+    {
+      "id": "blog:sanepid-mdr-dokumentacja-lasera",
+      "type": "article",
+      "x_default": "/blog/sanepid-mdr-dokumentacja-lasera/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/sanepid-mdr-dokumentacja-lasera/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/sanepid-mdr-dokumentatsiya-lazera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/sanitary-inspection-mdr-laser-documentation/",
+          "status": "published"
+        }
+      }
     }
   ]
 }

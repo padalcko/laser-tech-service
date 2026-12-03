@@ -47,13 +47,44 @@
 .service-landing .service-card-heading > span { min-width: 0; }
 
 /* Related reading: gold globe marks each clickable resource. */
-.service-landing .service-related-links { list-style: none; padding: 0; }
+.service-landing .service-related-links,
+.lts-resource-list { list-style: none; padding: 0; }
 .service-landing .service-related-links li { margin-bottom: 18px; }
-.service-landing .service-related-links a { display: inline-flex; align-items: flex-start; gap: 12px; min-height: 44px; padding: 8px 0; line-height: 1.6; }
-.service-landing .service-link-icon { flex: 0 0 22px; width: 22px; height: 22px; margin-top: 2px; color: var(--gold-dark); }
-.service-landing .service-related-links a span { min-width: 0; }
+.service-landing .service-related-links a,
+.lts-resource-list .lts-resource-link { display: inline-flex; align-items: flex-start; gap: 12px; min-height: 44px; padding: 8px 0; line-height: 1.6; }
+.service-landing .service-link-icon,
+.lts-resource-list .service-link-icon { flex: 0 0 22px; width: 22px; height: 22px; margin-top: 2px; color: var(--gold-dark); }
+.service-landing .service-related-links a span,
+.lts-resource-link__text { min-width: 0; }
 .service-landing .service-related-links a:hover span,
-.service-landing .service-related-links a:focus-visible span { text-decoration: underline; text-underline-offset: 4px; }
+.service-landing .service-related-links a:focus-visible span,
+.lts-resource-link:hover .lts-resource-link__text,
+.lts-resource-link:focus-visible .lts-resource-link__text { text-decoration: underline; text-underline-offset: 4px; }
+
+.lts-resource-list > li,
+.article-content .lts-resource-list > li {
+  margin: 0;
+  padding: 0;
+}
+
+.lts-resource-list > li + li,
+.article-content .lts-resource-list > li + li { margin-top: 10px; }
+.lts-resource-list > li::before,
+.article-content .lts-resource-list > li::before { content: none; }
+
+.lts-resource-list .lts-resource-link {
+  max-width: 100%;
+  text-decoration: none;
+}
+
+.lts-resource-link__text,
+.lts-inline-link { overflow-wrap: anywhere; }
+
+.lts-inline-link:focus-visible,
+.lts-resource-link:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
 
 /* B2B select matches the existing form inputs. */
 .b2b-landing .article-service-form__field select { width: 100%; min-width: 0; min-height: 52px; padding: 0 16px; border: 1px solid rgba(255, 255, 255, 0.13); border-radius: var(--radius-sm); background: var(--black-card); color: var(--white); font: inherit; font-size: 15px; }

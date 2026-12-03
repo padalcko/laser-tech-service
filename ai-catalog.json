@@ -1675,6 +1675,32 @@
       ]
     },
     {
+      "id": "article:blog:sanepid-mdr-dokumentacja-lasera",
+      "title": "Kontrola Sanepidu w gabinecie depilacji laserowej: wymagania prawne, dokumentacja CE i MDR oraz przygotowanie urządzenia",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/sanepid-mdr-dokumentacja-lasera/",
+      "description": "Jak przygotować gabinet depilacji laserowej do kontroli Sanepidu? Dokumentacja CE i MDR, wymagania prawne, serwis urządzeń oraz praktyczna lista kontrolna.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        }
+      },
+      "topics": [],
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
       "id": "article:blog:serwis-glowicy-lasera-diodowego-szczelnosc-optyka",
       "title": "Serwis głowicy lasera diodowego – dlaczego szczelność i czysta optyka są tak ważne?",
       "language": "pl",
@@ -2382,6 +2408,32 @@
       "datePublished": "2026-10-05",
       "dateModified": "2026-10-05",
       "related_services": []
+    },
+    {
+      "id": "article:en:blog:sanitary-inspection-mdr-laser-documentation",
+      "title": "Sanitary inspections of laser hair removal clinics in Poland: legal requirements, CE and MDR documentation",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/sanitary-inspection-mdr-laser-documentation/",
+      "description": "Prepare your laser hair removal clinic for a sanitary inspection in Poland. Learn about CE marking, MDR documentation, servicing and equipment safety.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        }
+      },
+      "topics": [],
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
     },
     {
       "id": "article:en:blog:scheduled-diode-laser-maintenance",
@@ -3102,6 +3154,32 @@
       "related_services": [
         "service:uslugi:regeneracja-glowic-i-manipulatorow",
         "service:uslugi:serwis-ipl"
+      ]
+    },
+    {
+      "id": "article:ru:blog:sanepid-mdr-dokumentatsiya-lazera",
+      "title": "Проверка Sanepid в кабинете лазерной эпиляции в Польше: требования законодательства, документация CE и MDR",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/sanepid-mdr-dokumentatsiya-lazera/",
+      "description": "Как подготовить кабинет лазерной эпиляции к проверке Sanepid в Польше. Документация CE и MDR, законодательство, обслуживание оборудования и чек-лист.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        }
+      },
+      "topics": [],
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
       ]
     },
     {
@@ -5835,6 +5913,7 @@
       "https://lasertechservice.pl/blog/pomiar-mocy-lasera-laserpoint/": "https://lasertechservice.pl/blog/pomiar-mocy-lasera-laserpoint/index.md",
       "https://lasertechservice.pl/blog/przeglad-techniczny-lasera-diodowego-checklista/": "https://lasertechservice.pl/blog/przeglad-techniczny-lasera-diodowego-checklista/index.md",
       "https://lasertechservice.pl/blog/przegrzewanie-glowicy-lasera-zbyt-dlugie-przewody/": "https://lasertechservice.pl/blog/przegrzewanie-glowicy-lasera-zbyt-dlugie-przewody/index.md",
+      "https://lasertechservice.pl/blog/sanepid-mdr-dokumentacja-lasera/": "https://lasertechservice.pl/blog/sanepid-mdr-dokumentacja-lasera/index.md",
       "https://lasertechservice.pl/blog/serwis-glowicy-lasera-diodowego-szczelnosc-optyka/": "https://lasertechservice.pl/blog/serwis-glowicy-lasera-diodowego-szczelnosc-optyka/index.md",
       "https://lasertechservice.pl/blog/serwis-laserow-przemyslowych-i-technicznych/": "https://lasertechservice.pl/blog/serwis-laserow-przemyslowych-i-technicznych/index.md",
       "https://lasertechservice.pl/blog/smartpuls-ipl-linux-30000-impulsow/": "https://lasertechservice.pl/blog/smartpuls-ipl-linux-30000-impulsow/index.md",
@@ -5885,6 +5964,7 @@
       "https://lasertechservice.pl/en/blog/professional-aesthetic-equipment-service/": "https://lasertechservice.pl/en/blog/professional-aesthetic-equipment-service/index.md",
       "https://lasertechservice.pl/en/blog/repair-old-aesthetic-equipment-or-buy-new/": "https://lasertechservice.pl/en/blog/repair-old-aesthetic-equipment-or-buy-new/index.md",
       "https://lasertechservice.pl/en/blog/risks-of-replacing-laser-seals-yourself/": "https://lasertechservice.pl/en/blog/risks-of-replacing-laser-seals-yourself/index.md",
+      "https://lasertechservice.pl/en/blog/sanitary-inspection-mdr-laser-documentation/": "https://lasertechservice.pl/en/blog/sanitary-inspection-mdr-laser-documentation/index.md",
       "https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/": "https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/index.md",
       "https://lasertechservice.pl/en/blog/smartpuls-ipl-linux-30000-pulses/": "https://lasertechservice.pl/en/blog/smartpuls-ipl-linux-30000-pulses/index.md",
       "https://lasertechservice.pl/en/blog/used-aesthetic-laser-pre-purchase-inspection/": "https://lasertechservice.pl/en/blog/used-aesthetic-laser-pre-purchase-inspection/index.md",
@@ -6038,6 +6118,7 @@
       "https://lasertechservice.pl/ru/blog/povrezhdennyj-kabel-manipuly/": "https://lasertechservice.pl/ru/blog/povrezhdennyj-kabel-manipuly/index.md",
       "https://lasertechservice.pl/ru/blog/proverka-bu-lazera-pered-pokupkoy/": "https://lasertechservice.pl/ru/blog/proverka-bu-lazera-pered-pokupkoy/index.md",
       "https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/": "https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/index.md",
+      "https://lasertechservice.pl/ru/blog/sanepid-mdr-dokumentatsiya-lazera/": "https://lasertechservice.pl/ru/blog/sanepid-mdr-dokumentatsiya-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/servis-promyshlennyh-i-tehnicheskih-lazerov/": "https://lasertechservice.pl/ru/blog/servis-promyshlennyh-i-tehnicheskih-lazerov/index.md",
       "https://lasertechservice.pl/ru/blog/sgorel-lazernyy-diod-remont-manipuly/": "https://lasertechservice.pl/ru/blog/sgorel-lazernyy-diod-remont-manipuly/index.md",
       "https://lasertechservice.pl/ru/blog/sistema-ohlazhdeniya-primelase-hr-excellence/": "https://lasertechservice.pl/ru/blog/sistema-ohlazhdeniya-primelase-hr-excellence/index.md",
@@ -6128,5 +6209,5 @@
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
     }
   },
-  "generated_at": "2026-12-02T08:14:25Z"
+  "generated_at": "2026-12-03T11:40:07Z"
 }
