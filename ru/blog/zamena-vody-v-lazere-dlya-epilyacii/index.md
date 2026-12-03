@@ -98,7 +98,7 @@ Laser Tech Service выполнил [сервис лазера для эпиля
 
 ## Связанные работы
 
-- [Сервис лазера для эпиляции — техническое обслуживание аппарата](https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/)
+- [Ремонт питания и техническое обслуживание лазера для эпиляции в Варшаве](https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/)
 
 ## Связанные статьи
 

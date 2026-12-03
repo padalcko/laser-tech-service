@@ -98,7 +98,7 @@ If the problem concerns the handpiece contact surface, also read [how a Peltier 
 
 ## Related repairs
 
-- [Hair removal laser servicing — technical maintenance](https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/)
+- [Hair removal laser power supply repair and maintenance in Warsaw](https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/)
 
 ## Related articles
 

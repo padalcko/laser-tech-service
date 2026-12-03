@@ -8,6 +8,8 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/wymiana-
 
 > Two independent faults in one device: Peltier module replacement, Nd:YAG handpiece repair and calibration. Work carried out by Laser Tech Service.
 
+Publication date: 2026-10-19
+
 Two independent faults in one device: Peltier module replacement, Nd:YAG handpiece repair and calibration. Work carried out by Laser Tech Service.
 
 ![Specialist wearing a Laser Tech Service shirt working on a dismantled Nd:YAG handpiece](https://lasertechservice.pl/img/realizacje/peltier-nd-yag/specjalista-laser-tech-service-naprawa-nd-yag.webp)
@@ -111,6 +113,10 @@ Replacing a faulty part without addressing the cause of its failure creates a ri
 - [Handpiece and applicator refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
 
 - [Maintenance](https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/)
+
+## Service summary
+
+**Service location:** Wrocław. The equipment was repaired in Wrocław, Poland.
 
 ## Service offerings
 

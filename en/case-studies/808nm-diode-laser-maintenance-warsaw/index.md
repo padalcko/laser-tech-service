@@ -134,6 +134,10 @@ Applying sealant to a joint in the laser handpiece housing
 
 - [Contact](https://lasertechservice.pl/en/contact/)
 
+## Service summary
+
+**Result:** Scheduled maintenance was completed, including coolant replacement, cleaning, diode power verification and handpiece sealing.
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)

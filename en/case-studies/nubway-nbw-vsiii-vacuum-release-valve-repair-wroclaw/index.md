@@ -83,6 +83,12 @@ contact@lasertechservice.pl
 
 - [Contact](https://lasertechservice.pl/en/contact/)
 
+## Service summary
+
+**Fault:** Handpiece suction was insufficient.
+
+**Work performed:** The valve was removed, cleaned and restored to operation without replacement.
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)

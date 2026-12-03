@@ -10,6 +10,8 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Autor: Laser Tech Service
 
+Data publikacji: 2026-09-07
+
 Multipolar RF
 
 Wyjazdowy serwis urządzenia kosmetologicznego w studio beauty w Lublinie. Klient zgłosił bardzo słabe podciśnienie oraz brak nagrzewania elementu RF. Diagnostyka wykazała dwie niezależne usterki: nieszczelność uszkodzonej pompy oraz uszkodzony styk w złączu RF.
@@ -131,6 +133,10 @@ Tak. W zależności od rodzaju urządzenia oraz charakteru usterki możliwa jest
 Opisz usterkę, podaj nazwę urządzenia i wyślij nam zdjęcia lub film. Sprawdzimy, w jaki sposób możemy pomóc.
 
 [Zadzwoń](tel:+48790402597) [WhatsApp](https://wa.me/48790402597) [Kontakt](https://lasertechservice.pl/kontakt/)
+
+## Informacje o realizacji
+
+**Rezultat:** Przywrócono szczelność pompy oraz działanie elementu RF.
 
 ## Usługi serwisowe
 

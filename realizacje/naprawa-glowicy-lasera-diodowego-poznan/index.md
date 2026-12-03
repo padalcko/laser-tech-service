@@ -8,6 +8,10 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 > Naprawa głowicy lasera diodowego w Poznaniu. Wymiana przewodu zasilającego, naprawa przycisku i pomiar energii laserowej. Serwis z dojazdem w 2,5 godziny.
 
+Autor: Dmitrij Zajcew
+
+Data publikacji: 2026-11-30
+
 laser diodowy do depilacji
 
 Właścicielka gabinetu kosmetologicznego w Poznaniu zgłosiła problem z działaniem głowicy lasera diodowego. Przycisk aktywacji reagował nieregularnie na naciskanie, a urządzenie nie pracowało prawidłowo.
@@ -111,6 +115,10 @@ Więcej informacji o kosztach przestoju urządzenia i opłacalności serwisu z d
 - [LaserPoint](https://lasertechservice.pl/blog/pomiar-mocy-lasera-laserpoint/)
 
 - [Regularny serwis](https://lasertechservice.pl/blog/planowy-przeglad-lasera-diodowego-dlaczego-to-wazne/)
+
+## Informacje o realizacji
+
+**Usterka:** Uszkodzony był przewód sygnałowy przycisku aktywacji, a przewód zasilający moduł diodowy był przerwany.
 
 ## Usługi serwisowe
 

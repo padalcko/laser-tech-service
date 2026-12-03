@@ -70,6 +70,12 @@ Where do the LSO Medical and OSYRIS names come from? Read [the history of the Ph
 
 Our work scope is described on the [laser equipment servicing page for Wrocław](https://lasertechservice.pl/en/services/).
 
+## Service summary
+
+**Service location:** Wrocław · Denica clinic
+
+**Result:** Scheduled technical maintenance was successfully completed. The work performed was recorded in the equipment service logbook. The customer was satisfied with the service.
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)

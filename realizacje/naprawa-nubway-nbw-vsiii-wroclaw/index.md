@@ -10,6 +10,8 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Autor: Laser Tech Service
 
+Data publikacji: 2026-08-27
+
 NUBWAY NBW-VSIII 5D
 
 Kompleksowa diagnostyka i naprawa urządzenia wykonana bezpośrednio w studiu rehabilitacji we Wrocławiu. Zakres prac obejmował wymianę przewodów układu podciśnienia, naprawę elementu odpowiedzialnego za wytwarzanie podciśnienia, naprawę elementu RF odpowiedzialnego za nagrzewanie oraz dokładne czyszczenie urządzenia.
@@ -153,6 +155,16 @@ Tak. Diagnostykujemy elementy systemów RF, w tym podzespoły związane z funkcj
 ### Czy serwisujecie urządzenia bezpośrednio u klienta?
 
 Tak, jeżeli charakter urządzenia i zakres prac pozwalają na wykonanie diagnostyki lub naprawy na miejscu. Ta realizacja została wykonana bezpośrednio w studiu rehabilitacji we Wrocławiu.
+
+## Informacje o realizacji
+
+**Miejsce realizacji:** Wrocław
+
+**Usterka:** Nieprawidłowa praca układu pompowego i podciśnienia oraz zanieczyszczenie przewodów wewnętrznych urządzenia.
+
+**Wykonane prace:** Przeprowadzono diagnostykę układu pompowego, wymianę uszkodzonych elementów, czyszczenie przewodów oraz naprawę układu podciśnienia i elementu RF.
+
+**Rezultat:** Wykonano naprawę układu pompowego i podciśnienia oraz oczyszczono wewnętrzne przewody urządzenia.
 
 ## Usługi serwisowe
 

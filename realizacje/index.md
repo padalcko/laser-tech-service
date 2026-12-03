@@ -240,9 +240,9 @@ Pilna naprawa urządzenia do masażu RSL w Warszawie. Naprawa przewodu manipulat
 
 laser do depilacji
 
-## [Serwis lasera do depilacji – przegląd techniczny urządzenia](https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/)
+## [Naprawa zasilania lasera w Warszawie](https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/)
 
-Serwis lasera do depilacji. Przegląd techniczny i znaczenie regularnej konserwacji urządzeń laserowych. Laser Tech Service.
+Urządzenie nie uruchamiało się. Przeprowadzono diagnostykę układu zasilania, wymieniono bezpieczniki oraz wyłącznik automatyczny. Wykonano również okresowy przegląd techniczny urządzenia.
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/)
 
@@ -270,9 +270,9 @@ Nieprawidłowo założona uszczelka doprowadziła do zalania modułu. Zobacz usz
 
 GME EXSYS 308Kontrola serwisowa
 
-## [GME ExSys 308 — kontrola serwisowa i test działania](https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/)
+## [GME ExSys 308 — naprawa okablowania manipuły](https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/)
 
-Kontrola aparatu i manipuły GME ExSys 308, zdjęcia oraz film z testu. Wyjaśniamy również technologię EPL i przeznaczenie systemu UVB.
+Manipuła urządzenia nie działała prawidłowo. Przeprowadzono diagnostykę urządzenia i manipuły oraz wymieniono przewody wewnątrz manipuły.
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/)
 
@@ -360,9 +360,9 @@ Kompleksowa diagnostyka urządzenia Cavi Shape Advanced. Nie działały trzy gł
 
 LASER DIODOWY Wrocław
 
-## [Serwis lasera diodowego – wymiana głowicy we Wrocławiu](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
+## [Naprawa okablowania głowicy we Wrocławiu](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
 
-Kompleksowa obsługa techniczna lasera diodowego do depilacji. Wymiana głowicy zabiegowej, czyszczenie urządzenia oraz końcowa kontrola działania.
+Manipuła lasera diodowego nie działała. Wymieniono przewody wewnątrz manipuły oraz przeprowadzono czynności serwisowe urządzenia.
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
 
@@ -400,9 +400,9 @@ Kompleksowy serwis urządzenia NUBWAY NBW-VSIII 5D w studiu rehabilitacji we Wro
 
 Laser ND:YAG Serwis
 
-## [Serwis lasera do usuwania tatuażu – wymiana filtra](https://lasertechservice.pl/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)
+## [Naprawa lasera Nd:YAG — wymiana kryształu](https://lasertechservice.pl/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)
 
-Diagnostyka urządzenia wykazała problem wymagający wymiany elementu układu. Zobacz przebieg wykonanej naprawy oraz efekt prac serwisowych.
+Urządzenie utraciło moc wyjściową. Stwierdzono uszkodzenie kryształu laserowego. Wymieniono uszkodzony kryształ laserowy. Przeprowadzono również przegląd techniczny, czyszczenie urządzenia oraz wymianę filtra.
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)
 
@@ -450,10 +450,10 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 - [Naprawa Lumenis LightSheer DESIRE w Oleśnicy – wyciek płynu i awaria układu chłodzenia](https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/)
 - [Wymiana wentylatorów chłodzenia lasera i konserwacja urządzenia — Wrocław](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)
 - [Pilna naprawa urządzenia do masażu RSL w Warszawie – naprawa przewodu i wymiana złącza](https://lasertechservice.pl/realizacje/naprawa-rsl-masaz-warszawa/)
-- [Serwis lasera do depilacji – przegląd techniczny urządzenia](https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/)
+- [Naprawa zasilania i przegląd lasera do depilacji w Warszawie](https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/)
 - [Pilna naprawa lasera CO₂ w Poznaniu — serwis u klienta](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)
 - [Wymiana modułu diodowego lasera po zalaniu – Poznań](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
-- [GME ExSys 308 — kontrola serwisowa i test działania](https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/)
+- [GME ExSys 308 — naprawa okablowania manipuły](https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/)
 - [Przegląd i serwis Pharaon 1470 — Wrocław](https://lasertechservice.pl/realizacje/przeglad-serwis-pharaon-1470-wroclaw/)
 - [Beauty Planet 3D Contour — wymiana przewodu zasilającego manipułę we Wrocławiu](https://lasertechservice.pl/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/)
 - [3000 NAIN — diagnostyka i naprawa bloku zasilania](https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/)
@@ -462,8 +462,8 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 - [Naprawa Alma Accent – wymiana przewodu układu chłodzenia głowicy RF](https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/)
 - [Serwis głowicy lasera diodowego – czyszczenie i przywrócenie szczelności](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
 - [Serwis Cavi Shape Advanced – naprawa RF, podczerwieni i ultradźwięków](https://lasertechservice.pl/realizacje/serwis-cavi-shape-advanced-wroclaw/)
-- [Serwis lasera diodowego – wymiana głowicy i obsługa techniczna](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
+- [Serwis lasera diodowego — naprawa okablowania głowicy](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
 - [Serwis HIFU KIMED K1-W1601 – naprawa głowicy i obsługa techniczna](https://lasertechservice.pl/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/)
 - [Naprawa urządzenia Multipolar RF w Lublinie](https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/)
 - [Naprawa NUBWAY NBW-VSIII – serwis RF i układu podciśnienia](https://lasertechservice.pl/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)
-- [Serwis lasera ND:YAG do usuwania tatuażu](https://lasertechservice.pl/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)
+- [Naprawa lasera Nd:YAG — wymiana kryształu i przegląd](https://lasertechservice.pl/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)

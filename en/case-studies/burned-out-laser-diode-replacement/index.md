@@ -8,6 +8,8 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/wymiana-
 
 > Laser Tech Service replaced a burned-out diode: the handpiece was disassembled, the failed diode removed and a working replacement installed. It works again.
 
+Publication date: 2026-10-26
+
 A laser handpiece with a burned-out laser diode was brought to Laser Tech Service for repair. The damaged diode had caused the handpiece to stop working.
 
 ![Separate laser diode module beside the open handpiece](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/wymiana-spalonej-diody-laserowej.webp)
@@ -41,6 +43,12 @@ Following the diode replacement, the laser handpiece was operational again.
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 
 [Burned-Out Laser Diode: Do You Need to Replace the Entire Handpiece?](https://lasertechservice.pl/en/blog/burned-out-laser-diode-handpiece-repair/)
+
+## Service summary
+
+**Service location:** Poznań. The laser handpiece was repaired in Poznań, Poland.
+
+**Work performed:** The handpiece was disassembled, the failed diode removed, and a working replacement installed.
 
 ## Service offerings
 

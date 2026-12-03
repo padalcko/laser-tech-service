@@ -1,14 +1,18 @@
 #!/usr/bin/env python3
-from decimal import Decimal
 """Generate the custom AI catalog from sitemap-listed canonical HTML (stdlib only)."""
 import argparse
+from collections import defaultdict
+from decimal import Decimal
 import datetime as dt
 import hashlib
 import importlib.util
 import json
 import re
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import urlsplit
+
+from ai_case_data import PROMO, catalog_case, clean_text, localized_excerpts, sync_cities, technical_nodes
+from ai_service_topics import article_services
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('ai_search', ROOT / 'scripts/build-ai-search.py')
@@ -41,36 +45,46 @@ def body_nodes(page):
     return list(main.all()) if main else []
 
 
-def headings_content(page, pattern):
-    """Only explicit body section headings; never nav/footer or arbitrary text."""
-    result = []
-    for heading in body_nodes(page):
-        if heading.tag not in ('h2', 'h3') or not re.match(pattern, heading.text(), re.I):
+SCOPE = re.compile(
+    r'^(?:Co obejmuje|Zakres|Что (?:входит|включает сотрудничество)|'
+    r'What (?:is included|we do|does|do)|Service scope|CO₂ laser service scope)', re.I,
+)
+
+
+def scope_sections(page):
+    root = next(n for n in page['tags'] if n.tag == 'main')
+    for section in technical_nodes(root):
+        if section.tag != 'section':
             continue
-        siblings = heading.parent.children
-        for n in siblings[siblings.index(heading) + 1:]:
-            if n.tag in ('h2', 'h3'):
-                break
-            if n.tag == 'p':
-                result.append(n.text())
-            elif n.tag in ('ul', 'ol'):
-                result.extend(x.text() for x in n.all('li'))
-    return list(dict.fromkeys(result))
+        headings = [n for n in technical_nodes(section) if n.tag in ('h2', 'h3') and clean_text(n.text())]
+        cards = [n for n in headings if n.tag == 'h3']
+        if not cards:
+            continue
+        signature = tuple(
+            next((icon.attrs.get('href') or icon.attrs.get('xlink:href') for icon in n.all('use')), None)
+            for n in cards
+        )
+        labelled = any(n.tag == 'h2' and SCOPE.search(n.text()) for n in headings)
+        yield labelled, signature, [n.text() for n in cards]
 
 
-def facts(page):
-    out = {}
-    for n in body_nodes(page):
-        if n.has('case-info__item'):
-            label = next((x.text() for x in n.all('span')), '')
-            value = next((x.text() for x in n.all('strong')), '')
-            if label and value:
-                out[label.lower().strip(': ')] = value
-    return out
+def available_work(pair):
+    scopes = {lang: list(scope_sections(page)) for lang, page in pair.items()}
+    signatures = {signature for sections in scopes.values() for labelled, signature, _ in sections
+                  if labelled and all(signature)}
+    return {
+        lang: next((text for labelled, _, text in sections if labelled),
+                   next((text for _, signature, text in sections if signature in signatures), []))
+        for lang, sections in scopes.items()
+    }
 
 
-def field(values, labels):
-    return next((values[k] for k in labels if k in values), None)
+def terminology(text):
+    if not isinstance(text, str):
+        return text
+    text = re.sub(r'(?<![\w-])ND:YAG(?![\w-])', 'Nd:YAG', text, flags=re.I)
+    text = re.sub(r'(?<![\w-])CO2(?![\w-])', 'CO₂', text, flags=re.I)
+    return re.sub(r'(?<![\w-])peltier(?![\w-])', 'Peltier', text, flags=re.I)
 
 
 def category(text):
@@ -107,7 +121,7 @@ def price(page):
     hero = next(n for n in body_nodes(page) if n.tag == 'header')
     return {'amount': int(amount) if amount == amount.to_integral_value() else float(amount), 'currency': currency,
             'type': 'starting_from', 'source_text': values[0],
-            'conditions': [n.text() for n in hero.all('p') if n.has('price-note')],
+            'conditions': [terminology(n.text()) for n in hero.all('p') if n.has('price-note')],
             'source_url': page['canonical']}
 
 
@@ -130,21 +144,26 @@ def build(pages):
         primary = pair.get('pl', p)['canonical']
         sid = identifier('service', primary)
         record = {'id': sid, 'equipment_category': category(pair.get('pl', p)['title']), 'primary_url': primary, 'localizations': {}}
+        work = available_work(pair)
         for lang, peer in sorted(pair.items()):
             seen.add(peer['canonical']); service_ids[peer['canonical']] = sid
             service = schema(peer, {'Service'})
-            scope = next((n for n in body_nodes(peer) if n.tag == 'section' and any(x.tag == 'h2' and re.match(r'^(?:Co obejmuje|Zakres|Что входит|What (?:is included|we do|does|do)|Service scope|CO₂ laser service scope)', x.text(), re.I) for x in n.all())), None)
-            record['localizations'][lang] = {'name': peer['title'], 'description': service.get('description', peer['meta'].get('description', '')),
+            record['localizations'][lang] = {
+                'name': terminology(peer['title']),
+                'description': terminology(service.get('description', peer['meta'].get('description', ''))),
                 'url': peer['canonical'], 'starting_price': price(peer),
-                'available_work': [n.text() for n in scope.all('h3')] if scope else []}
+                'available_work': [terminology(value) for value in work[lang]],
+            }
         services.append(record)
     articles, cases = [], []
+    article_groups, case_groups = defaultdict(list), defaultdict(list)
+    excerpts = localized_excerpts(ROOT / 'scripts/service-cases.json', pages)
     for p in pages:
         if p['kind'] not in ('article', 'case'):
             continue
         meta = schema(p, {'Article', 'BlogPosting'})
-        record = {'id': identifier(p['kind'], p['canonical']), 'title': p['title'], 'language': p['lang'],
-                  'canonical_url': p['canonical'], 'description': meta.get('description', p['meta'].get('description', ''))}
+        record = {'id': identifier(p['kind'], p['canonical']), 'title': terminology(p['title']), 'language': p['lang'],
+                  'canonical_url': p['canonical'], 'description': terminology(meta.get('description', p['meta'].get('description', '')))}
         include_metadata = p['route_group'].get('include_publication_metadata')
         if include_metadata and meta.get('author'):
             record['author'] = meta['author']
@@ -152,27 +171,26 @@ def build(pages):
             record['topics'] = meta.get('articleSection', meta.get('keywords', [])) or list(dict.fromkeys(n.text() for n in body_nodes(p) if n.has('article-category')))
             if isinstance(record['topics'], str):
                 record['topics'] = [record['topics']]
-        if include_metadata or p['kind'] == 'article':
-            for key in ('datePublished', 'dateModified'):
-                if meta.get(key):
-                    record[key] = meta[key]
+            record['topics'] = [terminology(value) for value in record['topics']]
+        for key in ('datePublished', 'dateModified'):
+            if meta.get(key):
+                record[key] = meta[key]
         if p['kind'] == 'article':
-            links = {urljoin(p['canonical'], n.attrs.get('href', '')).split('#')[0] for n in body_nodes(p) if n.tag == 'a'}
-            record['related_services'] = sorted({service_ids[u] for u in links if u in service_ids})
+            article_groups[p['group_id']].append((p, meta, record))
             articles.append(record)
         else:
-            info = facts(p)
-            about = meta.get('about', {})
-            record.update(city=field(info, ['miasto', 'lokalizacja', 'город', 'место', 'city', 'location']),
-                          equipment_type=field(info, ['urządzenie', 'typ urządzenia', 'оборудование', 'тип оборудования', 'equipment', 'equipment type', 'device']),
-                          equipment=about if about else None,
-                          fault=headings_content(p, r'^(?:Problem|Objaw|Usterka|Неисправност|Проблем|Симптом|Fault|Symptom)'),
-                          performed_work=headings_content(p, r'^(?:Naprawa|Wykonane prace|Zakres (?:prac|naprawy)|Repair|Work performed|Ремонт|Выполненные работы|Что (?:сделали|было сделано))'),
-                          result=headings_content(p, r'^(?:Result|Outcome|Rezultat|Efekt|Wynik|Результат|Итог)'))
-            if not record['fault']:
-                fault = field(info, ['problem', 'usterka', 'проблема', 'неисправность', 'fault', 'symptom'])
-                record['fault'] = [fault] if fault else []
+            local_excerpt = excerpts[p['group_id']].get(p['lang'], {})
+            record.update(catalog_case(p, meta, local_excerpt))
+            for key in ('fault', 'performed_work', 'result'):
+                record[key] = [terminology(value) for value in record[key]]
+            record['equipment_type'] = terminology(record['equipment_type'])
+            case_groups[p['group_id']].append(record)
             cases.append(record)
+    sync_cities(case_groups)
+    related = article_services(article_groups, services, service_ids)
+    for group, translations in article_groups.items():
+        for _, _, record in translations:
+            record['related_services'] = related[group]
     error_codes = []
     for p in pages:
         if p['page_type'] != 'error-codes':
@@ -228,6 +246,48 @@ def validate(catalog, pages):
     return True
 
 
+def change_summary(previous, current):
+    fields = ('city', 'fault', 'performed_work', 'result')
+    old_cases = {r['id']: r for r in previous.get('case_studies', [])}
+    old_articles = {r['id']: r for r in previous.get('articles', [])}
+    old_services = {r['id']: r for r in previous.get('services', [])}
+    filled = dict.fromkeys(fields, 0)
+    empty = dict.fromkeys(fields, 0)
+    removed_cta = 0
+    for case in current['case_studies']:
+        old = old_cases.get(case['id'], {})
+        for key in fields:
+            before = old.get(key)
+            if isinstance(before, list):
+                removed_cta += sum(bool(PROMO.search(value)) and value not in case[key] for value in before)
+                before = [value for value in before if clean_text(value)]
+            filled[key] += bool(case[key]) and not before
+            empty[key] += not case[key]
+    for service in current['services']:
+        for language, scope in service['localizations'].items():
+            old_scope = old_services.get(service['id'], {}).get('localizations', {}).get(language, {})
+            removed_cta += sum(bool(PROMO.search(value)) and value not in scope['available_work']
+                               for value in old_scope.get('available_work', []))
+    return {
+        'removed_cta_fragments': removed_cta,
+        'filled_case_fields': filled,
+        'empty_case_fields': empty,
+        'articles_with_added_service_ids': sum(
+            bool(set(r['related_services']) - set(old_articles.get(r['id'], {}).get('related_services', [])))
+            for r in current['articles']
+        ),
+        'articles_with_new_service_coverage': sum(
+            bool(r['related_services']) and not old_articles.get(r['id'], {}).get('related_services')
+            for r in current['articles']
+        ),
+        'ru_salon_chain_scope': next((
+            len(s['localizations'].get('ru', {}).get('available_work', []))
+            for s in current['services'] if s['id'] == 'service:uslugi:serwis-dla-sieci-salonow'
+        ), 0),
+        'error_code_entries': {r['language']: r['entry_count'] for r in current['error_codes']},
+    }
+
+
 def generate(check=False):
     pages = ai.discover()  # Fail closed on stale sitemap, missing HTML, noindex or canonical mismatch.
     content = build(pages)
@@ -243,7 +303,7 @@ def generate(check=False):
     stale = not TARGET.exists() or TARGET.read_text() != text
     if stale and not check:
         TARGET.write_text(text, encoding='utf-8')
-    print(json.dumps({'services':len(content['services']), 'articles':len(content['articles']), 'case_studies':len(content['case_studies']), 'stale':stale, 'sha256':hashlib.sha256(text.encode()).hexdigest()}))
+    print(json.dumps({'services':len(content['services']), 'articles':len(content['articles']), 'case_studies':len(content['case_studies']), 'stale':stale, 'sha256':hashlib.sha256(text.encode()).hexdigest(), **change_summary(previous, content)}))
     return stale
 
 

@@ -70,6 +70,12 @@ Skąd oznaczenia LSO Medical i OSYRIS? Przeczytaj [historię Pharaon 1470 i tech
 
 Zakres naszej pracy opisuje strona [serwisu urządzeń laserowych we Wrocławiu](https://lasertechservice.pl/uslugi/).
 
+## Informacje o realizacji
+
+**Miejsce realizacji:** Wrocław · klinika Denica
+
+**Rezultat:** Planowy przegląd techniczny zakończono pomyślnie. Wykonane czynności odnotowano w książce serwisowej urządzenia. Klient był zadowolony z przeprowadzonego serwisu.
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)

@@ -77,6 +77,10 @@ Serwis laserów, regeneracja laserów i naprawa laserów to usługi dobierane do
 
 [Naprawa układów chłodzenia](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
 
+## Informacje o realizacji
+
+**Rezultat:** Przywrócono cyrkulację płynu chłodzącego i sprawność urządzenia.
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)

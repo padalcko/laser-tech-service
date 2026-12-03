@@ -8,6 +8,8 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 > Serwis aparatu laserowego we Wrocławiu: diagnostyka niesprawnych wentylatorów, wymiana, usunięcie kurzu i przywrócenie działania chłodzenia.
 
+Data publikacji: 2026-10-12
+
 Aparat laserowy do zabiegów estetycznych · Wrocław
 
 Niewystarczające chłodzenie aparatu laserowego do zabiegów estetycznych wymagało interwencji u klienta we Wrocławiu. Diagnostyka wykazała niesprawne wentylatory i znaczne zabrudzenie wnętrza. Wymieniliśmy wentylatory, oczyściliśmy wewnętrzne komponenty i sprawdziliśmy pracę chłodzenia po naprawie.

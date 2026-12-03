@@ -166,6 +166,12 @@ Yes. As part of maintenance, we can inspect the reservoir and accessible water c
 
 Yes, where the equipment and work scope allow on-site servicing. This KIMED service was carried out at the customer's premises in Görlitz, Germany.
 
+## Service summary
+
+**Fault:** The HIFU handpiece was not functioning.
+
+**Result:** The reported handpiece fault was resolved.
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)

@@ -8,6 +8,10 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 > Planowy przegląd ESTELASE POWER P-808L: przedmuch, wymiana filtra i wody oraz sprawdzenie urządzenia. Zdjęcia i wideo z prac Laser Tech Service.
 
+Autor: Laser Tech Service
+
+Data publikacji: 2026-09-12
+
 ESTELASE POWER · P-808L · laser diodowy do depilacji
 
 W ramach planowego przeglądu wykonaliśmy przedmuch, wymianę filtra i wody. Po zakończeniu obsługi sprawdziliśmy działanie urządzenia. Zdjęcia i filmy pokazują wybrane etapy tej realizacji Laser Tech Service.
@@ -89,6 +93,16 @@ Laser Tech Service wykonuje przeglądy, konserwację i naprawy urządzeń lasero
 Przy zgłoszeniu podaj model aparatu oraz informację o ostatnim przeglądzie. Jeśli zauważasz zmiany w jego pracy, opisz je w wiadomości.
 
 [Poznaj zakres naszych usług →](https://lasertechservice.pl/uslugi/)
+
+## Informacje o realizacji
+
+**Miejsce realizacji:** Wrocław
+
+**Powód zgłoszenia:** Planowy przegląd techniczny i konserwacja urządzenia.
+
+**Wykonane prace:** Czyszczenie urządzenia, wymiana filtra oraz wody w układzie chłodzenia.
+
+**Rezultat:** Zakończono planowy przegląd techniczny, wymieniono filtr i wodę oraz oczyszczono urządzenie.
 
 ## Usługi serwisowe
 

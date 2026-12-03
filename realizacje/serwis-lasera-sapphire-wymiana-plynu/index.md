@@ -77,6 +77,12 @@ Ten wynik potwierdza sprawdzenie działania po obsłudze. Nie zastępuje raportu
 
 [Lasery dinozaury – dlaczego wiek urządzenia ma znaczenie dla skuteczności zabiegów?](https://lasertechservice.pl/blog/lasery-dinozaury-wiek-stan-techniczny/)
 
+## Informacje o realizacji
+
+**Miejsce realizacji:** Legnica
+
+**Rezultat:** Wymieniono płyn chłodzący. Po zakończeniu prac urządzenie działało prawidłowo.
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)

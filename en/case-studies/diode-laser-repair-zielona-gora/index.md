@@ -97,6 +97,10 @@ Phone: [+48 790 402 597](tel:+48790402597)
 
 - [Contact the service team](https://lasertechservice.pl/en/contact/)
 
+## Service summary
+
+**Fault:** The device would not enter normal operation because the water flow sensor was faulty.
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)

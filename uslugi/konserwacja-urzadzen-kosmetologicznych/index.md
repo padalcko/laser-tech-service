@@ -160,4 +160,4 @@ Diagnostyka jest bezpłatna przy zleceniu naprawy lub obsługi przez specjalist�
 
 ## Powiązane realizacje
 
-- [Serwis lasera do depilacji – przegląd techniczny urządzenia](https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/)
+- [Naprawa zasilania i przegląd lasera do depilacji w Warszawie](https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/)

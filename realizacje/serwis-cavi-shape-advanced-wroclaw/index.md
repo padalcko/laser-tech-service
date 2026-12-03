@@ -10,6 +10,8 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Autor: Laser Tech Service
 
+Data publikacji: 2026-09-07
+
 Cavi Shape Advanced
 
 Kompleksowa diagnostyka i naprawa urządzenia Cavi Shape Advanced we Wrocławiu. Urządzenie miało kilka niezależnych problemów: nie działały trzy głowice RF, nie działało światło podczerwone, a ultradźwięki pracowały nieprawidłowo.
@@ -159,6 +161,10 @@ Zajmujemy się między innymi diagnostyką elektroniki, płyt głównych, przewo
 Serwis znajduje się we Wrocławiu, a zlecenia realizujemy również dla klientów z całej Polski.
 
 [Zobacz zakres usług Laser Tech Service →](https://lasertechservice.pl/uslugi/)
+
+## Informacje o realizacji
+
+**Rezultat:** Przywrócono działanie trzech głowic RF oraz światła podczerwonego.
 
 ## Usługi serwisowe
 

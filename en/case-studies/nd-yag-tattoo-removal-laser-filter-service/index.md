@@ -1,14 +1,16 @@
-# Nd:YAG tattoo removal laser servicing
+# Nd:YAG laser repair — crystal replacement and maintenance
 
-HTML source: [Nd:YAG tattoo removal laser servicing](https://lasertechservice.pl/en/case-studies/nd-yag-tattoo-removal-laser-filter-service/)
+HTML source: [Nd:YAG laser repair — crystal replacement and maintenance](https://lasertechservice.pl/en/case-studies/nd-yag-tattoo-removal-laser-filter-service/)
 
 Language: English
 
 Other language version: [Polski](https://lasertechservice.pl/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/), [Русский](https://lasertechservice.pl/ru/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)
 
-> Diagnostics and servicing of an ML-ND YAG LASER A1 tattoo removal laser in Legnica. Device cleaning, cooling system maintenance and filter replacement.
+> The device lost output power due to a damaged laser crystal. Replacement of the damaged laser crystal, technical inspection, equipment cleaning and filter replacement.
 
 Author: Laser Tech Service
+
+Publication date: 2026-08-27
 
 ML-ND YAG LASER A1
 
@@ -129,6 +131,16 @@ A contaminated filter may restrict flow and worsen operating conditions for cool
 ### Do you service lasers at the customer's premises?
 
 Yes. On-site repair or maintenance feasibility depends on the device and required work.
+
+## Service summary
+
+**Service location:** Legnica
+
+**Fault:** The device lost output power due to a damaged laser crystal.
+
+**Work performed:** Replacement of the damaged laser crystal, technical inspection, equipment cleaning and filter replacement.
+
+**Result:** The damaged laser crystal was replaced, and the scheduled service work was completed.
 
 ## Service offerings
 

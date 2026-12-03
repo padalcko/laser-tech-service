@@ -36,7 +36,7 @@ Stawka orientacyjna. Ostateczny koszt przejazdu i liczbę rozliczanych kilometr�
 
 Wybierz kategorię urządzenia. Zakres naprawy i koszty części potwierdzamy indywidualnie.
 
-### ND:YAG / [IPL](https://lasertechservice.pl/uslugi/serwis-ipl/) / BBL
+### Nd:YAG / [IPL](https://lasertechservice.pl/uslugi/serwis-ipl/) / BBL
 
 Wymiana manipuły / głowicy
 

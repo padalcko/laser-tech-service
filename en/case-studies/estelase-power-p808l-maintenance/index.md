@@ -8,6 +8,10 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/przeglad
 
 > Scheduled ESTELASE POWER P-808L maintenance: air cleaning, filter and water replacement, and device checks. Photographs and video of Laser Tech Service work.
 
+Author: Laser Tech Service
+
+Publication date: 2026-09-12
+
 ESTELASE POWER · P-808L · diode laser for hair removal
 
 During scheduled maintenance, we carried out air cleaning and replaced the filter and water. We checked device operation afterwards. Photographs and videos show selected stages of this Laser Tech Service job.
@@ -89,6 +93,16 @@ Laser Tech Service provides inspections, maintenance and repairs for laser and a
 When contacting us, provide the device model and details of its last service. If you have noticed changes in operation, describe them in your message.
 
 [Explore our service scope →](https://lasertechservice.pl/en/services/)
+
+## Service summary
+
+**Service location:** Wrocław
+
+**Reason for service:** Scheduled technical maintenance.
+
+**Work performed:** Equipment cleaning, filter replacement and cooling system water replacement.
+
+**Result:** Scheduled maintenance was completed, including filter and water replacement and equipment cleaning.
 
 ## Service offerings
 

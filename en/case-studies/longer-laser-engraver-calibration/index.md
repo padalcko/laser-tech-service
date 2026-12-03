@@ -66,6 +66,16 @@ Read more in our article: [Industrial and Technical Laser Service: Beyond Aesthe
 
 ![Diode laser module and motion guide assembly of a LONGER laser engraver](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-module-cnc.webp)
 
+## Service summary
+
+**Service location:** Wrocław
+
+**Reason for service:** The device required software reconfiguration, firmware reinstallation and calibration.
+
+**Work performed:** Technical inspection, firmware reinstallation, operating parameter configuration and laser plotter calibration.
+
+**Result:** Proper operation of the equipment was restored.
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)

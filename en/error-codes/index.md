@@ -1872,7 +1872,7 @@ Catalogue updated 2026-12-03
 - [ESTETECH laser handpiece Peltier module replacement – cooling repair in Poznań](https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/)
 - [smartPULS IPL Handpiece Repair in Świdnica](https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/)
 - [3000 NAIN — power supply diagnostics and repair](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)
-- [GME ExSys 308 — service inspection and operational test](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)
+- [GME ExSys 308 — handpiece wiring repair](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)
 - [Alma Accent repair — RF handpiece cooling hose replacement](https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/)
 - [NUBWAY NBW-VSIII repair — RF and vacuum system servicing](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-repair-wroclaw/)
 - [Beauty Planet 3D Contour repair — vacuum and RF](https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/)

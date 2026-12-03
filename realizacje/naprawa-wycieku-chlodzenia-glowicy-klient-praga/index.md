@@ -16,7 +16,7 @@ Do Laser Tech Service trafił nowy klient z Pragi, który przywiózł do naszego
 
 ![Aparat z ekranem i przyciskiem awaryjnym](https://lasertechservice.pl/img/realizacje/praga-wyciek-chlodzenia/laser-kosmetyczny-panel-sterowania.webp)
 
-- Miasto: Klient z Pragi, Czechy
+- Miasto: Praha, Czechy
 
 - Urządzenie: Aparat kosmetologiczny
 
@@ -73,6 +73,10 @@ Na wykonane prace udzielamy 6 miesięcy gwarancji.
 - [Serwis pogwarancyjny](https://lasertechservice.pl/uslugi/serwis-pogwarancyjny/)
 
 [Dlaczego przewody chłodzenia w głowicy lasera pękają i zaczynają przeciekać?](https://lasertechservice.pl/blog/dlaczego-przewody-chlodzenia-glowicy-przeciekaja/)
+
+## Informacje o realizacji
+
+**Miejsce realizacji:** Praha, Czechy. Naprawę wykonano w Pradze, w Czechach.
 
 ## Usługi serwisowe
 

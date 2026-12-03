@@ -56,6 +56,12 @@ Laser Tech Service wykonuje serwis laserów, regenerację laserów oraz naprawę
 
 [Dlaczego warto regularnie wymieniać filtr wody w laserze diodowym?](https://lasertechservice.pl/blog/filtr-wody-laser-diodowy-kiedy-wymieniac/)
 
+## Informacje o realizacji
+
+**Miejsce realizacji:** Gliwice
+
+**Rezultat:** Wymieniono uszkodzony filtr, uzupełniono układ nowym płynem chłodzącym i zakończono serwis urządzenia. Klient był zadowolony z wykonanej usługi.
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)

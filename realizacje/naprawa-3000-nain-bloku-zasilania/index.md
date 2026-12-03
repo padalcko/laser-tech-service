@@ -102,6 +102,10 @@ Skąd wzięła się ta konstrukcja i co sprawia, że nadal jest interesująca? P
 
 Potrzebujesz diagnostyki swojego aparatu? Poznaj nasz [serwis urządzeń kosmetologicznych i laserowych](https://lasertechservice.pl/uslugi/).
 
+## Informacje o realizacji
+
+**Miejsce realizacji:** Wrocław. Naprawę zrealizowano we Wrocławiu.
+
 [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/) — zakres prac, koszt i formularz zgłoszenia.
 
 ## Usługi serwisowe

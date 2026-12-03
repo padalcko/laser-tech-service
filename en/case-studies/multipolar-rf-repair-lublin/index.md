@@ -10,6 +10,8 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-
 
 Author: Laser Tech Service
 
+Publication date: 2026-09-07
+
 Multipolar RF
 
 On-site aesthetic equipment servicing at a beauty studio in Lublin. The customer reported very weak suction and no heating from the RF element. Diagnostics identified two independent faults: a leak in a damaged pump and a damaged contact in the RF connector.
@@ -131,6 +133,10 @@ Yes. Depending on the equipment and fault, diagnostics and repair may be possibl
 Describe the fault, give the equipment name and send photographs or a video. We will assess how we can help.
 
 [Call us](tel:+48790402597) [WhatsApp](https://wa.me/48790402597) [Contact](https://lasertechservice.pl/en/contact/)
+
+## Service summary
+
+**Result:** The pump was resealed and RF component operation was restored.
 
 ## Service offerings
 

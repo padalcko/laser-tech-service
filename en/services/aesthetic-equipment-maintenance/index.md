@@ -160,4 +160,4 @@ Diagnostics are free when you commission repair or maintenance from Laser Tech S
 
 ## Related repairs
 
-- [Hair removal laser servicing — technical maintenance](https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/)
+- [Hair removal laser power supply repair and maintenance in Warsaw](https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/)

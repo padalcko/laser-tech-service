@@ -10,6 +10,8 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/serwis-g
 
 Author: Laser Tech Service
 
+Publication date: 2026-09-11
+
 Diode laser for hair removal
 
 During servicing in Poznań, we worked on a diode laser handpiece that had lost its seal. Dirt and dust had begun entering the handpiece and settling around the optical system.

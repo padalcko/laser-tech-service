@@ -1,12 +1,12 @@
-# GME ExSys 308 — сервисная проверка и тест аппарата
+# GME ExSys 308 — ремонт проводки манипулы
 
-Источник HTML: [GME ExSys 308 — сервисная проверка и тест аппарата](https://lasertechservice.pl/ru/realizacje/serwis-gme-exsys-308/)
+Источник HTML: [GME ExSys 308 — ремонт проводки манипулы](https://lasertechservice.pl/ru/realizacje/serwis-gme-exsys-308/)
 
 Язык: Русский
 
 Версия на другом языке: [Polski](https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/), [English](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)
 
-> Сервисная проверка GME ExSys 308 в Laser Tech Service: аппарат, манипула и видео теста. Как устроена система EPL с эксимерной лампой UVB 308 нм.
+> Манипула аппарата не работала. Проведена диагностика аппарата и манипулы, заменены провода внутри манипулы.
 
 Автор: Laser Tech Service
 
@@ -73,6 +73,16 @@ GME ExSys 308 · German Medical Engineering
 Работа с такой техникой начинается с понимания её конструкции и назначения. Подробнее о нашей помощи — на странице [сервиса лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/). В отдельной статье объясняем, [почему важно профессиональное обслуживание](https://lasertechservice.pl/ru/blog/pochemu-stoit-polzovatsya-professionalnym-servisom/).
 
 Если вашему аппарату нужна проверка, [свяжитесь с Laser Tech Service](https://lasertechservice.pl/ru/kontakt/), указав модель и описание его работы.
+
+## Сведения о работе
+
+**Место работ:** Вроцлав
+
+**Неисправность:** Манипула аппарата не работала.
+
+**Выполненные работы:** Проведена диагностика аппарата и манипулы, заменены провода внутри манипулы.
+
+**Результат:** Ремонт проводки манипулы завершён. Клиент остался доволен выполненными работами.
 
 ## Услуги сервиса
 

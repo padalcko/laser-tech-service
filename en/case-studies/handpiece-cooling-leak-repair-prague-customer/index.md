@@ -16,7 +16,7 @@ A new customer from Prague brought a cosmetic laser device to Laser Tech Service
 
 ![Device with display and emergency stop button](https://lasertechservice.pl/img/realizacje/praga-wyciek-chlodzenia/laser-kosmetyczny-panel-sterowania.webp)
 
-- City: Customer from Prague, Czech Republic
+- City: Prague, Czech Republic
 
 - Equipment: Cooling system
 
@@ -73,6 +73,10 @@ Laser Tech Service provides a six-month warranty on the completed repair work.
 - [Post-warranty servicing](https://lasertechservice.pl/en/services/post-warranty-equipment-service/)
 
 [Why Do Cooling Tubes Inside Laser Handpieces Deteriorate and Leak?](https://lasertechservice.pl/en/blog/why-handpiece-cooling-tubes-leak/)
+
+## Service summary
+
+**Service location:** Prague, Czech Republic. The repair was carried out in Prague, Czech Republic.
 
 ## Service offerings
 

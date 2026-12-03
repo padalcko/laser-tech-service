@@ -36,7 +36,7 @@ Indicative rate. We agree the final travel cost and billable distance with you b
 
 Choose an equipment category. We confirm the repair scope and parts costs individually.
 
-### ND:YAG / [IPL](https://lasertechservice.pl/en/services/ipl-equipment-service/) / BBL
+### Nd:YAG / [IPL](https://lasertechservice.pl/en/services/ipl-equipment-service/) / BBL
 
 Handpiece / treatment head replacement
 

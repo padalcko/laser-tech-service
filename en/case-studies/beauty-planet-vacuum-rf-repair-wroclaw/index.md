@@ -10,6 +10,8 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-
 
 Author: Laser Tech Service
 
+Publication date: 2026-09-14
+
 Beauty Planet 3D Contour
 
 Diagnostics and repair of a multifunctional Beauty Planet 3D Contour aesthetic device. The fault concerned the handpiece: neither the vacuum system nor the RF function worked.
@@ -125,6 +127,10 @@ Our service centre is in Wrocław, and we also handle requests from customers th
 In a separate job for Tiamo studio in Wrocław, a power cable caused the loss of vacuum. See [Beauty Planet 3D Contour handpiece cable replacement](https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/). This is a different repair of the same equipment model; the two units are not presented as the same device.
 
 [Explore Laser Tech Service services →](https://lasertechservice.pl/en/services/)
+
+## Service summary
+
+**Result:** Proper handpiece operation was restored.
 
 ## Service offerings
 

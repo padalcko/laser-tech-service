@@ -62,6 +62,10 @@ We have also previously described [vacuum and RF repair on a Beauty Planet 3D Co
 
 Do you need handpiece repair or diagnostics for similar symptoms? Explore our [aesthetic equipment servicing in Wrocław](https://lasertechservice.pl/en/services/).
 
+## Service summary
+
+**Result:** Handpiece suction was restored.
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)

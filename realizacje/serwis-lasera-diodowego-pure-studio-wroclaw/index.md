@@ -88,6 +88,16 @@ Jeżeli Twoje urządzenie wymaga przeglądu, naprawy głowicy lub pomiaru parame
 
 - [Czyszczenie i konserwacja](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
 
+## Informacje o realizacji
+
+**Miejsce realizacji:** Wrocław
+
+**Powód zgłoszenia:** Konieczność wymiany obudowy manipuły oraz sprawdzenia mocy wyjściowej modułu diodowego.
+
+**Wykonane prace:** Wymieniono obudowę i przycisk manipuły, oczyszczono elementy wewnętrzne i optykę, wykonano montaż, uszczelnienie oraz pomiar mocy wyjściowej.
+
+**Rezultat:** Obudowę manipuły wymieniono, a końcowa kontrola potwierdziła prawidłowe działanie urządzenia.
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)

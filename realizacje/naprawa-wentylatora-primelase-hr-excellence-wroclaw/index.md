@@ -112,6 +112,16 @@ contact@lasertechservice.pl
 
 - [Kontakt](https://lasertechservice.pl/kontakt/)
 
+## Informacje o realizacji
+
+**Miejsce realizacji:** Wrocław
+
+**Usterka:** Uszkodzone było łożysko wentylatora chłodnicy.
+
+**Wykonane prace:** Wymieniono uszkodzone łożysko wentylatora chłodnicy oraz przeprowadzono pełny przegląd techniczny urządzenia.
+
+**Rezultat:** Zakończono naprawę wentylatora i pełny przegląd techniczny. Klient był bardzo zadowolony z wykonanej usługi.
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)

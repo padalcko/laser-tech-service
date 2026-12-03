@@ -62,6 +62,14 @@ Read our related blog article to learn more about the economics of repairing old
 
 [Should You Repair Older Aesthetic Equipment or Buy a New Device?](https://lasertechservice.pl/en/blog/repair-old-aesthetic-equipment-or-buy-new/)
 
+## Service summary
+
+**Service location:** Wrocław · Laser Tech Service headquarters
+
+**Fault:** After reaching approximately 300,000 pulses, the device stopped generating IPL flashes.
+
+**Work performed:** Electronic diagnostics, mainboard repair and IPL handpiece repair were carried out.
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)

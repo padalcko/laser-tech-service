@@ -10,6 +10,8 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Autor: Laser Tech Service
 
+Data publikacji: 2026-09-14
+
 Beauty Planet 3D Contour
 
 Diagnostyka i naprawa wielofunkcyjnego urządzenia kosmetologicznego Beauty Planet 3D Contour. Problem dotyczył manipuły – nie działał system podciśnienia oraz funkcja RF.
@@ -125,6 +127,10 @@ Serwis znajduje się we Wrocławiu, a zlecenia realizujemy również dla klient�
 W osobnej realizacji dla studio Tiamo we Wrocławiu przyczyną braku vacuum był przewód zasilający. Zobacz [wymianę przewodu manipuły Beauty Planet 3D Contour](https://lasertechservice.pl/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/). To inny opis naprawy tego samego modelu urządzenia, bez utożsamiania obu egzemplarzy.
 
 [Zobacz zakres usług Laser Tech Service →](https://lasertechservice.pl/uslugi/)
+
+## Informacje o realizacji
+
+**Rezultat:** Przywrócono prawidłowe działanie manipuły.
 
 ## Usługi serwisowe
 

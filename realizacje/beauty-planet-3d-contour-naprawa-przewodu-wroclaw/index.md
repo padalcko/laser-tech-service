@@ -62,6 +62,10 @@ Wcześniej opisywaliśmy również [naprawę vacuum i RF w Beauty Planet 3D Cont
 
 Potrzebna jest naprawa manipuły lub diagnostyka podobnego objawu? Sprawdź nasz [serwis urządzeń kosmetycznych we Wrocławiu](https://lasertechservice.pl/uslugi/).
 
+## Informacje o realizacji
+
+**Rezultat:** Przywrócono prawidłowe zasysanie w manipule.
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)

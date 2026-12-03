@@ -62,6 +62,14 @@ Więcej informacji na temat opłacalności napraw starszych urządzeń przedstaw
 
 [Naprawiać stare urządzenie kosmetyczne czy kupić nowe?](https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/)
 
+## Informacje o realizacji
+
+**Miejsce realizacji:** Wrocław · centralny serwis Laser Tech Service
+
+**Usterka:** Po osiągnięciu około 300 000 impulsów urządzenie przestało generować błyski IPL.
+
+**Wykonane prace:** Przeprowadzono diagnostykę elektroniki, naprawę płyty głównej oraz manipuły IPL.
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)

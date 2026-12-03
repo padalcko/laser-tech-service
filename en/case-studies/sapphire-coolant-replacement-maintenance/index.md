@@ -77,6 +77,12 @@ This result confirms an operational check after maintenance. It does not replace
 
 [Dinosaur Lasers: Why Equipment Age Matters for Treatment Effectiveness](https://lasertechservice.pl/en/blog/dinosaur-lasers-age-technical-condition/)
 
+## Service summary
+
+**Service location:** Legnica
+
+**Result:** The coolant was replaced. The device operated correctly after servicing.
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)

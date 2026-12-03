@@ -1,12 +1,12 @@
-# Hair removal laser servicing — technical maintenance
+# Hair removal laser power supply repair and maintenance in Warsaw
 
-HTML source: [Hair removal laser servicing — technical maintenance](https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/)
+HTML source: [Hair removal laser power supply repair and maintenance in Warsaw](https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/)
 
 Language: English
 
 Other language version: [Polski](https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/), [Русский](https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/)
 
-> Hair removal laser servicing. Technical inspection and the importance of regular laser equipment maintenance. Laser Tech Service.
+> The device failed to power on. Power supply diagnostics, fuse and circuit breaker replacement, and routine technical maintenance.
 
 Author: Laser Tech Service
 
@@ -45,6 +45,16 @@ Fluid type and replacement requirements should follow the specific device's docu
 This case documents hair removal laser servicing. Regular maintenance helps plan equipment use and respond to changes in performance.
 
 Read the article [water in a hair removal laser — replacement and regular servicing](https://lasertechservice.pl/en/blog/hair-removal-laser-cooling-water-maintenance/), which separately discusses general cooling maintenance principles. For [laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/) [contact Laser Tech Service](https://lasertechservice.pl/en/contact/).
+
+## Service summary
+
+**Service location:** Warsaw
+
+**Fault:** The device failed to power on.
+
+**Work performed:** Power supply diagnostics, fuse and circuit breaker replacement, and routine technical maintenance.
+
+**Result:** Faulty electrical protection components were replaced, and routine maintenance was completed.
 
 ## Service offerings
 

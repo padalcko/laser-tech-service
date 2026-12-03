@@ -130,6 +130,10 @@ Nakładanie uszczelniacza na połączenie obudowy głowicy laserowej
 
 - [Kontakt](https://lasertechservice.pl/kontakt/)
 
+## Informacje o realizacji
+
+**Rezultat:** Zakończono planową obsługę techniczną, obejmującą wymianę chłodziwa, czyszczenie, kontrolę mocy diody i uszczelnienie głowicy.
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)

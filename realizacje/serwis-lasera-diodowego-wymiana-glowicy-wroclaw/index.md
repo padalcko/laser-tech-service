@@ -1,12 +1,12 @@
-# Serwis lasera diodowego – wymiana głowicy i obsługa techniczna
+# Serwis lasera diodowego — naprawa okablowania głowicy
 
-Źródło HTML: [Serwis lasera diodowego – wymiana głowicy i obsługa techniczna](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
+Źródło HTML: [Serwis lasera diodowego — naprawa okablowania głowicy](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
 
 Język: Polski
 
 Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/), [English](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/)
 
-> Serwis lasera diodowego we Wrocławiu. Wymiana głowicy zabiegowej, czyszczenie urządzenia, obsługa techniczna i końcowy test sprawności.
+> Manipuła lasera diodowego nie działała. Wymieniono przewody wewnątrz manipuły oraz przeprowadzono czynności serwisowe urządzenia.
 
 Autor: Laser Tech Service
 
@@ -14,7 +14,7 @@ Data publikacji: 2026-09-03
 
 Laser diodowy do depilacji
 
-Kompleksowa obsługa techniczna profesjonalnego lasera diodowego do depilacji wykonana we Wrocławiu. Zakres prac obejmował wymianę głowicy zabiegowej, czyszczenie urządzenia, kontrolę techniczną oraz końcowe sprawdzenie działania.
+Kompleksowa obsługa techniczna profesjonalnego lasera diodowego do depilacji wykonana we Wrocławiu. Zakres prac obejmował wymianę przewodów w głowicy, czyszczenie urządzenia, kontrolę techniczną oraz końcowe sprawdzenie działania.
 
 ![Włączony panel sterowania lasera diodowego](https://lasertechservice.pl/img/realizacje/serwis-lasera-diodowego-wymiana-glowicy.webp)
 
@@ -22,7 +22,7 @@ Kompleksowa obsługa techniczna profesjonalnego lasera diodowego do depilacji wy
 
 - Zastosowanie: Depilacja laserowa
 
-- Zakres prac: TO + wymiana głowicy
+- Zakres prac: TO + wymiana przewodów w głowicy
 
 - Lokalizacja: Wrocław
 
@@ -30,7 +30,7 @@ Kompleksowa obsługa techniczna profesjonalnego lasera diodowego do depilacji wy
 
 We Wrocławiu wykonaliśmy obsługę techniczną profesjonalnego lasera diodowego wykorzystywanego do zabiegów depilacji laserowej.
 
-Głównym zakresem realizacji była **wymiana głowicy zabiegowej**. Jednocześnie wykonaliśmy okresową obsługę techniczną oraz czyszczenie urządzenia.
+Głównym zakresem realizacji była **wymiana przewodów w głowicy**. Jednocześnie wykonaliśmy okresową obsługę techniczną oraz czyszczenie urządzenia.
 
 Podczas prac urządzenie zostało otwarte, co umożliwiło dostęp do jego wnętrza oraz kontrolę dostępnych elementów.
 
@@ -44,9 +44,9 @@ W ramach jednego zlecenia przeprowadziliśmy kompleksową obsługę urządzenia.
 
 - przygotowanie urządzenia do prac serwisowych
 
-- demontaż dotychczasowej głowicy zabiegowej
+- demontaż głowicy w celu uzyskania dostępu do przewodów
 
-- wymiana głowicy lasera diodowego
+- wymiana przewodów w głowicy
 
 - kontrola połączeń
 
@@ -62,13 +62,13 @@ W ramach jednego zlecenia przeprowadziliśmy kompleksową obsługę urządzenia.
 
 - końcowa kontrola działania urządzenia
 
-![Wymiana głowicy lasera diodowego do depilacji](https://lasertechservice.pl/img/realizacje/serwis-lasera-diodowego-wymiana-glowicy-2.webp)
+![Wymiana przewodów w głowicy do depilacji](https://lasertechservice.pl/img/realizacje/serwis-lasera-diodowego-wymiana-glowicy-2.webp)
 
-## Wymiana głowicy lasera diodowego
+## Wymiana przewodów w głowicy
 
-Jednym z najważniejszych etapów realizacji była wymiana głowicy zabiegowej lasera diodowego.
+Jednym z najważniejszych etapów realizacji była wymiana przewodów w głowicy lasera diodowego.
 
-Po wykonaniu prac sprawdziliśmy połączenia oraz prawidłowość montażu nowej głowicy.
+Po wykonaniu prac sprawdziliśmy połączenia oraz montaż przewodów wewnątrz głowicy.
 
 Po ponownym złożeniu urządzenia wykonaliśmy kontrolę jego działania.
 
@@ -84,7 +84,7 @@ Po zakończeniu czyszczenia urządzenie zostało przygotowane do ponownego zło�
 
 ## Kompleksowy serwis lasera diodowego
 
-Realizacja obejmowała zarówno wymianę elementu roboczego, jak i okresową obsługę techniczną urządzenia.
+Realizacja obejmowała zarówno wymianę przewodów wewnątrz głowicy, jak i okresową obsługę techniczną urządzenia.
 
 01
 
@@ -96,7 +96,7 @@ Kontrola techniczna urządzenia przed rozpoczęciem właściwych prac.
 
 ### Głowica
 
-Demontaż dotychczasowej głowicy i montaż nowej głowicy zabiegowej.
+Wymiana przewodów wewnątrz głowicy i ponowne złożenie.
 
 03
 
@@ -118,7 +118,7 @@ Materiał z rzeczywistej realizacji Laser Tech Service we Wrocławiu.
 
 ## Prace przy głowicy zabiegowej
 
-Fragment realizacji związanej z wymianą głowicy lasera diodowego.
+Fragment realizacji związanej z wymianą przewodów w głowicy.
 
 [Otwórz film na YouTube →](https://youtube.com/shorts/Ca8Jm9S5eac)
 
@@ -140,9 +140,9 @@ Ostatni materiał z tej realizacji serwisowej we Wrocławiu.
 
 [Otwórz film na YouTube →](https://youtube.com/shorts/aCMRhl1Ps4U)
 
-## Wymieniona głowica i wykonana obsługa techniczna
+## Naprawione okablowanie głowicy i wykonana obsługa techniczna
 
-W ramach jednej realizacji wykonaliśmy wymianę głowicy zabiegowej, czyszczenie oraz okresową obsługę techniczną lasera diodowego.
+W ramach jednej realizacji wykonaliśmy wymianę przewodów w głowicy, czyszczenie oraz okresową obsługę techniczną lasera diodowego.
 
 Po zakończeniu prac urządzenie zostało ponownie złożone i poddane kontroli działania.
 
@@ -178,6 +178,16 @@ Tak. W ramach obsługi technicznej możemy wykonać kontrolę urządzenia, czysz
 
 Tak, jeżeli rodzaj urządzenia oraz zakres wymaganych prac pozwalają na wykonanie serwisu na miejscu.
 
+## Informacje o realizacji
+
+**Miejsce realizacji:** Wrocław
+
+**Usterka:** Manipuła lasera diodowego nie działała.
+
+**Wykonane prace:** Wymieniono przewody wewnątrz manipuły oraz przeprowadzono czynności serwisowe urządzenia.
+
+**Rezultat:** Zakończono naprawę okablowania manipuły.
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
@@ -187,7 +197,7 @@ Tak, jeżeli rodzaj urządzenia oraz zakres wymaganych prac pozwalają na wykona
 ## Wideo
 
 - [Serwis lasera diodowego we Wrocławiu](https://www.youtube.com/embed/KMoxMUHPjyk)
-- [Wymiana głowicy lasera diodowego](https://www.youtube.com/embed/Ca8Jm9S5eac)
+- [Wymiana przewodów w głowicy](https://www.youtube.com/embed/Ca8Jm9S5eac)
 - [Prace serwisowe przy laserze diodowym](https://www.youtube.com/embed/zDOy6ilpk5E)
 - [Czyszczenie lasera diodowego](https://www.youtube.com/embed/1IIlSp5slCo)
 - [Serwis lasera diodowego we Wrocławiu](https://www.youtube.com/embed/aCMRhl1Ps4U)

@@ -8,6 +8,8 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/wymiana-
 
 > Laser servicing in Wrocław: diagnostics of faulty fans, replacement, dust removal and restoration of cooling operation.
 
+Publication date: 2026-10-12
+
 Aesthetic laser device · Wrocław
 
 Inadequate cooling of an aesthetic laser required an on-site visit in Wrocław. Diagnostics identified faulty fans and substantial contamination inside the device. We replaced the fans, cleaned the internal components and checked cooling operation after repair.

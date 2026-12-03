@@ -58,6 +58,10 @@ Laser Tech Service realizuje profesjonalny **serwis laserów**, **naprawę laser
 
 [Czy zbyt długie przewody mogą powodować przegrzewanie głowicy lasera?](https://lasertechservice.pl/blog/przegrzewanie-glowicy-lasera-zbyt-dlugie-przewody/)
 
+## Informacje o realizacji
+
+**Rezultat:** Głowica przestała się przegrzewać, a urządzenie odzyskało sprawność.
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)

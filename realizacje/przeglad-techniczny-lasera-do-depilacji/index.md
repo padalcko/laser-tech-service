@@ -1,12 +1,12 @@
-# Serwis lasera do depilacji – przegląd techniczny urządzenia
+# Naprawa zasilania i przegląd lasera do depilacji w Warszawie
 
-Źródło HTML: [Serwis lasera do depilacji – przegląd techniczny urządzenia](https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/)
+Źródło HTML: [Naprawa zasilania i przegląd lasera do depilacji w Warszawie](https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/)
 
 Język: Polski
 
 Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/), [English](https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/)
 
-> Serwis lasera do depilacji. Przegląd techniczny i znaczenie regularnej konserwacji urządzeń laserowych. Laser Tech Service.
+> Urządzenie nie uruchamiało się. Przeprowadzono diagnostykę układu zasilania, wymieniono bezpieczniki oraz wyłącznik automatyczny. Wykonano również okresowy przegląd techniczny urządzenia.
 
 Autor: Laser Tech Service
 
@@ -45,6 +45,16 @@ Rodzaj cieczy i zasady jej wymiany należy ustalać według dokumentacji danego 
 Realizacja dokumentuje serwis lasera do depilacji. Regularna obsługa techniczna pomaga odpowiednio planować eksploatację sprzętu i reagować na zmiany jego działania.
 
 Przeczytaj artykuł [woda w laserze do depilacji — wymiana i regularny serwis](https://lasertechservice.pl/blog/wymiana-wody-w-laserze-do-depilacji/), w którym oddzielnie omawiamy ogólne zasady utrzymania chłodzenia. W sprawie [serwisu laserów i urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/) [skontaktuj się z Laser Tech Service](https://lasertechservice.pl/kontakt/).
+
+## Informacje o realizacji
+
+**Miejsce realizacji:** Warszawa
+
+**Usterka:** Urządzenie nie uruchamiało się.
+
+**Wykonane prace:** Przeprowadzono diagnostykę układu zasilania, wymieniono bezpieczniki oraz wyłącznik automatyczny. Wykonano również okresowy przegląd techniczny urządzenia.
+
+**Rezultat:** Wymieniono niesprawne elementy zabezpieczenia elektrycznego i zakończono przegląd techniczny urządzenia.
 
 ## Usługi serwisowe
 

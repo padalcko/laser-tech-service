@@ -68,6 +68,12 @@ Skontaktuj się z Laser Tech Service.
 
 - [Kontakt](https://lasertechservice.pl/kontakt/)
 
+## Informacje o realizacji
+
+**Usterka:** Głowica IPL nie generowała błysków.
+
+**Rezultat:** Przywrócono sprawność urządzenia.
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)

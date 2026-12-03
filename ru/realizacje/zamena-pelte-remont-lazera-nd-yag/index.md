@@ -8,6 +8,8 @@
 
 > Две независимые неисправности одного аппарата: замена элемента Пельтье, ремонт манипулы ND:YAG и калибровка. Работы Laser Tech Service.
 
+Дата публикации: 2026-10-19
+
 Две независимые неисправности одного аппарата: замена элемента Пельтье, ремонт манипулы ND:YAG и калибровка. Работы Laser Tech Service.
 
 ![Специалист в футболке Laser Tech Service работает с разобранной манипулой Nd:YAG](https://lasertechservice.pl/img/realizacje/peltier-nd-yag/specjalista-laser-tech-service-naprawa-nd-yag.webp)
@@ -111,6 +113,10 @@
 - [Восстановление головок и манипул](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
 
 - [Техническое обслуживание](https://lasertechservice.pl/ru/blog/planovoe-obsluzhivanie-diodnogo-lazera-pochemu-eto-vazhno/)
+
+## Сведения о работе
+
+**Место работ:** Вроцлав. Ремонт аппарата выполнен во Вроцлаве.
 
 ## Услуги сервиса
 

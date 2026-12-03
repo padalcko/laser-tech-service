@@ -122,6 +122,10 @@ We support customers in Wrocław and throughout Poland, and undertake selected j
 
 See other [service case studies](https://lasertechservice.pl/en/case-studies/) Laser Tech Service.
 
+## Service summary
+
+**Result:** Normal water supply to the RF handpiece was restored.
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)

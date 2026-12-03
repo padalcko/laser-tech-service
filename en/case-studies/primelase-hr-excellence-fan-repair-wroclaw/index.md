@@ -112,6 +112,16 @@ contact@lasertechservice.pl
 
 - [Contact](https://lasertechservice.pl/en/contact/)
 
+## Service summary
+
+**Service location:** Wrocław
+
+**Fault:** The radiator cooling fan bearing was damaged.
+
+**Work performed:** The damaged radiator fan bearing was replaced, and comprehensive technical maintenance was carried out.
+
+**Result:** Fan repair and comprehensive maintenance were completed. The customer was very satisfied with the service.
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)

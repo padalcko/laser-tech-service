@@ -122,6 +122,10 @@ Obsługujemy klientów we Wrocławiu, na terenie całej Polski oraz realizujemy 
 
 Zobacz również inne [realizacje serwisowe](https://lasertechservice.pl/realizacje/) Laser Tech Service.
 
+## Informacje o realizacji
+
+**Rezultat:** Przywrócono prawidłowy dopływ wody do głowicy RF.
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)

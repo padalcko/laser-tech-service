@@ -10,6 +10,8 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/serwis-c
 
 Author: Laser Tech Service
 
+Publication date: 2026-09-07
+
 Cavi Shape Advanced
 
 Comprehensive diagnostics and repair of a Cavi Shape Advanced in Wrocław. The device had several independent problems: three RF handpieces were not working, infrared light was unavailable and ultrasound was operating incorrectly.
@@ -159,6 +161,10 @@ Our work includes diagnostics of electronics, main boards, cables, connectors, R
 Our service centre is in Wrocław, and we also handle requests from customers throughout Poland.
 
 [Explore Laser Tech Service services →](https://lasertechservice.pl/en/services/)
+
+## Service summary
+
+**Result:** Operation of the three RF handpieces and the infrared light was restored.
 
 ## Service offerings
 

@@ -56,6 +56,12 @@ Laser Tech Service provides laser servicing, refurbishment and aesthetic laser r
 
 [Why Is Regular Water Filter Replacement Important in Diode Lasers?](https://lasertechservice.pl/en/blog/diode-laser-water-filter-replacement/)
 
+## Service summary
+
+**Service location:** Gliwice
+
+**Result:** The damaged filter was replaced, the cooling system was refilled with fresh coolant, and equipment servicing was completed. The customer was satisfied with the service.
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)

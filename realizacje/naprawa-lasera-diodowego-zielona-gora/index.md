@@ -93,6 +93,10 @@ Kontakt: [+48 790 402 597](tel:+48790402597)
 
 - [Skontaktuj się z serwisem](https://lasertechservice.pl/kontakt/)
 
+## Informacje o realizacji
+
+**Usterka:** Urządzenie nie pozwalało rozpocząć normalnej pracy z powodu uszkodzonego czujnika przepływu wody.
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)

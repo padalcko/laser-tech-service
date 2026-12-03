@@ -81,6 +81,12 @@ contact@lasertechservice.pl
 
 - [Kontakt](https://lasertechservice.pl/kontakt/)
 
+## Informacje o realizacji
+
+**Usterka:** Siła zasysania manipuł była niewystarczająca.
+
+**Wykonane prace:** Zdemontowano i oczyszczono zawór oraz przywrócono jego działanie bez wymiany.
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)

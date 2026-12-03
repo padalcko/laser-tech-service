@@ -66,6 +66,16 @@ Więcej informacji o możliwościach naszego serwisu znajdziesz w artykule: [Ser
 
 ![Moduł lasera diodowego i mechanizm prowadzenia plotera LONGER](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-module-cnc.webp)
 
+## Informacje o realizacji
+
+**Miejsce realizacji:** Wrocław
+
+**Powód zgłoszenia:** Urządzenie wymagało ponownej konfiguracji oprogramowania, aktualizacji oprogramowania układowego oraz kalibracji.
+
+**Wykonane prace:** Przeprowadzono przegląd techniczny, ponowne wgranie oprogramowania układowego, konfigurację parametrów pracy oraz kalibrację plotera laserowego.
+
+**Rezultat:** Przywrócono prawidłowe działanie urządzenia.
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)

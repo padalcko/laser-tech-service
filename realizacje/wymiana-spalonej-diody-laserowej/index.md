@@ -8,6 +8,8 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 > Wymiana spalonej diody laserowej w Laser Tech Service: rozmontowanie głowicy, demontaż uszkodzonego elementu i montaż sprawnej diody. Głowica ponownie działa.
 
+Data publikacji: 2026-10-26
+
 Do serwisu Laser Tech Service trafiła głowica laserowa z uszkodzoną diodą. Dioda uległa spaleniu, przez co głowica przestała działać.
 
 ![Oddzielny moduł diody laserowej obok otwartej manipuły](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/wymiana-spalonej-diody-laserowej.webp)
@@ -41,6 +43,12 @@ Po wymianie diody głowica odzyskała sprawność i ponownie działa.
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 
 [Spalona dioda laserowa — czy trzeba wymieniać całą głowicę?](https://lasertechservice.pl/blog/spalona-dioda-laserowa-naprawa-glowicy/)
+
+## Informacje o realizacji
+
+**Miejsce realizacji:** Poznań. Naprawę głowicy laserowej wykonano w Poznaniu.
+
+**Wykonane prace:** Rozebrano głowicę, zdemontowano uszkodzoną diodę i zamontowano sprawny zamiennik.
 
 ## Usługi serwisowe
 

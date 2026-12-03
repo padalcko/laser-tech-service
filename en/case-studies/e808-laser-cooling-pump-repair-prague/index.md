@@ -78,6 +78,10 @@ Repairing the pump restored coolant circulation and the device is working again.
 
 [Water in the Laser but No Cooling: Why the Circulation Pump Stops Working](https://lasertechservice.pl/en/blog/laser-water-flow-error-circulation-pump/)
 
+## Service summary
+
+**Result:** Coolant circulation was restored without replacing the pump.
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)

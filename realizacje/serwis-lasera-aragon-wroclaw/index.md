@@ -88,6 +88,12 @@ Regularna konserwacja pomaga ograniczać ryzyko przestojów, a wczesne wykrycie 
 
 - [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
 
+## Informacje o realizacji
+
+**Miejsce realizacji:** Wrocław
+
+**Rezultat:** Zakończono planowy przegląd techniczny urządzenia, wymieniono filtr i płyn chłodzący.
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)

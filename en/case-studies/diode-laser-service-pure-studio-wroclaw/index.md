@@ -96,6 +96,16 @@ If your laser requires servicing, handpiece repair or output power verification,
 
 - [Cleaning and maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
 
+## Service summary
+
+**Service location:** Wrocław
+
+**Reason for service:** The handpiece housing required replacement, and the diode module output power needed to be checked.
+
+**Work performed:** Handpiece housing and button replacement, internal component and optics cleaning, reassembly, sealing and output power measurement.
+
+**Result:** The handpiece housing was replaced, and the final inspection confirmed proper equipment operation.
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)

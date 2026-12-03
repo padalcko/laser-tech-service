@@ -102,6 +102,10 @@ Where did this design originate, and why is it still interesting? Read our [arti
 
 Need diagnostics for your device? Explore our [aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/).
 
+## Service summary
+
+**Service location:** Wrocław. The repair was carried out in Wrocław, Poland.
+
 [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/) — scope, cost and service request form.
 
 ## Service offerings

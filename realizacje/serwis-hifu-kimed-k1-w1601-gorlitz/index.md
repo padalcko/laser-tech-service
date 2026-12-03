@@ -166,6 +166,12 @@ Tak. W ramach obsługi technicznej możemy skontrolować zbiornik oraz dostępne
 
 Tak, jeżeli charakter urządzenia i zakres prac pozwalają na realizację serwisu na miejscu. Ten serwis urządzenia KIMED został wykonany bezpośrednio u klienta w Görlitz w Niemczech.
 
+## Informacje o realizacji
+
+**Usterka:** Głowica HIFU nie działała.
+
+**Rezultat:** Zgłoszona usterka głowicy została usunięta.
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)

@@ -58,6 +58,10 @@ Laser Tech Service provides professional laser servicing, maintenance and repair
 
 [Can Excessively Long Wires Cause a Laser Handpiece to Overheat?](https://lasertechservice.pl/en/blog/laser-handpiece-overheating-long-wires/)
 
+## Service summary
+
+**Result:** The handpiece stopped overheating, and normal equipment operation was restored.
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)

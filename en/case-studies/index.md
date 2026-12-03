@@ -240,9 +240,9 @@ Urgent RSL massage device repair in Warsaw. Handpiece cable repair and connector
 
 hair removal laser
 
-## [Hair removal laser servicing — technical maintenance](https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/)
+## [Laser power supply repair in Warsaw](https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/)
 
-Hair removal laser servicing. Technical inspection and the importance of regular laser equipment maintenance. Laser Tech Service.
+The device failed to power on. Power supply diagnostics, fuse and circuit breaker replacement, and routine technical maintenance.
 
 [View the case study](https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/)
 
@@ -270,9 +270,9 @@ An incorrectly fitted seal allowed liquid into the module. See the damage and th
 
 GME EXSYS 308Service inspection
 
-## [GME ExSys 308 — service inspection and operational test](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)
+## [GME ExSys 308 — handpiece wiring repair](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)
 
-Checks of the GME ExSys 308 device and handpiece, with photographs and a test video. We also explain EPL technology and the UVB system’s intended use.
+The device handpiece was not functioning. Device and handpiece diagnostics, followed by replacement of the internal handpiece wiring.
 
 [View the case study](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)
 
@@ -360,9 +360,9 @@ Comprehensive Cavi Shape Advanced diagnostics. Three RF handpieces and infrared 
 
 DIODE LASER Wrocław
 
-## [Diode laser servicing – handpiece replacement in Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/)
+## [Handpiece wiring repair in Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/)
 
-Comprehensive hair removal diode laser maintenance. Treatment handpiece replacement, device cleaning and final operational checks.
+The diode laser handpiece was not functioning. Replacement of internal handpiece wiring and equipment servicing.
 
 [View the case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/)
 
@@ -400,9 +400,9 @@ Comprehensive NUBWAY NBW-VSIII 5D servicing at a rehabilitation studio in Wrocł
 
 Nd:YAG laser Service centre
 
-## [Tattoo removal laser servicing – filter replacement](https://lasertechservice.pl/en/case-studies/nd-yag-tattoo-removal-laser-filter-service/)
+## [Nd:YAG laser crystal replacement](https://lasertechservice.pl/en/case-studies/nd-yag-tattoo-removal-laser-filter-service/)
 
-Diagnostics identified a problem requiring component replacement. See the repair sequence and service outcome.
+The device lost output power due to a damaged laser crystal. Replacement of the damaged laser crystal, technical inspection, equipment cleaning and filter replacement.
 
 [View the case study](https://lasertechservice.pl/en/case-studies/nd-yag-tattoo-removal-laser-filter-service/)
 
@@ -450,10 +450,10 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [Lumenis LightSheer DESIRE repair in Oleśnica — coolant leak and cooling system failure](https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/)
 - [Laser cooling fan replacement and device maintenance — Wrocław](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)
 - [Urgent RSL massage device repair in Warsaw — cable repair and connector replacement](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)
-- [Hair removal laser servicing — technical maintenance](https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/)
+- [Hair removal laser power supply repair and maintenance in Warsaw](https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/)
 - [Urgent CO₂ laser repair in Poznań — on-site service](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)
 - [Flood-damaged laser diode module replacement – Poznań](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)
-- [GME ExSys 308 — service inspection and operational test](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)
+- [GME ExSys 308 — handpiece wiring repair](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)
 - [Pharaon 1470 maintenance and servicing — Wrocław](https://lasertechservice.pl/en/case-studies/pharaon-1470-maintenance-wroclaw/)
 - [Beauty Planet 3D Contour — handpiece power cable replacement in Wrocław](https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/)
 - [3000 NAIN — power supply diagnostics and repair](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)
@@ -462,8 +462,8 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [Alma Accent repair — RF handpiece cooling hose replacement](https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/)
 - [Diode laser handpiece servicing — cleaning and resealing](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)
 - [Cavi Shape Advanced servicing — RF, infrared and ultrasound repair](https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/)
-- [Diode laser servicing — handpiece replacement and maintenance](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/)
+- [Diode laser servicing — handpiece wiring repair](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/)
 - [HIFU KIMED K1-W1601 servicing — handpiece repair and maintenance](https://lasertechservice.pl/en/case-studies/hifu-kimed-k1-w1601-service-gorlitz/)
 - [Multipolar RF equipment repair in Lublin](https://lasertechservice.pl/en/case-studies/multipolar-rf-repair-lublin/)
 - [NUBWAY NBW-VSIII repair — RF and vacuum system servicing](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-repair-wroclaw/)
-- [Nd:YAG tattoo removal laser servicing](https://lasertechservice.pl/en/case-studies/nd-yag-tattoo-removal-laser-filter-service/)
+- [Nd:YAG laser repair — crystal replacement and maintenance](https://lasertechservice.pl/en/case-studies/nd-yag-tattoo-removal-laser-filter-service/)

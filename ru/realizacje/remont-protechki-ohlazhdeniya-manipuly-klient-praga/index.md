@@ -16,7 +16,7 @@
 
 ![Аппарат с экраном и аварийной кнопкой](https://lasertechservice.pl/img/realizacje/praga-wyciek-chlodzenia/laser-kosmetyczny-panel-sterowania.webp)
 
-- Город: Клиент из Праги, Чехия
+- Город: Прага, Чехия
 
 - Оборудование: Система охлаждения
 
@@ -73,6 +73,10 @@
 - [Послегарантийное обслуживание](https://lasertechservice.pl/ru/uslugi/poslegarantiynoe-obsluzhivanie/)
 
 [Почему стареют и протекают трубки охлаждения внутри лазерной манипулы?](https://lasertechservice.pl/ru/blog/pochemu-protekayut-trubki-ohlazhdeniya-manipuly/)
+
+## Сведения о работе
+
+**Место работ:** Прага, Чехия. Ремонт выполнен в Праге, Чехия.
 
 ## Услуги сервиса
 

@@ -240,9 +240,9 @@ WrocławОхлаждение и обслуживание
 
 лазер для эпиляции
 
-## [Лазер для эпиляции — техническое обслуживание](https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/)
+## [Ремонт питания лазера в Варшаве](https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/)
 
-Техническое обслуживание лазера для эпиляции. Фотографии сервисных работ и значение регулярного ухода. Laser Tech Service.
+Аппарат не включался. Проведена диагностика системы питания, заменены предохранители и автоматический выключатель. Дополнительно выполнено регулярное техническое обслуживание аппарата.
 
 [Смотреть работу](https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/)
 
@@ -270,9 +270,9 @@ PoznańСервис лазеров
 
 GME EXSYS 308Сервисная проверка
 
-## [GME ExSys 308 — сервисная проверка и тест аппарата](https://lasertechservice.pl/ru/realizacje/serwis-gme-exsys-308/)
+## [GME ExSys 308 — ремонт проводки манипулы](https://lasertechservice.pl/ru/realizacje/serwis-gme-exsys-308/)
 
-Проверка аппарата и манипулы GME ExSys 308 с фотографиями и видео теста. Устройство системы EPL и назначение фототерапии UVB.
+Манипула аппарата не работала. Проведена диагностика аппарата и манипулы, заменены провода внутри манипулы.
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-gme-exsys-308/)
 
@@ -360,9 +360,9 @@ CAVI SHAPE ADVANCED Вроцлав
 
 ДИОДНЫЙ ЛАЗЕР Вроцлав
 
-## [Замена манипулы лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
+## [Ремонт проводки манипулы во Вроцлаве](https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
 
-Комплексное техническое обслуживание диодного лазера для эпиляции. Замена рабочей манипулы, очистка аппарата и итоговая проверка работы.
+Манипула диодного лазера не работала. Заменены провода внутри манипулы и выполнено техническое обслуживание оборудования.
 
 [Посмотреть работу](https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
 
@@ -400,9 +400,9 @@ NUBWAY Вроцлав
 
 Лазер ND:YAG Сервис
 
-## [Тату-лазер — замена фильтра](https://lasertechservice.pl/ru/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)
+## [Ремонт Nd:YAG — замена кристалла](https://lasertechservice.pl/ru/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)
 
-Диагностика выявила неисправность, требующую замены элемента системы. Посмотрите ход ремонта и результат выполненных работ.
+Аппарат потерял выходную мощность. Обнаружен повреждённый лазерный кристалл. Заменён повреждённый лазерный кристалл. Дополнительно проведены технический осмотр, очистка аппарата и замена фильтра.
 
 [Посмотреть работу](https://lasertechservice.pl/ru/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)
 
@@ -450,10 +450,10 @@ NUBWAY Вроцлав
 - [Ремонт Lumenis LightSheer DESIRE в Олеснице — утечка жидкости и неисправность системы охлаждения](https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/)
 - [Замена вентиляторов охлаждения лазерного аппарата и техническое обслуживание во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/)
 - [Срочный ремонт аппарата для RSL-массажа в Варшаве — ремонт кабеля и замена разъёма](https://lasertechservice.pl/ru/realizacje/naprawa-rsl-masaz-warszawa/)
-- [Сервис лазера для эпиляции — техническое обслуживание аппарата](https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/)
+- [Ремонт питания и техническое обслуживание лазера для эпиляции в Варшаве](https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/)
 - [Срочный ремонт CO₂-аппарата в Познани с выездом к клиенту](https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/)
 - [Замена диодного модуля лазера после залития — Познань](https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
-- [GME ExSys 308 — сервисная проверка и тест аппарата](https://lasertechservice.pl/ru/realizacje/serwis-gme-exsys-308/)
+- [GME ExSys 308 — ремонт проводки манипулы](https://lasertechservice.pl/ru/realizacje/serwis-gme-exsys-308/)
 - [Pharaon 1470 — диагностика и обслуживание во Вроцлаве](https://lasertechservice.pl/ru/realizacje/przeglad-serwis-pharaon-1470-wroclaw/)
 - [Beauty Planet 3D Contour — замена кабеля питания манипулы во Вроцлаве](https://lasertechservice.pl/ru/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/)
 - [3000 NAIN — диагностика и ремонт блока питания](https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/)
@@ -462,8 +462,8 @@ NUBWAY Вроцлав
 - [Ремонт Alma Accent — замена шланга системы охлаждения RF-манипулы](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/)
 - [Обслуживание манипулы диодного лазера — очистка и восстановление герметичности](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
 - [Обслуживание Cavi Shape Advanced — ремонт RF, инфракрасного излучения и ультразвука](https://lasertechservice.pl/ru/realizacje/serwis-cavi-shape-advanced-wroclaw/)
-- [Обслуживание диодного лазера — замена манипулы и техническое обслуживание](https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
+- [Обслуживание диодного лазера — ремонт проводки манипулы](https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
 - [Обслуживание HIFU KIMED K1-W1601 — ремонт манипулы и техническое обслуживание](https://lasertechservice.pl/ru/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/)
 - [Ремонт аппарата Multipolar RF в Люблине](https://lasertechservice.pl/ru/realizacje/naprawa-multipolar-rf-lublin/)
 - [Ремонт NUBWAY NBW-VSIII — обслуживание RF и вакуумной системы](https://lasertechservice.pl/ru/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)
-- [Обслуживание лазера ND:YAG для удаления татуировок](https://lasertechservice.pl/ru/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)
+- [Ремонт лазера Nd:YAG — замена кристалла и технический осмотр](https://lasertechservice.pl/ru/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)

@@ -1,14 +1,16 @@
-# Serwis lasera ND:YAG do usuwania tatuażu
+# Naprawa lasera Nd:YAG — wymiana kryształu i przegląd
 
-Źródło HTML: [Serwis lasera ND:YAG do usuwania tatuażu](https://lasertechservice.pl/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)
+Źródło HTML: [Naprawa lasera Nd:YAG — wymiana kryształu i przegląd](https://lasertechservice.pl/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)
 
 Język: Polski
 
 Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/), [English](https://lasertechservice.pl/en/case-studies/nd-yag-tattoo-removal-laser-filter-service/)
 
-> Diagnostyka i serwis lasera ML-ND YAG LASER A1 do usuwania tatuażu w Legnicy. Czyszczenie urządzenia, konserwacja układu chłodzenia i wymiana filtra.
+> Urządzenie utraciło moc wyjściową. Stwierdzono uszkodzenie kryształu laserowego. Wymieniono uszkodzony kryształ laserowy. Przeprowadzono również przegląd techniczny, czyszczenie urządzenia oraz wymianę filtra.
 
 Autor: Laser Tech Service
+
+Data publikacji: 2026-08-27
 
 ML-ND YAG LASER A1
 
@@ -129,6 +131,16 @@ Zanieczyszczony filtr może ograniczać prawidłowy przepływ i pogarszać warun
 ### Czy wykonujecie serwis laserów u klienta?
 
 Tak. Możliwość wykonania naprawy lub konserwacji bezpośrednio u klienta zależy od urządzenia i zakresu wymaganych prac.
+
+## Informacje o realizacji
+
+**Miejsce realizacji:** Legnica
+
+**Usterka:** Urządzenie utraciło moc wyjściową. Stwierdzono uszkodzenie kryształu laserowego.
+
+**Wykonane prace:** Wymieniono uszkodzony kryształ laserowy. Przeprowadzono również przegląd techniczny, czyszczenie urządzenia oraz wymianę filtra.
+
+**Rezultat:** Uszkodzony kryształ laserowy został wymieniony, a zaplanowane czynności serwisowe zakończono.
 
 ## Usługi serwisowe
 

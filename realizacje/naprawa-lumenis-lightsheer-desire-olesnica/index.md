@@ -8,6 +8,8 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 > Wyjazdowy serwis Lumenis LightSheer DESIRE w Oleśnicy: zabrudzony filtr i zawór zwrotny, nieszczelne O-ring, czyszczenie oraz przywrócenie chłodzenia.
 
+Data publikacji: 2026-10-14
+
 Lumenis LightSheer DESIRE
 
 Wyciek przy podłączaniu manipuły i przegrzewanie aparatu wymagały diagnostyki u klienta. W Oleśnicy oczyściliśmy zabrudzone elementy hydrauliczne, usunęliśmy problem z uszczelnieniami, wymieniliśmy płyn i przywróciliśmy działanie chłodzenia.
@@ -94,6 +96,12 @@ Przypadek pokazuje, że filtr, zawór i uszczelnienia mogą odpowiadać za przes
 O różnicach między HIT i ChillTip oraz znaczeniu właściwego chłodziwa piszemy w artykule [LightSheer DESIRE po około 10 latach: technologia i niezawodność](https://lasertechservice.pl/blog/lightsheer-desire-chlodzenie-niezawodnosc/). Porównaj także [naprawę wentylatorów chłodzenia we Wrocławiu](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/): podobny objaw termiczny może wymagać innego zakresu prac.
 
 Zakres [diagnostyki, napraw i przeglądów laserów kosmetycznych](https://lasertechservice.pl/uslugi/) uzgadniamy dla konkretnego urządzenia oraz zgłoszonych objawów.
+
+## Informacje o realizacji
+
+**Usterka:** Wystąpił wyciek chłodziwa. Stwierdzono zanieczyszczony filtr, problem z zaworem zwrotnym i nieszczelne uszczelnienia.
+
+**Rezultat:** Usunięto niesprawność układu chłodzenia.
 
 ## Usługi serwisowe
 

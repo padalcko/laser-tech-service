@@ -8,6 +8,10 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-
 
 > On-site diode laser handpiece repair in Poznan. Power cable replacement, activation button repair and laser energy testing completed in 2.5 hours.
 
+Author: Dmitry Zaitsev
+
+Publication date: 2026-11-30
+
 diode hair removal laser
 
 The owner of a beauty clinic in Poznan contacted Laser Tech Service because her diode laser handpiece was malfunctioning. The activation button responded intermittently, and the device did not operate correctly.
@@ -111,6 +115,10 @@ Read more about the financial impact of equipment downtime in our article: [How 
 - [LaserPoint](https://lasertechservice.pl/en/blog/laser-power-measurement-laserpoint/)
 
 - [Regular maintenance](https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/)
+
+## Service summary
+
+**Fault:** The trigger button signal wire was damaged, and the diode module power cable was broken.
 
 ## Service offerings
 

@@ -1,12 +1,12 @@
-# GME ExSys 308 — service inspection and operational test
+# GME ExSys 308 — handpiece wiring repair
 
-HTML source: [GME ExSys 308 — service inspection and operational test](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)
+HTML source: [GME ExSys 308 — handpiece wiring repair](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)
 
 Language: English
 
 Other language version: [Polski](https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/), [Русский](https://lasertechservice.pl/ru/realizacje/serwis-gme-exsys-308/)
 
-> GME ExSys 308 inspection at Laser Tech Service: device and handpiece test, photographs and video. Explore the EPL system with its 308 nm UVB excimer lamp.
+> The device handpiece was not functioning. Device and handpiece diagnostics, followed by replacement of the internal handpiece wiring.
 
 Author: Laser Tech Service
 
@@ -73,6 +73,16 @@ Test footage does not replace a measurement report. This account gives neither m
 Each technology requires identification of the device design and intended use. Our support scope is described on the [laser and aesthetic equipment servicing page](https://lasertechservice.pl/en/services/). We also discuss regular maintenance in the article [why professional servicing matters](https://lasertechservice.pl/en/blog/professional-aesthetic-equipment-service/).
 
 To discuss checking a specific device, [contact Laser Tech Service](https://lasertechservice.pl/en/contact/) and provide its model and a description of its operation.
+
+## Service summary
+
+**Service location:** Wrocław
+
+**Fault:** The device handpiece was not functioning.
+
+**Work performed:** Device and handpiece diagnostics, followed by replacement of the internal handpiece wiring.
+
+**Result:** The handpiece wiring repair was completed. The customer was satisfied with the service.
 
 ## Service offerings
 

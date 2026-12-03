@@ -205,7 +205,10 @@ def markdown(page, pages):
     peers=[f'[{page["languages"][l]}]({BASE + u})' for l,u in site_locales.published(page['route_group']).items() if l!=page['lang']]
     if peers: out+=('Other language version: ' if en else 'Версия на другом языке: ' if ru else 'Inna wersja językowa: ')+', '.join(peers)+'\n\n'
     out+='> '+page['meta'].get('description','')+'\n\n'
-    for schema in page['schemas']:
+    schemas = page['schemas']
+    if page['kind'] == 'case':
+        schemas = [node for schema in schemas for node in [schema, *schema.get('@graph', [])]]
+    for schema in schemas:
         if schema.get('@type') in ('Article','BlogPosting'):
             author=schema.get('author',{})
             if isinstance(author,dict) and author.get('name'):
@@ -292,7 +295,7 @@ The website is published in Polish and Russian. HTML pages are the canonical sou
     out+='\n## Partners\n\n'+item('/partnerzy/','Partners: LALI Skin (skin aesthetics and laser hair removal, Poznań), VELORA Studio (laser hair removal, Wrocław), Pracownia Urody Anna Ratajek (beauty salon, Wrocław), AnnVi (cosmetology and podology, Wrocław), Magia Kosmetyczna (beauty salon, Bydgoszcz), Cuprum Laser Tech (laser surface cleaning) and Cuprum Beauty Lab (diode laser hair removal, Lubin).',True)
     out+='\n## Contact\n\n'+item('/kontakt/','Marsz. Józefa Piłsudskiego 74 lok. 320, 50-020 Wrocław, Poland; +48 790 402 597; contact@lasertechservice.pl.',True)
     out+='\n## Languages\n\n'+item('/','Polish website.')+item('/ru/','Russian website.')
-    out+='\n## Important Resources\n\n- [Expanded site text]('+BASE+'/llms-full.txt): Company, services, equipment, cases, articles, locations, partners, contact and language map.\n- [XML sitemap]('+BASE+'/sitemap.xml): Canonical HTML pages and language equivalents.\n- [Crawler rules]('+BASE+'/robots.txt): Access rules; independent from this resource map.\n'
+    out+='\n## Important Resources\n\n- [Expanded site text]('+BASE+'/llms-full.txt): Company, services, equipment, cases, articles, locations, partners, contact and language map.\n- [Machine-readable business catalog]('+BASE+'/ai-catalog.json): Structured JSON catalog of services, pricing, articles, case studies and error codes.\n- [XML sitemap]('+BASE+'/sitemap.xml): Canonical HTML pages and language equivalents.\n- [Crawler rules]('+BASE+'/robots.txt): Access rules; independent from this resource map.\n'
     out+='\n## Optional\n\n'
     for path,desc in [('/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/','Diode module replacement after coolant ingress in Poznań.'),('/blog/dlaczego-nie-warto-samodzielnie-wymieniac-uszczelek-w-laserze/','Seal replacement risks and the related water-damage case.'),('/realizacje/naprawa-3000-nain-bloku-zasilania/','Power-supply repair with links to the recorded videos.')]:out+=item(path,desc,True)
     extra = [p for p in pages if p['lang'] not in ('pl', 'ru')]
@@ -333,9 +336,10 @@ def full_text(pages, representations):
     for p in pages:
         if p['kind']=='case' and p['lang']=='pl':
             # Only explicit per-case location fields/hero context, never city inference from footer.
-            loc=[]
-            for n in p['tags']:
-                if n.has('case-info__item') and re.search('Lokalizacja|Miasto',n.text()):loc.append(n.text())
+            loc = [n.text() for n in p['tags'] if n.attrs.get('data-case-field') == 'city']
+            if not loc:
+                loc = [n.text() for n in p['tags']
+                       if n.has('case-info__item') and re.search('Lokalizacja|Miasto', n.text())]
             if not loc and re.search(r'Wrocław|Poznań|Görlitz|Lublin|Legnica',p['title']):loc=[p['title']]
             if loc:out+='- ['+p['title']+']('+p['canonical']+'): '+'; '.join(loc)+'\n'
     out+='\n## Languages\n\n'

@@ -8,6 +8,8 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-
 
 > On-site Lumenis LightSheer DESIRE servicing in Oleśnica: contaminated filter and non-return valve, leaking O-rings, cleaning and restoration of cooling.
 
+Publication date: 2026-10-14
+
 Lumenis LightSheer DESIRE
 
 A leak when connecting the handpiece and device overheating required diagnostics at the customer's premises. In Oleśnica, we cleaned contaminated hydraulic components, resolved the seal problem, replaced the coolant and restored cooling operation.
@@ -94,6 +96,12 @@ This case shows that a filter, valve and seals can cause downtime in a device in
 We discuss the differences between HIT and ChillTip and the importance of suitable coolant in our article [LightSheer DESIRE after approximately 10 years: technology and reliability](https://lasertechservice.pl/en/blog/lightsheer-desire-cooling-reliability/). Compare this with [cooling fan repair in Wrocław](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/): a similar thermal symptom may require different work.
 
 Scope [of aesthetic laser diagnostics, repair and maintenance](https://lasertechservice.pl/en/services/) is agreed for the specific device and reported symptoms.
+
+## Service summary
+
+**Fault:** Coolant leaked. The inspection identified a contaminated filter, a check valve issue and leaking seals.
+
+**Result:** The cooling system fault was resolved.
 
 ## Service offerings
 

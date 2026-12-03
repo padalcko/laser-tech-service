@@ -76,6 +76,12 @@ We serve clients in Wrocław and throughout Poland.
 
 - [Aesthetic equipment cleaning and maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
 
+## Service summary
+
+**Service location:** Wrocław
+
+**Result:** Scheduled technical maintenance was completed, including filter and coolant replacement.
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)

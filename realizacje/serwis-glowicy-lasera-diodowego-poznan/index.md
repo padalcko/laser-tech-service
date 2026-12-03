@@ -10,6 +10,8 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Autor: Laser Tech Service
 
+Data publikacji: 2026-09-11
+
 Laser diodowy do depilacji
 
 Podczas realizacji serwisowej w Poznaniu zajęliśmy się głowicą lasera diodowego, która utraciła szczelność. Do wnętrza manipulatora zaczęły przedostawać się zabrudzenia i kurz, które osadzały się również w obszarze układu optycznego.

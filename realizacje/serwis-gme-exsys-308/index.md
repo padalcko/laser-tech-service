@@ -1,12 +1,12 @@
-# GME ExSys 308 — kontrola serwisowa i test działania
+# GME ExSys 308 — naprawa okablowania manipuły
 
-Źródło HTML: [GME ExSys 308 — kontrola serwisowa i test działania](https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/)
+Źródło HTML: [GME ExSys 308 — naprawa okablowania manipuły](https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/)
 
 Język: Polski
 
 Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/serwis-gme-exsys-308/), [English](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)
 
-> Kontrola GME ExSys 308 w Laser Tech Service: test aparatu i manipuły, zdjęcia oraz film. Poznaj system EPL z lampą ekscymerową UVB 308 nm.
+> Manipuła urządzenia nie działała prawidłowo. Przeprowadzono diagnostykę urządzenia i manipuły oraz wymieniono przewody wewnątrz manipuły.
 
 Autor: Laser Tech Service
 
@@ -73,6 +73,16 @@ Obraz z testu nie zastępuje protokołu pomiarowego. W tej relacji nie podajemy 
 Każda technologia wymaga rozpoznania konstrukcji i przeznaczenia urządzenia. Zakres wsparcia opisujemy na stronie [serwisu urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/). O znaczeniu regularnej obsługi piszemy także w artykule [dlaczego warto korzystać z profesjonalnego serwisu](https://lasertechservice.pl/blog/dlaczego-warto-korzystac-z-profesjonalnego-serwisu/).
 
 Aby omówić kontrolę konkretnego aparatu, [skontaktuj się z Laser Tech Service](https://lasertechservice.pl/kontakt/) i podaj jego model oraz opis działania.
+
+## Informacje o realizacji
+
+**Miejsce realizacji:** Wrocław
+
+**Usterka:** Manipuła urządzenia nie działała prawidłowo.
+
+**Wykonane prace:** Przeprowadzono diagnostykę urządzenia i manipuły oraz wymieniono przewody wewnątrz manipuły.
+
+**Rezultat:** Zakończono naprawę okablowania manipuły. Klient był zadowolony z wykonanej usługi.
 
 ## Usługi serwisowe
 

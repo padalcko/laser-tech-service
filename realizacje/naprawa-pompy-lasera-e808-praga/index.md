@@ -78,6 +78,10 @@ Po naprawie pompy przywrócono cyrkulację płynu chłodzącego i aparat ponowni
 
 [Woda w laserze jest, ale chłodzenie nie działa. Dlaczego pompa obiegowa może się zatrzymać?](https://lasertechservice.pl/blog/water-flow-error-laser-pompa-obiegowa/)
 
+## Informacje o realizacji
+
+**Rezultat:** Przywrócono cyrkulację chłodziwa bez wymiany pompy.
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)

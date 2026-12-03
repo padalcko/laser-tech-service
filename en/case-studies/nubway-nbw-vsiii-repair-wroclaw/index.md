@@ -10,6 +10,8 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-
 
 Author: Laser Tech Service
 
+Publication date: 2026-08-27
+
 NUBWAY NBW-VSIII 5D
 
 Comprehensive diagnostics and repair carried out at a rehabilitation studio in Wrocław. The work included vacuum hose replacement, repair of the vacuum-generating component, repair of the RF heating component and thorough device cleaning.
@@ -153,6 +155,16 @@ Yes. We diagnose RF system components, including those associated with heating. 
 ### Do you service equipment at the customer's premises?
 
 Yes, where the equipment and work scope allow on-site diagnostics or repair. This job was carried out at a rehabilitation studio in Wrocław.
+
+## Service summary
+
+**Service location:** Wrocław
+
+**Fault:** Malfunction of the pumping and vacuum systems, together with contamination of internal hoses.
+
+**Work performed:** Pump system diagnostics, replacement of faulty components, hose cleaning, vacuum system repair and RF component repair.
+
+**Result:** The pumping and vacuum systems were repaired, and the internal hoses were cleaned.
 
 ## Service offerings
 

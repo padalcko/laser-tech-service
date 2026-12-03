@@ -77,6 +77,10 @@ Laser servicing, refurbishment and repairs are selected according to the actual 
 
 [Cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
 
+## Service summary
+
+**Result:** Coolant circulation and equipment operation were restored.
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)

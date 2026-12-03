@@ -36,7 +36,7 @@
 
 Выберите категорию аппарата. Объём ремонта и стоимость запчастей подтверждаем индивидуально.
 
-### ND:YAG / [IPL](https://lasertechservice.pl/ru/uslugi/servis-ipl/) / BBL
+### Nd:YAG / [IPL](https://lasertechservice.pl/ru/uslugi/servis-ipl/) / BBL
 
 Замена манипулы / головки
 

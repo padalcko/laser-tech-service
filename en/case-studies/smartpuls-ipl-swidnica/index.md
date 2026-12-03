@@ -68,6 +68,12 @@ Contact Laser Tech Service for professional diagnostics.
 
 - [Contact](https://lasertechservice.pl/en/contact/)
 
+## Service summary
+
+**Fault:** The IPL handpiece was not producing flashes.
+
+**Result:** Equipment operation was restored.
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
