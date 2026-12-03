@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Validate supplied Aragon copy, locale SEO, links, assets and packaged routes."""
-import importlib.util,json,re,hashlib
+import importlib.util,json,re
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 spec=importlib.util.spec_from_file_location('markup',ROOT/'scripts/build-case-layout.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
@@ -34,8 +34,4 @@ for kind,langs in items.items():
   assert 'G-6QFRWP5RX5' in s;assert (ROOT/'dist'/p.relative_to(ROOT)).read_bytes()==p.read_bytes()
   assert rows[it['url']]['status']=='ready';assert not rows[it['url']]['noindex'];assert 'https://lasertechservice.pl'+it['url'] in (ROOT/'dist/sitemap.xml').read_text();assert p.with_suffix('.md').exists()
   assert it['url'] in (p.parent.parent/'index.html').read_text();count+=1
-for row in json.loads((ROOT/'reports/aragon-image-audit.json').read_text()):
- p=Path(row['original'])
- if p.exists():assert hashlib.sha256(p.read_bytes()).hexdigest()==row['sha256']
- for f in row['derivatives']:assert (ROOT/f['file']).stat().st_size==f['bytes']
-print(f'PASS: {count} pages; exact supplied copy; unique metadata; canonical/hreflang/schema; links, ALT, GA4, Markdown, sitemap, dist; 4 originals and 24 WebP assets')
+print(f'PASS: {count} pages; exact supplied copy; unique metadata; canonical/hreflang/schema; links, ALT, GA4, Markdown, sitemap, dist')

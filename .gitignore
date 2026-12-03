@@ -1,9 +1,28 @@
+# macOS metadata
 .DS_Store
+__MACOSX/
+._*
+
+# Python cache
 __pycache__/
 *.py[cod]
+.pytest_cache/
 
 # Generated local QA evidence is not website content.
 /docs/qa/
+/test-results/
+/playwright-report/
+/coverage/
 
 # Netlify's assembled publication directory.
 /dist/
+
+# Generated reports
+/reports/
+
+# Node.js
+node_modules/
+
+# Temporary files
+*.tmp
+*.log
