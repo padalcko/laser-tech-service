@@ -10,6 +10,12 @@ Other language version: [Polski](https://lasertechservice.pl/blog/), [Русск
 
 Practical knowledge about servicing, diagnostics, repairs and operation of laser and aesthetic equipment.
 
+Cooling systems2026-12-07
+
+## [Clogged Filters and Laser Pump Failure](https://lasertechservice.pl/en/blog/clogged-filter-diode-laser-pump-failure/)
+
+How can one clogged filter contribute to multiple laser component failures? A real repair case from Opole, Poland.
+
 Laser maintenance2026-12-07
 
 ## [LUMOS After Six Months of Operation](https://lasertechservice.pl/en/blog/lumos-warranty-maintenance-after-six-months/)
@@ -324,6 +330,7 @@ Warranty, work documentation, service history, prompt on-site visits and respons
 
 ## Related articles
 
+- [How a Clogged Filter Can Damage a Diode Laser Pump and Power Supply](https://lasertechservice.pl/en/blog/clogged-filter-diode-laser-pump-failure/)
 - [LUMOS After Six Months of Operation: A Warranty Backed by Action](https://lasertechservice.pl/en/blog/lumos-warranty-maintenance-after-six-months/)
 - [Hose Clamps in Cosmetic Lasers: Small Components, Major Failure Risks](https://lasertechservice.pl/en/blog/hose-clamps-laser-cooling-system/)
 - [PLN 15 for Water or Thousands for Repairs? Why Tap Water Can Damage Aesthetic Equipment](https://lasertechservice.pl/en/blog/tap-water-aesthetic-equipment-damage/)

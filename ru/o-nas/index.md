@@ -156,6 +156,16 @@ Frontend Developer & SEO Engineer
 
 Каждый ремонт — отдельная техническая задача. Посмотрите реальные примеры неисправностей и выполненных работ.
 
+![Диодный лазер ML 755 808 1064 нм во время ремонта в Ополе](https://lasertechservice.pl/img/realizacje/diode-laser-cooling-repair-opole/diode-laser-ml-opole.webp)
+
+Ополе07.12.2026
+
+### [Ремонт охлаждения лазера ML в Ополе](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/)
+
+Ремонт диодного лазера ML в Ополе. Замена циркуляционной помпы, установка отдельного блока питания и замена загрязнённого фильтра.
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/)
+
 ![Диодный лазер LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
 
 LUMOSМлада-Болеслав07.12.2026
@@ -175,16 +185,6 @@ Adonyss FG2000BБельско-Бяла07.12.2026
 Выездной ремонт лазера Adonyss FG2000B. Устранение утечки охлаждающей жидкости, замена хомутов, фильтра и охлаждающей жидкости.
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/)
-
-![Автоклав NBio B Class в сервисном центре Laser Tech Service во Вроцлаве](https://lasertechservice.pl/img/realizacje/autoklaw-klasy-b-wroclaw/04-class-b-autoclave.webp)
-
-Автоклав NBio B ClassВроцлав07.12.2026
-
-### [Ремонт NBio B Class во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)
-
-Восстановление автоклава NBio B Class после образования минеральных отложений вследствие использования обычной воды.
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)
 
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
@@ -229,6 +229,6 @@ ul. Marszałka Józefa Piłsudskiego 74, lok. 320
 
 ## Связанные работы
 
+- [Ремонт системы охлаждения диодного лазера ML в Ополе](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/)
 - [Гарантийное обслуживание диодного лазера LUMOS – Млада-Болеслав, Чехия](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/)
 - [Ремонт диодного лазера Adonyss FG2000B в Бельско-Бяле](https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/)
-- [Ремонт автоклава NBio B Class во Вроцлаве: ошибка № 8 и удаление накипи](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)

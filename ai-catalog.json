@@ -2046,6 +2046,54 @@
       ]
     },
     {
+      "id": "article:blog:zabrudzony-filtr-awaria-pompy-lasera-diodowego",
+      "title": "Jak zabrudzony filtr może doprowadzić do awarii pompy i zasilacza lasera diodowego?",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/zabrudzony-filtr-awaria-pompy-lasera-diodowego/",
+      "description": "Jak zabrudzony filtr może uszkodzić pompę i zasilacz lasera diodowego? Przypadek serwisowy z Opola i zasady konserwacji układu chłodzenia.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "short_answer": "Zanieczyszczony filtr lasera diodowego może ograniczać przepływ wody, zwiększać ryzyko uszkodzenia pompy obiegowej i przyczyniać się do awarii jej zasilacza. Regularna wymiana filtrów oraz kontrola układu chłodzenia pomagają ograniczyć ryzyko kosztownych napraw i przestojów urządzenia.",
+      "related_cases": [
+        "https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/"
+      ],
+      "topics": [
+        "Laser diodowy",
+        "Wodny układ chłodzenia",
+        "Pompa obiegowa",
+        "Filtr wody",
+        "Zasilacz pompy",
+        "Przepływ wody",
+        "Opór hydrauliczny",
+        "Konserwacja profilaktyczna",
+        "Zanieczyszczenie układu chłodzenia",
+        "Opole",
+        "Polska",
+        "Weifang Mingliang Electronics Co., Ltd.",
+        "LEDVANCE",
+        "Laser Tech Service"
+      ],
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
       "id": "article:en:blog:3000-nain-laser-history-design-service",
       "title": "3000 NAIN — meet a dinosaur among lasers",
       "language": "en",
@@ -2111,6 +2159,54 @@
         "service:uslugi:diagnostyka-laserow-diodowych",
         "service:uslugi:regeneracja-glowic-i-manipulatorow",
         "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ]
+    },
+    {
+      "id": "article:en:blog:clogged-filter-diode-laser-pump-failure",
+      "title": "How a Clogged Filter Can Damage a Diode Laser Pump and Power Supply",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/clogged-filter-diode-laser-pump-failure/",
+      "description": "Learn how a clogged diode laser cooling filter can damage the pump and power supply. A real repair case from Opole, Poland, and maintenance advice.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "short_answer": "A contaminated diode laser cooling filter can restrict water circulation, increase the risk of pump failure and contribute to power supply damage. Regular filter replacement and cooling system maintenance help reduce the likelihood of expensive repairs and unexpected equipment downtime.",
+      "related_cases": [
+        "https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/"
+      ],
+      "topics": [
+        "Diode laser",
+        "Water cooling system",
+        "Circulation pump",
+        "Water filter",
+        "Pump power supply",
+        "Water flow",
+        "Hydraulic resistance",
+        "Preventive maintenance",
+        "Cooling system contamination",
+        "Opole",
+        "Poland",
+        "Weifang Mingliang Electronics Co., Ltd.",
+        "LEDVANCE",
+        "Laser Tech Service"
+      ],
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
       ]
     },
     {
@@ -3895,6 +3991,54 @@
       ]
     },
     {
+      "id": "article:ru:blog:zagryaznennyy-filtr-polomka-pompy-lazera",
+      "title": "Как загрязнённый фильтр может привести к поломке помпы и блока питания диодного лазера",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/zagryaznennyy-filtr-polomka-pompy-lazera/",
+      "description": "Почему загрязнённый фильтр может привести к поломке помпы и блока питания диодного лазера. Реальный ремонт в Ополе и профилактика неисправностей.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "short_answer": "Загрязнённый фильтр диодного лазера может ограничивать циркуляцию охлаждающей жидкости, повышать риск повреждения помпы и способствовать выходу из строя её блока питания. Своевременная замена фильтров и контроль системы охлаждения помогают снизить риск дорогостоящего ремонта и простоя оборудования.",
+      "related_cases": [
+        "https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/"
+      ],
+      "topics": [
+        "Диодный лазер",
+        "Водяная система охлаждения",
+        "Циркуляционная помпа",
+        "Фильтр воды",
+        "Блок питания помпы",
+        "Поток воды",
+        "Гидравлическое сопротивление",
+        "Профилактическое обслуживание",
+        "Загрязнение системы охлаждения",
+        "Ополе",
+        "Польша",
+        "Weifang Mingliang Electronics Co., Ltd.",
+        "LEDVANCE",
+        "Laser Tech Service"
+      ],
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
       "id": "article:ru:blog:zamena-vody-v-lazere-dlya-epilyacii",
       "title": "Вода в лазере для эпиляции: почему её необходимо менять и вовремя проводить обслуживание?",
       "language": "ru",
@@ -5004,6 +5148,43 @@
       ]
     },
     {
+      "id": "case:en:realizacje:diode-laser-pump-power-supply-repair-opole",
+      "title": "ML Diode Laser Cooling System Repair in Opole",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/",
+      "description": "ML diode laser water flow failure in Opole, Poland. Cooling system diagnostics, pump replacement, dedicated power supply and filter replacement.",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "city": "Opole",
+      "equipment_type": "Diode laser",
+      "equipment": {
+        "@type": "Thing",
+        "name": "ML-Photo flash equipment",
+        "description": "ML 755/808/1064 nm diode laser"
+      },
+      "country": "PL",
+      "manufacturer": "Weifang Mingliang Electronics Co., Ltd.",
+      "region": "Opolskie",
+      "model": "ML-Photo flash equipment",
+      "cause": "The underlying problem was contamination and restricted circulation within the water cooling system.",
+      "fault": [
+        "The customer reported a complete loss of water circulation in the diode laser cooling system.",
+        "The device displayed a water flow reading of 0.0 L/min. The circulation pump failed to start.",
+        "The failure affected both the circulation pump and its power supply."
+      ],
+      "performed_work": [
+        "Cooling system diagnostics.",
+        "Pump power supply diagnostics.",
+        "Installation of a dedicated pump power supply.",
+        "Replacement of the faulty circulation pump.",
+        "Replacement of the contaminated and damaged filter.",
+        "Equipment restart and operational checks."
+      ],
+      "result": [
+        "Water circulation and equipment functionality were restored. The device returned to operation."
+      ]
+    },
+    {
       "id": "case:en:realizacje:lumos-maintenance-mlada-boleslav",
       "title": "LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic",
       "language": "en",
@@ -5443,6 +5624,44 @@
       ],
       "result": [
         "Przywrócono cyrkulację chłodziwa bez wymiany pompy."
+      ]
+    },
+    {
+      "id": "case:realizacje:naprawa-pompy-zasilacza-lasera-diodowego-opole",
+      "title": "Naprawa układu chłodzenia lasera diodowego ML w Opolu",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/",
+      "description": "Brak przepływu wody w laserze diodowym ML w Opolu. Diagnostyka, wymiana pompy, montaż zasilacza i wymiana zanieczyszczonego filtra.",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "city": "Opole",
+      "equipment_type": "Laser diodowy",
+      "equipment": {
+        "@type": "Thing",
+        "name": "ML-Photo flash equipment",
+        "description": "Laser diodowy ML 755/808/1064 nm"
+      },
+      "country": "PL",
+      "manufacturer": "Weifang Mingliang Electronics Co., Ltd.",
+      "region": "Opolskie",
+      "model": "ML-Photo flash equipment",
+      "cause": "Główną przyczyną awarii było zanieczyszczenie i ograniczenie drożności układu chłodzenia.",
+      "fault": [
+        "Klient zgłosił brak przepływu wody w układzie chłodzenia lasera diodowego. Na ekranie urządzenia wyświetlana była wartość 0,0 l/min.",
+        "Pompa obiegowa nie uruchamiała się, uniemożliwiając prawidłową eksploatację urządzenia.",
+        "Awaria objęła zarówno pompę obiegową, jak i jej zasilacz."
+      ],
+      "performed_work": [
+        "Diagnostyka układu chłodzenia.",
+        "Diagnostyka zasilania pompy.",
+        "Montaż niezależnego zasilacza pompy.",
+        "Wymiana uszkodzonej pompy obiegowej.",
+        "Wymiana zanieczyszczonego i uszkodzonego filtra.",
+        "Uruchomienie urządzenia i kontrola jego działania."
+      ],
+      "result": [
+        "Przywrócono cyrkulację wody w układzie chłodzenia oraz sprawność lasera diodowego.",
+        "Urządzenie powróciło do pracy."
       ]
     },
     {
@@ -6830,6 +7049,43 @@
       ]
     },
     {
+      "id": "case:ru:realizacje:remont-pompy-bloka-pitaniya-lazera-opole",
+      "title": "Ремонт системы охлаждения диодного лазера ML в Ополе",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/",
+      "description": "Отсутствие потока воды в диодном лазере ML в Ополе. Диагностика, замена помпы, блока питания и загрязнённого фильтра.",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "city": "Ополе",
+      "equipment_type": "Диодный лазер",
+      "equipment": {
+        "@type": "Thing",
+        "name": "ML-Photo flash equipment",
+        "description": "Диодный лазер ML 755/808/1064 нм"
+      },
+      "country": "PL",
+      "manufacturer": "Weifang Mingliang Electronics Co., Ltd.",
+      "region": "Opolskie",
+      "model": "ML-Photo flash equipment",
+      "cause": "Основной причиной комплексной неисправности стало загрязнение и ограничение проходимости системы водяного охлаждения.",
+      "fault": [
+        "Клиент обратился с жалобой на отсутствие циркуляции воды в системе охлаждения диодного лазера.",
+        "На дисплее аппарата отображался показатель потока 0,0 л/мин. Циркуляционная помпа не запускалась.",
+        "Из строя вышли как циркуляционная помпа, так и её блок питания."
+      ],
+      "performed_work": [
+        "Диагностика системы охлаждения.",
+        "Диагностика электропитания помпы.",
+        "Установка отдельного блока питания.",
+        "Замена неисправной циркуляционной помпы.",
+        "Замена загрязнённого и повреждённого фильтра.",
+        "Запуск аппарата и проверка работоспособности."
+      ],
+      "result": [
+        "Циркуляция охлаждающей жидкости восстановлена. Аппарат возвращён в рабочее состояние."
+      ]
+    },
+    {
       "id": "case:ru:realizacje:remont-pompy-lazera-e808-praga",
       "title": "Ремонт помпы охлаждения лазера Unique Light System E808 в Праге",
       "language": "ru",
@@ -7385,6 +7641,7 @@
       "https://lasertechservice.pl/blog/woda-filtry-serwis-lasera-diodowego/": "https://lasertechservice.pl/blog/woda-filtry-serwis-lasera-diodowego/index.md",
       "https://lasertechservice.pl/blog/woda-z-kranu-urzadzenia-kosmetyczne/": "https://lasertechservice.pl/blog/woda-z-kranu-urzadzenia-kosmetyczne/index.md",
       "https://lasertechservice.pl/blog/wymiana-wody-w-laserze-do-depilacji/": "https://lasertechservice.pl/blog/wymiana-wody-w-laserze-do-depilacji/index.md",
+      "https://lasertechservice.pl/blog/zabrudzony-filtr-awaria-pompy-lasera-diodowego/": "https://lasertechservice.pl/blog/zabrudzony-filtr-awaria-pompy-lasera-diodowego/index.md",
       "https://lasertechservice.pl/en/": "https://lasertechservice.pl/en/index.md",
       "https://lasertechservice.pl/en/about-us/": "https://lasertechservice.pl/en/about-us/index.md",
       "https://lasertechservice.pl/en/blog/": "https://lasertechservice.pl/en/blog/index.md",
@@ -7392,6 +7649,7 @@
       "https://lasertechservice.pl/en/blog/aesthetic-laser-maintenance/": "https://lasertechservice.pl/en/blog/aesthetic-laser-maintenance/index.md",
       "https://lasertechservice.pl/en/blog/beauty-planet-3d-contour-features-service/": "https://lasertechservice.pl/en/blog/beauty-planet-3d-contour-features-service/index.md",
       "https://lasertechservice.pl/en/blog/burned-out-laser-diode-handpiece-repair/": "https://lasertechservice.pl/en/blog/burned-out-laser-diode-handpiece-repair/index.md",
+      "https://lasertechservice.pl/en/blog/clogged-filter-diode-laser-pump-failure/": "https://lasertechservice.pl/en/blog/clogged-filter-diode-laser-pump-failure/index.md",
       "https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/": "https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/index.md",
       "https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/": "https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/index.md",
       "https://lasertechservice.pl/en/blog/damaged-handpiece-cable/": "https://lasertechservice.pl/en/blog/damaged-handpiece-cable/index.md",
@@ -7485,6 +7743,7 @@
       "https://lasertechservice.pl/en/pricing/": "https://lasertechservice.pl/en/pricing/index.md",
       "https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/": "https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/index.md",
       "https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/": "https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/index.md",
+      "https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/": "https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/index.md",
       "https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/": "https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/index.md",
       "https://lasertechservice.pl/en/services/": "https://lasertechservice.pl/en/services/index.md",
       "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/": "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/index.md",
@@ -7522,6 +7781,7 @@
       "https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/": "https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-pompy-lasera-e808-praga/": "https://lasertechservice.pl/realizacje/naprawa-pompy-lasera-e808-praga/index.md",
+      "https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/": "https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-rsl-masaz-warszawa/": "https://lasertechservice.pl/realizacje/naprawa-rsl-masaz-warszawa/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-wentylatora-primelase-hr-excellence-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-wentylatora-primelase-hr-excellence-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-wycieku-chlodzenia-glowicy-klient-praga/": "https://lasertechservice.pl/realizacje/naprawa-wycieku-chlodzenia-glowicy-klient-praga/index.md",
@@ -7602,6 +7862,7 @@
       "https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/": "https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/": "https://lasertechservice.pl/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/index.md",
       "https://lasertechservice.pl/ru/blog/zachem-obsluzhivat-diodnyj-lazer-kazhdye-6-mesyatsev/": "https://lasertechservice.pl/ru/blog/zachem-obsluzhivat-diodnyj-lazer-kazhdye-6-mesyatsev/index.md",
+      "https://lasertechservice.pl/ru/blog/zagryaznennyy-filtr-polomka-pompy-lazera/": "https://lasertechservice.pl/ru/blog/zagryaznennyy-filtr-polomka-pompy-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/zamena-vody-v-lazere-dlya-epilyacii/": "https://lasertechservice.pl/ru/blog/zamena-vody-v-lazere-dlya-epilyacii/index.md",
       "https://lasertechservice.pl/ru/kody-oshibok/": "https://lasertechservice.pl/ru/kody-oshibok/index.md",
       "https://lasertechservice.pl/ru/kontakt/": "https://lasertechservice.pl/ru/kontakt/index.md",
@@ -7633,6 +7894,7 @@
       "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/": "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/": "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/index.md",
+      "https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/": "https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-pompy-lazera-e808-praga/": "https://lasertechservice.pl/ru/realizacje/remont-pompy-lazera-e808-praga/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-protechki-ohlazhdeniya-manipuly-klient-praga/": "https://lasertechservice.pl/ru/realizacje/remont-protechki-ohlazhdeniya-manipuly-klient-praga/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-ventilyatora-primelase-hr-excellence-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-ventilyatora-primelase-hr-excellence-wroclaw/index.md",
@@ -7688,5 +7950,5 @@
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
     }
   },
-  "generated_at": "2026-12-07T12:32:01Z"
+  "generated_at": "2026-12-07T13:03:07Z"
 }

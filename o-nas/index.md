@@ -156,6 +156,16 @@ Wyjaśniamy zakres prac, możliwe rozwiązania i warunki gwarancji.
 
 Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczne. Zobacz wybrane realizacje Laser Tech Service.
 
+![Laser diodowy ML 755 808 1064 nm podczas naprawy w Opolu](https://lasertechservice.pl/img/realizacje/diode-laser-cooling-repair-opole/diode-laser-ml-opole.webp)
+
+Opole07.12.2026
+
+### [Naprawa chłodzenia lasera ML w Opolu](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/)
+
+Naprawa lasera diodowego ML w Opolu. Wymiana pompy obiegowej, montaż niezależnego zasilacza i wymiana zanieczyszczonego filtra.
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/)
+
 ![Laser diodowy LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
 
 LUMOSMladá Boleslav07.12.2026
@@ -175,16 +185,6 @@ Adonyss FG2000BBielsko-Biała07.12.2026
 Naprawa lasera Adonyss FG2000B w Bielsku-Białej. Usunięcie wycieku płynu chłodzącego, wymiana opasek zaciskowych, filtra i płynu.
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/)
-
-![Autoklaw NBio B Class w serwisie Laser Tech Service we Wrocławiu](https://lasertechservice.pl/img/realizacje/autoklaw-klasy-b-wroclaw/04-class-b-autoclave.webp)
-
-Autoklaw NBio B ClassWrocław07.12.2026
-
-### [Naprawa NBio B Class we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/)
-
-Naprawa autoklawu NBio B Class, który przestał wytwarzać parę wskutek nagromadzenia osadów mineralnych. Przywrócenie pracy urządzenia bez wymiany grzałek.
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/)
 
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
@@ -229,6 +229,6 @@ Czas trwania i warunki gwarancji zależą od rodzaju naprawy oraz uzgodnionych w
 
 ## Powiązane realizacje
 
+- [Naprawa układu chłodzenia lasera diodowego ML w Opolu](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/)
 - [Gwarancyjny przegląd lasera diodowego LUMOS – Mladá Boleslav, Czechy](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/)
 - [Serwis lasera diodowego Adonyss FG2000B w Bielsku-Białej](https://lasertechservice.pl/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/)
-- [Naprawa autoklawu NBio B Class we Wrocławiu – błąd nr 8 i usuwanie kamienia](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/)

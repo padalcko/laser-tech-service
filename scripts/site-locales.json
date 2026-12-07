@@ -2342,6 +2342,46 @@
           "status": "published"
         }
       }
+    },
+    {
+      "id": "realizacje:naprawa-pompy-zasilacza-lasera-diodowego-opole",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/realizacje/diode-laser-pump-power-supply-repair-opole/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:zabrudzony-filtr-awaria-pompy-lasera-diodowego",
+      "type": "article",
+      "x_default": "/blog/zabrudzony-filtr-awaria-pompy-lasera-diodowego/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/zabrudzony-filtr-awaria-pompy-lasera-diodowego/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/zagryaznennyy-filtr-polomka-pompy-lazera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/clogged-filter-diode-laser-pump-failure/",
+          "status": "published"
+        }
+      }
     }
   ]
 }

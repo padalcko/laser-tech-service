@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Система охлаждения2026-12-07
+
+## [Загрязнённый фильтр и поломка помпы](https://lasertechservice.pl/ru/blog/zagryaznennyy-filtr-polomka-pompy-lazera/)
+
+Как один загрязнённый фильтр может привести к поломке нескольких компонентов лазера? Реальный случай ремонта в Ополе.
+
 Обслуживание лазеров2026-12-07
 
 ## [LUMOS после шести месяцев работы](https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/)
@@ -324,6 +330,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Как загрязнённый фильтр может привести к поломке помпы и блока питания диодного лазера](https://lasertechservice.pl/ru/blog/zagryaznennyy-filtr-polomka-pompy-lazera/)
 - [LUMOS после шести месяцев работы. Гарантия, которая не заканчивается обещаниями](https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/)
 - [Хомуты в косметологических лазерах: маленькая деталь, большая причина поломки](https://lasertechservice.pl/ru/blog/homuty-sistema-ohlazhdeniya-lazera/)
 - [Вода за 15 злотых или ремонт за тысячи? Почему обычная вода разрушает косметологическое оборудование](https://lasertechservice.pl/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/)

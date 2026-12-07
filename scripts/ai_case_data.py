@@ -265,7 +265,7 @@ def catalog_case(page, meta, excerpts):
     }
     if country := root.attrs.get('data-case-country'):
         case['country'] = country
-    for key in ('service_case_id', 'service_date', 'brand', 'region', 'service_type',
+    for key in ('service_case_id', 'service_date', 'brand', 'manufacturer', 'region', 'service_type',
                 'equipment_supplier', 'service_provider'):
         if value := root.attrs.get('data-case-' + key.replace('_', '-')):
             case[key] = value

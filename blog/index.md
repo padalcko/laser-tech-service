@@ -10,6 +10,12 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/), [
 
 Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń laserowych oraz kosmetycznych.
 
+Układ chłodzenia2026-12-07
+
+## [Zabrudzony filtr a awaria pompy lasera](https://lasertechservice.pl/blog/zabrudzony-filtr-awaria-pompy-lasera-diodowego/)
+
+Jak jeden zabrudzony filtr może doprowadzić do awarii kilku podzespołów lasera? Przypadek serwisowy z Opola.
+
 Konserwacja laserów2026-12-07
 
 ## [LUMOS po sześciu miesiącach pracy](https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/)
@@ -324,6 +330,7 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [Jak zabrudzony filtr może doprowadzić do awarii pompy i zasilacza lasera diodowego?](https://lasertechservice.pl/blog/zabrudzony-filtr-awaria-pompy-lasera-diodowego/)
 - [LUMOS po sześciu miesiącach pracy. Gwarancja, która nie kończy się na obietnicach](https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/)
 - [Opaski zaciskowe w laserach kosmetycznych: mały element, duże ryzyko awarii](https://lasertechservice.pl/blog/opaski-zaciskowe-uklad-chlodzenia-lasera/)
 - [Woda za 15 zł czy naprawa za tysiące? Dlaczego woda z kranu niszczy urządzenia kosmetyczne](https://lasertechservice.pl/blog/woda-z-kranu-urzadzenia-kosmetyczne/)

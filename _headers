@@ -266,6 +266,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/blog/wymiana-wody-w-laserze-do-depilacji/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/blog/zabrudzony-filtr-awaria-pompy-lasera-diodowego/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/blog/zabrudzony-filtr-awaria-pompy-lasera-diodowego/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /en/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -300,6 +305,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/blog/burned-out-laser-diode-handpiece-repair/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/en/blog/clogged-filter-diode-laser-pump-failure/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/blog/clogged-filter-diode-laser-pump-failure/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /en/blog/co2-laser-not-responding-to-foot-pedal/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -766,6 +776,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/en/realizacje/diode-laser-pump-power-supply-repair-opole/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /en/realizacje/lumos-maintenance-mlada-boleslav/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -950,6 +965,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/realizacje/naprawa-pompy-lasera-e808-praga/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /realizacje/naprawa-rsl-masaz-warszawa/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -1351,6 +1371,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/ru/blog/zachem-obsluzhivat-diodnyj-lazer-kazhdye-6-mesyatsev/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/ru/blog/zagryaznennyy-filtr-polomka-pompy-lazera/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/ru/blog/zagryaznennyy-filtr-polomka-pompy-lazera/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /ru/blog/zamena-vody-v-lazere-dlya-epilyacii/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -1505,6 +1530,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /ru/realizacje/remont-pompy-lazera-e808-praga/index.md
   Content-Type: text/markdown; charset=utf-8
