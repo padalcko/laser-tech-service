@@ -69,5 +69,19 @@
       "en": "Dmitry Zaytsev"
     },
     "signature_location": "Wrocław, 2026"
+  },
+  "blog:woda-z-kranu-urzadzenia-kosmetyczne": {
+    "author": "dmytro",
+    "names": {
+      "pl": "Dmitrij Zajcew",
+      "ru": "Дмитрий Зайцев",
+      "en": "Dmitry Zaytsev"
+    },
+    "signature_location": "Wrocław",
+    "signature_dates": {
+      "pl": "07.12.2026",
+      "ru": "07.12.2026",
+      "en": "7 December 2026"
+    }
   }
 }

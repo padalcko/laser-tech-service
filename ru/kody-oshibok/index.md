@@ -16,11 +16,11 @@
 
 Записей в базе
 
-107
+108
 
 Модели с кодами
 
-6
+7
 
 Документация
 
@@ -28,7 +28,7 @@
 
 Практика LTS
 
-2
+3
 
 Общая диагностика
 
@@ -1288,6 +1288,26 @@ Lumenis LightSheer DESIRE · Диодный лазер · Температура
 
 - [Описание ремонта](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/)
 
+### 8 — Автоклав NBio B Class
+
+NBio B Class · Автоклав · Парообразование · Сервисная практика LTS
+
+BŁĄD NR.8 — Za duża ilość wtrysków/brak wody. Proces niezakończony! Wsad NIESTERYLNY!
+
+Подробнее о диагностике
+
+Чрезмерное количество впрысков или отсутствие воды. Цикл не завершён, загрузка нестерильна. Значение кода зависит от производителя и модели аппарата.
+
+**Возможные причины** Нарушение проходимости системы парообразования, в том числе вследствие минеральных отложений.
+
+**Для оператора** Выведите неисправный автоклав из эксплуатации и обратитесь к инструкции производителя.
+
+**Сервисная диагностика** Минеральные отложения в системе парообразования выявлены при ремонте в Laser Tech Service во Вроцлаве 7 декабря 2026 года.
+
+**Безопасность** Не считайте загрузку из незавершённого цикла стерильной.
+
+- [Описание ремонта](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)
+
 ### Water Flow Error — Нарушение циркуляции теплоносителя
 
 Охлаждение · Общая диагностика
@@ -1772,6 +1792,8 @@ RF / HIFU · Общая диагностика
 
 - [LONGER](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/)
 
+- [NBio B Class](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)
+
 [Диагностика и ремонт оборудования](https://lasertechservice.pl/ru/uslugi/)
 
 ## Что означают ошибки E01, E02, E03 или Code 19?
@@ -1850,8 +1872,10 @@ RF / HIFU · Общая диагностика
 
 - [Lumenis LightSheer DESIRE](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/)
 
+- [NBio B Class](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)
+
 Дата публикации 2026-12-03
-Последнее обновление базы 2026-12-03
+Последнее обновление базы 2026-12-07
 
 ## Услуги сервиса
 
@@ -1863,6 +1887,7 @@ RF / HIFU · Общая диагностика
 
 - [Ремонт помпы охлаждения лазера Unique Light System E808 в Праге](https://lasertechservice.pl/ru/realizacje/remont-pompy-lazera-e808-praga/)
 - [Ремонт системы охлаждения Lumenis LightSheer DESIRE — замена трубок и восстановление циркуляции](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/)
+- [Ремонт автоклава NBio B Class во Вроцлаве: ошибка № 8 и удаление накипи](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)
 - [Ремонт вентилятора Primelase HR Excellence и замена подшипника во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ventilyatora-primelase-hr-excellence-wroclaw/)
 - [Pharaon 1470 — диагностика и обслуживание во Вроцлаве](https://lasertechservice.pl/ru/realizacje/przeglad-serwis-pharaon-1470-wroclaw/)
 - [Техническое обслуживание диодного лазера Aragon во Вроцлаве. Замена фильтра и охлаждающей жидкости](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-lasera-aragon-vrotslav/)

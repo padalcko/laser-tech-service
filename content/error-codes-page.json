@@ -122,7 +122,9 @@
     "diode": "Laser diodowy",
     "rf": "RF",
     "rf-ultrasound": "RF / ultradźwięki",
-    "details": "Szczegóły diagnostyki"
+    "details": "Szczegóły diagnostyki",
+    "steam-generation": "Wytwarzanie pary",
+    "autoclave": "Autoklaw"
   },
   "ru": {
     "title": "Коды ошибок косметологических лазеров и аппаратов | LTS",
@@ -247,7 +249,9 @@
     "diode": "Диодный лазер",
     "rf": "RF",
     "rf-ultrasound": "RF / ультразвук",
-    "details": "Подробнее о диагностике"
+    "details": "Подробнее о диагностике",
+    "steam-generation": "Парообразование",
+    "autoclave": "Автоклав"
   },
   "en": {
     "title": "Cosmetic Laser and Beauty Equipment Error Codes | LTS",
@@ -372,6 +376,8 @@
     "diode": "Diode laser",
     "rf": "RF",
     "rf-ultrasound": "RF / ultrasound",
-    "details": "Diagnostic details"
+    "details": "Diagnostic details",
+    "steam-generation": "Steam generation",
+    "autoclave": "Autoclave"
   }
 }

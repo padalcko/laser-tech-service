@@ -46,12 +46,16 @@ def entry_heading(record, lang):
     return f'{identifier} — {record["localized"][lang]["title"]}'
 
 
+def equipment_name(record):
+    return ' '.join(record[key] for key in ('manufacturer', 'model') if record.get(key))
+
+
 def render_entry(record, lang, copy, data):
     text = record['localized'][lang]
     details = data['diagnostics'][record['category']][lang] | text
     attrs = ' '.join(f'data-{key.lower()}="{escape(record.get(key, ""))}"' for key in FIELDS)
     attrs += f' data-codes="{escape(" ".join([record.get("code", ""), *record.get("aliases", [])]).strip())}"'
-    equipment = ' '.join(record[key] for key in ('manufacturer', 'model') if key in record)
+    equipment = equipment_name(record)
     category = copy[record['category']]
     source_label = copy[record['sourceType'] + 'Type']
     tags = ' · '.join(filter(None, (equipment, copy.get(record.get('technology')), category, source_label)))
@@ -115,10 +119,10 @@ def render_main(lang, copy, data, groups):
     records = data['records']
     counts = Counter(record['sourceType'] for record in records)
     confirmed_models = {
-        (r['manufacturer'], r['model'])
+        (r.get('manufacturer'), r['model'])
         for r in records
         if r['sourceType'] in ('manufacturer', 'service')
-        and r.get('manufacturer') and r.get('model')
+        and r.get('model')
         and (r.get('code') or r.get('originalMessage'))
     }
     stats = {
@@ -134,7 +138,7 @@ def render_main(lang, copy, data, groups):
     equipment = [(route('realizacje:' + case), name) for name, case in data['equipment'].items()]
     sources = [(source['sourceUrl'], reference(source)) for key, source in data['sources'].items()
                if any(key in r.get('sources', ()) for r in records)]
-    sources += [(r['relatedCaseUrl'][lang], r['manufacturer'] + ' ' + r['model'])
+    sources += [(r['relatedCaseUrl'][lang], equipment_name(r))
                 for r in records if 'relatedCaseUrl' in r]
     steps = '\n'.join(f'<li>{escape(step)}</li>' for step in copy['steps'])
     faq = '\n'.join(f'<details class="article-faq"><summary>{escape(q)}</summary><p>{escape(a)}</p></details>'

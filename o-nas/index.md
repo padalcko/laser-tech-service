@@ -156,6 +156,16 @@ Wyjaśniamy zakres prac, możliwe rozwiązania i warunki gwarancji.
 
 Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczne. Zobacz wybrane realizacje Laser Tech Service.
 
+![Autoklaw NBio B Class w serwisie Laser Tech Service we Wrocławiu](https://lasertechservice.pl/img/realizacje/autoklaw-klasy-b-wroclaw/04-class-b-autoclave.webp)
+
+Autoklaw NBio B ClassWrocław07.12.2026
+
+### [Naprawa NBio B Class we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/)
+
+Naprawa autoklawu NBio B Class, który przestał wytwarzać parę wskutek nagromadzenia osadów mineralnych. Przywrócenie pracy urządzenia bez wymiany grzałek.
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/)
+
 ![Panel sterowania urządzenia IPL RF E-Light 10](https://lasertechservice.pl/img/realizacje/elight-10/elight-10-panel-sterowania.webp)
 
 Wrocław
@@ -175,16 +185,6 @@ Poznań
 Naprawa głowicy lasera diodowego w Poznaniu. Wymiana przewodu zasilającego, regeneracja przycisku i pomiar energii laserowej w 2,5 godziny.
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/)
-
-![Ploter laserowy CNC LONGER podczas kalibracji w Laser Tech Service](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-engraver-calibration.webp)
-
-Lasery techniczne
-
-### [Kalibracja plotera laserowego LONGER](https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/)
-
-Diagnostyka, usunięcie problemu oraz kalibracja techniczna i programowa urządzenia do cięcia i grawerowania.
-
-[Zobacz realizację →](https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/)
 
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
@@ -229,6 +229,6 @@ Czas trwania i warunki gwarancji zależą od rodzaju naprawy oraz uzgodnionych w
 
 ## Powiązane realizacje
 
+- [Naprawa autoklawu NBio B Class we Wrocławiu – błąd nr 8 i usuwanie kamienia](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/)
 - [Naprawa płyty głównej i głowicy IPL E-Light 10 we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/)
 - [Naprawa głowicy lasera diodowego 1200 W w Poznaniu](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/)
-- [Kalibracja plotera laserowego LONGER do cięcia i grawerowania](https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/)

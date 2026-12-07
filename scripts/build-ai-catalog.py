@@ -168,7 +168,11 @@ def build(pages):
         if include_metadata and meta.get('author'):
             record['author'] = meta['author']
         if p['kind'] == 'article':
-            record['topics'] = meta.get('articleSection', meta.get('keywords', [])) or list(dict.fromkeys(n.text() for n in body_nodes(p) if n.has('article-category')))
+            answer = next((n for n in p['tags'] if 'data-article-answer' in n.attrs), None)
+            if answer is not None:
+                record['short_answer'] = ' '.join(n.text() for n in answer.all('p'))
+                record['related_cases'] = [peer['canonical'] for peer in ai.relationships(p, pages)['case']]
+            record['topics'] = (meta.get('about') if answer is not None else None) or meta.get('articleSection', meta.get('keywords', [])) or list(dict.fromkeys(n.text() for n in body_nodes(p) if n.has('article-category')))
             if isinstance(record['topics'], str):
                 record['topics'] = [record['topics']]
             record['topics'] = [terminology(value) for value in record['topics']]

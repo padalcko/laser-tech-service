@@ -156,6 +156,16 @@ Frontend Developer & SEO Engineer
 
 Каждый ремонт — отдельная техническая задача. Посмотрите реальные примеры неисправностей и выполненных работ.
 
+![Автоклав NBio B Class в сервисном центре Laser Tech Service во Вроцлаве](https://lasertechservice.pl/img/realizacje/autoklaw-klasy-b-wroclaw/04-class-b-autoclave.webp)
+
+Автоклав NBio B ClassВроцлав07.12.2026
+
+### [Ремонт NBio B Class во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)
+
+Восстановление автоклава NBio B Class после образования минеральных отложений вследствие использования обычной воды.
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)
+
 ![Панель управления аппарата IPL RF E-Light 10](https://lasertechservice.pl/img/realizacje/elight-10/elight-10-panel-sterowania.webp)
 
 Вроцлав
@@ -175,16 +185,6 @@ Frontend Developer & SEO Engineer
 Ремонт манипулы диодного лазера в Познани. Замена силового кабеля, восстановление кнопки и измерение энергии за 2,5 часа.
 
 [Посмотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)
-
-![Лазерный гравер CNC LONGER во время калибровки в Laser Tech Service](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-engraver-calibration.webp)
-
-Технические лазеры
-
-### [Калибровка лазерного гравера LONGER](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/)
-
-Диагностика, устранение проблемы, техническая и программная калибровка оборудования для резки и гравировки.
-
-[Посмотреть реализацию →](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/)
 
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
@@ -229,6 +229,6 @@ ul. Marszałka Józefa Piłsudskiego 74, lok. 320
 
 ## Связанные работы
 
+- [Ремонт автоклава NBio B Class во Вроцлаве: ошибка № 8 и удаление накипи](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)
 - [Ремонт платы управления и манипулы IPL E-Light 10 во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/)
 - [Ремонт манипулы диодного лазера 1200 Вт в Познани](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)
-- [Калибровка лазерного гравера LONGER для резки и гравировки](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/)

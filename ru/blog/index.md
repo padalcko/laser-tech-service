@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Обслуживание оборудования2026-12-07
+
+## [Обычная вода и поломки косметологических аппаратов](https://lasertechservice.pl/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/)
+
+Пять литров дистиллированной воды стоят около 15 злотых. Ремонт автоклава после использования обычной воды обошёлся в 1000 злотых.
+
 Законодательство и безопасность.2026-12-03
 
 ## [Sanepid, CE и MDR: документы на лазер.](https://lasertechservice.pl/ru/blog/sanepid-mdr-dokumentatsiya-lazera/)
@@ -306,6 +312,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Вода за 15 злотых или ремонт за тысячи? Почему обычная вода разрушает косметологическое оборудование](https://lasertechservice.pl/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/)
 - [Проверка Sanepid в кабинете лазерной эпиляции в Польше: требования законодательства, документация CE и MDR](https://lasertechservice.pl/ru/blog/sanepid-mdr-dokumentatsiya-lazera/)
 - [Ремонтировать старый косметологический аппарат или купить новый?](https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/)
 - [Вода, фильтры и стабилизатор напряжения: 5 ошибок, которые разрушают диодный стек лазера](https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/)

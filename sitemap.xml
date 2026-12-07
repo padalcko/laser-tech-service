@@ -2512,7 +2512,7 @@
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://lasertechservice.pl/en/error-codes/</ns0:loc>
-    <ns0:lastmod>2026-12-03</ns0:lastmod>
+    <ns0:lastmod>2026-12-07</ns0:lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/kody-bledow/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/kody-oshibok/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/error-codes/" />
@@ -2520,7 +2520,7 @@
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://lasertechservice.pl/kody-bledow/</ns0:loc>
-    <ns0:lastmod>2026-12-03</ns0:lastmod>
+    <ns0:lastmod>2026-12-07</ns0:lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/kody-bledow/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/kody-oshibok/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/error-codes/" />
@@ -2528,10 +2528,58 @@
   </ns0:url>
   <ns0:url>
     <ns0:loc>https://lasertechservice.pl/ru/kody-oshibok/</ns0:loc>
-    <ns0:lastmod>2026-12-03</ns0:lastmod>
+    <ns0:lastmod>2026-12-07</ns0:lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/kody-bledow/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/kody-oshibok/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/error-codes/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/kody-bledow/" />
+  </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/</ns0:loc>
+    <ns0:lastmod>2026-12-07</ns0:lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/" />
+  </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/</ns0:loc>
+    <ns0:lastmod>2026-12-07</ns0:lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/" />
+  </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/</ns0:loc>
+    <ns0:lastmod>2026-12-07</ns0:lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/" />
+  </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://lasertechservice.pl/blog/woda-z-kranu-urzadzenia-kosmetyczne/</ns0:loc>
+    <ns0:lastmod>2026-12-07</ns0:lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/woda-z-kranu-urzadzenia-kosmetyczne/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/tap-water-aesthetic-equipment-damage/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/woda-z-kranu-urzadzenia-kosmetyczne/" />
+  </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://lasertechservice.pl/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/</ns0:loc>
+    <ns0:lastmod>2026-12-07</ns0:lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/woda-z-kranu-urzadzenia-kosmetyczne/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/tap-water-aesthetic-equipment-damage/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/woda-z-kranu-urzadzenia-kosmetyczne/" />
+  </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://lasertechservice.pl/en/blog/tap-water-aesthetic-equipment-damage/</ns0:loc>
+    <ns0:lastmod>2026-12-07</ns0:lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/woda-z-kranu-urzadzenia-kosmetyczne/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/tap-water-aesthetic-equipment-damage/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/woda-z-kranu-urzadzenia-kosmetyczne/" />
   </ns0:url>
 </ns0:urlset>

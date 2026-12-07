@@ -16,11 +16,11 @@ Beauty equipment error codes are not universal. The same code may indicate diffe
 
 Database entries
 
-107
+108
 
 Models with codes
 
-6
+7
 
 Documentation
 
@@ -28,7 +28,7 @@ Documentation
 
 LTS experience
 
-2
+3
 
 General diagnostics
 
@@ -1288,6 +1288,26 @@ In the serviced LightSheer DESIRE system, the ET backplane overheating message w
 
 - [Documented repair](https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/)
 
+### 8 — NBio B Class autoclave
+
+NBio B Class · Autoclave · Steam generation · LTS service experience
+
+BŁĄD NR.8 — Za duża ilość wtrysków/brak wody. Proces niezakończony! Wsad NIESTERYLNY!
+
+Diagnostic details
+
+Excessive water injections or lack of water. Incomplete cycle. Load is not sterile. The meaning of the code depends on the equipment manufacturer and model.
+
+**Possible causes** Restricted steam generation system passages, including restrictions caused by mineral deposits.
+
+**Operator action** Remove the malfunctioning autoclave from use and follow the manufacturer’s instructions.
+
+**Professional diagnostics** Laser Tech Service found mineral deposits in the steam generation system during the repair documented in Wrocław on 7 December 2026.
+
+**Safety** Treat the load from an incomplete cycle as non-sterile.
+
+- [Documented repair](https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/)
+
 ### Water Flow Error — Coolant circulation fault
 
 Cooling · General troubleshooting
@@ -1772,6 +1792,8 @@ Diagnostic details
 
 - [LONGER](https://lasertechservice.pl/en/case-studies/longer-laser-engraver-calibration/)
 
+- [NBio B Class](https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/)
+
 [Equipment diagnostics and repair](https://lasertechservice.pl/en/services/)
 
 ## What do E01, E02, E03 or Code 19 mean?
@@ -1850,8 +1872,10 @@ External links point to copies of manufacturer documentation hosted on third-par
 
 - [Lumenis LightSheer DESIRE](https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/)
 
+- [NBio B Class](https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/)
+
 Published 2026-12-03
-Catalogue updated 2026-12-03
+Catalogue updated 2026-12-07
 
 ## Service offerings
 
@@ -1863,6 +1887,7 @@ Catalogue updated 2026-12-03
 
 - [Laser Cooling Pump Repair — Unique Light System E808 in Prague](https://lasertechservice.pl/en/case-studies/e808-laser-cooling-pump-repair-prague/)
 - [Lumenis LightSheer DESIRE Cooling System Repair – Tubing Replacement and Coolant Circulation Restoration](https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/)
+- [NBio B Class Autoclave Repair in Wrocław: Error 8 and Limescale Removal](https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/)
 - [Primelase HR Excellence Cooling Fan Bearing Replacement in Wrocław](https://lasertechservice.pl/en/case-studies/primelase-hr-excellence-fan-repair-wroclaw/)
 - [Pharaon 1470 maintenance and servicing — Wrocław](https://lasertechservice.pl/en/case-studies/pharaon-1470-maintenance-wroclaw/)
 - [Aragon Diode Laser Maintenance in Wrocław — Cooling Filter and Water Replacement](https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/)

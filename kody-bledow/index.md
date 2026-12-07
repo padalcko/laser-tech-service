@@ -16,11 +16,11 @@ Kody błędów urządzeń kosmetologicznych nie są uniwersalne. Ten sam kod mo�
 
 Wpisy w bazie
 
-107
+108
 
 Modele z kodami
 
-6
+7
 
 Dokumentacja
 
@@ -28,7 +28,7 @@ Dokumentacja
 
 Praktyka LTS
 
-2
+3
 
 Diagnostyka ogólna
 
@@ -1288,6 +1288,26 @@ W serwisowanym urządzeniu LightSheer DESIRE komunikat dotyczący przegrzania ty
 
 - [Udokumentowana naprawa](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/)
 
+### 8 — Autoklaw NBio B Class
+
+NBio B Class · Autoklaw · Wytwarzanie pary · Praktyka serwisowa LTS
+
+BŁĄD NR.8 — Za duża ilość wtrysków/brak wody. Proces niezakończony! Wsad NIESTERYLNY!
+
+Szczegóły diagnostyki
+
+Komunikat informuje o zbyt dużej liczbie wtrysków lub braku wody. Cykl nie został zakończony, a wsad jest niesterylny. Znaczenie kodu zależy od producenta i modelu urządzenia.
+
+**Możliwe przyczyny** Ograniczona drożność układu wytwarzania pary, między innymi wskutek osadów mineralnych.
+
+**Dla operatora** Wyłącz niesprawny autoklaw z użytkowania i sprawdź zalecenia w instrukcji producenta.
+
+**Diagnostyka serwisowa** W naprawie udokumentowanej przez Laser Tech Service we Wrocławiu 7 grudnia 2026 r. stwierdzono osady mineralne w układzie wytwarzania pary.
+
+**Bezpieczeństwo** Nie uznawaj wsadu z niezakończonego cyklu za sterylny.
+
+- [Udokumentowana naprawa](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/)
+
 ### Water Flow Error — Nieprawidłowy przepływ chłodziwa
 
 Chłodzenie · Ogólna diagnostyka
@@ -1772,6 +1792,8 @@ Szczegóły diagnostyki
 
 - [LONGER](https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/)
 
+- [NBio B Class](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/)
+
 [Diagnostyka i naprawa urządzeń](https://lasertechservice.pl/uslugi/)
 
 ## Co oznaczają błędy E01, E02, E03 lub Code 19?
@@ -1850,8 +1872,10 @@ Linki zewnętrzne prowadzą do kopii dokumentacji producentów udostępnionych w
 
 - [Lumenis LightSheer DESIRE](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/)
 
+- [NBio B Class](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/)
+
 Data publikacji 2026-12-03
-Ostatnia aktualizacja bazy 2026-12-03
+Ostatnia aktualizacja bazy 2026-12-07
 
 ## Usługi serwisowe
 
@@ -1863,6 +1887,7 @@ Ostatnia aktualizacja bazy 2026-12-03
 
 - [Naprawa pompy chłodzenia lasera Unique Light System E808 w Pradze](https://lasertechservice.pl/realizacje/naprawa-pompy-lasera-e808-praga/)
 - [Naprawa układu chłodzenia Lumenis LightSheer DESIRE – wymiana przewodów i przywrócenie cyrkulacji](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/)
+- [Naprawa autoklawu NBio B Class we Wrocławiu – błąd nr 8 i usuwanie kamienia](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/)
 - [Naprawa wentylatora Primelase HR Excellence i wymiana łożyska we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-wentylatora-primelase-hr-excellence-wroclaw/)
 - [Przegląd i serwis Pharaon 1470 — Wrocław](https://lasertechservice.pl/realizacje/przeglad-serwis-pharaon-1470-wroclaw/)
 - [Serwis lasera diodowego Aragon we Wrocławiu. Wymiana filtra i konserwacja układu chłodzenia](https://lasertechservice.pl/realizacje/serwis-lasera-aragon-wroclaw/)

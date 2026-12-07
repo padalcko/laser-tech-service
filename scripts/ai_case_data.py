@@ -263,6 +263,29 @@ def catalog_case(page, meta, excerpts):
         'equipment_type': field(info, ('urządzenie', 'typ urządzenia', 'оборудование', 'тип оборудования', 'equipment', 'equipment type', 'device')),
         'equipment': meta.get('about') or None,
     }
+    if country := root.attrs.get('data-case-country'):
+        case['country'] = country
+    for key in ('equipment_type', 'model', 'error_code'):
+        if confirmed.get(key):
+            case[key] = confirmed[key][0]
+    if confirmed.get('cause_summary'):
+        case['cause'] = '. '.join(confirmed['cause_summary'] + confirmed.get('cause_context', []))
+    replacement = next((n.attrs['data-case-heating-elements-replaced'] for n in nodes
+                        if 'data-case-heating-elements-replaced' in n.attrs), None)
+    if replacement is not None:
+        case['heating_elements_replaced'] = replacement == 'true'
+    amounts = {n.attrs['data-case-cost']: int(n.attrs['value']) for n in nodes
+               if n.tag == 'data' and 'data-case-cost' in n.attrs}
+    if amounts:
+        case['service_provider'] = 'Laser Tech Service'
+        case['repair_cost'] = dict(amount=amounts['repair_cost'], currency='PLN', status='actual_completed_repair')
+        case['authorised_repair_quote'] = dict(amount=amounts['authorised_repair_quote'], currency='PLN',
+                                               source='customer_reported', independently_verified=False)
+        case['new_equipment_price'] = dict(amount=amounts['new_equipment_price'], currency='PLN', approximate=True)
+        for key, compared in (('savings_vs_reported_quote', 'authorised_repair_quote'),
+                              ('savings_vs_new_equipment', 'new_equipment_price')):
+            saving = amounts[compared] - amounts['repair_cost']
+            case[key] = dict(amount=saving, currency='PLN', percentage=round(saving / amounts[compared] * 100, 2))
     for key, limit in (('fault', 3), ('performed_work', 12), ('result', 4)):
         if key in withheld or (key == 'fault' and confirmed.get('maintenance_reason')):
             case[key] = []

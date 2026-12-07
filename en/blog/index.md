@@ -10,6 +10,12 @@ Other language version: [Polski](https://lasertechservice.pl/blog/), [Русск
 
 Practical knowledge about servicing, diagnostics, repairs and operation of laser and aesthetic equipment.
 
+Equipment maintenance2026-12-07
+
+## [Tap Water and Aesthetic Equipment Damage](https://lasertechservice.pl/en/blog/tap-water-aesthetic-equipment-damage/)
+
+Five litres of distilled water cost approximately PLN 15. Repairing an autoclave damaged by mineral deposits cost PLN 1,000.
+
 Regulations and safety.2026-12-03
 
 ## [Sanepid, CE and MDR: laser documentation.](https://lasertechservice.pl/en/blog/sanitary-inspection-mdr-laser-documentation/)
@@ -306,6 +312,7 @@ Warranty, work documentation, service history, prompt on-site visits and respons
 
 ## Related articles
 
+- [PLN 15 for Water or Thousands for Repairs? Why Tap Water Can Damage Aesthetic Equipment](https://lasertechservice.pl/en/blog/tap-water-aesthetic-equipment-damage/)
 - [Sanitary inspections of laser hair removal clinics in Poland: legal requirements, CE and MDR documentation](https://lasertechservice.pl/en/blog/sanitary-inspection-mdr-laser-documentation/)
 - [Should You Repair Older Aesthetic Equipment or Buy a New Device?](https://lasertechservice.pl/en/blog/repair-old-aesthetic-equipment-or-buy-new/)
 - [Water, Filters and Voltage Stabilizers: 5 Mistakes That Damage Diode Laser Stacks](https://lasertechservice.pl/en/blog/water-filters-diode-laser-maintenance/)

@@ -1,6 +1,6 @@
 {
   "datePublished": "2026-12-03",
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-07",
   "sources": {
     "primelase": {
       "title": "Primelase HR Excellence — Manual de usuario",
@@ -210,6 +210,11 @@
         "possibleCauses": "The notification may concern an operating limit, required maintenance or counter status.",
         "operatorAction": "Its meaning must be established using the documentation for the specific device."
       }
+    },
+    "steam-generation": {
+      "pl": {},
+      "ru": {},
+      "en": {}
     }
   },
   "records": [
@@ -2512,6 +2517,52 @@
       }
     },
     {
+      "id": "nbio-b-class-error-8",
+      "category": "steam-generation",
+      "sourceType": "service",
+      "model": "NBio B Class",
+      "technology": "autoclave",
+      "code": "8",
+      "originalMessage": "BŁĄD NR.8 — Za duża ilość wtrysków/brak wody. Proces niezakończony! Wsad NIESTERYLNY!",
+      "sourceId": "realizacje:naprawa-autoklawu-klasy-b-wroclaw",
+      "sourceUrl": {
+        "pl": "/realizacje/naprawa-autoklawu-klasy-b-wroclaw/",
+        "ru": "/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/",
+        "en": "/en/realizacje/class-b-autoclave-repair-wroclaw/"
+      },
+      "relatedCaseUrl": {
+        "pl": "/realizacje/naprawa-autoklawu-klasy-b-wroclaw/",
+        "ru": "/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/",
+        "en": "/en/realizacje/class-b-autoclave-repair-wroclaw/"
+      },
+      "localized": {
+        "pl": {
+          "title": "Autoklaw NBio B Class",
+          "meaning": "Komunikat informuje o zbyt dużej liczbie wtrysków lub braku wody. Cykl nie został zakończony, a wsad jest niesterylny. Znaczenie kodu zależy od producenta i modelu urządzenia.",
+          "possibleCauses": "Ograniczona drożność układu wytwarzania pary, między innymi wskutek osadów mineralnych.",
+          "serviceAction": "W naprawie udokumentowanej przez Laser Tech Service we Wrocławiu 7 grudnia 2026 r. stwierdzono osady mineralne w układzie wytwarzania pary.",
+          "operatorAction": "Wyłącz niesprawny autoklaw z użytkowania i sprawdź zalecenia w instrukcji producenta.",
+          "safetyNotice": "Nie uznawaj wsadu z niezakończonego cyklu za sterylny."
+        },
+        "ru": {
+          "title": "Автоклав NBio B Class",
+          "meaning": "Чрезмерное количество впрысков или отсутствие воды. Цикл не завершён, загрузка нестерильна. Значение кода зависит от производителя и модели аппарата.",
+          "possibleCauses": "Нарушение проходимости системы парообразования, в том числе вследствие минеральных отложений.",
+          "serviceAction": "Минеральные отложения в системе парообразования выявлены при ремонте в Laser Tech Service во Вроцлаве 7 декабря 2026 года.",
+          "operatorAction": "Выведите неисправный автоклав из эксплуатации и обратитесь к инструкции производителя.",
+          "safetyNotice": "Не считайте загрузку из незавершённого цикла стерильной."
+        },
+        "en": {
+          "title": "NBio B Class autoclave",
+          "meaning": "Excessive water injections or lack of water. Incomplete cycle. Load is not sterile. The meaning of the code depends on the equipment manufacturer and model.",
+          "possibleCauses": "Restricted steam generation system passages, including restrictions caused by mineral deposits.",
+          "serviceAction": "Laser Tech Service found mineral deposits in the steam generation system during the repair documented in Wrocław on 7 December 2026.",
+          "operatorAction": "Remove the malfunctioning autoclave from use and follow the manufacturer’s instructions.",
+          "safetyNotice": "Treat the load from an incomplete cycle as non-sterile."
+        }
+      }
+    },
+    {
       "id": "general-water-flow-error",
       "category": "cooling",
       "sourceType": "general",
@@ -3172,6 +3223,7 @@
     "KIMED K1-W1601": "serwis-hifu-kimed-k1-w1601-gorlitz",
     "Multipolar RF": "naprawa-multipolar-rf-lublin",
     "RSL": "naprawa-rsl-masaz-warszawa",
-    "LONGER": "kalibracja-plotera-laserowego-longer"
+    "LONGER": "kalibracja-plotera-laserowego-longer",
+    "NBio B Class": "naprawa-autoklawu-klasy-b-wroclaw"
   }
 }

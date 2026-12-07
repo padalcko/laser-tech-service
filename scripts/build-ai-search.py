@@ -153,6 +153,8 @@ def render(node, page, seen_images):
         return '['+label+']('+absolute(href,page['canonical'])+')'
     if node.tag in ('h2','h3','h4','h5','h6'):
         return '\n\n'+'#'*int(node.tag[1])+' '+body.strip()+'\n\n'
+    if node.tag == 'summary' and 'data-article-faq' in node.parent.attrs:
+        return '\n\n### '+body.strip()+'\n\n'
     if node.tag == 'li': return '\n- '+body.strip().replace('\n\n','\n  ')+'\n'
     if node.tag == 'ol':
         items=[render(c,page,seen_images).strip().removeprefix('- ') for c in node.children if c.tag=='li']
@@ -213,7 +215,9 @@ def markdown(page, pages):
             author=schema.get('author',{})
             if isinstance(author,dict) and author.get('name'):
                 author_line=author['name']
-                if page['group_id']=='blog:woda-filtry-serwis-lasera-diodowego':
+                if any('data-article-answer' in n.attrs for n in page['tags']) and author.get('jobTitle'):
+                    author_line+=' — Laser Tech Service — '+author['jobTitle']
+                elif page['group_id']=='blog:woda-filtry-serwis-lasera-diodowego':
                     title={'pl':'Główny specjalista techniczny',
                            'ru':'Главный технический специалист',
                            'en':'Chief Technical Specialist'}[page['lang']]

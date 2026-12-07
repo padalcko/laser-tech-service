@@ -80,4 +80,44 @@
     calculator.querySelector('[data-calc-reset]').addEventListener('click', () => { fields.forEach(field => { field.value = field.defaultValue; }); update(); });
     update();
   }
+
+  const waterCalculator = document.querySelector('[data-water-calculator]');
+  if (waterCalculator) {
+    const controls = waterCalculator.querySelector('.lts-maintenance-fields');
+    const fields = [...controls.querySelectorAll('input')];
+    const results = waterCalculator.querySelector('[data-water-results]');
+    const outputs = [...results.querySelectorAll('[data-water-result]')];
+    const error = waterCalculator.querySelector('[data-water-error]');
+    const locale = waterCalculator.dataset.locale;
+    const currency = new Intl.NumberFormat(locale, {
+      style: 'currency', currency: 'PLN', minimumFractionDigits: 0, maximumFractionDigits: 2,
+    });
+    const number = new Intl.NumberFormat(locale, {maximumFractionDigits: 2});
+
+    controls.addEventListener('input', () => {
+      const inputsValid = fields.map(field => {
+        const valid = field.validity.valid && Number.isFinite(field.valueAsNumber);
+        field.setAttribute('aria-invalid', String(!valid));
+        return valid;
+      }).every(Boolean);
+      const [waterPrice, monthlyContainers, repairPrice] = fields.map(field => field.valueAsNumber);
+      const annual = waterPrice * monthlyContainers * 12;
+      const containers = waterPrice > 0 ? repairPrice / waterPrice : null;
+      const litres = containers === null ? null : containers * 5;
+      const years = annual > 0 ? repairPrice / annual : null;
+      const values = {annual, repair: repairPrice, litres, containers, years};
+      const valid = inputsValid && Object.values(values).every(value => value === null || Number.isFinite(value));
+
+      results.hidden = !valid;
+      error.textContent = valid ? '' : waterCalculator.dataset.error;
+      if (!valid) return;
+      for (const output of outputs) {
+        const key = output.dataset.waterResult;
+        const value = values[key];
+        const format = key === 'annual' || key === 'repair' ? currency : number;
+        output.value = value === null ? waterCalculator.dataset.undefined : format.format(value);
+      }
+    });
+    controls.hidden = false;
+  }
 })();

@@ -10,6 +10,12 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/), [
 
 Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń laserowych oraz kosmetycznych.
 
+Konserwacja urządzeń2026-12-07
+
+## [Woda z kranu a awarie sprzętu kosmetycznego](https://lasertechservice.pl/blog/woda-z-kranu-urzadzenia-kosmetyczne/)
+
+Pięć litrów wody destylowanej kosztuje około 15 zł. Naprawa autoklawu po użyciu zwykłej wody kosztowała 1000 zł. Wyjaśniamy, skąd bierze się ta różnica.
+
 Prawo i bezpieczeństwo.2026-12-03
 
 ## [Sanepid, CE i MDR: dokumentacja lasera.](https://lasertechservice.pl/blog/sanepid-mdr-dokumentacja-lasera/)
@@ -306,6 +312,7 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [Woda za 15 zł czy naprawa za tysiące? Dlaczego woda z kranu niszczy urządzenia kosmetyczne](https://lasertechservice.pl/blog/woda-z-kranu-urzadzenia-kosmetyczne/)
 - [Kontrola Sanepidu w gabinecie depilacji laserowej: wymagania prawne, dokumentacja CE i MDR oraz przygotowanie urządzenia](https://lasertechservice.pl/blog/sanepid-mdr-dokumentacja-lasera/)
 - [Naprawiać stare urządzenie kosmetyczne czy kupić nowe?](https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/)
 - [Woda, filtry i stabilizator napięcia: 5 błędów, które niszczą moduł diodowy lasera](https://lasertechservice.pl/blog/woda-filtry-serwis-lasera-diodowego/)

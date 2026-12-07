@@ -1890,6 +1890,42 @@
       ]
     },
     {
+      "id": "article:blog:woda-z-kranu-urzadzenia-kosmetyczne",
+      "title": "Woda za 15 zł czy naprawa za tysiące? Dlaczego woda z kranu niszczy urządzenia kosmetyczne",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/woda-z-kranu-urzadzenia-kosmetyczne/",
+      "description": "Czy można używać wody z kranu w autoklawie lub laserze? Poznaj skutki osadów mineralnych na przykładzie rzeczywistej naprawy za 1000 zł.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        }
+      },
+      "short_answer": "Woda wodociągowa zawiera rozpuszczone związki mineralne, które mogą tworzyć osady w układach chłodzenia i wytwarzania pary. Osady ograniczają przepływ wody, pogarszają wymianę ciepła i mogą doprowadzić do awarii kosztownych podzespołów. W urządzeniach kosmetycznych należy stosować wyłącznie wodę lub płyn przewidziany przez producenta.",
+      "related_cases": [
+        "https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/"
+      ],
+      "topics": [
+        "NBio B Class",
+        "Autoklawy klasy B",
+        "Osady mineralne",
+        "Układy wytwarzania pary",
+        "Chłodzenie laserów",
+        "Konserwacja urządzeń kosmetycznych"
+      ],
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
       "id": "article:blog:wymiana-wody-w-laserze-do-depilacji",
       "title": "Woda w laserze do depilacji – dlaczego jej wymiana i regularny serwis są tak ważne?",
       "language": "pl",
@@ -2573,6 +2609,42 @@
       ]
     },
     {
+      "id": "article:en:blog:tap-water-aesthetic-equipment-damage",
+      "title": "PLN 15 for Water or Thousands for Repairs? Why Tap Water Can Damage Aesthetic Equipment",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/tap-water-aesthetic-equipment-damage/",
+      "description": "Can tap water damage autoclaves and aesthetic lasers? Learn how mineral deposits cause equipment failures through a real PLN 1,000 repair.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        }
+      },
+      "short_answer": "Tap water contains dissolved minerals that can form deposits inside cooling and steam generation systems. These deposits can restrict water flow, reduce heat transfer and damage expensive components. Aesthetic equipment should only be operated with water or coolant that meets the manufacturer's specifications.",
+      "related_cases": [
+        "https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/"
+      ],
+      "topics": [
+        "NBio B Class",
+        "Class B autoclaves",
+        "Mineral deposits",
+        "Steam generation systems",
+        "Laser cooling",
+        "Aesthetic equipment maintenance"
+      ],
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
       "id": "article:en:blog:used-aesthetic-laser-pre-purchase-inspection",
       "title": "Buying a Used Aesthetic Laser? A Cheap Deal Could Become an Expensive Mistake",
       "language": "en",
@@ -3059,6 +3131,42 @@
       "related_services": [
         "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
         "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
+      "id": "article:ru:blog:obychnaya-voda-kosmetologicheskoe-oborudovanie",
+      "title": "Вода за 15 злотых или ремонт за тысячи? Почему обычная вода разрушает косметологическое оборудование",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/",
+      "description": "Почему нельзя заливать обычную воду в автоклав или лазер? Последствия образования накипи на примере реального ремонта за 1000 злотых.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        }
+      },
+      "short_answer": "Водопроводная вода содержит растворённые минеральные вещества, способные образовывать отложения в системах охлаждения и парообразования. Отложения ограничивают циркуляцию воды, ухудшают теплообмен и могут стать причиной выхода из строя дорогостоящих компонентов. В косметологическом оборудовании необходимо использовать только воду или жидкость, предусмотренную производителем.",
+      "related_cases": [
+        "https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/"
+      ],
+      "topics": [
+        "NBio B Class",
+        "Автоклавы класса B",
+        "Минеральные отложения",
+        "Системы парообразования",
+        "Охлаждение лазеров",
+        "Обслуживание косметологического оборудования"
+      ],
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
       ]
     },
     {
@@ -4501,6 +4609,66 @@
       ]
     },
     {
+      "id": "case:en:realizacje:class-b-autoclave-repair-wroclaw",
+      "title": "NBio B Class Autoclave Repair in Wrocław: Error 8 and Limescale Removal",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/",
+      "description": "NBio B Class autoclave repair in Wrocław. Limescale removal, restored steam generation and a completed test cycle. Repair cost: PLN 1,000.",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "city": "Wrocław",
+      "equipment_type": "Class B autoclave",
+      "equipment": "NBio B Class autoclave repair",
+      "country": "PL",
+      "model": "NBio B Class",
+      "error_code": "8",
+      "cause": "Mineral deposits. The customer had used ordinary water instead of distilled water.",
+      "heating_elements_replaced": false,
+      "service_provider": "Laser Tech Service",
+      "repair_cost": {
+        "amount": 1000,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "authorised_repair_quote": {
+        "amount": 2500,
+        "currency": "PLN",
+        "source": "customer_reported",
+        "independently_verified": false
+      },
+      "new_equipment_price": {
+        "amount": 5000,
+        "currency": "PLN",
+        "approximate": true
+      },
+      "savings_vs_reported_quote": {
+        "amount": 1500,
+        "currency": "PLN",
+        "percentage": 60.0
+      },
+      "savings_vs_new_equipment": {
+        "amount": 4000,
+        "currency": "PLN",
+        "percentage": 80.0
+      },
+      "fault": [
+        "Impaired steam generation"
+      ],
+      "performed_work": [
+        "Equipment dismantling.",
+        "Steam generation system diagnostics.",
+        "Mineral deposit removal.",
+        "Controlled chemical cleaning.",
+        "Equipment reassembly.",
+        "Operating parameter adjustment.",
+        "Test cycle execution."
+      ],
+      "result": [
+        "Steam generation was restored without replacing the heating elements.",
+        "Following reassembly and adjustment, the autoclave completed a test cycle without the previously observed error 8."
+      ]
+    },
+    {
       "id": "case:realizacje:beauty-planet-3d-contour-naprawa-przewodu-wroclaw",
       "title": "Beauty Planet 3D Contour — wymiana przewodu zasilającego manipułę we Wrocławiu",
       "language": "pl",
@@ -4597,6 +4765,66 @@
       ],
       "result": [
         "Przywrócono prawidłowy dopływ wody do głowicy RF."
+      ]
+    },
+    {
+      "id": "case:realizacje:naprawa-autoklawu-klasy-b-wroclaw",
+      "title": "Naprawa autoklawu NBio B Class we Wrocławiu – błąd nr 8 i usuwanie kamienia",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/",
+      "description": "Naprawa autoklawu NBio B Class we Wrocławiu. Usunięcie kamienia, przywrócenie wytwarzania pary i zakończenie cyklu kontrolnego. Koszt: 1000 zł.",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "city": "Wrocław",
+      "equipment_type": "Autoklaw klasy B",
+      "equipment": "Naprawa autoklawu NBio B Class",
+      "country": "PL",
+      "model": "NBio B Class",
+      "error_code": "8",
+      "cause": "Osady mineralne w układzie parowym. Przyczyną problemu było stosowanie zwykłej wody zamiast wody destylowanej.",
+      "heating_elements_replaced": false,
+      "service_provider": "Laser Tech Service",
+      "repair_cost": {
+        "amount": 1000,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "authorised_repair_quote": {
+        "amount": 2500,
+        "currency": "PLN",
+        "source": "customer_reported",
+        "independently_verified": false
+      },
+      "new_equipment_price": {
+        "amount": 5000,
+        "currency": "PLN",
+        "approximate": true
+      },
+      "savings_vs_reported_quote": {
+        "amount": 1500,
+        "currency": "PLN",
+        "percentage": 60.0
+      },
+      "savings_vs_new_equipment": {
+        "amount": 4000,
+        "currency": "PLN",
+        "percentage": 80.0
+      },
+      "fault": [
+        "Brak prawidłowego wytwarzania pary"
+      ],
+      "performed_work": [
+        "Demontaż urządzenia.",
+        "Diagnostyka układu wytwarzania pary.",
+        "Usunięcie osadów mineralnych.",
+        "Kontrolowane czyszczenie chemiczne.",
+        "Ponowny montaż urządzenia.",
+        "Regulacja parametrów pracy.",
+        "Uruchomienie cyklu kontrolnego."
+      ],
+      "result": [
+        "Przywróciliśmy prawidłowe wytwarzanie pary bez konieczności wymiany elementów grzejnych.",
+        "Po złożeniu i regulacji urządzenie zakończyło cykl kontrolny bez wcześniej występującego błędu nr 8."
       ]
     },
     {
@@ -5928,6 +6156,66 @@
       ]
     },
     {
+      "id": "case:ru:realizacje:remont-avtoklava-klassa-b-wroclaw",
+      "title": "Ремонт автоклава NBio B Class во Вроцлаве: ошибка № 8 и удаление накипи",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/",
+      "description": "Ремонт автоклава NBio B Class во Вроцлаве. Удаление накипи, восстановление парообразования и контрольный запуск. Стоимость ремонта 1000 PLN.",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "city": "Вроцлав",
+      "equipment_type": "Автоклав класса B",
+      "equipment": "Ремонт автоклава NBio B Class",
+      "country": "PL",
+      "model": "NBio B Class",
+      "error_code": "8",
+      "cause": "Минеральные отложения. Причиной стало использование обычной воды вместо дистиллированной.",
+      "heating_elements_replaced": false,
+      "service_provider": "Laser Tech Service",
+      "repair_cost": {
+        "amount": 1000,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "authorised_repair_quote": {
+        "amount": 2500,
+        "currency": "PLN",
+        "source": "customer_reported",
+        "independently_verified": false
+      },
+      "new_equipment_price": {
+        "amount": 5000,
+        "currency": "PLN",
+        "approximate": true
+      },
+      "savings_vs_reported_quote": {
+        "amount": 1500,
+        "currency": "PLN",
+        "percentage": 60.0
+      },
+      "savings_vs_new_equipment": {
+        "amount": 4000,
+        "currency": "PLN",
+        "percentage": 80.0
+      },
+      "fault": [
+        "Нарушение парообразования"
+      ],
+      "performed_work": [
+        "Разборка автоклава.",
+        "Диагностика системы парообразования.",
+        "Удаление минеральных отложений.",
+        "Контролируемая химическая очистка.",
+        "Повторная сборка оборудования.",
+        "Настройка рабочих параметров.",
+        "Запуск контрольного цикла."
+      ],
+      "result": [
+        "Работу системы парообразования удалось восстановить без замены нагревательных элементов.",
+        "После сборки и настройки автоклав завершил контрольный цикл без ранее возникавшей ошибки № 8."
+      ]
+    },
+    {
       "id": "case:ru:realizacje:remont-diodnogo-lazera-zelena-gura",
       "title": "Ремонт диодного лазера в Зелёна-Гуре. Замена датчика потока воды",
       "language": "ru",
@@ -6506,8 +6794,8 @@
       "description": "Find cosmetic laser and beauty equipment error codes, possible causes, troubleshooting guidance and technical references from Laser Tech Service.",
       "markdown_url": "https://lasertechservice.pl/en/error-codes/index.md",
       "datePublished": "2026-12-03",
-      "dateModified": "2026-12-03",
-      "entry_count": 107
+      "dateModified": "2026-12-07",
+      "entry_count": 108
     },
     {
       "id": "error-codes:kody-bledow",
@@ -6517,8 +6805,8 @@
       "description": "Sprawdź kody błędów laserów diodowych, IPL, CO2, Nd:YAG i urządzeń RF. Przyczyny usterek, diagnostyka i dokumentacja techniczna Laser Tech Service.",
       "markdown_url": "https://lasertechservice.pl/kody-bledow/index.md",
       "datePublished": "2026-12-03",
-      "dateModified": "2026-12-03",
-      "entry_count": 107
+      "dateModified": "2026-12-07",
+      "entry_count": 108
     },
     {
       "id": "error-codes:ru:kody-oshibok",
@@ -6528,8 +6816,8 @@
       "description": "Расшифровка кодов ошибок диодных лазеров, IPL, CO2, Nd:YAG и RF. Причины неисправностей, диагностика и техническая база Laser Tech Service.",
       "markdown_url": "https://lasertechservice.pl/ru/kody-oshibok/index.md",
       "datePublished": "2026-12-03",
-      "dateModified": "2026-12-03",
-      "entry_count": 107
+      "dateModified": "2026-12-07",
+      "entry_count": 108
     }
   ],
   "resources": {
@@ -6586,6 +6874,7 @@
       "https://lasertechservice.pl/blog/uzywany-laser-diodowy-z-historia-serwisowa/": "https://lasertechservice.pl/blog/uzywany-laser-diodowy-z-historia-serwisowa/index.md",
       "https://lasertechservice.pl/blog/water-flow-error-laser-pompa-obiegowa/": "https://lasertechservice.pl/blog/water-flow-error-laser-pompa-obiegowa/index.md",
       "https://lasertechservice.pl/blog/woda-filtry-serwis-lasera-diodowego/": "https://lasertechservice.pl/blog/woda-filtry-serwis-lasera-diodowego/index.md",
+      "https://lasertechservice.pl/blog/woda-z-kranu-urzadzenia-kosmetyczne/": "https://lasertechservice.pl/blog/woda-z-kranu-urzadzenia-kosmetyczne/index.md",
       "https://lasertechservice.pl/blog/wymiana-wody-w-laserze-do-depilacji/": "https://lasertechservice.pl/blog/wymiana-wody-w-laserze-do-depilacji/index.md",
       "https://lasertechservice.pl/en/": "https://lasertechservice.pl/en/index.md",
       "https://lasertechservice.pl/en/about-us/": "https://lasertechservice.pl/en/about-us/index.md",
@@ -6630,6 +6919,7 @@
       "https://lasertechservice.pl/en/blog/sanitary-inspection-mdr-laser-documentation/": "https://lasertechservice.pl/en/blog/sanitary-inspection-mdr-laser-documentation/index.md",
       "https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/": "https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/index.md",
       "https://lasertechservice.pl/en/blog/smartpuls-ipl-linux-30000-pulses/": "https://lasertechservice.pl/en/blog/smartpuls-ipl-linux-30000-pulses/index.md",
+      "https://lasertechservice.pl/en/blog/tap-water-aesthetic-equipment-damage/": "https://lasertechservice.pl/en/blog/tap-water-aesthetic-equipment-damage/index.md",
       "https://lasertechservice.pl/en/blog/used-aesthetic-laser-pre-purchase-inspection/": "https://lasertechservice.pl/en/blog/used-aesthetic-laser-pre-purchase-inspection/index.md",
       "https://lasertechservice.pl/en/blog/used-diode-laser-service-history/": "https://lasertechservice.pl/en/blog/used-diode-laser-service-history/index.md",
       "https://lasertechservice.pl/en/blog/water-filters-diode-laser-maintenance/": "https://lasertechservice.pl/en/blog/water-filters-diode-laser-maintenance/index.md",
@@ -6682,6 +6972,7 @@
       "https://lasertechservice.pl/en/error-codes/": "https://lasertechservice.pl/en/error-codes/index.md",
       "https://lasertechservice.pl/en/partners/": "https://lasertechservice.pl/en/partners/index.md",
       "https://lasertechservice.pl/en/pricing/": "https://lasertechservice.pl/en/pricing/index.md",
+      "https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/": "https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/services/": "https://lasertechservice.pl/en/services/index.md",
       "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/": "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/index.md",
       "https://lasertechservice.pl/en/services/co2-laser-service/": "https://lasertechservice.pl/en/services/co2-laser-service/index.md",
@@ -6708,6 +6999,7 @@
       "https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/": "https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/": "https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/": "https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/index.md",
+      "https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/": "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/index.md",
@@ -6767,6 +7059,7 @@
       "https://lasertechservice.pl/ru/blog/nubway-nbw-vsiii-harakteristiki-obsluzhivanie/": "https://lasertechservice.pl/ru/blog/nubway-nbw-vsiii-harakteristiki-obsluzhivanie/index.md",
       "https://lasertechservice.pl/ru/blog/obsluzhivanie-kosmetologicheskih-lazerov/": "https://lasertechservice.pl/ru/blog/obsluzhivanie-kosmetologicheskih-lazerov/index.md",
       "https://lasertechservice.pl/ru/blog/obsluzhivanie-manipuly-lazera-germetichnost-optika/": "https://lasertechservice.pl/ru/blog/obsluzhivanie-manipuly-lazera-germetichnost-optika/index.md",
+      "https://lasertechservice.pl/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/": "https://lasertechservice.pl/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/index.md",
       "https://lasertechservice.pl/ru/blog/ochistka-sistemy-ohlazhdeniya-lazera-ventilyatory-peregrev/": "https://lasertechservice.pl/ru/blog/ochistka-sistemy-ohlazhdeniya-lazera-ventilyatory-peregrev/index.md",
       "https://lasertechservice.pl/ru/blog/ohlazhdenie-lazera-i-effektivnost-epilyatsii/": "https://lasertechservice.pl/ru/blog/ohlazhdenie-lazera-i-effektivnost-epilyatsii/index.md",
       "https://lasertechservice.pl/ru/blog/peregrev-lazernoy-manipuly-dlinnye-provoda/": "https://lasertechservice.pl/ru/blog/peregrev-lazernoy-manipuly-dlinnye-provoda/index.md",
@@ -6816,6 +7109,7 @@
       "https://lasertechservice.pl/ru/realizacje/przeglad-estelase-power-p808l/": "https://lasertechservice.pl/ru/realizacje/przeglad-estelase-power-p808l/index.md",
       "https://lasertechservice.pl/ru/realizacje/przeglad-serwis-pharaon-1470-wroclaw/": "https://lasertechservice.pl/ru/realizacje/przeglad-serwis-pharaon-1470-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/": "https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/index.md",
+      "https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/": "https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/index.md",
@@ -6875,5 +7169,5 @@
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
     }
   },
-  "generated_at": "2026-12-03T13:20:07Z"
+  "generated_at": "2026-12-07T11:30:49Z"
 }

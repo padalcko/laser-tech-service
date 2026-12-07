@@ -34,7 +34,10 @@ def authorship(source):
   published=re.search(r'<time datetime="(\d{4}-\d{2}-\d{2})">',source)[1]
   year,month,day=published.split('-')
   signature+=f'<br /><time datetime="{published}">{day}.{month}.{year}</time>'
- if isinstance(entry,dict) and entry.get('signature_location'):
+ if isinstance(entry,dict) and entry.get('signature_location') and entry.get('signature_dates'):
+  published=re.search(r'<time datetime="(\d{4}-\d{2}-\d{2})">',source)[1]
+  signature+=f'<br />{entry["signature_location"]}, <time datetime="{published}">{entry["signature_dates"][lang]}</time>'
+ elif isinstance(entry,dict) and entry.get('signature_location'):
   signature+=f'<br />{entry["signature_location"]}'
  signature+='</div>'
  return author,signature
@@ -94,8 +97,10 @@ def transform(source):
  if not main.all('article-cta'):
   title,lead,label,href=LABELS[lang]
   add_html(content,f'<div class="article-cta"><span class="article-cta__eyebrow">Laser Tech Service</span><h2>{title}</h2><p>{lead}</p><div class="article-cta__actions"><a class="article-cta__button article-cta__button--primary" href="{href}">{label}</a><a class="article-cta__button article-cta__button--secondary" href="https://wa.me/48790402597" target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div>')
- # The sole signature is the last article block, matching the reference.
+ # Keep one signature in the position selected by the article's source.
  add_html(content,signature)
+ if any('data-article-answer' in section.attrs for section in content.all(tag='section')):
+  content.children.insert(0,content.children.pop())
  for figure in main.all('article-image'):
   if 'data-photo-width' not in figure.attrs:
    cap=re.search(r'max-width:\s*(\d+)px',figure.attrs.get('style',''))

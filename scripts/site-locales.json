@@ -2222,6 +2222,46 @@
           "status": "published"
         }
       }
+    },
+    {
+      "id": "realizacje:naprawa-autoklawu-klasy-b-wroclaw",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-autoklawu-klasy-b-wroclaw/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-autoklawu-klasy-b-wroclaw/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/realizacje/class-b-autoclave-repair-wroclaw/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:woda-z-kranu-urzadzenia-kosmetyczne",
+      "type": "article",
+      "x_default": "/blog/woda-z-kranu-urzadzenia-kosmetyczne/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/woda-z-kranu-urzadzenia-kosmetyczne/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/tap-water-aesthetic-equipment-damage/",
+          "status": "published"
+        }
+      }
     }
   ]
 }

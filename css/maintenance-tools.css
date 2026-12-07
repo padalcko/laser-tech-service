@@ -30,6 +30,53 @@
 .lts-maintenance-calculator dd { margin: 4px 0 18px; font-size: 1.3em; color: var(--gold-light); font-weight: 700; }
 .lts-maintenance-bar { height: 14px; background: var(--gold); margin: 10px 0; }
 .lts-maintenance-bar--cost { background: var(--white); }
+.lts-maintenance-comparison {
+  margin: 24px 0;
+}
+.article-content .lts-maintenance-comparison p {
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+.lts-maintenance-comparison progress {
+  display: block;
+  width: 100%;
+  appearance: none;
+  border: 0;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--black-soft);
+  --comparison-fill: var(--gold);
+}
+.lts-maintenance-comparison .lts-maintenance-bar--cost {
+  --comparison-fill: var(--white);
+}
+.lts-maintenance-comparison progress::-webkit-progress-bar { background: var(--black-soft); }
+.lts-maintenance-comparison progress::-webkit-progress-value { background: var(--comparison-fill); }
+.lts-maintenance-comparison progress::-moz-progress-bar { background: var(--comparison-fill); }
+.lts-maintenance-comparison__savings {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 12px;
+}
+.lts-maintenance-comparison__savings > div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 16px;
+  background: var(--black-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+.lts-maintenance-comparison__savings dd {
+  margin: 0;
+  color: var(--gold-light);
+  font-size: 1.3em;
+  font-weight: 700;
+}
 .lts-maintenance-print-heading { display: none; }
 @media (max-width: 600px) { .lts-maintenance-fields { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .lts-maintenance-checklist *, .lts-maintenance-calculator * { transition: none !important; animation: none !important; } }
@@ -56,6 +103,7 @@
 .lts-maintenance-table table { width: 100%; border-collapse: collapse; font-size: inherit; }
 .lts-maintenance-table th, .lts-maintenance-table td { padding: 12px; border-bottom: 1px solid var(--gold); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
 .lts-maintenance-table th { color: var(--gold-light); font-weight: 700; }
+.case-text .lts-maintenance-table th { color: var(--text); }
 
 @media (max-width: 767px) {
   .lts-maintenance-table--prices { overflow-x: visible; }
