@@ -158,7 +158,9 @@ Every repair presents a different technical challenge. Explore real examples of 
 
 ![ML 755 808 1064 nm diode laser during repair in Opole](https://lasertechservice.pl/img/realizacje/diode-laser-cooling-repair-opole/diode-laser-ml-opole.webp)
 
-Opole07 December 2026
+ML-Photo flash equipmentOpole
+
+07.12.2026
 
 ### [ML Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/)
 
@@ -168,7 +170,9 @@ ML diode laser repair in Opole. Circulation pump replacement, dedicated power su
 
 ![LUMOS diode laser](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
 
-LUMOSMladá Boleslav7 December 2026
+LUMOSMladá Boleslav
+
+07.12.2026
 
 ### [LUMOS Warranty Maintenance – Czech Republic](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
 
@@ -178,7 +182,9 @@ Scheduled warranty maintenance after six months of operation. Cooling system fil
 
 ![Adonyss FG2000B diode laser](https://lasertechservice.pl/img/realizacje/adonyss-fg2000b-bielsko-biala/adonyss-fg2000b-front.webp)
 
-Adonyss FG2000BBielsko-Biała7 December 2026
+Adonyss FG2000BBielsko-Biała
+
+07.12.2026
 
 ### [Adonyss FG2000B in Bielsko-Biała](https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/)
 

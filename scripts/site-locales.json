@@ -613,7 +613,8 @@
           "url": "/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/",
           "status": "published"
         }
-      }
+      },
+      "card_equipment": "Lumenis LightSheer DESIRE"
     },
     {
       "id": "realizacje:naprawa-multipolar-rf-lublin",
@@ -670,6 +671,11 @@
           "url": "/en/case-studies/rsl-massage-device-repair-warsaw/",
           "status": "published"
         }
+      },
+      "card_equipment": {
+        "pl": "Aparat do masażu RSL",
+        "ru": "Аппарат для массажа RSL",
+        "en": "RSL massage device"
       }
     },
     {
@@ -689,6 +695,11 @@
           "url": "/en/case-studies/urgent-co2-laser-repair-poznan/",
           "status": "published"
         }
+      },
+      "card_equipment": {
+        "pl": "Laser CO₂",
+        "ru": "CO₂-лазер",
+        "en": "CO₂ laser"
       }
     },
     {
@@ -708,7 +719,8 @@
           "url": "/en/case-studies/estelase-power-p808l-maintenance/",
           "status": "published"
         }
-      }
+      },
+      "card_equipment": "ESTELASE POWER P-808L"
     },
     {
       "id": "realizacje:przeglad-serwis-pharaon-1470-wroclaw",
@@ -727,7 +739,8 @@
           "url": "/en/case-studies/pharaon-1470-maintenance-wroclaw/",
           "status": "published"
         }
-      }
+      },
+      "card_equipment": "Pharaon 1470"
     },
     {
       "id": "realizacje:przeglad-techniczny-lasera-do-depilacji",
@@ -746,6 +759,11 @@
           "url": "/en/case-studies/hair-removal-laser-maintenance/",
           "status": "published"
         }
+      },
+      "card_equipment": {
+        "pl": "Laser do depilacji",
+        "ru": "Лазер для эпиляции",
+        "en": "Hair removal laser"
       }
     },
     {
@@ -784,6 +802,11 @@
           "url": "/en/case-studies/diode-laser-handpiece-service-poznan/",
           "status": "published"
         }
+      },
+      "card_equipment": {
+        "pl": "Laser diodowy",
+        "ru": "Диодный лазер",
+        "en": "Diode laser"
       }
     },
     {
@@ -841,6 +864,11 @@
           "url": "/en/case-studies/diode-laser-handpiece-replacement-wroclaw/",
           "status": "published"
         }
+      },
+      "card_equipment": {
+        "pl": "Laser diodowy",
+        "ru": "Диодный лазер",
+        "en": "Diode laser"
       }
     },
     {
@@ -879,6 +907,11 @@
           "url": "/en/case-studies/flood-damaged-diode-module-replacement-poznan/",
           "status": "published"
         }
+      },
+      "card_equipment": {
+        "pl": "Laser diodowy",
+        "ru": "Диодный лазер",
+        "en": "Diode laser"
       }
     },
     {
@@ -917,6 +950,11 @@
           "url": "/en/case-studies/peltier-replacement-nd-yag-laser-repair/",
           "status": "published"
         }
+      },
+      "card_equipment": {
+        "pl": "Laser Nd:YAG",
+        "ru": "Nd:YAG-лазер",
+        "en": "Nd:YAG laser"
       }
     },
     {
@@ -936,6 +974,11 @@
           "url": "/en/case-studies/laser-cooling-fan-replacement-wroclaw/",
           "status": "published"
         }
+      },
+      "card_equipment": {
+        "pl": "Laser kosmetologiczny",
+        "ru": "Косметологический лазер",
+        "en": "Aesthetic laser"
       }
     },
     {
@@ -1316,6 +1359,11 @@
           "url": "/en/case-studies/burned-out-laser-diode-replacement/",
           "status": "published"
         }
+      },
+      "card_equipment": {
+        "pl": "Laser diodowy",
+        "ru": "Диодный лазер",
+        "en": "Diode laser"
       }
     },
     {
@@ -1568,6 +1616,11 @@
           "url": "/en/case-studies/handpiece-cooling-leak-repair-prague-customer/",
           "status": "published"
         }
+      },
+      "card_equipment": {
+        "pl": "Laser kosmetologiczny",
+        "ru": "Косметологический лазер",
+        "en": "Aesthetic laser"
       }
     },
     {
@@ -1644,7 +1697,8 @@
           "url": "/en/case-studies/808nm-diode-laser-maintenance-warsaw/",
           "status": "published"
         }
-      }
+      },
+      "card_equipment": "HS-A0406"
     },
     {
       "id": "blog:dlaczego-serwisowac-laser-diodowy-co-6-miesiecy",
@@ -1682,7 +1736,8 @@
           "url": "/en/case-studies/smartpuls-ipl-swidnica/",
           "status": "published"
         }
-      }
+      },
+      "card_equipment": "smartPULS IPL"
     },
     {
       "id": "blog:smartpuls-ipl-linux-30000-impulsow",
@@ -1763,6 +1818,11 @@
           "url": "/en/case-studies/diode-laser-service-pure-studio-wroclaw/",
           "status": "published"
         }
+      },
+      "card_equipment": {
+        "pl": "Laser diodowy",
+        "ru": "Диодный лазер",
+        "en": "Diode laser"
       }
     },
     {
@@ -1871,7 +1931,8 @@
           "url": "/en/case-studies/aragon-diode-laser-service-wroclaw/",
           "status": "published"
         }
-      }
+      },
+      "card_equipment": "Aragon / Beauty Planet"
     },
     {
       "id": "blog:filtr-chlodzenia-lasera-diodowego",
@@ -2066,7 +2127,8 @@
           "url": "/en/case-studies/longer-laser-engraver-calibration/",
           "status": "published"
         }
-      }
+      },
+      "card_equipment": "LONGER"
     },
     {
       "id": "blog:serwis-laserow-przemyslowych-i-technicznych",
@@ -2181,7 +2243,8 @@
           "url": "/en/case-studies/elight-10-ipl-repair-wroclaw/",
           "status": "published"
         }
-      }
+      },
+      "card_equipment": "E-Light 10 · HW-IPL-B3"
     },
     {
       "id": "blog:naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego",

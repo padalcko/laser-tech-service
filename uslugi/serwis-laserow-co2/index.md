@@ -130,6 +130,10 @@ Udokumentowany przypadek dotyczy usterki obwodu sterowania; nie jest przykładem
 
 ![CO₂ w Poznaniu — diagnostyka przewodów manipuły](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/manipula-lasera-diagnostyka-multimetrem.webp)
 
+Laser CO₂Poznań
+
+06.10.2026
+
 ### CO₂ w Poznaniu — naprawa przewodów
 
 **Objaw:** Aparat nie reagował prawidłowo na naciśnięcie pedału.

@@ -101,6 +101,10 @@ Kontrola przepływu, szczelności i temperatury po naprawie.
 
 ![Wymiana wentylatorów chłodzenia — Wrocław](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
+Laser kosmetologicznyWrocław
+
+12.10.2026
+
 ### Wrocław — wymiana wentylatorów
 
 **Objaw:** Niewystarczające chłodzenie aparatu laserowego.

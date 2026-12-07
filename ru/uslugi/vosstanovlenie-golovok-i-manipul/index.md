@@ -140,6 +140,10 @@
 
 ![Замена модуля после залития — Познань](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
+Диодный лазерПознань
+
+05.10.2026
+
 ### Замена модуля после залития — Познань
 
 **Симптом:** Повреждение диодного модуля после попадания жидкости.
@@ -152,6 +156,10 @@
 
 ![Сервис манипулы диодного лазера — Познань](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
+Диодный лазерПознань
+
+11.09.2026
+
 ### Манипула — очистка и герметизация
 
 **Симптом:** Негерметичная головка и загрязнения внутри манипулы.
@@ -163,6 +171,10 @@
 [Полное описание →](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
 
 ![Ремонт охлаждения ESTETECH — Познань](https://lasertechservice.pl/img/realizacje/estetech-peltier-poznan/estetech-rozebrana-manipula.webp)
+
+ESTETECHПознань
+
+15.10.2026
 
 ### ESTETECH — замена Пельтье
 

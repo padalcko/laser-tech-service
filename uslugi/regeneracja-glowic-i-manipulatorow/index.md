@@ -140,6 +140,10 @@ Weryfikujemy działanie naprawionych układów przed przekazaniem sprzętu.
 
 ![Wymiana modułu po zalaniu — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
+Laser diodowyPoznań
+
+05.10.2026
+
 ### Wymiana modułu po zalaniu — Poznań
 
 **Objaw:** Uszkodzony moduł diodowy po przedostaniu się cieczy.
@@ -152,6 +156,10 @@ Weryfikujemy działanie naprawionych układów przed przekazaniem sprzętu.
 
 ![Serwis głowicy lasera diodowego — Poznań](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
+Laser diodowyPoznań
+
+11.09.2026
+
 ### Serwis głowicy lasera diodowego — Poznań
 
 **Objaw:** Nieszczelna głowica i zabrudzenia wewnątrz manipuły.
@@ -163,6 +171,10 @@ Weryfikujemy działanie naprawionych układów przed przekazaniem sprzętu.
 [Pełna realizacja →](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
 
 ![Naprawa chłodzenia ESTETECH — Poznań](https://lasertechservice.pl/img/realizacje/estetech-peltier-poznan/estetech-rozebrana-manipula.webp)
+
+ESTETECHPoznań
+
+15.10.2026
 
 ### ESTETECH — wymiana modułu Peltiera
 

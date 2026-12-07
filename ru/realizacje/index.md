@@ -18,7 +18,9 @@
 
 ![Диодный лазер ML 755 808 1064 нм во время ремонта в Ополе](https://lasertechservice.pl/img/realizacje/diode-laser-cooling-repair-opole/diode-laser-ml-opole.webp)
 
-Ополе07.12.2026
+ML-Photo flash equipmentОполе
+
+07.12.2026
 
 ## [Ремонт охлаждения лазера ML в Ополе](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/)
 
@@ -28,7 +30,9 @@
 
 ![Диодный лазер LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
 
-LUMOSМлада-Болеслав07.12.2026
+LUMOSМлада-Болеслав
+
+07.12.2026
 
 ## [Гарантийное обслуживание LUMOS – Чехия](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/)
 
@@ -38,7 +42,9 @@ LUMOSМлада-Болеслав07.12.2026
 
 ![Диодный лазер Adonyss FG2000B](https://lasertechservice.pl/img/realizacje/adonyss-fg2000b-bielsko-biala/adonyss-fg2000b-front.webp)
 
-Adonyss FG2000BБельско-Бяла07.12.2026
+Adonyss FG2000BБельско-Бяла
+
+07.12.2026
 
 ## [Adonyss FG2000B — Бельско-Бяла](https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/)
 
@@ -48,7 +54,9 @@ Adonyss FG2000BБельско-Бяла07.12.2026
 
 ![Автоклав NBio B Class в сервисном центре Laser Tech Service во Вроцлаве](https://lasertechservice.pl/img/realizacje/autoklaw-klasy-b-wroclaw/04-class-b-autoclave.webp)
 
-Автоклав NBio B ClassВроцлав07.12.2026
+NBio B ClassВроцлав
+
+07.12.2026
 
 ## [Ремонт NBio B Class во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)
 
@@ -58,7 +66,9 @@ Adonyss FG2000BБельско-Бяла07.12.2026
 
 ![Панель управления аппарата IPL RF E-Light 10](https://lasertechservice.pl/img/realizacje/elight-10/elight-10-panel-sterowania.webp)
 
-Вроцлав
+E-Light 10 · HW-IPL-B3Вроцлав
+
+02.12.2026
 
 ## [Ремонт E-Light 10 IPL во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/)
 
@@ -68,7 +78,9 @@ Adonyss FG2000BБельско-Бяла07.12.2026
 
 ![Познань](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
 
-Познань
+диодный лазер для эпиляции · маркировка 1200 ВтПознань
+
+30.11.2026
 
 ## [Ремонт манипулы лазера в Познани](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)
 
@@ -78,7 +90,9 @@ Adonyss FG2000BБельско-Бяла07.12.2026
 
 ![Лазерный гравер CNC LONGER во время калибровки в Laser Tech Service](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-engraver-calibration.webp)
 
-Технические лазеры
+LONGERВроцлав
+
+25.11.2026
 
 ## [Калибровка лазерного гравера LONGER](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/)
 
@@ -88,7 +102,9 @@ Adonyss FG2000BБельско-Бяла07.12.2026
 
 ![Сервис лазера Primelase во Вроцлаве](https://lasertechservice.pl/img/realizacje/primelase-hr-excellence/primelase-laser-service-wroclaw.webp)
 
-WrocławPrimelase
+Primelase HR ExcellenceВроцлав
+
+25.11.2026
 
 ## [Primelase HR Excellence — ремонт вентилятора](https://lasertechservice.pl/ru/realizacje/remont-ventilyatora-primelase-hr-excellence-wroclaw/)
 
@@ -98,7 +114,9 @@ WrocławPrimelase
 
 ![Манипула и экран лазера Aragon Beauty Planet во время обслуживания](https://lasertechservice.pl/img/realizacje/aragon-wroclaw/laser-aragon-beauty-planet-diagnostyka.webp)
 
-WrocławAragon / Beauty Planet
+Aragon / Beauty PlanetВроцлав
+
+21.11.2026
 
 ## [Aragon — сервис охлаждения во Вроцлаве](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-lasera-aragon-vrotslav/)
 
@@ -108,7 +126,9 @@ WrocławAragon / Beauty Planet
 
 ![Диодный лазер спереди во время ремонта в Зелёна-Гуре](https://lasertechservice.pl/img/realizacje/zielona-gora-czujnik-przeplywu/laser-diodowy-naprawa-zielona-gora.webp)
 
-Zielona GóraСистема охлаждения
+Диодный лазерЗелёна-Гура
+
+20.11.2026
 
 ## [Зелёна-Гура — замена датчика потока лазера](https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/)
 
@@ -118,7 +138,9 @@ Zielona GóraСистема охлаждения
 
 ![Ресепшен салона PURE STUDIO во Вроцлаве](https://lasertechservice.pl/img/realizacje/pure-studio/pure-studio-wroclaw-serwis-lasera.webp)
 
-WrocławPURE STUDIO
+Диодный лазерВроцлав
+
+10.11.2026
 
 ## [PURE STUDIO — корпус манипулы и проверка мощности](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-diodnogo-lazera-pure-studio-vrotslav/)
 
@@ -128,7 +150,9 @@ WrocławPURE STUDIO
 
 ![Манипула smartPULS в руке с видимым оптическим окном](https://lasertechservice.pl/img/realizacje/smartpuls-swidnica/smartpuls-ipl-handpiece-lamp-repair-swidnica.webp)
 
-СвидницаsmartPULS · IPL
+smartPULS IPLСвидница
+
+06.11.2026
 
 ## [smartPULS — ремонт IPL-манипулы в Свиднице](https://lasertechservice.pl/ru/realizacje/smartpuls-ipl-svidnica/)
 
@@ -138,7 +162,9 @@ WrocławPURE STUDIO
 
 ![Диодный лазер с экраном, манипулой и шлангом на тележке](https://lasertechservice.pl/img/realizacje/diode-808-warsaw/laser-diodowy-808nm-serwis-warszawa.webp)
 
-Варшава808 nm · HS-A0406
+HS-A0406Варшава
+
+05.11.2026
 
 ## [Лазер 808 нм — полное обслуживание в Варшаве](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-diodnogo-lazera-808nm-varshava/)
 
@@ -148,7 +174,9 @@ WrocławPURE STUDIO
 
 ![NUBWAY NBW-VSIII с маркировкой Body Space и мастер во время сервисного выезда](https://lasertechservice.pl/img/realizacje/nubway-vacuum-valve/nubway-nbw-vsiii-urzadzenie-body-space.webp)
 
-WrocławNUBWAY
+NUBWAY NBW-VSIIIВроцлав
+
+03.11.2026
 
 ## [NUBWAY NBW-VSIII — ремонт клапана вакуума](https://lasertechservice.pl/ru/realizacje/nubway-nbw-vsiii-remont-klapana-vakuuma-vrotslav/)
 
@@ -158,7 +186,9 @@ WrocławNUBWAY
 
 ![Аппарат с экраном и аварийной кнопкой](https://lasertechservice.pl/img/realizacje/praga-wyciek-chlodzenia/laser-kosmetyczny-panel-sterowania.webp)
 
-Клиент из Праги, ЧехияУстранение протечки
+Косметологический лазерПрага
+
+02.11.2026
 
 ## [Прага — ремонт протечки манипулы лазера](https://lasertechservice.pl/ru/realizacje/remont-protechki-ohlazhdeniya-manipuly-klient-praga/)
 
@@ -168,7 +198,9 @@ WrocławNUBWAY
 
 ![Мастер рядом с аппаратом Unique Light System E808 в Праге](https://lasertechservice.pl/img/realizacje/praga-e808-pompa/serwis-unique-light-system-e808-praga.webp)
 
-Прага, ЧехияРемонт помпы
+Unique Light System E808Прага
+
+02.11.2026
 
 ## [Unique Light System E808 — ремонт помпы в Праге](https://lasertechservice.pl/ru/realizacje/remont-pompy-lazera-e808-praga/)
 
@@ -178,7 +210,9 @@ WrocławNUBWAY
 
 ![Мастер работает с проводами открытой лазерной манипулы](https://lasertechservice.pl/img/realizacje/lubin-przewody-diody/serwis-lasera-lubin-naprawa-manipuly.webp)
 
-ЛюбинСрочный ремонт
+Лазер для эпиляцииЛюбин
+
+29.10.2026
 
 ## [Любин — перегрев манипулы и ремонт проводов](https://lasertechservice.pl/ru/realizacje/peregrev-lazernoy-manipuly-lyubin-remont-provodov/)
 
@@ -188,7 +222,9 @@ WrocławNUBWAY
 
 ![Срочный ремонт диодного лазера 808 нм в Гливице](https://lasertechservice.pl/img/realizacje/gliwice-filtr-wody/serwis-lasera-diodowego-gliwice-808nm.webp)
 
-ГливицеСрочный ремонт
+Диодный лазер 808 нмГливице
+
+28.10.2026
 
 ## [Гливице — перегрев лазера и замена фильтра](https://lasertechservice.pl/ru/realizacje/peregrev-diodnogo-lazera-glivitse-zamena-filtra/)
 
@@ -198,7 +234,9 @@ WrocławNUBWAY
 
 ![Лазер Sapphire перед сервисным обслуживанием](https://lasertechservice.pl/img/realizacje/sapphire-serwis/sapphire-serwis-lasera.webp)
 
-ЛегницаСервис и обслуживание
+SapphireЛегница
+
+27.10.2026
 
 ## [Sapphire — замена жидкости и обслуживание](https://lasertechservice.pl/ru/realizacje/servis-lasera-sapphire-zamena-zhidkosti/)
 
@@ -208,7 +246,9 @@ WrocławNUBWAY
 
 ![Экран Lumenis LightSheer DESIRE с предупреждением ET BP over temperature](https://lasertechservice.pl/img/realizacje/lightsheer-desire-wroclaw/lumenis-lightsheer-desire-cooling-error.webp)
 
-WrocławОхлаждение и сервис
+Lumenis LightSheer DESIREВроцлав
+
+27.10.2026
 
 ## [LightSheer DESIRE — ремонт трубок охлаждения](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/)
 
@@ -218,7 +258,9 @@ WrocławОхлаждение и сервис
 
 ![Специалист Laser Tech Service работает с разобранной лазерной манипулой](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/serwis-laserow-wymiana-diody-laserowej.webp)
 
-Ремонт лазерных манипул
+Диодный лазерПознань
+
+26.10.2026
 
 ## [Замена сгоревшего лазерного диода — ремонт манипулы](https://lasertechservice.pl/ru/realizacje/zamena-sgorevshego-lazernogo-dioda/)
 
@@ -228,7 +270,9 @@ WrocławОхлаждение и сервис
 
 ![Специалист в футболке Laser Tech Service работает с разобранной манипулой Nd:YAG](https://lasertechservice.pl/img/realizacje/peltier-nd-yag/specjalista-laser-tech-service-naprawa-nd-yag.webp)
 
-Диагностика и ремонт
+Nd:YAG-лазерВроцлав
+
+19.10.2026
 
 ## [Замена Пельтье и ремонт Nd:YAG](https://lasertechservice.pl/ru/realizacje/zamena-pelte-remont-lazera-nd-yag/)
 
@@ -238,7 +282,9 @@ WrocławОхлаждение и сервис
 
 ![Демонтированные детали узла контактного охлаждения манипулы ESTETECH](https://lasertechservice.pl/img/realizacje/estetech-peltier-poznan/estetech-demontaz-wezla-chlodzenia.webp)
 
-PoznańОхлаждение и сервис
+ESTETECHПознань
+
+15.10.2026
 
 ## [ESTETECH — замена Пельтье](https://lasertechservice.pl/ru/realizacje/zamena-modulya-pelte-estetech-poznan/)
 
@@ -248,7 +294,9 @@ PoznańОхлаждение и сервис
 
 ![Lumenis LightSheer DESIRE с экраном входа в кабинете в Олеснице](https://lasertechservice.pl/img/realizacje/lightsheer-desire-olesnica/lumenis-lightsheer-desire-aparat-olesnica.webp)
 
-OleśnicaСервис и обслуживание
+Lumenis LightSheer DESIREОлесница
+
+14.10.2026
 
 ## [LightSheer DESIRE — утечка охлаждения в Олеснице](https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/)
 
@@ -258,7 +306,9 @@ OleśnicaСервис и обслуживание
 
 ![Специалист Laser Tech Service у открытого корпуса лазерного аппарата во Вроцлаве](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
-WrocławОхлаждение и обслуживание
+Косметологический лазерВроцлав
+
+12.10.2026
 
 ## [Вроцлав — замена вентиляторов](https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/)
 
@@ -268,7 +318,9 @@ WrocławОхлаждение и обслуживание
 
 ![Специалист у бокового соединения манипулы аппарата RSL в Варшаве](https://lasertechservice.pl/img/realizacje/rsl-warszawa/rsl-serwis-wyjazdowy-warszawa.webp)
 
-Ремонт RSL · Варшава
+Аппарат для массажа RSLВаршава
+
+09.10.2026
 
 ## [RSL — ремонт кабеля и разъёма в Варшаве](https://lasertechservice.pl/ru/realizacje/naprawa-rsl-masaz-warszawa/)
 
@@ -278,7 +330,9 @@ WrocławОхлаждение и обслуживание
 
 ![Специалист у панели управления лазера для эпиляции с манипулой в руке](https://lasertechservice.pl/img/realizacje/serwis-lasera-do-depilacji/laser-do-depilacji-panel-i-manipula.webp)
 
-лазер для эпиляции
+Лазер для эпиляцииВаршава
+
+09.10.2026
 
 ## [Ремонт питания лазера в Варшаве](https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/)
 
@@ -288,7 +342,9 @@ WrocławОхлаждение и обслуживание
 
 ![Лазерный аппарат с закрытым корпусом в кабинете в Познани](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/aparat-laserowy-poznan.webp)
 
-ПознаньВыездной сервис
+CO₂-лазерПознань
+
+06.10.2026
 
 ## [CO₂ в Познани — ремонт проводов](https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/)
 
@@ -298,7 +354,9 @@ WrocławОхлаждение и обслуживание
 
 ![Повреждённый диодный модуль со следами жидкости и отложений](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
-PoznańСервис лазеров
+Диодный лазерПознань
+
+05.10.2026
 
 ## [Замена диодного модуля лазера после залития — Познань](https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
 
@@ -308,7 +366,9 @@ PoznańСервис лазеров
 
 ![Панель GME ExSys 308 с сообщением EPL IS ACTIVE](https://lasertechservice.pl/img/realizacje/gme-exsys-308/gme-exsys-308-panel-sterowania.webp)
 
-GME EXSYS 308Сервисная проверка
+GME ExSys 308Вроцлав
+
+01.10.2026
 
 ## [GME ExSys 308 — ремонт проводки манипулы](https://lasertechservice.pl/ru/realizacje/serwis-gme-exsys-308/)
 
@@ -318,7 +378,9 @@ GME EXSYS 308Сервисная проверка
 
 ![Pharaon 1470 с включённой панелью управления в клинике Denica](https://lasertechservice.pl/img/realizacje/pharaon-1470/pharaon-1470-panel-sterowania.webp)
 
-PHARAON 1470Wrocław · Denica
+Pharaon 1470Вроцлав
+
+30.09.2026
 
 ## [Pharaon 1470 — сервис во Вроцлаве](https://lasertechservice.pl/ru/realizacje/przeglad-serwis-pharaon-1470-wroclaw/)
 
@@ -328,7 +390,9 @@ PHARAON 1470Wrocław · Denica
 
 ![Диагностика электрической цепи разобранной манипулы Beauty Planet 3D Contour в Laser Tech Service](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/beauty-planet-3d-contour-naprawa-przewodu-wroclaw.webp)
 
-BEAUTY PLANET 3D CONTOURWrocław · studio Tiamo
+Beauty Planet 3D ContourВроцлав
+
+30.09.2026
 
 ## [Beauty Planet 3D Contour — замена кабеля](https://lasertechservice.pl/ru/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/)
 
@@ -338,7 +402,9 @@ BEAUTY PLANET 3D CONTOURWrocław · studio Tiamo
 
 ![Участник команды рядом с аппаратом 3000 NAIN со снятой боковой панелью](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-3000-nain-laser-tech-service-karta.webp)
 
-3000 NAINБлок питания
+3000 NAINВроцлав
+
+19.09.2026
 
 ## [3000 NAIN — диагностика и ремонт блока питания](https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/)
 
@@ -348,7 +414,9 @@ BEAUTY PLANET 3D CONTOURWrocław · studio Tiamo
 
 ![Ремонт Beauty Planet 3D Contour — вакуум и RF во Вроцлаве](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-wroclaw/beauty-planet-3d-contour-serwis-wroclaw.webp)
 
-BEAUTY PLANET 3D CONTOUR Вроцлав
+Beauty Planet 3D ContourВроцлав
+
+14.09.2026
 
 ## [Ремонт Beauty Planet 3D Contour — вакуум и RF](https://lasertechservice.pl/ru/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/)
 
@@ -358,7 +426,9 @@ BEAUTY PLANET 3D CONTOUR Вроцлав
 
 ![Лазер ESTELASE POWER P-808L с включённой панелью после планового обслуживания](https://lasertechservice.pl/img/realizacje/przeglad-estelase-power-p808l/estelase-power-p808l-wlaczony-panel.webp)
 
-ESTELASE POWER Плановое обслуживание
+ESTELASE POWER P-808LВроцлав
+
+12.09.2026
 
 ## [ESTELASE P-808L — замена фильтра и воды](https://lasertechservice.pl/ru/realizacje/przeglad-estelase-power-p808l/)
 
@@ -368,7 +438,9 @@ ESTELASE POWER Плановое обслуживание
 
 ![Ремонт аппарата Alma Accent в Гёрлице](https://lasertechservice.pl/img/realizacje/alma-accent-gorlitz/alma-accent-serwis-gorlitz.webp)
 
-ALMA ACCENT Гёрлиц, Германия
+Alma AccentГёрлиц
+
+11.09.2026
 
 ## [Alma Accent — замена шланга охлаждения RF](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/)
 
@@ -378,7 +450,9 @@ ALMA ACCENT Гёрлиц, Германия
 
 ![Проверка соединения корпуса негерметичной манипулы лазера](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
-ДИОДНЫЙ ЛАЗЕР Познань
+Диодный лазерПознань
+
+11.09.2026
 
 ## [Манипула — очистка и герметизация](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
 
@@ -388,7 +462,9 @@ ALMA ACCENT Гёрлиц, Германия
 
 ![Проверка соединения внутри манипулы Cavi Shape Advanced](https://lasertechservice.pl/img/realizacje/cavi-shape-advanced-wroclaw/cavi-shape-advanced-serwis-wroclaw-13.webp)
 
-CAVI SHAPE ADVANCED Вроцлав
+Cavi Shape AdvancedВроцлав
+
+07.09.2026
 
 ## [Cavi Shape Advanced — ремонт RF, ИК и ультразвука](https://lasertechservice.pl/ru/realizacje/serwis-cavi-shape-advanced-wroclaw/)
 
@@ -398,7 +474,9 @@ CAVI SHAPE ADVANCED Вроцлав
 
 ![Техник у задней панели диодного лазера](https://lasertechservice.pl/img/realizacje/serwis-lasera-diodowego-wymiana-glowicy-3.webp)
 
-ДИОДНЫЙ ЛАЗЕР Вроцлав
+Диодный лазерВроцлав
+
+03.09.2026
 
 ## [Ремонт проводки манипулы во Вроцлаве](https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
 
@@ -408,7 +486,9 @@ CAVI SHAPE ADVANCED Вроцлав
 
 ![Обслуживание HIFU KIMED K1-W1601 в Гёрлице](https://lasertechservice.pl/img/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz.webp)
 
-HIFU · KIMED Гёрлиц, Германия
+KIMED K1-W1601Гёрлиц
+
+04.09.2026
 
 ## [Ремонт и обслуживание HIFU KIMED K1-W1601](https://lasertechservice.pl/ru/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/)
 
@@ -418,7 +498,9 @@ HIFU · KIMED Гёрлиц, Германия
 
 ![Ремонт аппарата Multipolar RF в Люблине](https://lasertechservice.pl/img/realizacje/multipolar-rf-lublin.webp)
 
-Multipolar RF Люблин
+Multipolar RFЛюблин
+
+07.09.2026
 
 ## [Ремонт Multipolar RF — вакуум и RF](https://lasertechservice.pl/ru/realizacje/naprawa-multipolar-rf-lublin/)
 
@@ -428,7 +510,9 @@ Multipolar RF Люблин
 
 ![Ремонт аппарата NUBWAY NBW-VSIII 5D во Вроцлаве](https://lasertechservice.pl/img/realizacje/naprawa-nubway-nbw-vsiii-wroclaw.webp)
 
-NUBWAY Вроцлав
+NUBWAY NBW-VSIII 5DВроцлав
+
+27.08.2026
 
 ## [NUBWAY NBW-VSIII — сервис RF и вакуумной системы](https://lasertechservice.pl/ru/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)
 
@@ -438,7 +522,9 @@ NUBWAY Вроцлав
 
 ![Обслуживание лазера для удаления татуировок — замена фильтра](https://lasertechservice.pl/img/realizacje/serwis-lasera-tatuaz.webp)
 
-Лазер ND:YAG Сервис
+ML-ND YAG LASER A1Легница
+
+27.08.2026
 
 ## [Ремонт Nd:YAG — замена кристалла](https://lasertechservice.pl/ru/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)
 

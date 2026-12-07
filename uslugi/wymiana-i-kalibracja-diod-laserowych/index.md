@@ -113,6 +113,10 @@ Omawiamy wykryte usterki i uzgadniamy naprawę przed jej wykonaniem.
 
 ![Wymiana modułu po zalaniu — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
+Laser diodowyPoznań
+
+05.10.2026
+
 ### Wymiana modułu po zalaniu — Poznań
 
 **Objaw:** Uszkodzony moduł diodowy po przedostaniu się cieczy.

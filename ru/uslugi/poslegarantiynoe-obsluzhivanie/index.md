@@ -101,6 +101,10 @@
 
 ![Замена модуля после залития — Познань](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
+Диодный лазерПознань
+
+05.10.2026
+
 ### Замена модуля после залития — Познань
 
 **Симптом:** Повреждение диодного модуля после попадания жидкости.

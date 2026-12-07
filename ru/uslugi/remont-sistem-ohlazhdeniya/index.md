@@ -101,6 +101,10 @@
 
 ![Замена вентиляторов охлаждения — Вроцлав](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
+Косметологический лазерВроцлав
+
+12.10.2026
+
 ### Вроцлав — замена вентиляторов
 
 **Симптом:** Недостаточное охлаждение лазерного аппарата.

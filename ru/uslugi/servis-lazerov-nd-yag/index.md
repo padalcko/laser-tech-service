@@ -101,6 +101,10 @@
 
 ![Две неисправности аппарата — Пельтье и Nd:YAG](https://lasertechservice.pl/img/realizacje/peltier-nd-yag/serwis-manipuly-nd-yag.webp)
 
+Nd:YAG-лазерВроцлав
+
+19.10.2026
+
 ### Замена Пельтье и ремонт Nd:YAG
 
 **Симптом:** Две независимые неисправности манипул одного аппарата.

@@ -110,6 +110,10 @@ Rzeczywiste przypadki pokazują, dlaczego objaw trzeba powiązać z jego przyczy
 
 ![Wymiana modułu po zalaniu — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
+Laser diodowyPoznań
+
+05.10.2026
+
 ### Wymiana modułu po zalaniu — Poznań
 
 **Objaw:** Uszkodzony moduł diodowy po przedostaniu się cieczy.
@@ -122,6 +126,10 @@ Rzeczywiste przypadki pokazują, dlaczego objaw trzeba powiązać z jego przyczy
 
 ![Serwis głowicy lasera diodowego — Poznań](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
+Laser diodowyPoznań
+
+11.09.2026
+
 ### Serwis głowicy lasera diodowego — Poznań
 
 **Objaw:** Nieszczelna głowica i zabrudzenia wewnątrz manipuły.
@@ -133,6 +141,10 @@ Rzeczywiste przypadki pokazują, dlaczego objaw trzeba powiązać z jego przyczy
 [Pełna realizacja →](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
 
 ![Wymiana wentylatorów chłodzenia — Wrocław](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
+
+Laser kosmetologicznyWrocław
+
+12.10.2026
 
 ### Wrocław — wymiana wentylatorów
 

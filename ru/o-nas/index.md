@@ -158,7 +158,9 @@ Frontend Developer & SEO Engineer
 
 ![Диодный лазер ML 755 808 1064 нм во время ремонта в Ополе](https://lasertechservice.pl/img/realizacje/diode-laser-cooling-repair-opole/diode-laser-ml-opole.webp)
 
-Ополе07.12.2026
+ML-Photo flash equipmentОполе
+
+07.12.2026
 
 ### [Ремонт охлаждения лазера ML в Ополе](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/)
 
@@ -168,7 +170,9 @@ Frontend Developer & SEO Engineer
 
 ![Диодный лазер LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
 
-LUMOSМлада-Болеслав07.12.2026
+LUMOSМлада-Болеслав
+
+07.12.2026
 
 ### [Гарантийное обслуживание LUMOS – Чехия](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/)
 
@@ -178,7 +182,9 @@ LUMOSМлада-Болеслав07.12.2026
 
 ![Диодный лазер Adonyss FG2000B](https://lasertechservice.pl/img/realizacje/adonyss-fg2000b-bielsko-biala/adonyss-fg2000b-front.webp)
 
-Adonyss FG2000BБельско-Бяла07.12.2026
+Adonyss FG2000BБельско-Бяла
+
+07.12.2026
 
 ### [Adonyss FG2000B — Бельско-Бяла](https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/)
 

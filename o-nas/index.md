@@ -158,7 +158,9 @@ Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczn
 
 ![Laser diodowy ML 755 808 1064 nm podczas naprawy w Opolu](https://lasertechservice.pl/img/realizacje/diode-laser-cooling-repair-opole/diode-laser-ml-opole.webp)
 
-Opole07.12.2026
+ML-Photo flash equipmentOpole
+
+07.12.2026
 
 ### [Naprawa chłodzenia lasera ML w Opolu](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/)
 
@@ -168,7 +170,9 @@ Naprawa lasera diodowego ML w Opolu. Wymiana pompy obiegowej, montaż niezależn
 
 ![Laser diodowy LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
 
-LUMOSMladá Boleslav07.12.2026
+LUMOSMladá Boleslav
+
+07.12.2026
 
 ### [Serwis gwarancyjny LUMOS – Czechy](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/)
 
@@ -178,7 +182,9 @@ Planowy przegląd gwarancyjny lasera LUMOS po sześciu miesiącach eksploatacji.
 
 ![Laser diodowy Adonyss FG2000B](https://lasertechservice.pl/img/realizacje/adonyss-fg2000b-bielsko-biala/adonyss-fg2000b-front.webp)
 
-Adonyss FG2000BBielsko-Biała07.12.2026
+Adonyss FG2000BBielsko-Biała
+
+07.12.2026
 
 ### [Adonyss FG2000B – Bielsko-Biała](https://lasertechservice.pl/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/)
 

@@ -110,6 +110,10 @@ These documented cases show why symptoms must be traced to their cause. The fan 
 
 ![Module replacement after liquid ingress — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
+Diode laserPoznań
+
+05.10.2026
+
 ### Flooded diode module — replacement
 
 **Symptom:** A damaged laser diode module following liquid ingress.
@@ -122,6 +126,10 @@ These documented cases show why symptoms must be traced to their cause. The fan 
 
 ![Diode laser handpiece service — Poznań](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
+Diode laserPoznań
+
+11.09.2026
+
 ### Diode laser handpiece service — Poznań
 
 **Symptom:** A leaking handpiece with contamination inside.
@@ -133,6 +141,10 @@ These documented cases show why symptoms must be traced to their cause. The fan 
 [Full case study →](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)
 
 ![Cooling fan replacement — Wrocław](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
+
+Aesthetic laserWrocław
+
+12.10.2026
 
 ### Cooling fan replacement — Wrocław
 

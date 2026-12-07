@@ -18,7 +18,9 @@ Every device needs individual diagnostics. Explore selected examples of our serv
 
 ![ML 755 808 1064 nm diode laser during repair in Opole](https://lasertechservice.pl/img/realizacje/diode-laser-cooling-repair-opole/diode-laser-ml-opole.webp)
 
-Opole07 December 2026
+ML-Photo flash equipmentOpole
+
+07.12.2026
 
 ## [ML Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/)
 
@@ -28,7 +30,9 @@ ML diode laser repair in Opole. Circulation pump replacement, dedicated power su
 
 ![LUMOS diode laser](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
 
-LUMOSMladá Boleslav7 December 2026
+LUMOSMladá Boleslav
+
+07.12.2026
 
 ## [LUMOS Warranty Maintenance – Czech Republic](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
 
@@ -38,7 +42,9 @@ Scheduled warranty maintenance after six months of operation. Cooling system fil
 
 ![Adonyss FG2000B diode laser](https://lasertechservice.pl/img/realizacje/adonyss-fg2000b-bielsko-biala/adonyss-fg2000b-front.webp)
 
-Adonyss FG2000BBielsko-Biała7 December 2026
+Adonyss FG2000BBielsko-Biała
+
+07.12.2026
 
 ## [Adonyss FG2000B in Bielsko-Biała](https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/)
 
@@ -48,7 +54,9 @@ On-site Adonyss FG2000B diode laser repair in Bielsko-Biała. Coolant leak repai
 
 ![NBio B Class autoclave at Laser Tech Service in Wrocław](https://lasertechservice.pl/img/realizacje/autoklaw-klasy-b-wroclaw/04-class-b-autoclave.webp)
 
-NBio B Class autoclaveWrocław7 December 2026
+NBio B ClassWrocław
+
+07.12.2026
 
 ## [NBio B Class Autoclave Repair](https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/)
 
@@ -58,7 +66,9 @@ Restoration of a NBio B Class autoclave affected by mineral deposits caused by t
 
 ![E-Light 10 IPL RF device control panel](https://lasertechservice.pl/img/realizacje/elight-10/elight-10-panel-sterowania.webp)
 
-Wrocław
+E-Light 10 · HW-IPL-B3Wrocław
+
+02.12.2026
 
 ## [E-Light 10 IPL Repair in Wrocław](https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/)
 
@@ -68,7 +78,9 @@ Mainboard and IPL handpiece repair for the E-Light 10 HW-IPL-B3 at the Laser Tec
 
 ![Poznan](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
 
-Poznan
+diode hair removal laser · marked 1200 WPoznań
+
+30.11.2026
 
 ## [Diode laser repair in Poznan](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
 
@@ -78,7 +90,9 @@ On-site diode laser handpiece repair in Poznan. Power cable replacement, button 
 
 ![LONGER CNC laser engraver during calibration at Laser Tech Service](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-engraver-calibration.webp)
 
-Technical Lasers
+LONGERWrocław
+
+25.11.2026
 
 ## [LONGER Laser Engraver Calibration](https://lasertechservice.pl/en/case-studies/longer-laser-engraver-calibration/)
 
@@ -88,7 +102,9 @@ Diagnostics, troubleshooting, technical and software calibration of laser cuttin
 
 ![Primelase laser service in Wrocław](https://lasertechservice.pl/img/realizacje/primelase-hr-excellence/primelase-laser-service-wroclaw.webp)
 
-WrocławPrimelase
+Primelase HR ExcellenceWrocław
+
+25.11.2026
 
 ## [Primelase HR Excellence — fan bearing repair](https://lasertechservice.pl/en/case-studies/primelase-hr-excellence-fan-repair-wroclaw/)
 
@@ -98,7 +114,9 @@ Cooling fan bearing replacement, radiator cleaning and comprehensive maintenance
 
 ![Aragon Beauty Planet laser handpiece and display during servicing](https://lasertechservice.pl/img/realizacje/aragon-wroclaw/laser-aragon-beauty-planet-diagnostyka.webp)
 
-WrocławAragon / Beauty Planet
+Aragon / Beauty PlanetWrocław
+
+21.11.2026
 
 ## [Aragon — cooling maintenance in Wrocław](https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/)
 
@@ -108,7 +126,9 @@ Aragon Beauty Planet diode laser maintenance in Wrocław. Cooling filter replace
 
 ![Front of the diode laser during servicing in Zielona Góra](https://lasertechservice.pl/img/realizacje/zielona-gora-czujnik-przeplywu/laser-diodowy-naprawa-zielona-gora.webp)
 
-Zielona GóraCooling system
+Diode laserZielona Góra
+
+20.11.2026
 
 ## [Zielona Góra — laser flow sensor replacement](https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/)
 
@@ -118,7 +138,9 @@ On-site diode laser repair in Zielona Góra. Water flow sensor replacement, cool
 
 ![Reception at PURE STUDIO in Wrocław](https://lasertechservice.pl/img/realizacje/pure-studio/pure-studio-wroclaw-serwis-lasera.webp)
 
-WrocławPURE STUDIO
+Diode laserWrocław
+
+10.11.2026
 
 ## [PURE STUDIO — handpiece housing and power check](https://lasertechservice.pl/en/case-studies/diode-laser-service-pure-studio-wroclaw/)
 
@@ -128,7 +150,9 @@ Diode laser handpiece housing replacement, optical cleaning, sealing and laser p
 
 ![smartPULS handpiece held in a hand, with its optical window visible](https://lasertechservice.pl/img/realizacje/smartpuls-swidnica/smartpuls-ipl-handpiece-lamp-repair-swidnica.webp)
 
-ŚwidnicasmartPULS · IPL
+smartPULS IPLŚwidnica
+
+06.11.2026
 
 ## [smartPULS IPL Handpiece Repair in Świdnica](https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/)
 
@@ -138,7 +162,9 @@ A client from Świdnica contacted Laser Tech Service after the IPL handpiece of 
 
 ![Diode laser with a screen, handpiece and hose on a trolley](https://lasertechservice.pl/img/realizacje/diode-808-warsaw/laser-diodowy-808nm-serwis-warszawa.webp)
 
-Warsaw808 nm · HS-A0406
+HS-A0406Warsaw
+
+05.11.2026
 
 ## [808 nm laser — maintenance in Warsaw](https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/)
 
@@ -148,7 +174,9 @@ Complete 808 nm diode laser maintenance in Warsaw. Coolant replacement, internal
 
 ![NUBWAY NBW-VSIII with Body Space branding and a technician during the service visit](https://lasertechservice.pl/img/realizacje/nubway-vacuum-valve/nubway-nbw-vsiii-urzadzenie-body-space.webp)
 
-WrocławNUBWAY
+NUBWAY NBW-VSIIIWrocław
+
+03.11.2026
 
 ## [NUBWAY NBW-VSIII Vacuum Release Valve Repair in Wrocław](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-vacuum-release-valve-repair-wroclaw/)
 
@@ -158,7 +186,9 @@ Vacuum release valve repair on NUBWAY NBW-VSIII in Wrocław. Restored handpiece 
 
 ![Device with display and emergency stop button](https://lasertechservice.pl/img/realizacje/praga-wyciek-chlodzenia/laser-kosmetyczny-panel-sterowania.webp)
 
-Customer from Prague, Czech RepublicCooling leak repair
+Aesthetic laserPrague
+
+02.11.2026
 
 ## [Laser Handpiece Cooling Leak Repair — Customer from Prague](https://lasertechservice.pl/en/case-studies/handpiece-cooling-leak-repair-prague-customer/)
 
@@ -168,7 +198,9 @@ A new customer from Prague brought a cosmetic laser device to Laser Tech Service
 
 ![Technician beside the Unique Light System E808 in Prague](https://lasertechservice.pl/img/realizacje/praga-e808-pompa/serwis-unique-light-system-e808-praga.webp)
 
-Prague, Czech RepublicPump repair
+Unique Light System E808Prague
+
+02.11.2026
 
 ## [Unique Light System E808 — pump repair in Prague](https://lasertechservice.pl/en/case-studies/e808-laser-cooling-pump-repair-prague/)
 
@@ -178,7 +210,9 @@ A new customer in Prague reported no cooling and a “Water flow error” messag
 
 ![Technician working on the wiring of an open laser handpiece](https://lasertechservice.pl/img/realizacje/lubin-przewody-diody/serwis-lasera-lubin-naprawa-manipuly.webp)
 
-LubinEmergency service
+Laser hair removal deviceLubin
+
+29.10.2026
 
 ## [Lubin — overheated handpiece wiring repair](https://lasertechservice.pl/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/)
 
@@ -188,7 +222,9 @@ Laser Tech Service received a service request from Lubin, Poland, concerning an 
 
 ![Emergency diode laser 808 nm service in Gliwice](https://lasertechservice.pl/img/realizacje/gliwice-filtr-wody/serwis-lasera-diodowego-gliwice-808nm.webp)
 
-GliwiceEmergency service
+808 nm diode laserGliwice
+
+28.10.2026
 
 ## [Gliwice — overheating and water filter replacement](https://lasertechservice.pl/en/case-studies/diode-laser-overheating-gliwice-water-filter/)
 
@@ -198,7 +234,9 @@ An urgent on-site visit to Gliwice for an overheating diode laser. A cracked fit
 
 ![Sapphire laser before service work](https://lasertechservice.pl/img/realizacje/sapphire-serwis/sapphire-serwis-lasera.webp)
 
-LegnicaServicing and maintenance
+SapphireLegnica
+
+27.10.2026
 
 ## [Sapphire — coolant change and maintenance](https://lasertechservice.pl/en/case-studies/sapphire-coolant-replacement-maintenance/)
 
@@ -208,7 +246,9 @@ Sapphire maintenance in Legnica: old coolant remnants removed, circuit refilled,
 
 ![Lumenis LightSheer DESIRE screen showing ET BP over temperature](https://lasertechservice.pl/img/realizacje/lightsheer-desire-wroclaw/lumenis-lightsheer-desire-cooling-error.webp)
 
-WrocławCooling and servicing
+Lumenis LightSheer DESIREWrocław
+
+27.10.2026
 
 ## [LightSheer DESIRE — cooling tubing repair](https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/)
 
@@ -218,7 +258,9 @@ Lumenis LightSheer DESIRE service in Wrocław: ET BP over temperature, contamina
 
 ![Laser Tech Service technician working on an open laser handpiece](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/serwis-laserow-wymiana-diody-laserowej.webp)
 
-Laser handpiece repair
+Diode laserPoznań
+
+26.10.2026
 
 ## [Burned-Out Laser Diode Replacement — Laser Handpiece Repair](https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/)
 
@@ -228,7 +270,9 @@ Laser Tech Service replaced a burned-out diode: the handpiece was disassembled, 
 
 ![Specialist wearing a Laser Tech Service shirt working on a dismantled Nd:YAG handpiece](https://lasertechservice.pl/img/realizacje/peltier-nd-yag/specjalista-laser-tech-service-naprawa-nd-yag.webp)
 
-Diagnostics and repair
+Nd:YAG laserWrocław
+
+19.10.2026
 
 ## [Peltier replacement and Nd:YAG repair](https://lasertechservice.pl/en/case-studies/peltier-replacement-nd-yag-laser-repair/)
 
@@ -238,7 +282,9 @@ Two independent faults in one device: Peltier module replacement, Nd:YAG handpie
 
 ![Removed components of the ESTETECH handpiece contact cooling assembly](https://lasertechservice.pl/img/realizacje/estetech-peltier-poznan/estetech-demontaz-wezla-chlodzenia.webp)
 
-PoznańCooling and servicing
+ESTETECHPoznań
+
+15.10.2026
 
 ## [ESTETECH — Peltier replacement](https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/)
 
@@ -248,7 +294,9 @@ On-site ESTETECH repair in Poznań: Peltier module replacement, thermal interfac
 
 ![Lumenis LightSheer DESIRE showing the login screen at a clinic in Oleśnica](https://lasertechservice.pl/img/realizacje/lightsheer-desire-olesnica/lumenis-lightsheer-desire-aparat-olesnica.webp)
 
-OleśnicaServicing and maintenance
+Lumenis LightSheer DESIREOleśnica
+
+14.10.2026
 
 ## [LightSheer DESIRE — cooling leak in Oleśnica](https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/)
 
@@ -258,7 +306,9 @@ On-site Lumenis LightSheer DESIRE servicing in Oleśnica: contaminated filter an
 
 ![Laser Tech Service technician beside the open laser device housing in Wrocław](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
-WrocławCooling and maintenance
+Aesthetic laserWrocław
+
+12.10.2026
 
 ## [Laser cooling fan replacement — Wrocław](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)
 
@@ -268,7 +318,9 @@ Faulty fans and internal dust: diagnostics, component replacement, cleaning and 
 
 ![Technician at the side handpiece connection of an RSL device in Warsaw](https://lasertechservice.pl/img/realizacje/rsl-warszawa/rsl-serwis-wyjazdowy-warszawa.webp)
 
-RSL repair · Warsaw
+RSL massage deviceWarsaw
+
+09.10.2026
 
 ## [RSL — cable and connector repair in Warsaw](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)
 
@@ -278,7 +330,9 @@ Urgent RSL massage device repair in Warsaw. Handpiece cable repair and connector
 
 ![Technician at a hair removal laser panel holding the handpiece](https://lasertechservice.pl/img/realizacje/serwis-lasera-do-depilacji/laser-do-depilacji-panel-i-manipula.webp)
 
-hair removal laser
+Hair removal laserWarsaw
+
+09.10.2026
 
 ## [Laser power supply repair in Warsaw](https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/)
 
@@ -288,7 +342,9 @@ The device failed to power on. Power supply diagnostics, fuse and circuit breake
 
 ![Laser device with its housing closed at a clinic in Poznań](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/aparat-laserowy-poznan.webp)
 
-PoznańOn-site servicing
+CO₂ laserPoznań
+
+06.10.2026
 
 ## [Urgent CO₂ laser repair in Poznań — on-site service](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)
 
@@ -298,7 +354,9 @@ Urgent CO₂ laser servicing in Poznań: a working pedal, an internal break in a
 
 ![Damaged diode module with traces of liquid and deposits](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
-PoznańLaser servicing
+Diode laserPoznań
+
+05.10.2026
 
 ## [Flooded diode module — replacement](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)
 
@@ -308,7 +366,9 @@ An incorrectly fitted seal allowed liquid into the module. See the damage and th
 
 ![GME ExSys 308 control panel displaying EPL IS ACTIVE](https://lasertechservice.pl/img/realizacje/gme-exsys-308/gme-exsys-308-panel-sterowania.webp)
 
-GME EXSYS 308Service inspection
+GME ExSys 308Wrocław
+
+01.10.2026
 
 ## [GME ExSys 308 — handpiece wiring repair](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)
 
@@ -318,7 +378,9 @@ The device handpiece was not functioning. Device and handpiece diagnostics, foll
 
 ![Pharaon 1470 with its control panel switched on at Denica clinic](https://lasertechservice.pl/img/realizacje/pharaon-1470/pharaon-1470-panel-sterowania.webp)
 
-PHARAON 1470Wrocław · Denica
+Pharaon 1470Wrocław
+
+30.09.2026
 
 ## [Pharaon 1470 maintenance and servicing — Wrocław](https://lasertechservice.pl/en/case-studies/pharaon-1470-maintenance-wroclaw/)
 
@@ -328,7 +390,9 @@ Pharaon 1470 at Denica in Wrocław: diagnostics, internal cleaning, scheduled ma
 
 ![Electrical diagnostics of a dismantled Beauty Planet 3D Contour handpiece at Laser Tech Service](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/beauty-planet-3d-contour-naprawa-przewodu-wroclaw.webp)
 
-BEAUTY PLANET 3D CONTOURWrocław · studio Tiamo
+Beauty Planet 3D ContourWrocław
+
+30.09.2026
 
 ## [Beauty Planet 3D Contour — handpiece cable repair](https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/)
 
@@ -338,7 +402,9 @@ No vacuum in a Beauty Planet 3D Contour handpiece at Tiamo studio in Wrocław. D
 
 ![A team member beside a 3000 NAIN with its side cover removed](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-3000-nain-laser-tech-service-karta.webp)
 
-3000 NAINPower supply unit
+3000 NAINWrocław
+
+19.09.2026
 
 ## [3000 NAIN — power supply diagnostics and repair](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)
 
@@ -348,7 +414,9 @@ No vacuum in a Beauty Planet 3D Contour handpiece at Tiamo studio in Wrocław. D
 
 ![Beauty Planet 3D Contour repair — vacuum and RF in Wrocław](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-wroclaw/beauty-planet-3d-contour-serwis-wroclaw.webp)
 
-BEAUTY PLANET 3D CONTOUR Wrocław
+Beauty Planet 3D ContourWrocław
+
+14.09.2026
 
 ## [Beauty Planet 3D Contour repair — vacuum and RF](https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/)
 
@@ -358,7 +426,9 @@ Beauty Planet 3D Contour handpiece diagnostics and repair. Missing power disable
 
 ![ESTELASE POWER P-808L laser with its panel switched on after scheduled maintenance](https://lasertechservice.pl/img/realizacje/przeglad-estelase-power-p808l/estelase-power-p808l-wlaczony-panel.webp)
 
-ESTELASE POWER Scheduled maintenance
+ESTELASE POWER P-808LWrocław
+
+12.09.2026
 
 ## [ESTELASE P-808L — filter and water change](https://lasertechservice.pl/en/case-studies/estelase-power-p808l-maintenance/)
 
@@ -368,7 +438,9 @@ Scheduled hair removal diode laser maintenance. We blew out dust, replaced the f
 
 ![Alma Accent repair in Görlitz](https://lasertechservice.pl/img/realizacje/alma-accent-gorlitz/alma-accent-serwis-gorlitz.webp)
 
-ALMA ACCENT Görlitz, Germany
+Alma AccentGörlitz
+
+11.09.2026
 
 ## [Alma Accent repair – RF cooling hose replacement](https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/)
 
@@ -378,7 +450,9 @@ Alma Accent servicing in Görlitz. The water hose feeding the RF handpiece was d
 
 ![Checking the housing joint on a laser handpiece with a failed seal](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
-DIODE LASER Poznań
+Diode laserPoznań
+
+11.09.2026
 
 ## [Diode laser handpiece servicing — cleaning and resealing](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)
 
@@ -388,7 +462,9 @@ Compromised handpiece sealing allowed dust and contamination inside. We dismantl
 
 ![Checking a connection inside a Cavi Shape Advanced handpiece](https://lasertechservice.pl/img/realizacje/cavi-shape-advanced-wroclaw/cavi-shape-advanced-serwis-wroclaw-13.webp)
 
-CAVI SHAPE ADVANCED Wrocław
+Cavi Shape AdvancedWrocław
+
+07.09.2026
 
 ## [Cavi Shape Advanced servicing – RF, IR and ultrasound repair](https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/)
 
@@ -398,7 +474,9 @@ Comprehensive Cavi Shape Advanced diagnostics. Three RF handpieces and infrared 
 
 ![Technician at the rear of a diode laser](https://lasertechservice.pl/img/realizacje/serwis-lasera-diodowego-wymiana-glowicy-3.webp)
 
-DIODE LASER Wrocław
+Diode laserWrocław
+
+03.09.2026
 
 ## [Handpiece wiring repair in Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/)
 
@@ -408,7 +486,9 @@ The diode laser handpiece was not functioning. Replacement of internal handpiece
 
 ![HIFU KIMED K1-W1601 servicing in Görlitz](https://lasertechservice.pl/img/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz.webp)
 
-HIFU · KIMED Görlitz, Germany
+KIMED K1-W1601Görlitz
+
+04.09.2026
 
 ## [HIFU KIMED K1-W1601 repair and servicing](https://lasertechservice.pl/en/case-studies/hifu-kimed-k1-w1601-service-gorlitz/)
 
@@ -418,7 +498,9 @@ Repair of a non-functioning HIFU handpiece, KIMED K1-W1601 maintenance, and rese
 
 ![Multipolar RF equipment repair in Lublin](https://lasertechservice.pl/img/realizacje/multipolar-rf-lublin.webp)
 
-Multipolar RF Lublin
+Multipolar RFLublin
+
+07.09.2026
 
 ## [Multipolar RF repair – vacuum and RF](https://lasertechservice.pl/en/case-studies/multipolar-rf-repair-lublin/)
 
@@ -428,7 +510,9 @@ The device produced weak vacuum and the RF element did not heat. Diagnostics ide
 
 ![NUBWAY NBW-VSIII 5D equipment repair in Wrocław](https://lasertechservice.pl/img/realizacje/naprawa-nubway-nbw-vsiii-wroclaw.webp)
 
-NUBWAY Wrocław
+NUBWAY NBW-VSIII 5DWrocław
+
+27.08.2026
 
 ## [NUBWAY NBW-VSIII — RF and vacuum repair](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-repair-wroclaw/)
 
@@ -438,7 +522,9 @@ Comprehensive NUBWAY NBW-VSIII 5D servicing at a rehabilitation studio in Wrocł
 
 ![Tattoo removal laser servicing – filter replacement](https://lasertechservice.pl/img/realizacje/serwis-lasera-tatuaz.webp)
 
-Nd:YAG laser Service centre
+ML-ND YAG LASER A1Legnica
+
+27.08.2026
 
 ## [Nd:YAG laser crystal replacement](https://lasertechservice.pl/en/case-studies/nd-yag-tattoo-removal-laser-filter-service/)
 

@@ -101,6 +101,10 @@ Pomiar energii impulsów i kontrola stabilności w zakresie dostępnym dla model
 
 ![Dwie usterki aparatu — Peltier i Nd:YAG](https://lasertechservice.pl/img/realizacje/peltier-nd-yag/serwis-manipuly-nd-yag.webp)
 
+Laser Nd:YAGWrocław
+
+19.10.2026
+
 ### Wymiana Peltiera i naprawa Nd:YAG
 
 **Objaw:** Dwie niezależne usterki manipulatorów jednego aparatu.

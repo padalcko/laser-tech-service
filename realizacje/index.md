@@ -18,7 +18,9 @@ Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybra
 
 ![Laser diodowy ML 755 808 1064 nm podczas naprawy w Opolu](https://lasertechservice.pl/img/realizacje/diode-laser-cooling-repair-opole/diode-laser-ml-opole.webp)
 
-Opole07.12.2026
+ML-Photo flash equipmentOpole
+
+07.12.2026
 
 ## [Naprawa chłodzenia lasera ML w Opolu](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/)
 
@@ -28,7 +30,9 @@ Naprawa lasera diodowego ML w Opolu. Wymiana pompy obiegowej, montaż niezależn
 
 ![Laser diodowy LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
 
-LUMOSMladá Boleslav07.12.2026
+LUMOSMladá Boleslav
+
+07.12.2026
 
 ## [Serwis gwarancyjny LUMOS – Czechy](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/)
 
@@ -38,7 +42,9 @@ Planowy przegląd gwarancyjny lasera LUMOS po sześciu miesiącach eksploatacji.
 
 ![Laser diodowy Adonyss FG2000B](https://lasertechservice.pl/img/realizacje/adonyss-fg2000b-bielsko-biala/adonyss-fg2000b-front.webp)
 
-Adonyss FG2000BBielsko-Biała07.12.2026
+Adonyss FG2000BBielsko-Biała
+
+07.12.2026
 
 ## [Adonyss FG2000B – Bielsko-Biała](https://lasertechservice.pl/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/)
 
@@ -48,7 +54,9 @@ Naprawa lasera Adonyss FG2000B w Bielsku-Białej. Usunięcie wycieku płynu chł
 
 ![Autoklaw NBio B Class w serwisie Laser Tech Service we Wrocławiu](https://lasertechservice.pl/img/realizacje/autoklaw-klasy-b-wroclaw/04-class-b-autoclave.webp)
 
-Autoklaw NBio B ClassWrocław07.12.2026
+NBio B ClassWrocław
+
+07.12.2026
 
 ## [Naprawa NBio B Class we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/)
 
@@ -58,7 +66,9 @@ Naprawa autoklawu NBio B Class, który przestał wytwarzać parę wskutek nagrom
 
 ![Panel sterowania urządzenia IPL RF E-Light 10](https://lasertechservice.pl/img/realizacje/elight-10/elight-10-panel-sterowania.webp)
 
-Wrocław
+E-Light 10 · HW-IPL-B3Wrocław
+
+02.12.2026
 
 ## [Naprawa E-Light 10 IPL we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/)
 
@@ -68,7 +78,9 @@ Naprawa płyty głównej i głowicy IPL urządzenia E-Light 10 HW-IPL-B3 w centr
 
 ![Poznań](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
 
-Poznań
+laser diodowy do depilacji · oznaczenie 1200 WPoznań
+
+30.11.2026
 
 ## [Naprawa głowicy lasera w Poznaniu](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/)
 
@@ -78,7 +90,9 @@ Naprawa głowicy lasera diodowego w Poznaniu. Wymiana przewodu zasilającego, re
 
 ![Ploter laserowy CNC LONGER podczas kalibracji w Laser Tech Service](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-engraver-calibration.webp)
 
-Lasery techniczne
+LONGERWrocław
+
+25.11.2026
 
 ## [Kalibracja plotera laserowego LONGER](https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/)
 
@@ -88,7 +102,9 @@ Diagnostyka, usunięcie problemu oraz kalibracja techniczna i programowa urządz
 
 ![Serwis lasera Primelase we Wrocławiu](https://lasertechservice.pl/img/realizacje/primelase-hr-excellence/primelase-laser-service-wroclaw.webp)
 
-WrocławPrimelase
+Primelase HR ExcellenceWrocław
+
+25.11.2026
 
 ## [Primelase HR Excellence — naprawa wentylatora](https://lasertechservice.pl/realizacje/naprawa-wentylatora-primelase-hr-excellence-wroclaw/)
 
@@ -98,7 +114,9 @@ Wymiana łożyska wentylatora lasera Primelase HR Excellence, czyszczenie chłod
 
 ![Głowica i ekran lasera Aragon Beauty Planet podczas serwisu](https://lasertechservice.pl/img/realizacje/aragon-wroclaw/laser-aragon-beauty-planet-diagnostyka.webp)
 
-WrocławAragon / Beauty Planet
+Aragon / Beauty PlanetWrocław
+
+21.11.2026
 
 ## [Aragon — serwis chłodzenia we Wrocławiu](https://lasertechservice.pl/realizacje/serwis-lasera-aragon-wroclaw/)
 
@@ -108,7 +126,9 @@ Serwis lasera diodowego Aragon Beauty Planet we Wrocławiu. Wymiana filtra, wody
 
 ![Przód lasera diodowego podczas serwisu w Zielonej Górze](https://lasertechservice.pl/img/realizacje/zielona-gora-czujnik-przeplywu/laser-diodowy-naprawa-zielona-gora.webp)
 
-Zielona GóraUkład chłodzenia
+Laser diodowyZielona Góra
+
+20.11.2026
 
 ## [Zielona Góra — wymiana czujnika przepływu](https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/)
 
@@ -118,7 +138,9 @@ Naprawa lasera diodowego w Zielonej Górze. Wymiana czujnika przepływu wody, ko
 
 ![Recepcja salonu PURE STUDIO we Wrocławiu](https://lasertechservice.pl/img/realizacje/pure-studio/pure-studio-wroclaw-serwis-lasera.webp)
 
-WrocławPURE STUDIO
+Laser diodowyWrocław
+
+10.11.2026
 
 ## [PURE STUDIO — obudowa głowicy i kontrola mocy](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-pure-studio-wroclaw/)
 
@@ -128,7 +150,9 @@ Wymiana obudowy głowicy lasera, czyszczenie optyki, uszczelnienie i pomiar mocy
 
 ![Głowica smartPULS trzymana w dłoni, z widocznym oknem optycznym](https://lasertechservice.pl/img/realizacje/smartpuls-swidnica/smartpuls-ipl-handpiece-lamp-repair-swidnica.webp)
 
-ŚwidnicasmartPULS · IPL
+smartPULS IPLŚwidnica
+
+06.11.2026
 
 ## [smartPULS – przywrócenie działania głowicy IPL w Świdnicy](https://lasertechservice.pl/realizacje/smartpuls-ipl-swidnica/)
 
@@ -138,7 +162,9 @@ Do Laser Tech Service zgłosił się klient ze Świdnicy z problemem dotyczącym
 
 ![Laser diodowy z ekranem, głowicą i przewodem na wózku](https://lasertechservice.pl/img/realizacje/diode-808-warsaw/laser-diodowy-808nm-serwis-warszawa.webp)
 
-Warszawa808 nm · HS-A0406
+HS-A0406Warszawa
+
+05.11.2026
 
 ## [Laser 808 nm — pełny serwis w Warszawie](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-808nm-warszawa/)
 
@@ -148,7 +174,9 @@ Pełny serwis lasera diodowego 808 nm w Warszawie. Wymiana płynu, czyszczenie, 
 
 ![NUBWAY NBW-VSIII z oznaczeniem Body Space i technik podczas wizyty serwisowej](https://lasertechservice.pl/img/realizacje/nubway-vacuum-valve/nubway-nbw-vsiii-urzadzenie-body-space.webp)
 
-WrocławNUBWAY
+NUBWAY NBW-VSIIIWrocław
+
+03.11.2026
 
 ## [NUBWAY NBW-VSIII — naprawa zaworu próżni](https://lasertechservice.pl/realizacje/nubway-nbw-vsiii-naprawa-zaworu-podcisnienia-wroclaw/)
 
@@ -158,7 +186,9 @@ Naprawa zaworu podciśnienia NUBWAY NBW-VSIII we Wrocławiu. Czyszczenie i regen
 
 ![Aparat z ekranem i przyciskiem awaryjnym](https://lasertechservice.pl/img/realizacje/praga-wyciek-chlodzenia/laser-kosmetyczny-panel-sterowania.webp)
 
-Klient z Pragi, CzechyNaprawa wycieku
+Laser kosmetologicznyPraha
+
+02.11.2026
 
 ## [Praga — naprawa wycieku z głowicy lasera](https://lasertechservice.pl/realizacje/naprawa-wycieku-chlodzenia-glowicy-klient-praga/)
 
@@ -168,7 +198,9 @@ Do Laser Tech Service trafił nowy klient z Pragi, który przywiózł do naszego
 
 ![Technik obok aparatu Unique Light System E808 w Pradze](https://lasertechservice.pl/img/realizacje/praga-e808-pompa/serwis-unique-light-system-e808-praga.webp)
 
-Praga, CzechyNaprawa pompy
+Unique Light System E808Praha
+
+02.11.2026
 
 ## [Unique Light System E808 — naprawa pompy w Pradze](https://lasertechservice.pl/realizacje/naprawa-pompy-lasera-e808-praga/)
 
@@ -178,7 +210,9 @@ Nowy klient z Pragi zgłosił brak chłodzenia i komunikat „Water flow error�
 
 ![Technik pracuje przy przewodach otwartej manipuły laserowej](https://lasertechservice.pl/img/realizacje/lubin-przewody-diody/serwis-lasera-lubin-naprawa-manipuly.webp)
 
-LubinPilny serwis
+Laser do depilacjiLubin
+
+29.10.2026
 
 ## [Lubin — przegrzanie głowicy i naprawa przewodów](https://lasertechservice.pl/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/)
 
@@ -188,7 +222,9 @@ Pilny wyjazd serwisowy do Lubina. Głowica lasera przegrzewała się z powodu zb
 
 ![Serwis lasera diodowego 808 nm podczas pilnej interwencji w Gliwicach](https://lasertechservice.pl/img/realizacje/gliwice-filtr-wody/serwis-lasera-diodowego-gliwice-808nm.webp)
 
-GliwicePilny serwis
+Laser diodowy 808 nmGliwice
+
+28.10.2026
 
 ## [Gliwice — przegrzanie lasera i wymiana filtra](https://lasertechservice.pl/realizacje/przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra/)
 
@@ -198,7 +234,9 @@ Pilny wyjazd serwisowy do Gliwic z powodu przegrzewania lasera diodowego. Przycz
 
 ![Laser Sapphire przed obsługą serwisową](https://lasertechservice.pl/img/realizacje/sapphire-serwis/sapphire-serwis-lasera.webp)
 
-LegnicaSerwis i konserwacja
+SapphireLegnica
+
+27.10.2026
 
 ## [Sapphire — wymiana płynu i konserwacja](https://lasertechservice.pl/realizacje/serwis-lasera-sapphire-wymiana-plynu/)
 
@@ -208,7 +246,9 @@ Serwis Sapphire w Legnicy: usunięcie resztek starego płynu, napełnienie ukła
 
 ![Ekran Lumenis LightSheer DESIRE z ostrzeżeniem ET BP over temperature](https://lasertechservice.pl/img/realizacje/lightsheer-desire-wroclaw/lumenis-lightsheer-desire-cooling-error.webp)
 
-WrocławChłodzenie i serwis
+Lumenis LightSheer DESIREWrocław
+
+27.10.2026
 
 ## [LightSheer DESIRE — naprawa przewodów chłodzenia](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/)
 
@@ -218,7 +258,9 @@ Serwis Lumenis LightSheer DESIRE we Wrocławiu: ET BP over temperature, wymiana 
 
 ![Specjalista Laser Tech Service przy rozebranej manipule laserowej](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/serwis-laserow-wymiana-diody-laserowej.webp)
 
-Naprawa głowic laserowych
+Laser diodowyPoznań
+
+26.10.2026
 
 ## [Wymiana spalonej diody laserowej — naprawa głowicy lasera](https://lasertechservice.pl/realizacje/wymiana-spalonej-diody-laserowej/)
 
@@ -228,7 +270,9 @@ Wymiana spalonej diody laserowej w Laser Tech Service: rozmontowanie głowicy, d
 
 ![Specjalista w koszulce Laser Tech Service podczas pracy przy rozebranej głowicy Nd:YAG](https://lasertechservice.pl/img/realizacje/peltier-nd-yag/specjalista-laser-tech-service-naprawa-nd-yag.webp)
 
-Diagnostyka i naprawa
+Laser Nd:YAGWrocław
+
+19.10.2026
 
 ## [Wymiana Peltiera i naprawa Nd:YAG](https://lasertechservice.pl/realizacje/wymiana-peltiera-naprawa-lasera-nd-yag/)
 
@@ -238,7 +282,9 @@ Dwie niezależne usterki jednego aparatu: wymiana modułu Peltiera, naprawa gło
 
 ![Zdemontowane elementy węzła chłodzenia kontaktowego manipuły ESTETECH](https://lasertechservice.pl/img/realizacje/estetech-peltier-poznan/estetech-demontaz-wezla-chlodzenia.webp)
 
-PoznańChłodzenie i serwis
+ESTETECHPoznań
+
+15.10.2026
 
 ## [ESTETECH — wymiana modułu Peltiera](https://lasertechservice.pl/realizacje/wymiana-modulu-peltiera-estetech-poznan/)
 
@@ -248,7 +294,9 @@ Wyjazdowa naprawa ESTETECH w Poznaniu: wymiana modułu Peltiera, odnowienie term
 
 ![Lumenis LightSheer DESIRE z ekranem logowania w gabinecie w Oleśnicy](https://lasertechservice.pl/img/realizacje/lightsheer-desire-olesnica/lumenis-lightsheer-desire-aparat-olesnica.webp)
 
-OleśnicaSerwis i konserwacja
+Lumenis LightSheer DESIREOleśnica
+
+14.10.2026
 
 ## [LightSheer DESIRE — wyciek chłodziwa w Oleśnicy](https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/)
 
@@ -258,7 +306,9 @@ Wyjazdowy serwis Lumenis LightSheer DESIRE w Oleśnicy: zabrudzony filtr i zawó
 
 ![Technik Laser Tech Service przy otwartej obudowie aparatu laserowego we Wrocławiu](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
-WrocławChłodzenie i konserwacja
+Laser kosmetologicznyWrocław
+
+12.10.2026
 
 ## [Wrocław — wymiana wentylatorów](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)
 
@@ -268,7 +318,9 @@ Niesprawne wentylatory i kurz wewnątrz aparatu: diagnostyka, wymiana komponent�
 
 ![Serwisant przy bocznym połączeniu manipuły aparatu RSL w Warszawie](https://lasertechservice.pl/img/realizacje/rsl-warszawa/rsl-serwis-wyjazdowy-warszawa.webp)
 
-Naprawa RSL · Warszawa
+Aparat do masażu RSLWarszawa
+
+09.10.2026
 
 ## [RSL — przewód i złącze, naprawa w Warszawie](https://lasertechservice.pl/realizacje/naprawa-rsl-masaz-warszawa/)
 
@@ -278,7 +330,9 @@ Pilna naprawa urządzenia do masażu RSL w Warszawie. Naprawa przewodu manipulat
 
 ![Serwisant przy panelu lasera do depilacji z manipułą w dłoni](https://lasertechservice.pl/img/realizacje/serwis-lasera-do-depilacji/laser-do-depilacji-panel-i-manipula.webp)
 
-laser do depilacji
+Laser do depilacjiWarszawa
+
+09.10.2026
 
 ## [Naprawa zasilania lasera w Warszawie](https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/)
 
@@ -288,7 +342,9 @@ Urządzenie nie uruchamiało się. Przeprowadzono diagnostykę układu zasilania
 
 ![Aparat laserowy z zamkniętą obudową w gabinecie w Poznaniu](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/aparat-laserowy-poznan.webp)
 
-PoznańSerwis wyjazdowy
+Laser CO₂Poznań
+
+06.10.2026
 
 ## [CO₂ w Poznaniu — naprawa przewodów](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)
 
@@ -298,7 +354,9 @@ Pilny serwis lasera CO₂ w Poznaniu: sprawny pedał, wewnętrzne przerwanie cze
 
 ![Uszkodzony moduł diodowy ze śladami cieczy i osadów](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
-PoznańSerwis laserów
+Laser diodowyPoznań
+
+05.10.2026
 
 ## [Wymiana modułu diodowego lasera po zalaniu – Poznań](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
 
@@ -308,7 +366,9 @@ Nieprawidłowo założona uszczelka doprowadziła do zalania modułu. Zobacz usz
 
 ![Panel sterowania GME ExSys 308 z komunikatem EPL IS ACTIVE](https://lasertechservice.pl/img/realizacje/gme-exsys-308/gme-exsys-308-panel-sterowania.webp)
 
-GME EXSYS 308Kontrola serwisowa
+GME ExSys 308Wrocław
+
+01.10.2026
 
 ## [GME ExSys 308 — naprawa okablowania manipuły](https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/)
 
@@ -318,7 +378,9 @@ Manipuła urządzenia nie działała prawidłowo. Przeprowadzono diagnostykę ur
 
 ![Pharaon 1470 z włączonym panelem sterowania w klinice Denica](https://lasertechservice.pl/img/realizacje/pharaon-1470/pharaon-1470-panel-sterowania.webp)
 
-PHARAON 1470Wrocław · Denica
+Pharaon 1470Wrocław
+
+30.09.2026
 
 ## [Przegląd i serwis Pharaon 1470 — Wrocław](https://lasertechservice.pl/realizacje/przeglad-serwis-pharaon-1470-wroclaw/)
 
@@ -328,7 +390,9 @@ Pharaon 1470 w klinice Denica we Wrocławiu: diagnostyka, czyszczenie wnętrza, 
 
 ![Diagnostyka elektryczna rozebranej manipuły Beauty Planet 3D Contour w Laser Tech Service](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/beauty-planet-3d-contour-naprawa-przewodu-wroclaw.webp)
 
-BEAUTY PLANET 3D CONTOURWrocław · studio Tiamo
+Beauty Planet 3D ContourWrocław
+
+30.09.2026
 
 ## [Beauty Planet 3D Contour — wymiana przewodu](https://lasertechservice.pl/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/)
 
@@ -338,7 +402,9 @@ Brak vacuum w manipule Beauty Planet 3D Contour w studio Tiamo we Wrocławiu. Di
 
 ![Członek zespołu przy urządzeniu 3000 NAIN ze zdjętą osłoną boczną](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-3000-nain-laser-tech-service-karta.webp)
 
-3000 NAINBlok zasilania
+3000 NAINWrocław
+
+19.09.2026
 
 ## [3000 NAIN — diagnostyka i naprawa bloku zasilania](https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/)
 
@@ -348,7 +414,9 @@ Diagnostyka i naprawa bloku zasilania 3000 NAIN. Zobacz demontaż, pracę przy e
 
 ![Naprawa Beauty Planet 3D Contour – vacuum i RF we Wrocławiu](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-wroclaw/beauty-planet-3d-contour-serwis-wroclaw.webp)
 
-BEAUTY PLANET 3D CONTOUR Wrocław
+Beauty Planet 3D ContourWrocław
+
+14.09.2026
 
 ## [Naprawa Beauty Planet 3D Contour – vacuum i RF](https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/)
 
@@ -358,7 +426,9 @@ Diagnostyka i naprawa manipuły urządzenia Beauty Planet 3D Contour. Brak prawi
 
 ![Laser ESTELASE POWER P-808L z włączonym panelem po planowym przeglądzie](https://lasertechservice.pl/img/realizacje/przeglad-estelase-power-p808l/estelase-power-p808l-wlaczony-panel.webp)
 
-ESTELASE POWER Planowy przegląd
+ESTELASE POWER P-808LWrocław
+
+12.09.2026
 
 ## [Przegląd ESTELASE POWER P-808L — wymiana filtra i wody](https://lasertechservice.pl/realizacje/przeglad-estelase-power-p808l/)
 
@@ -368,7 +438,9 @@ Planowa obsługa lasera diodowego do depilacji. Wykonaliśmy przedmuch urządzen
 
 ![Naprawa urządzenia Alma Accent w Görlitz](https://lasertechservice.pl/img/realizacje/alma-accent-gorlitz/alma-accent-serwis-gorlitz.webp)
 
-ALMA ACCENT Görlitz, Niemcy
+Alma AccentGörlitz
+
+11.09.2026
 
 ## [Naprawa Alma Accent – wymiana przewodu układu chłodzenia RF](https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/)
 
@@ -378,7 +450,9 @@ Serwis urządzenia Alma Accent w Görlitz. Uszkodzony w trzech miejscach przewó
 
 ![Kontrola połączenia obudowy nieszczelnej głowicy lasera](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
-LASER DIODOWY Poznań
+Laser diodowyPoznań
+
+11.09.2026
 
 ## [Głowica lasera — czyszczenie i uszczelnienie](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
 
@@ -388,7 +462,9 @@ Rozszczelnienie manipulatora spowodowało przedostawanie się kurzu i zabrudzeń
 
 ![Kontrola połączenia wewnątrz głowicy Cavi Shape Advanced](https://lasertechservice.pl/img/realizacje/cavi-shape-advanced-wroclaw/cavi-shape-advanced-serwis-wroclaw-13.webp)
 
-CAVI SHAPE ADVANCED Wrocław
+Cavi Shape AdvancedWrocław
+
+07.09.2026
 
 ## [Serwis Cavi Shape Advanced – naprawa RF, IR i ultradźwięków](https://lasertechservice.pl/realizacje/serwis-cavi-shape-advanced-wroclaw/)
 
@@ -398,7 +474,9 @@ Kompleksowa diagnostyka urządzenia Cavi Shape Advanced. Nie działały trzy gł
 
 ![Technik przy tylnej ściance lasera diodowego](https://lasertechservice.pl/img/realizacje/serwis-lasera-diodowego-wymiana-glowicy-3.webp)
 
-LASER DIODOWY Wrocław
+Laser diodowyWrocław
+
+03.09.2026
 
 ## [Naprawa okablowania głowicy we Wrocławiu](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
 
@@ -408,7 +486,9 @@ Manipuła lasera diodowego nie działała. Wymieniono przewody wewnątrz manipu�
 
 ![Serwis HIFU KIMED K1-W1601 w Görlitz](https://lasertechservice.pl/img/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz.webp)
 
-HIFU · KIMED Görlitz, Niemcy
+KIMED K1-W1601Görlitz
+
+04.09.2026
 
 ## [Naprawa i serwis HIFU KIMED K1-W1601](https://lasertechservice.pl/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/)
 
@@ -418,7 +498,9 @@ Naprawa niedziałającej głowicy HIFU, obsługa techniczna urządzenia KIMED K1
 
 ![Naprawa urządzenia Multipolar RF w Lublinie](https://lasertechservice.pl/img/realizacje/multipolar-rf-lublin.webp)
 
-Multipolar RF Lublin
+Multipolar RFLublin
+
+07.09.2026
 
 ## [Naprawa Multipolar RF – podciśnienie i RF](https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/)
 
@@ -428,7 +510,9 @@ Urządzenie słabo wytwarzało podciśnienie, a element RF nie nagrzewał się. 
 
 ![Naprawa urządzenia NUBWAY NBW-VSIII 5D we Wrocławiu](https://lasertechservice.pl/img/realizacje/naprawa-nubway-nbw-vsiii-wroclaw.webp)
 
-NUBWAY Wrocław
+NUBWAY NBW-VSIII 5DWrocław
+
+27.08.2026
 
 ## [Naprawa NUBWAY NBW-VSIII – serwis RF i układu podciśnienia](https://lasertechservice.pl/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)
 
@@ -438,7 +522,9 @@ Kompleksowy serwis urządzenia NUBWAY NBW-VSIII 5D w studiu rehabilitacji we Wro
 
 ![Serwis lasera do usuwania tatuażu – wymiana filtra](https://lasertechservice.pl/img/realizacje/serwis-lasera-tatuaz.webp)
 
-Laser ND:YAG Serwis
+ML-ND YAG LASER A1Legnica
+
+27.08.2026
 
 ## [Naprawa lasera Nd:YAG — wymiana kryształu](https://lasertechservice.pl/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)
 

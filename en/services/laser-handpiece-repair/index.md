@@ -140,6 +140,10 @@ We check the repaired systems before returning the equipment.
 
 ![Module replacement after liquid ingress — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
+Diode laserPoznań
+
+05.10.2026
+
 ### Flooded diode module — replacement
 
 **Symptom:** A damaged laser diode module following liquid ingress.
@@ -152,6 +156,10 @@ We check the repaired systems before returning the equipment.
 
 ![Diode laser handpiece service — Poznań](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
+Diode laserPoznań
+
+11.09.2026
+
 ### Diode laser handpiece service — Poznań
 
 **Symptom:** A leaking handpiece with contamination inside.
@@ -163,6 +171,10 @@ We check the repaired systems before returning the equipment.
 [Full case study →](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)
 
 ![ESTETECH cooling repair — Poznań](https://lasertechservice.pl/img/realizacje/estetech-peltier-poznan/estetech-rozebrana-manipula.webp)
+
+ESTETECHPoznań
+
+15.10.2026
 
 ### ESTETECH — Peltier replacement
 

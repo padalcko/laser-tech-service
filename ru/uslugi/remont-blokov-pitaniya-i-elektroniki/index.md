@@ -140,6 +140,10 @@ Laser Tech Service выполняет профессиональную диаг�
 
 ![3000 NAIN — ремонт блока питания](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-elektroniki-3000-nain.webp)
 
+3000 NAINВроцлав
+
+19.09.2026
+
 ### 3000 NAIN — ремонт блока питания
 
 **Симптом:** Проблема питания аппарата, требовавшая диагностики.
@@ -151,6 +155,10 @@ Laser Tech Service выполняет профессиональную диаг�
 [Полное описание →](https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/)
 
 ![RSL — ремонт кабеля и замена разъёма](https://lasertechservice.pl/img/realizacje/rsl-warszawa/rsl-naprawa-zlacza-manipuly-warszawa.webp)
+
+Аппарат для массажа RSLВаршава
+
+09.10.2026
 
 ### RSL — ремонт кабеля и замена разъёма
 

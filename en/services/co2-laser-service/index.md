@@ -130,6 +130,10 @@ This documented case concerns a control circuit fault; it is not an example of s
 
 ![CO₂ in Poznań — handpiece cable diagnostics](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/manipula-lasera-diagnostyka-multimetrem.webp)
 
+CO₂ laserPoznań
+
+06.10.2026
+
 ### CO₂ in Poznań — handpiece cable diagnostics
 
 **Symptom:** The device did not respond correctly when the pedal was pressed.

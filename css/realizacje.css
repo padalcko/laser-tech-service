@@ -362,48 +362,6 @@
 }
 
 
-.realizacja-card__meta {
-    display: flex;
-
-    flex-wrap: wrap;
-
-    gap: 8px;
-
-    margin-bottom: 18px;
-}
-
-
-.realizacja-card__meta span {
-    display: inline-flex;
-
-    align-items: center;
-
-    min-height: 29px;
-
-    padding: 5px 10px;
-
-    border:
-        1px solid rgba(203, 178, 106, 0.28);
-
-    border-radius: 999px;
-
-    background:
-        rgba(203, 178, 106, 0.055);
-
-    color: var(--gold-dark);
-
-    font-size: 10px;
-
-    font-weight: 700;
-
-    line-height: 1;
-
-    letter-spacing: 0.8px;
-
-    text-transform: uppercase;
-}
-
-
 .realizacja-card__title {
     margin: 0 0 15px;
 
@@ -901,11 +859,6 @@
 
     .realizacja-card__content {
         padding: 23px 20px 26px;
-    }
-
-
-    .realizacja-card__meta {
-        margin-bottom: 14px;
     }
 
 

@@ -113,6 +113,10 @@ We discuss the faults found and agree the repair before proceeding.
 
 ![Module replacement after liquid ingress — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
+Diode laserPoznań
+
+05.10.2026
+
 ### Flooded diode module — replacement
 
 **Symptom:** A damaged laser diode module following liquid ingress.

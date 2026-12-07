@@ -140,6 +140,10 @@ Naprawa zasilania 3000 NAIN oraz naprawa przewodu i złącza aparatu do masażu 
 
 ![3000 NAIN — naprawa bloku zasilania](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-elektroniki-3000-nain.webp)
 
+3000 NAINWrocław
+
+19.09.2026
+
 ### 3000 NAIN — naprawa bloku zasilania
 
 **Objaw:** Problem z zasilaniem aparatu wymagający diagnostyki.
@@ -151,6 +155,10 @@ Naprawa zasilania 3000 NAIN oraz naprawa przewodu i złącza aparatu do masażu 
 [Pełna realizacja →](https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/)
 
 ![RSL — naprawa kabla i wymiana złącza](https://lasertechservice.pl/img/realizacje/rsl-warszawa/rsl-naprawa-zlacza-manipuly-warszawa.webp)
+
+Aparat do masażu RSLWarszawa
+
+09.10.2026
 
 ### RSL — naprawa kabla i wymiana złącza
 

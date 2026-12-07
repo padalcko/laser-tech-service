@@ -130,6 +130,10 @@
 
 ![CO₂ в Познани — диагностика проводов манипулы](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/manipula-lasera-diagnostyka-multimetrem.webp)
 
+CO₂-лазерПознань
+
+06.10.2026
+
 ### CO₂ в Познани — ремонт проводов
 
 **Симптом:** Аппарат неправильно реагировал на нажатие педали.

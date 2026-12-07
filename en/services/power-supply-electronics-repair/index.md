@@ -140,6 +140,10 @@ The 3000 NAIN power supply repair and RSL massage device cable and connector rep
 
 ![3000 NAIN — power supply unit repair](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-elektroniki-3000-nain.webp)
 
+3000 NAINWrocław
+
+19.09.2026
+
 ### 3000 NAIN — power supply unit repair
 
 **Symptom:** A device power problem requiring diagnostics.
@@ -151,6 +155,10 @@ The 3000 NAIN power supply repair and RSL massage device cable and connector rep
 [Full case study →](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)
 
 ![RSL — cable repair and connector replacement](https://lasertechservice.pl/img/realizacje/rsl-warszawa/rsl-naprawa-zlacza-manipuly-warszawa.webp)
+
+RSL massage deviceWarsaw
+
+09.10.2026
 
 ### RSL — cable and connector repair in Warsaw
 

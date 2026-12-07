@@ -101,6 +101,10 @@ Flow, leak and temperature checks after repair.
 
 ![Cooling fan replacement — Wrocław](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
+Aesthetic laserWrocław
+
+12.10.2026
+
 ### Cooling fan replacement — Wrocław
 
 **Symptom:** Insufficient cooling of a laser device.

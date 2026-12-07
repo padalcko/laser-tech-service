@@ -29,20 +29,63 @@
 .lts-card .lts-card__cta { align-self: start; margin-top: auto; }
 .lts-card .blog-card__footer { margin-top: auto; }
 .lts-card .realizacja-card__image { flex: none; width: 100%; }
-.lts-card .realizacja-card__meta { align-content: start; }
-.lts-card .realizacja-card__meta span { max-width: 100%; line-height: 1.4; }
-
-/* Keep the content wrapper intact: flattening it made extra case metadata
-   occupy implicit grid tracks and overlap the CTA. */
-.lts-card.realizacja-card .realizacja-card__content {
-    padding: 30px 30px 32px;
+.lts-card .realizacja-card__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: start;
+    gap: 8px;
+    margin-bottom: 6px;
 }
-.lts-card.realizacja-card .realizacja-card__meta { min-height: 29px; }
+.lts-card .realizacja-card__meta span {
+    display: inline-flex;
+    align-items: center;
+    min-height: 29px;
+    max-width: 100%;
+    padding: 5px 10px;
+    border: 1px solid rgba(203, 178, 106, 0.28);
+    border-radius: 999px;
+    background: rgba(203, 178, 106, 0.055);
+    color: var(--gold-dark);
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 0.8px;
+    overflow-wrap: anywhere;
+    text-transform: uppercase;
+}
+.lts-card__publication-date {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--text-soft);
+}
+.lts-card.lts-card--case .lts-card__title {
+    height: auto;
+    margin-bottom: 12px;
+}
 .lts-card.realizacja-card .lts-card__description {
     font-size: 15px;
     line-height: 1.75;
     color: var(--text-soft);
 }
-@media (max-width: 650px) {
-    .lts-card.realizacja-card .realizacja-card__content { padding: 23px 20px 26px; }
+@supports (grid-template-rows: subgrid) {
+    :is(.realizacje-grid, .about-cases, .service-cases-grid) > .lts-card.lts-card--case,
+    .lts-card--case .realizacja-card__content {
+        display: grid;
+        grid-template-rows: subgrid;
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: 0;
+    }
+    :is(.realizacje-grid, .about-cases, .service-cases-grid) > .lts-card--case { grid-row: span 6; }
+    .lts-card--case > :is(img, .realizacja-card__image) { grid-row: 1; align-self: start; }
+    .lts-card--case .realizacja-card__content { grid-row: 2 / span 5; }
+    .lts-card--case .realizacja-card__meta { grid-row: 1; }
+    .lts-card--case .lts-card__publication-date { grid-row: 2; }
+    .lts-card--case .lts-card__title { grid-row: 3; }
+    .lts-card--case .realizacja-card__text { grid-row: 4; }
+    .lts-card--case .lts-card__cta { grid-row: 5; align-self: end; justify-self: start; }
+    .lts-card--case > .realizacja-card__meta { grid-row: 2; }
+    .lts-card--case > .lts-card__publication-date { grid-row: 3; }
+    .lts-card--case > .lts-card__title { grid-row: 4; }
+    .lts-card--case > .lts-card__case-summary { grid-row: 5; }
+    .lts-card--case > .lts-card__cta { grid-row: 6; }
 }
