@@ -1629,6 +1629,52 @@
       ]
     },
     {
+      "id": "article:blog:opaski-zaciskowe-uklad-chlodzenia-lasera",
+      "title": "Opaski zaciskowe w laserach kosmetycznych: mały element, duże ryzyko awarii",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/opaski-zaciskowe-uklad-chlodzenia-lasera/",
+      "description": "Dlaczego opaski zaciskowe w laserach tracą szczelność? Wpływ temperatury, drgań, starzenia przewodów i nieprawidłowego montażu na awarie chłodzenia.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        }
+      },
+      "short_answer": "Nieszczelność połączenia przewodu chłodzącego może doprowadzić do utraty płynu, przegrzewania modułu laserowego, uszkodzenia pompy lub zalania elektroniki. Opaski zaciskowe z czasem mogą tracić skuteczność wskutek zmian temperatury, starzenia przewodów, drgań i niewłaściwego montażu. Ich stan powinien być oceniany podczas okresowego serwisu urządzenia.",
+      "related_cases": [
+        "https://lasertechservice.pl/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/"
+      ],
+      "topics": [
+        "Adonyss FG2000B",
+        "Bielsko-Biała",
+        "Polska",
+        "Laser diodowy",
+        "808 nm",
+        "Opaski zaciskowe",
+        "Cykle temperaturowe",
+        "Rozszerzalność cieplna",
+        "Pełzanie materiału",
+        "Relaksacja naprężeń",
+        "Starzenie przewodów chłodzących",
+        "Wycieki chłodziwa",
+        "Czujnik przepływu wody",
+        "Diagnostyka układu chłodzenia",
+        "Konserwacja zapobiegawcza",
+        "Laser Tech Service"
+      ],
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
       "id": "article:blog:pharaon-1470-historia-technologia-lasera",
       "title": "Pharaon 1470 — historia urządzenia i światło, które pochłania woda",
       "language": "pl",
@@ -2250,6 +2296,52 @@
       "dateModified": "2026-09-14",
       "related_services": [
         "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
+      "id": "article:en:blog:hose-clamps-laser-cooling-system",
+      "title": "Hose Clamps in Cosmetic Lasers: Small Components, Major Failure Risks",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/hose-clamps-laser-cooling-system/",
+      "description": "Learn how temperature cycling, hose ageing, vibration and incorrect clamp tightening can cause coolant leaks and cosmetic laser failures.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        }
+      },
+      "short_answer": "A leaking cooling hose connection can result in coolant loss, laser module overheating, pump damage or liquid reaching electronic components. Hose clamps can lose effectiveness over time because of temperature cycling, hose ageing, vibration and incorrect installation. Their condition should be assessed during scheduled laser maintenance.",
+      "related_cases": [
+        "https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/"
+      ],
+      "topics": [
+        "Adonyss FG2000B",
+        "Bielsko-Biała",
+        "Poland",
+        "Diode laser",
+        "808 nm",
+        "Hose clamps",
+        "Thermal cycling",
+        "Thermal expansion",
+        "Material creep",
+        "Stress relaxation",
+        "Cooling hose degradation",
+        "Coolant leaks",
+        "Water flow sensor",
+        "Cooling system diagnostics",
+        "Preventive maintenance",
+        "Laser Tech Service"
+      ],
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
       ]
     },
     {
@@ -2924,6 +3016,52 @@
       "dateModified": "2026-09-14",
       "related_services": [
         "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
+      "id": "article:ru:blog:homuty-sistema-ohlazhdeniya-lazera",
+      "title": "Хомуты в косметологических лазерах: маленькая деталь, большая причина поломки",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/homuty-sistema-ohlazhdeniya-lazera/",
+      "description": "Почему хомуты лазеров теряют герметичность? Влияние температуры, вибраций, старения трубок и неправильной затяжки на поломки системы охлаждения.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        }
+      },
+      "short_answer": "Негерметичность соединения трубки охлаждения может привести к потере жидкости, перегреву лазерного модуля, повреждению помпы или заливу электроники. Со временем хомуты могут терять эффективность вследствие температурных циклов, старения трубок, вибраций и неправильного монтажа. Их состояние необходимо оценивать при периодическом обслуживании аппарата.",
+      "related_cases": [
+        "https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/"
+      ],
+      "topics": [
+        "Adonyss FG2000B",
+        "Бельско-Бяла",
+        "Польша",
+        "Диодный лазер",
+        "808 нм",
+        "Хомуты",
+        "Температурные циклы",
+        "Тепловое расширение",
+        "Ползучесть материала",
+        "Релаксация напряжений",
+        "Старение трубок охлаждения",
+        "Утечки охлаждающей жидкости",
+        "Датчик протока воды",
+        "Диагностика системы охлаждения",
+        "Профилактическое обслуживание",
+        "Laser Tech Service"
+      ],
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
       ]
     },
     {
@@ -4642,6 +4780,32 @@
       ]
     },
     {
+      "id": "case:en:realizacje:adonyss-fg2000b-laser-repair-bielsko-biala",
+      "title": "Adonyss FG2000B Diode Laser Repair in Bielsko-Biała",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/",
+      "description": "On-site Adonyss FG2000B diode laser repair in Bielsko-Biała. Coolant leak repair, hose clamp replacement, filter and coolant renewal.",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "city": "Bielsko-Biała",
+      "equipment_type": "Diode laser",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Adonyss FG2000B"
+      },
+      "country": "PL",
+      "model": "Adonyss FG2000B",
+      "fault": [
+        "Coolant leak from a cooling system hose. No error messages displayed."
+      ],
+      "performed_work": [
+        "Leak repair, replacement of all cooling system hose clamps, the filter and coolant."
+      ],
+      "result": [
+        "Coolant leak resolved. On-site service work completed."
+      ]
+    },
+    {
       "id": "case:en:realizacje:class-b-autoclave-repair-wroclaw",
       "title": "NBio B Class Autoclave Repair in Wrocław: Error 8 and Limescale Removal",
       "language": "en",
@@ -5444,6 +5608,32 @@
       ],
       "result": [
         "Zgłoszona usterka głowicy została usunięta."
+      ]
+    },
+    {
+      "id": "case:realizacje:serwis-lasera-adonyss-fg2000b-bielsko-biala",
+      "title": "Serwis lasera diodowego Adonyss FG2000B w Bielsku-Białej",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/",
+      "description": "Naprawa lasera Adonyss FG2000B w Bielsku-Białej. Usunięcie wycieku płynu chłodzącego, wymiana opasek zaciskowych, filtra i płynu.",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "city": "Bielsko-Biała",
+      "equipment_type": "Laser diodowy",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Adonyss FG2000B"
+      },
+      "country": "PL",
+      "model": "Adonyss FG2000B",
+      "fault": [
+        "Wyciek płynu chłodzącego z przewodu układu chłodzenia. Brak komunikatów o błędach na wyświetlaczu."
+      ],
+      "performed_work": [
+        "Usunięcie nieszczelności, wymiana wszystkich opasek zaciskowych, filtra i płynu chłodzącego."
+      ],
+      "result": [
+        "Usunięto wyciek płynu chłodzącego. Prace serwisowe zakończono na miejscu u klienta."
       ]
     },
     {
@@ -6299,6 +6489,32 @@
       "result": []
     },
     {
+      "id": "case:ru:realizacje:remont-lazera-adonyss-fg2000b-bielsko-biala",
+      "title": "Ремонт диодного лазера Adonyss FG2000B в Бельско-Бяле",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/",
+      "description": "Выездной ремонт лазера Adonyss FG2000B. Устранение утечки охлаждающей жидкости, замена хомутов, фильтра и охлаждающей жидкости.",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "city": "Бельско-Бяла",
+      "equipment_type": "Диодный лазер",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Adonyss FG2000B"
+      },
+      "country": "PL",
+      "model": "Adonyss FG2000B",
+      "fault": [
+        "Утечка охлаждающей жидкости из трубки системы охлаждения. Сообщения об ошибках на дисплее отсутствовали."
+      ],
+      "performed_work": [
+        "Устранение негерметичности, замена всех хомутов, фильтра и охлаждающей жидкости."
+      ],
+      "result": [
+        "Утечка охлаждающей жидкости устранена. Сервисные работы завершены у клиента."
+      ]
+    },
+    {
       "id": "case:ru:realizacje:remont-lumenis-lightsheer-desire-olesnica",
       "title": "Ремонт Lumenis LightSheer DESIRE в Олеснице — утечка жидкости и неисправность системы охлаждения",
       "language": "ru",
@@ -6891,6 +7107,7 @@
       "https://lasertechservice.pl/blog/modul-peltiera-chlodzenie-glowicy-lasera/": "https://lasertechservice.pl/blog/modul-peltiera-chlodzenie-glowicy-lasera/index.md",
       "https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/": "https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/index.md",
       "https://lasertechservice.pl/blog/nubway-nbw-vsiii-dzialanie-serwis/": "https://lasertechservice.pl/blog/nubway-nbw-vsiii-dzialanie-serwis/index.md",
+      "https://lasertechservice.pl/blog/opaski-zaciskowe-uklad-chlodzenia-lasera/": "https://lasertechservice.pl/blog/opaski-zaciskowe-uklad-chlodzenia-lasera/index.md",
       "https://lasertechservice.pl/blog/pharaon-1470-historia-technologia-lasera/": "https://lasertechservice.pl/blog/pharaon-1470-historia-technologia-lasera/index.md",
       "https://lasertechservice.pl/blog/planowy-przeglad-lasera-diodowego-dlaczego-to-wazne/": "https://lasertechservice.pl/blog/planowy-przeglad-lasera-diodowego-dlaczego-to-wazne/index.md",
       "https://lasertechservice.pl/blog/podlaczenie-glowic-przegrzewanie-kalibracja-nd-yag/": "https://lasertechservice.pl/blog/podlaczenie-glowic-przegrzewanie-kalibracja-nd-yag/index.md",
@@ -6930,6 +7147,7 @@
       "https://lasertechservice.pl/en/blog/hair-removal-laser-cooling-water-maintenance/": "https://lasertechservice.pl/en/blog/hair-removal-laser-cooling-water-maintenance/index.md",
       "https://lasertechservice.pl/en/blog/handpiece-connections-overheating-nd-yag-calibration/": "https://lasertechservice.pl/en/blog/handpiece-connections-overheating-nd-yag-calibration/index.md",
       "https://lasertechservice.pl/en/blog/hifu-technology-applications-service/": "https://lasertechservice.pl/en/blog/hifu-technology-applications-service/index.md",
+      "https://lasertechservice.pl/en/blog/hose-clamps-laser-cooling-system/": "https://lasertechservice.pl/en/blog/hose-clamps-laser-cooling-system/index.md",
       "https://lasertechservice.pl/en/blog/how-to-buy-a-used-hair-removal-laser/": "https://lasertechservice.pl/en/blog/how-to-buy-a-used-hair-removal-laser/index.md",
       "https://lasertechservice.pl/en/blog/industrial-and-technical-laser-service/": "https://lasertechservice.pl/en/blog/industrial-and-technical-laser-service/index.md",
       "https://lasertechservice.pl/en/blog/laser-cooling-system-and-hair-removal-performance/": "https://lasertechservice.pl/en/blog/laser-cooling-system-and-hair-removal-performance/index.md",
@@ -7005,6 +7223,7 @@
       "https://lasertechservice.pl/en/error-codes/": "https://lasertechservice.pl/en/error-codes/index.md",
       "https://lasertechservice.pl/en/partners/": "https://lasertechservice.pl/en/partners/index.md",
       "https://lasertechservice.pl/en/pricing/": "https://lasertechservice.pl/en/pricing/index.md",
+      "https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/": "https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/index.md",
       "https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/": "https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/services/": "https://lasertechservice.pl/en/services/index.md",
       "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/": "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/index.md",
@@ -7056,6 +7275,7 @@
       "https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/": "https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/index.md",
       "https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/": "https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/index.md",
       "https://lasertechservice.pl/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/": "https://lasertechservice.pl/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/index.md",
+      "https://lasertechservice.pl/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/": "https://lasertechservice.pl/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/index.md",
       "https://lasertechservice.pl/realizacje/serwis-lasera-aragon-wroclaw/": "https://lasertechservice.pl/realizacje/serwis-lasera-aragon-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-808nm-warszawa/": "https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-808nm-warszawa/index.md",
       "https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-pure-studio-wroclaw/": "https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-pure-studio-wroclaw/index.md",
@@ -7078,6 +7298,7 @@
       "https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/": "https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/index.md",
       "https://lasertechservice.pl/ru/blog/filtr-ohlazhdeniya-diodnogo-lasera/": "https://lasertechservice.pl/ru/blog/filtr-ohlazhdeniya-diodnogo-lasera/index.md",
       "https://lasertechservice.pl/ru/blog/hifu-chto-eto-kak-rabotaet-primenenie-servis/": "https://lasertechservice.pl/ru/blog/hifu-chto-eto-kak-rabotaet-primenenie-servis/index.md",
+      "https://lasertechservice.pl/ru/blog/homuty-sistema-ohlazhdeniya-lazera/": "https://lasertechservice.pl/ru/blog/homuty-sistema-ohlazhdeniya-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/izmerenie-moshchnosti-lazera-laserpoint/": "https://lasertechservice.pl/ru/blog/izmerenie-moshchnosti-lazera-laserpoint/index.md",
       "https://lasertechservice.pl/ru/blog/kak-chasto-obsluzhivat-lazer/": "https://lasertechservice.pl/ru/blog/kak-chasto-obsluzhivat-lazer/index.md",
       "https://lasertechservice.pl/ru/blog/kak-kupit-bu-lazer-dlya-epilyacii/": "https://lasertechservice.pl/ru/blog/kak-kupit-bu-lazer-dlya-epilyacii/index.md",
@@ -7145,6 +7366,7 @@
       "https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/": "https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/index.md",
+      "https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/": "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/": "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/index.md",
@@ -7202,5 +7424,5 @@
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
     }
   },
-  "generated_at": "2026-12-07T11:44:36Z"
+  "generated_at": "2026-12-07T11:57:58Z"
 }

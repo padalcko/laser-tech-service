@@ -3,7 +3,7 @@
   'use strict';
   const checklist = document.querySelector('.lts-maintenance-checklist');
   if (checklist) {
-    const key = 'lts-maintenance-checklist-v1';
+    const key = checklist.dataset.storageKey || 'lts-maintenance-checklist-v1';
     const items = [...checklist.querySelectorAll('[data-maintenance-item]')];
     let storageAvailable = true;
     try {

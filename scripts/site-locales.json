@@ -2262,6 +2262,46 @@
           "status": "published"
         }
       }
+    },
+    {
+      "id": "realizacje:serwis-lasera-adonyss-fg2000b-bielsko-biala",
+      "type": "case-study",
+      "x_default": "/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:opaski-zaciskowe-uklad-chlodzenia-lasera",
+      "type": "article",
+      "x_default": "/blog/opaski-zaciskowe-uklad-chlodzenia-lasera/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/opaski-zaciskowe-uklad-chlodzenia-lasera/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/homuty-sistema-ohlazhdeniya-lazera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/hose-clamps-laser-cooling-system/",
+          "status": "published"
+        }
+      }
     }
   ]
 }

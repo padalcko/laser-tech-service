@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Обслуживание лазеров2026-12-07
+
+## [Хомуты в системе охлаждения лазера](https://lasertechservice.pl/ru/blog/homuty-sistema-ohlazhdeniya-lazera/)
+
+Почему хомуты лазеров теряют герметичность? Влияние температуры, вибраций, старения трубок и неправильной затяжки на поломки системы охлаждения.
+
 Обслуживание оборудования2026-12-07
 
 ## [Обычная вода и поломки косметологических аппаратов](https://lasertechservice.pl/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/)
@@ -312,6 +318,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Хомуты в косметологических лазерах: маленькая деталь, большая причина поломки](https://lasertechservice.pl/ru/blog/homuty-sistema-ohlazhdeniya-lazera/)
 - [Вода за 15 злотых или ремонт за тысячи? Почему обычная вода разрушает косметологическое оборудование](https://lasertechservice.pl/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/)
 - [Проверка Sanepid в кабинете лазерной эпиляции в Польше: требования законодательства, документация CE и MDR](https://lasertechservice.pl/ru/blog/sanepid-mdr-dokumentatsiya-lazera/)
 - [Ремонтировать старый косметологический аппарат или купить новый?](https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/)
