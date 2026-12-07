@@ -211,7 +211,7 @@ def markdown(page, pages):
     if peers: out+=('Other language version: ' if en else 'Версия на другом языке: ' if ru else 'Inna wersja językowa: ')+', '.join(peers)+'\n\n'
     out+='> '+page['meta'].get('description','')+'\n\n'
     schemas = page['schemas']
-    if page['kind'] == 'case':
+    if page['kind'] == 'case' or page['route_group'].get('include_publication_metadata'):
         schemas = [node for schema in schemas for node in [schema, *schema.get('@graph', [])]]
     for schema in schemas:
         if schema.get('@type') in ('Article','BlogPosting'):

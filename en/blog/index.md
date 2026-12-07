@@ -12,6 +12,12 @@ Practical knowledge about servicing, diagnostics, repairs and operation of laser
 
 Laser maintenance2026-12-07
 
+## [LUMOS After Six Months of Operation](https://lasertechservice.pl/en/blog/lumos-warranty-maintenance-after-six-months/)
+
+Six months of LUMOS diode laser operation, customer experience, scheduled warranty maintenance in Czechia and after-sales support from Laser Tech Service.
+
+Laser maintenance2026-12-07
+
 ## [Hose Clamps in Laser Cooling Systems](https://lasertechservice.pl/en/blog/hose-clamps-laser-cooling-system/)
 
 Learn how temperature cycling, hose ageing, vibration and incorrect clamp tightening can cause coolant leaks and cosmetic laser failures.
@@ -318,6 +324,7 @@ Warranty, work documentation, service history, prompt on-site visits and respons
 
 ## Related articles
 
+- [LUMOS After Six Months of Operation: A Warranty Backed by Action](https://lasertechservice.pl/en/blog/lumos-warranty-maintenance-after-six-months/)
 - [Hose Clamps in Cosmetic Lasers: Small Components, Major Failure Risks](https://lasertechservice.pl/en/blog/hose-clamps-laser-cooling-system/)
 - [PLN 15 for Water or Thousands for Repairs? Why Tap Water Can Damage Aesthetic Equipment](https://lasertechservice.pl/en/blog/tap-water-aesthetic-equipment-damage/)
 - [Sanitary inspections of laser hair removal clinics in Poland: legal requirements, CE and MDR documentation](https://lasertechservice.pl/en/blog/sanitary-inspection-mdr-laser-documentation/)

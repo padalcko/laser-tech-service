@@ -151,6 +151,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/blog/lightsheer-desire-chlodzenie-niezawodnosc/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /blog/modul-peltiera-chlodzenie-glowicy-lasera/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -430,6 +435,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/blog/lightsheer-desire-cooling-reliability/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/en/blog/lumos-warranty-maintenance-after-six-months/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/blog/lumos-warranty-maintenance-after-six-months/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /en/blog/nubway-nbw-vsiii-features-maintenance/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -756,6 +766,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/en/realizacje/lumos-maintenance-mlada-boleslav/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /en/services/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -1041,6 +1056,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/realizacje/serwis-lasera-sapphire-wymiana-plynu/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/realizacje/serwis-lumos-mlada-boleslav/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /realizacje/smartpuls-ipl-swidnica/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -1175,6 +1195,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/ru/blog/lightsheer-desire-ohlazhdenie-nadezhnost/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /ru/blog/modul-pelte-ohlazhdenie-manipuly-lazera/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -1530,6 +1555,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/ru/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/ru/realizacje/serwis-lumos-mlada-boleslav/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /ru/realizacje/smartpuls-ipl-svidnica/index.md
   Content-Type: text/markdown; charset=utf-8

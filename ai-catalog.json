@@ -1567,6 +1567,52 @@
       ]
     },
     {
+      "id": "article:blog:lumos-serwis-gwarancyjny-po-szesciu-miesiacach",
+      "title": "LUMOS po sześciu miesiącach pracy. Gwarancja, która nie kończy się na obietnicach",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/",
+      "description": "Pierwsze sześć miesięcy pracy lasera LUMOS. Doświadczenia klienta, przegląd gwarancyjny w Czechach i współpraca Laser Tech Service z LTS Market.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "short_answer": "Po sześciu miesiącach użytkowania lasera diodowego LUMOS, dostarczonego przez LTS Market, zespół Laser Tech Service przeprowadził planowy przegląd gwarancyjny w Mladá Boleslav w Czechach. Zakres prac obejmował wymianę filtra układu chłodzenia oraz płynu chłodzącego. Urządzenie przez pierwsze pół roku pracowało bez poważnych awarii, a klient jest bardzo zadowolony z zakupu.",
+      "related_cases": [
+        "https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/"
+      ],
+      "topics": [
+        "LUMOS",
+        "ALIS TECH",
+        "Laser diodowy",
+        "Przegląd gwarancyjny",
+        "Obsługa pogwarancyjna",
+        "Układ chłodzenia",
+        "Wymiana filtra układu chłodzenia",
+        "Wymiana płynu chłodzącego",
+        "Mladá Boleslav",
+        "Středočeský kraj",
+        "Czechy",
+        "Laser Tech Service",
+        "LTS Market"
+      ],
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
       "id": "article:blog:modul-peltiera-chlodzenie-glowicy-lasera",
       "title": "Moduł Peltiera w głowicy lasera – jak działa chłodzenie i dlaczego przestaje działać?",
       "language": "pl",
@@ -2533,6 +2579,52 @@
       ]
     },
     {
+      "id": "article:en:blog:lumos-warranty-maintenance-after-six-months",
+      "title": "LUMOS After Six Months of Operation: A Warranty Backed by Action",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/lumos-warranty-maintenance-after-six-months/",
+      "description": "Six months of LUMOS diode laser operation, customer experience, scheduled warranty maintenance in Czechia and after-sales support from Laser Tech Service.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "short_answer": "After six months of operation, a LUMOS diode laser supplied by LTS Market received scheduled warranty maintenance from Laser Tech Service in Mladá Boleslav, Czech Republic. The work included cooling system filter and coolant replacement. The device had operated without major faults during its first six months, and the customer expressed a high level of satisfaction with their purchase.",
+      "related_cases": [
+        "https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/"
+      ],
+      "topics": [
+        "LUMOS",
+        "ALIS TECH",
+        "Diode laser",
+        "Warranty maintenance",
+        "Post-warranty service",
+        "Cooling system",
+        "Cooling system filter replacement",
+        "Coolant replacement",
+        "Mladá Boleslav",
+        "Středočeský kraj",
+        "Czech Republic",
+        "Laser Tech Service",
+        "LTS Market"
+      ],
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
       "id": "article:en:blog:nubway-nbw-vsiii-features-maintenance",
       "title": "NUBWAY NBW-VSIII: How This Vacuum Massage Machine Works, Its Features and Maintenance Requirements",
       "language": "en",
@@ -3222,6 +3314,52 @@
         "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
         "service:uslugi:naprawa-ukladow-chlodzenia",
         "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
+      "id": "article:ru:blog:lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev",
+      "title": "LUMOS после шести месяцев работы. Гарантия, которая не заканчивается обещаниями",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/",
+      "description": "Первые шесть месяцев эксплуатации лазера LUMOS. Отзыв клиента, гарантийное обслуживание в Чехии и сотрудничество Laser Tech Service с LTS Market.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "short_answer": "После шести месяцев эксплуатации диодного лазера LUMOS, поставленного компанией LTS Market, специалисты Laser Tech Service провели плановое гарантийное обслуживание в городе Млада-Болеслав, Чехия. Работы включали замену фильтра системы охлаждения и охлаждающей жидкости. За первые полгода аппарат работал без серьёзных неисправностей, а клиент остался очень доволен покупкой.",
+      "related_cases": [
+        "https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/"
+      ],
+      "topics": [
+        "LUMOS",
+        "ALIS TECH",
+        "Диодный лазер",
+        "Гарантийное обслуживание",
+        "Послегарантийное обслуживание",
+        "Система охлаждения",
+        "Замена фильтра системы охлаждения",
+        "Замена охлаждающей жидкости",
+        "Млада-Болеслав",
+        "Středočeský kraj",
+        "Чехия",
+        "Laser Tech Service",
+        "LTS Market"
+      ],
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
       ]
     },
     {
@@ -4866,6 +5004,46 @@
       ]
     },
     {
+      "id": "case:en:realizacje:lumos-maintenance-mlada-boleslav",
+      "title": "LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/",
+      "description": "Scheduled LUMOS diode laser warranty maintenance after six months of operation in Mladá Boleslav. Filter and coolant replacement.",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "city": "Mladá Boleslav",
+      "equipment_type": "diode laser",
+      "equipment": {
+        "@type": "Thing",
+        "name": "LUMOS",
+        "description": "ALIS TECH"
+      },
+      "country": "CZ",
+      "service_case_id": "lumos-warranty-maintenance-mlada-boleslav-2026-12-05",
+      "service_date": "2026-12-05",
+      "brand": "ALIS TECH",
+      "region": "Středočeský kraj",
+      "service_type": "scheduled_warranty_maintenance",
+      "equipment_supplier": "LTS Market",
+      "service_provider": "Laser Tech Service",
+      "operating_period_months": 6,
+      "major_faults_reported": false,
+      "customer_feedback": "The customer expressed a high level of satisfaction with the equipment and their daily experience of working with the LUMOS laser.",
+      "model": "LUMOS",
+      "fault": [],
+      "performed_work": [
+        "Cooling system filter replacement.",
+        "Coolant replacement."
+      ],
+      "result": [
+        "Scheduled warranty maintenance was completed within the agreed scope."
+      ],
+      "cover": "https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp",
+      "related_articles": [
+        "https://lasertechservice.pl/en/blog/lumos-warranty-maintenance-after-six-months/"
+      ]
+    },
+    {
       "id": "case:realizacje:beauty-planet-3d-contour-naprawa-przewodu-wroclaw",
       "title": "Beauty Planet 3D Contour — wymiana przewodu zasilającego manipułę we Wrocławiu",
       "language": "pl",
@@ -5788,6 +5966,46 @@
       ],
       "result": [
         "Wymieniono płyn chłodzący. Po zakończeniu prac urządzenie działało prawidłowo."
+      ]
+    },
+    {
+      "id": "case:realizacje:serwis-lumos-mlada-boleslav",
+      "title": "Gwarancyjny przegląd lasera diodowego LUMOS – Mladá Boleslav, Czechy",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/",
+      "description": "Gwarancyjny przegląd lasera LUMOS po sześciu miesiącach pracy w Mladá Boleslav. Wymiana filtra i płynu chłodzącego.",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "city": "Mladá Boleslav",
+      "equipment_type": "laser diodowy",
+      "equipment": {
+        "@type": "Thing",
+        "name": "LUMOS",
+        "description": "ALIS TECH"
+      },
+      "country": "CZ",
+      "service_case_id": "lumos-warranty-maintenance-mlada-boleslav-2026-12-05",
+      "service_date": "2026-12-05",
+      "brand": "ALIS TECH",
+      "region": "Středočeský kraj",
+      "service_type": "scheduled_warranty_maintenance",
+      "equipment_supplier": "LTS Market",
+      "service_provider": "Laser Tech Service",
+      "operating_period_months": 6,
+      "major_faults_reported": false,
+      "customer_feedback": "Klient jest bardzo zadowolony z zakupu oraz codziennej pracy z laserem LUMOS.",
+      "model": "LUMOS",
+      "fault": [],
+      "performed_work": [
+        "Wymiana filtra układu chłodzenia.",
+        "Wymiana płynu chłodzącego."
+      ],
+      "result": [
+        "Planowy przegląd gwarancyjny został wykonany w ustalonym zakresie."
+      ],
+      "cover": "https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp",
+      "related_articles": [
+        "https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/"
       ]
     },
     {
@@ -6883,6 +7101,46 @@
       ]
     },
     {
+      "id": "case:ru:realizacje:serwis-lumos-mlada-boleslav",
+      "title": "Гарантийное обслуживание диодного лазера LUMOS – Млада-Болеслав, Чехия",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/",
+      "description": "Гарантийное обслуживание лазера LUMOS после шести месяцев эксплуатации в Чехии. Замена фильтра и охлаждающей жидкости.",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "city": "Млада-Болеслав",
+      "equipment_type": "диодный лазер",
+      "equipment": {
+        "@type": "Thing",
+        "name": "LUMOS",
+        "description": "ALIS TECH"
+      },
+      "country": "CZ",
+      "service_case_id": "lumos-warranty-maintenance-mlada-boleslav-2026-12-05",
+      "service_date": "2026-12-05",
+      "brand": "ALIS TECH",
+      "region": "Středočeský kraj",
+      "service_type": "scheduled_warranty_maintenance",
+      "equipment_supplier": "LTS Market",
+      "service_provider": "Laser Tech Service",
+      "operating_period_months": 6,
+      "major_faults_reported": false,
+      "customer_feedback": "Клиент остался очень доволен приобретённым оборудованием и ежедневной работой с лазером LUMOS.",
+      "model": "LUMOS",
+      "fault": [],
+      "performed_work": [
+        "Замена фильтра системы охлаждения.",
+        "Замена охлаждающей жидкости."
+      ],
+      "result": [
+        "Плановое гарантийное обслуживание выполнено в согласованном объёме."
+      ],
+      "cover": "https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp",
+      "related_articles": [
+        "https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/"
+      ]
+    },
+    {
       "id": "case:ru:realizacje:smartpuls-ipl-svidnica",
       "title": "smartPULS — восстановление работы IPL-манипулы в Свиднице",
       "language": "ru",
@@ -7104,6 +7362,7 @@
       "https://lasertechservice.pl/blog/laser-tech-service-zlota-firma-2026/": "https://lasertechservice.pl/blog/laser-tech-service-zlota-firma-2026/index.md",
       "https://lasertechservice.pl/blog/lasery-dinozaury-wiek-stan-techniczny/": "https://lasertechservice.pl/blog/lasery-dinozaury-wiek-stan-techniczny/index.md",
       "https://lasertechservice.pl/blog/lightsheer-desire-chlodzenie-niezawodnosc/": "https://lasertechservice.pl/blog/lightsheer-desire-chlodzenie-niezawodnosc/index.md",
+      "https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/": "https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/index.md",
       "https://lasertechservice.pl/blog/modul-peltiera-chlodzenie-glowicy-lasera/": "https://lasertechservice.pl/blog/modul-peltiera-chlodzenie-glowicy-lasera/index.md",
       "https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/": "https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/index.md",
       "https://lasertechservice.pl/blog/nubway-nbw-vsiii-dzialanie-serwis/": "https://lasertechservice.pl/blog/nubway-nbw-vsiii-dzialanie-serwis/index.md",
@@ -7160,6 +7419,7 @@
       "https://lasertechservice.pl/en/blog/laser-unused-for-a-year-cooling-system/": "https://lasertechservice.pl/en/blog/laser-unused-for-a-year-cooling-system/index.md",
       "https://lasertechservice.pl/en/blog/laser-water-flow-error-circulation-pump/": "https://lasertechservice.pl/en/blog/laser-water-flow-error-circulation-pump/index.md",
       "https://lasertechservice.pl/en/blog/lightsheer-desire-cooling-reliability/": "https://lasertechservice.pl/en/blog/lightsheer-desire-cooling-reliability/index.md",
+      "https://lasertechservice.pl/en/blog/lumos-warranty-maintenance-after-six-months/": "https://lasertechservice.pl/en/blog/lumos-warranty-maintenance-after-six-months/index.md",
       "https://lasertechservice.pl/en/blog/nubway-nbw-vsiii-features-maintenance/": "https://lasertechservice.pl/en/blog/nubway-nbw-vsiii-features-maintenance/index.md",
       "https://lasertechservice.pl/en/blog/peltier-module-laser-handpiece-cooling/": "https://lasertechservice.pl/en/blog/peltier-module-laser-handpiece-cooling/index.md",
       "https://lasertechservice.pl/en/blog/pharaon-1470-laser-history-technology/": "https://lasertechservice.pl/en/blog/pharaon-1470-laser-history-technology/index.md",
@@ -7225,6 +7485,7 @@
       "https://lasertechservice.pl/en/pricing/": "https://lasertechservice.pl/en/pricing/index.md",
       "https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/": "https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/index.md",
       "https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/": "https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/index.md",
+      "https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/": "https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/index.md",
       "https://lasertechservice.pl/en/services/": "https://lasertechservice.pl/en/services/index.md",
       "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/": "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/index.md",
       "https://lasertechservice.pl/en/services/co2-laser-service/": "https://lasertechservice.pl/en/services/co2-laser-service/index.md",
@@ -7282,6 +7543,7 @@
       "https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/": "https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/": "https://lasertechservice.pl/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/index.md",
       "https://lasertechservice.pl/realizacje/serwis-lasera-sapphire-wymiana-plynu/": "https://lasertechservice.pl/realizacje/serwis-lasera-sapphire-wymiana-plynu/index.md",
+      "https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/": "https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/index.md",
       "https://lasertechservice.pl/realizacje/smartpuls-ipl-swidnica/": "https://lasertechservice.pl/realizacje/smartpuls-ipl-swidnica/index.md",
       "https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/": "https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/index.md",
       "https://lasertechservice.pl/realizacje/wymiana-modulu-peltiera-estetech-poznan/": "https://lasertechservice.pl/realizacje/wymiana-modulu-peltiera-estetech-poznan/index.md",
@@ -7309,6 +7571,7 @@
       "https://lasertechservice.pl/ru/blog/lazer-posle-goda-prostoya-sistema-ohlazhdeniya/": "https://lasertechservice.pl/ru/blog/lazer-posle-goda-prostoya-sistema-ohlazhdeniya/index.md",
       "https://lasertechservice.pl/ru/blog/lazery-dinozavry-vozrast-tehnicheskoe-sostoyanie/": "https://lasertechservice.pl/ru/blog/lazery-dinozavry-vozrast-tehnicheskoe-sostoyanie/index.md",
       "https://lasertechservice.pl/ru/blog/lightsheer-desire-ohlazhdenie-nadezhnost/": "https://lasertechservice.pl/ru/blog/lightsheer-desire-ohlazhdenie-nadezhnost/index.md",
+      "https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/": "https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/index.md",
       "https://lasertechservice.pl/ru/blog/modul-pelte-ohlazhdenie-manipuly-lazera/": "https://lasertechservice.pl/ru/blog/modul-pelte-ohlazhdenie-manipuly-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/nubway-nbw-vsiii-harakteristiki-obsluzhivanie/": "https://lasertechservice.pl/ru/blog/nubway-nbw-vsiii-harakteristiki-obsluzhivanie/index.md",
       "https://lasertechservice.pl/ru/blog/obsluzhivanie-kosmetologicheskih-lazerov/": "https://lasertechservice.pl/ru/blog/obsluzhivanie-kosmetologicheskih-lazerov/index.md",
@@ -7380,6 +7643,7 @@
       "https://lasertechservice.pl/ru/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/": "https://lasertechservice.pl/ru/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/index.md",
       "https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/": "https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/": "https://lasertechservice.pl/ru/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/index.md",
+      "https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/": "https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/index.md",
       "https://lasertechservice.pl/ru/realizacje/smartpuls-ipl-svidnica/": "https://lasertechservice.pl/ru/realizacje/smartpuls-ipl-svidnica/index.md",
       "https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/": "https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/index.md",
       "https://lasertechservice.pl/ru/realizacje/zamena-modulya-pelte-estetech-poznan/": "https://lasertechservice.pl/ru/realizacje/zamena-modulya-pelte-estetech-poznan/index.md",
@@ -7424,5 +7688,5 @@
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
     }
   },
-  "generated_at": "2026-12-07T11:57:58Z"
+  "generated_at": "2026-12-07T12:32:01Z"
 }

@@ -16,6 +16,16 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Laser diodowy LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
+
+LUMOSMladá Boleslav07.12.2026
+
+## [Serwis gwarancyjny LUMOS – Czechy](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/)
+
+Planowy przegląd gwarancyjny lasera LUMOS po sześciu miesiącach eksploatacji. Wymiana filtra i płynu chłodzącego.
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/)
+
 ![Laser diodowy Adonyss FG2000B](https://lasertechservice.pl/img/realizacje/adonyss-fg2000b-bielsko-biala/adonyss-fg2000b-front.webp)
 
 Adonyss FG2000BBielsko-Biała07.12.2026
@@ -448,6 +458,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Gwarancyjny przegląd lasera diodowego LUMOS – Mladá Boleslav, Czechy](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/)
 - [Serwis lasera diodowego Adonyss FG2000B w Bielsku-Białej](https://lasertechservice.pl/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/)
 - [Naprawa autoklawu NBio B Class we Wrocławiu – błąd nr 8 i usuwanie kamienia](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/)
 - [Naprawa płyty głównej i głowicy IPL E-Light 10 we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/)

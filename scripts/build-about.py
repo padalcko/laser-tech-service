@@ -56,7 +56,7 @@ def render_main(lang):
     assets = {asset['slug']: asset for asset in IMAGES}
     for slug,idx in zip(section['image_order'],[k for k,x in enumerate(b) if x.startswith('**')]):
      asset = assets[slug]
-     name=b[idx].strip('*');body+=f'<article class="about-person" data-person="{slug}"><div class="about-portrait">{photo(asset,name)}</div><div class="about-person__body"><h3>{e(name)}</h3><p class="about-role">{e(b[idx+1])}</p>{paras([b[idx+2]])}</div></article>'
+     name=b[idx].strip('*');body+=f'<article class="about-person" id="{e(slug)}" data-person="{slug}"><div class="about-portrait">{photo(asset,name)}</div><div class="about-person__body"><h3>{e(name)}</h3><p class="about-role">{e(b[idx+1])}</p>{paras([b[idx+2]])}</div></article>'
     body+='</div>'
    elif i==4:
     body+=f'<p class="about-statement">{e(field(b,"Statement"))}</p>'+paras(b[b.index('Body:')+1:])

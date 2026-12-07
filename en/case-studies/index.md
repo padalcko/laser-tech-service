@@ -16,6 +16,16 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![LUMOS diode laser](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
+
+LUMOSMladá Boleslav7 December 2026
+
+## [LUMOS Warranty Maintenance – Czech Republic](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
+
+Scheduled warranty maintenance after six months of operation. Cooling system filter and coolant replacement.
+
+[View case study](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
+
 ![Adonyss FG2000B diode laser](https://lasertechservice.pl/img/realizacje/adonyss-fg2000b-bielsko-biala/adonyss-fg2000b-front.webp)
 
 Adonyss FG2000BBielsko-Biała7 December 2026
@@ -448,6 +458,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
 - [Adonyss FG2000B Diode Laser Repair in Bielsko-Biała](https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/)
 - [NBio B Class Autoclave Repair in Wrocław: Error 8 and Limescale Removal](https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/)
 - [E-Light 10 IPL Mainboard and Handpiece Repair in Wrocław](https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/)

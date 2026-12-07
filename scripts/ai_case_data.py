@@ -265,6 +265,16 @@ def catalog_case(page, meta, excerpts):
     }
     if country := root.attrs.get('data-case-country'):
         case['country'] = country
+    for key in ('service_case_id', 'service_date', 'brand', 'region', 'service_type',
+                'equipment_supplier', 'service_provider'):
+        if value := root.attrs.get('data-case-' + key.replace('_', '-')):
+            case[key] = value
+    if months := root.attrs.get('data-case-operating-period-months'):
+        case['operating_period_months'] = int(months)
+    if reported := root.attrs.get('data-case-major-faults-reported'):
+        case['major_faults_reported'] = reported == 'true'
+    if feedback := confirmed.get('customer_feedback'):
+        case['customer_feedback'] = feedback[0]
     for key in ('equipment_type', 'model', 'error_code'):
         if confirmed.get(key):
             case[key] = confirmed[key][0]

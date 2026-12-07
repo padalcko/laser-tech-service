@@ -12,6 +12,12 @@
 
 Обслуживание лазеров2026-12-07
 
+## [LUMOS после шести месяцев работы](https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/)
+
+Первые шесть месяцев эксплуатации лазера LUMOS. Отзыв клиента, гарантийное обслуживание в Чехии и сотрудничество Laser Tech Service с LTS Market.
+
+Обслуживание лазеров2026-12-07
+
 ## [Хомуты в системе охлаждения лазера](https://lasertechservice.pl/ru/blog/homuty-sistema-ohlazhdeniya-lazera/)
 
 Почему хомуты лазеров теряют герметичность? Влияние температуры, вибраций, старения трубок и неправильной затяжки на поломки системы охлаждения.
@@ -318,6 +324,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [LUMOS после шести месяцев работы. Гарантия, которая не заканчивается обещаниями](https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/)
 - [Хомуты в косметологических лазерах: маленькая деталь, большая причина поломки](https://lasertechservice.pl/ru/blog/homuty-sistema-ohlazhdeniya-lazera/)
 - [Вода за 15 злотых или ремонт за тысячи? Почему обычная вода разрушает косметологическое оборудование](https://lasertechservice.pl/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/)
 - [Проверка Sanepid в кабинете лазерной эпиляции в Польше: требования законодательства, документация CE и MDR](https://lasertechservice.pl/ru/blog/sanepid-mdr-dokumentatsiya-lazera/)

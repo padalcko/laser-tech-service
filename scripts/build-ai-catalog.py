@@ -185,6 +185,11 @@ def build(pages):
         else:
             local_excerpt = excerpts[p['group_id']].get(p['lang'], {})
             record.update(catalog_case(p, meta, local_excerpt))
+            if record.get('service_case_id'):
+                image = meta.get('image')
+                if isinstance(image, dict) and image.get('url'):
+                    record['cover'] = image['url']
+                record['related_articles'] = [peer['canonical'] for peer in ai.relationships(p, pages)['article']]
             for key in ('fault', 'performed_work', 'result'):
                 record[key] = [terminology(value) for value in record[key]]
             record['equipment_type'] = terminology(record['equipment_type'])

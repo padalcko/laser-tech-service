@@ -16,6 +16,16 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Диодный лазер LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
+
+LUMOSМлада-Болеслав07.12.2026
+
+## [Гарантийное обслуживание LUMOS – Чехия](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/)
+
+Плановое гарантийное обслуживание лазера LUMOS после шести месяцев эксплуатации. Замена фильтра и охлаждающей жидкости.
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/)
+
 ![Диодный лазер Adonyss FG2000B](https://lasertechservice.pl/img/realizacje/adonyss-fg2000b-bielsko-biala/adonyss-fg2000b-front.webp)
 
 Adonyss FG2000BБельско-Бяла07.12.2026
@@ -448,6 +458,7 @@ NUBWAY Вроцлав
 
 ## Связанные работы
 
+- [Гарантийное обслуживание диодного лазера LUMOS – Млада-Болеслав, Чехия](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/)
 - [Ремонт диодного лазера Adonyss FG2000B в Бельско-Бяле](https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/)
 - [Ремонт автоклава NBio B Class во Вроцлаве: ошибка № 8 и удаление накипи](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)
 - [Ремонт платы управления и манипулы IPL E-Light 10 во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/)

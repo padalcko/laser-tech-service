@@ -3,6 +3,7 @@
 Existing HTML remains the source of article copy. No runtime JS is required.
 """
 from pathlib import Path
+from html import escape
 import site_locales
 import argparse, importlib.util, json, re
 ROOT=Path(__file__).resolve().parents[1]
@@ -29,7 +30,14 @@ def authorship(source):
  name=names.get(lang,'Дмитрий Зайцев' if lang=='ru' else 'Dmytro Zaitsev')
  title=TECHNICAL_TITLES[lang]
  author={'@type':'Person','name':name,'jobTitle':title,'worksFor':{'@type':'Organization','@id':REGISTRY['base_url']+'/#organization','name':'Laser Tech Service','url':REGISTRY['base_url']+'/'}}
- signature=f'<div class="article-signature">{name}<br /><a href="{url}" target="_blank" rel="noopener noreferrer">Laser Tech Service</a><br />{title}'
+ byline=escape(name)
+ if isinstance(entry,dict) and (slug:=entry.get('profile_slug')):
+  about=next(page for page in REGISTRY['pages'] if page['id']=='about')['routes']
+  profile=REGISTRY['base_url']+about[lang]['url']+'#'+slug
+  person_id=REGISTRY['base_url']+about['pl']['url']+'#'+slug
+  author.update({'@id':person_id,'url':profile,'image':REGISTRY['base_url']+entry['portrait']})
+  byline=f'<a class="lts-inline-link" href="{escape(profile)}">{byline}</a>'
+ signature=f'<div class="article-signature">{byline}<br /><a href="{url}" target="_blank" rel="noopener noreferrer">Laser Tech Service</a><br />{title}'
  if isinstance(entry,dict) and entry.get('show_publication_date'):
   published=re.search(r'<time datetime="(\d{4}-\d{2}-\d{2})">',source)[1]
   year,month,day=published.split('-')

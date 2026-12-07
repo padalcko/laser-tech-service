@@ -590,6 +590,16 @@ We explain the proposed work, available solutions and applicable warranty condit
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![LUMOS diode laser](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
+
+LUMOSMladá Boleslav7 December 2026
+
+##### [LUMOS Warranty Maintenance – Czech Republic](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
+
+Scheduled warranty maintenance after six months of operation. Cooling system filter and coolant replacement.
+
+[View case study](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
+
 ![Adonyss FG2000B diode laser](https://lasertechservice.pl/img/realizacje/adonyss-fg2000b-bielsko-biala/adonyss-fg2000b-front.webp)
 
 Adonyss FG2000BBielsko-Biała7 December 2026
@@ -609,16 +619,6 @@ NBio B Class autoclaveWrocław7 December 2026
 Restoration of a NBio B Class autoclave affected by mineral deposits caused by the use of ordinary water instead of distilled water.
 
 [View case study](https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/)
-
-![E-Light 10 IPL RF device control panel](https://lasertechservice.pl/img/realizacje/elight-10/elight-10-panel-sterowania.webp)
-
-Wrocław
-
-##### [E-Light 10 IPL Repair in Wrocław](https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/)
-
-Mainboard and IPL handpiece repair for the E-Light 10 HW-IPL-B3 at the Laser Tech Service headquarters in Wrocław, Poland.
-
-[View case study](https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/)
 
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
@@ -663,9 +663,9 @@ Warranty duration and conditions depend on the type of repair and the agreed ter
 
 #### Related repairs
 
+- [LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
 - [Adonyss FG2000B Diode Laser Repair in Bielsko-Biała](https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/)
 - [NBio B Class Autoclave Repair in Wrocław: Error 8 and Limescale Removal](https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/)
-- [E-Light 10 IPL Mainboard and Handpiece Repair in Wrocław](https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/)
 
 ### Poznaj Laser Tech Service
 
@@ -825,6 +825,16 @@ Wyjaśniamy zakres prac, możliwe rozwiązania i warunki gwarancji.
 
 Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczne. Zobacz wybrane realizacje Laser Tech Service.
 
+![Laser diodowy LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
+
+LUMOSMladá Boleslav07.12.2026
+
+##### [Serwis gwarancyjny LUMOS – Czechy](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/)
+
+Planowy przegląd gwarancyjny lasera LUMOS po sześciu miesiącach eksploatacji. Wymiana filtra i płynu chłodzącego.
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/)
+
 ![Laser diodowy Adonyss FG2000B](https://lasertechservice.pl/img/realizacje/adonyss-fg2000b-bielsko-biala/adonyss-fg2000b-front.webp)
 
 Adonyss FG2000BBielsko-Biała07.12.2026
@@ -844,16 +854,6 @@ Autoklaw NBio B ClassWrocław07.12.2026
 Naprawa autoklawu NBio B Class, który przestał wytwarzać parę wskutek nagromadzenia osadów mineralnych. Przywrócenie pracy urządzenia bez wymiany grzałek.
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/)
-
-![Panel sterowania urządzenia IPL RF E-Light 10](https://lasertechservice.pl/img/realizacje/elight-10/elight-10-panel-sterowania.webp)
-
-Wrocław
-
-##### [Naprawa E-Light 10 IPL we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/)
-
-Naprawa płyty głównej i głowicy IPL urządzenia E-Light 10 HW-IPL-B3 w centralnym serwisie Laser Tech Service we Wrocławiu.
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/)
 
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
@@ -898,9 +898,9 @@ Czas trwania i warunki gwarancji zależą od rodzaju naprawy oraz uzgodnionych w
 
 #### Powiązane realizacje
 
+- [Gwarancyjny przegląd lasera diodowego LUMOS – Mladá Boleslav, Czechy](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/)
 - [Serwis lasera diodowego Adonyss FG2000B w Bielsku-Białej](https://lasertechservice.pl/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/)
 - [Naprawa autoklawu NBio B Class we Wrocławiu – błąd nr 8 i usuwanie kamienia](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/)
-- [Naprawa płyty głównej i głowicy IPL E-Light 10 we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/)
 
 ### Ремонт диодных лазеров и косметологического оборудования
 
@@ -1274,6 +1274,16 @@ Frontend Developer & SEO Engineer
 
 Каждый ремонт — отдельная техническая задача. Посмотрите реальные примеры неисправностей и выполненных работ.
 
+![Диодный лазер LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
+
+LUMOSМлада-Болеслав07.12.2026
+
+##### [Гарантийное обслуживание LUMOS – Чехия](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/)
+
+Плановое гарантийное обслуживание лазера LUMOS после шести месяцев эксплуатации. Замена фильтра и охлаждающей жидкости.
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/)
+
 ![Диодный лазер Adonyss FG2000B](https://lasertechservice.pl/img/realizacje/adonyss-fg2000b-bielsko-biala/adonyss-fg2000b-front.webp)
 
 Adonyss FG2000BБельско-Бяла07.12.2026
@@ -1293,16 +1303,6 @@ Adonyss FG2000BБельско-Бяла07.12.2026
 Восстановление автоклава NBio B Class после образования минеральных отложений вследствие использования обычной воды.
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)
-
-![Панель управления аппарата IPL RF E-Light 10](https://lasertechservice.pl/img/realizacje/elight-10/elight-10-panel-sterowania.webp)
-
-Вроцлав
-
-##### [Ремонт E-Light 10 IPL во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/)
-
-Ремонт основной платы управления и манипулы IPL аппарата E-Light 10 HW-IPL-B3 в центральном сервисе Laser Tech Service во Вроцлаве.
-
-[Посмотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/)
 
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
@@ -1347,9 +1347,9 @@ ul. Marszałka Józefa Piłsudskiego 74, lok. 320
 
 #### Связанные работы
 
+- [Гарантийное обслуживание диодного лазера LUMOS – Млада-Болеслав, Чехия](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/)
 - [Ремонт диодного лазера Adonyss FG2000B в Бельско-Бяле](https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/)
 - [Ремонт автоклава NBio B Class во Вроцлаве: ошибка № 8 и удаление накипи](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)
-- [Ремонт платы управления и манипулы IPL E-Light 10 во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/)
 
 ## Services
 
@@ -16219,6 +16219,78 @@ This helps reduce mineral accumulation and the risk of expensive equipment failu
 
 - [PLN 15 for Water or Thousands for Repairs? Why Tap Water Can Damage Aesthetic Equipment](https://lasertechservice.pl/en/blog/tap-water-aesthetic-equipment-damage/)
 
+### LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic
+
+HTML source: [LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/), [Русский](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/)
+
+> Scheduled LUMOS diode laser warranty maintenance after six months of operation in Mladá Boleslav. Filter and coolant replacement.
+
+Publication date: 2026-12-07
+
+LUMOS · ALIS TECH · Mladá Boleslav
+
+Following the first six months of operation of a LUMOS diode laser supplied by LTS Market, Laser Tech Service carried out scheduled warranty maintenance in Mladá Boleslav, Czech Republic.
+
+![LUMOS diode laser](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
+
+- Device: LUMOS
+
+- Manufacturer: ALIS TECH
+
+- Device type: diode laser
+
+- Service location: Mladá Boleslav, Czech Republic
+
+- Service date: 5 December 2026
+
+- Service type: scheduled warranty maintenance
+
+![LUMOS rear panel with filter compartment](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-rear-filter-compartment.webp)
+
+#### Scope of work
+
+The work was performed as part of Laser Tech Service's warranty and post-warranty service commitments for equipment supplied by LTS Market.
+
+![LUMOS cooling system filter](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-cooling-filter.webp)
+
+#### Work performed
+
+- Cooling system filter replacement.
+
+- Coolant replacement.
+
+![LUMOS laser treatment handpiece](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-handpiece.webp)
+
+#### Customer experience
+
+The device operated without major faults during its first six months of use. The customer expressed a high level of satisfaction with the equipment and their daily experience of working with the LUMOS laser.
+
+The customer compared the transition from their previous device to LUMOS to upgrading from a Lada to a Mercedes.
+
+#### Result
+
+Scheduled warranty maintenance was completed within the agreed scope. Laser Tech Service fulfilled its service commitments for the equipment supplied by LTS Market. **Meta title:** LUMOS Warranty Maintenance in Czech Republic | LTS **Meta description:** Scheduled LUMOS diode laser warranty maintenance after six months of operation in Mladá Boleslav. Filter and coolant replacement. **Card title:** LUMOS Warranty Maintenance – Czech Republic **Card description:** Scheduled warranty maintenance after six months of operation. Cooling system filter and coolant replacement.
+
+Read more: [LUMOS After Six Months of Operation: A Warranty Backed by Action](https://lasertechservice.pl/en/blog/lumos-warranty-maintenance-after-six-months/).
+
+#### Maintenance photos
+
+![LUMOS internal components](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-internal-components.webp)
+
+#### Service offerings
+
+- [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
+- [Service pricing](https://lasertechservice.pl/en/pricing/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+
+#### Related articles
+
+- [LUMOS After Six Months of Operation: A Warranty Backed by Action](https://lasertechservice.pl/en/blog/lumos-warranty-maintenance-after-six-months/)
+
 ### Beauty Planet 3D Contour — wymiana przewodu zasilającego manipułę we Wrocławiu
 
 Źródło HTML: [Beauty Planet 3D Contour — wymiana przewodu zasilającego manipułę we Wrocławiu](https://lasertechservice.pl/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/)
@@ -20401,6 +20473,78 @@ Ten wynik potwierdza sprawdzenie działania po obsłudze. Nie zastępuje raportu
 #### Powiązane artykuły
 
 - [Lasery dinozaury – dlaczego wiek urządzenia ma znaczenie dla skuteczności zabiegów?](https://lasertechservice.pl/blog/lasery-dinozaury-wiek-stan-techniczny/)
+
+### Gwarancyjny przegląd lasera diodowego LUMOS – Mladá Boleslav, Czechy
+
+Źródło HTML: [Gwarancyjny przegląd lasera diodowego LUMOS – Mladá Boleslav, Czechy](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/), [English](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
+
+> Gwarancyjny przegląd lasera LUMOS po sześciu miesiącach pracy w Mladá Boleslav. Wymiana filtra i płynu chłodzącego.
+
+Data publikacji: 2026-12-07
+
+LUMOS · ALIS TECH · Mladá Boleslav
+
+Po pierwszych sześciu miesiącach użytkowania lasera diodowego LUMOS, dostarczonego przez LTS Market, zespół Laser Tech Service przeprowadził planowy przegląd gwarancyjny urządzenia w miejscowości Mladá Boleslav w Czechach.
+
+![Laser diodowy LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
+
+- Urządzenie: LUMOS
+
+- Producent: ALIS TECH
+
+- Typ urządzenia: laser diodowy
+
+- Miejsce realizacji: Mladá Boleslav, Czechy
+
+- Data realizacji: 05.12.2026
+
+- Rodzaj serwisu: planowy przegląd gwarancyjny
+
+![Tylny panel lasera LUMOS z komorą filtra](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-rear-filter-compartment.webp)
+
+#### Zakres realizacji
+
+Realizacja stanowi część zobowiązań serwisowych Laser Tech Service w zakresie obsługi gwarancyjnej i pogwarancyjnej urządzeń dostarczanych przez LTS Market.
+
+![Filtr układu chłodzenia lasera LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-cooling-filter.webp)
+
+#### Wykonane prace
+
+- Wymiana filtra układu chłodzenia.
+
+- Wymiana płynu chłodzącego.
+
+![Głowica zabiegowa lasera LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-handpiece.webp)
+
+#### Doświadczenia klienta
+
+W ciągu pierwszych sześciu miesięcy eksploatacji urządzenie pracowało bez poważnych awarii. Klient jest bardzo zadowolony z zakupu oraz codziennej pracy z laserem LUMOS.
+
+Różnicę pomiędzy poprzednim urządzeniem a LUMOS porównał do przesiadki z Łady do Mercedesa.
+
+#### Rezultat
+
+Planowy przegląd gwarancyjny został wykonany w ustalonym zakresie. Laser Tech Service zrealizował zobowiązania serwisowe związane z obsługą urządzenia dostarczonego przez LTS Market. **Meta title:** Serwis gwarancyjny LUMOS w Czechach | Laser Tech Service **Meta description:** Gwarancyjny przegląd lasera LUMOS po sześciu miesiącach pracy w Mladá Boleslav. Wymiana filtra i płynu chłodzącego. **Tytuł karty:** Serwis gwarancyjny LUMOS – Czechy **Opis karty:** Planowy przegląd gwarancyjny lasera LUMOS po sześciu miesiącach eksploatacji. Wymiana filtra i płynu chłodzącego.
+
+Przeczytaj także: [LUMOS po sześciu miesiącach pracy. Gwarancja, która nie kończy się na obietnicach](https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/).
+
+#### Zdjęcia z przeglądu
+
+![Wewnętrzne podzespoły lasera LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-internal-components.webp)
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
+- [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+
+#### Powiązane artykuły
+
+- [LUMOS po sześciu miesiącach pracy. Gwarancja, która nie kończy się na obietnicach](https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/)
 
 ### smartPULS – przywrócenie działania głowicy IPL w Świdnicy
 
@@ -25145,6 +25289,78 @@ Laser Tech Service выполняет диагностику, профилакт
 - [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
 - [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+
+### Гарантийное обслуживание диодного лазера LUMOS – Млада-Болеслав, Чехия
+
+Источник HTML: [Гарантийное обслуживание диодного лазера LUMOS – Млада-Болеслав, Чехия](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/), [English](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
+
+> Гарантийное обслуживание лазера LUMOS после шести месяцев эксплуатации в Чехии. Замена фильтра и охлаждающей жидкости.
+
+Дата публикации: 2026-12-07
+
+LUMOS · ALIS TECH · Млада-Болеслав
+
+После первых шести месяцев эксплуатации диодного лазера LUMOS, поставленного компанией LTS Market, специалисты Laser Tech Service провели плановое гарантийное обслуживание аппарата в городе Млада-Болеслав, Чехия.
+
+![Диодный лазер LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
+
+- Аппарат: LUMOS
+
+- Производитель: ALIS TECH
+
+- Тип аппарата: диодный лазер
+
+- Место выполнения работ: Млада-Болеслав, Чехия
+
+- Дата: 05.12.2026
+
+- Вид обслуживания: плановое гарантийное обслуживание
+
+![Задняя панель лазера LUMOS с отсеком фильтра](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-rear-filter-compartment.webp)
+
+#### Объём работ
+
+Работы выполнены в рамках обязательств Laser Tech Service по гарантийному и послегарантийному обслуживанию оборудования, поставляемого LTS Market.
+
+![Фильтр системы охлаждения лазера LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-cooling-filter.webp)
+
+#### Выполненные работы
+
+- Замена фильтра системы охлаждения.
+
+- Замена охлаждающей жидкости.
+
+![Рабочая манипула лазера LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-handpiece.webp)
+
+#### Опыт эксплуатации и отзыв клиента
+
+В течение первых шести месяцев эксплуатации аппарат работал без серьёзных неисправностей. Клиент остался очень доволен приобретённым оборудованием и ежедневной работой с лазером LUMOS.
+
+Разницу между предыдущим аппаратом и LUMOS клиент сравнил с переходом с «Жигулей» на Mercedes.
+
+#### Результат
+
+Плановое гарантийное обслуживание выполнено в согласованном объёме. Laser Tech Service выполнил свои сервисные обязательства по обслуживанию оборудования, поставленного LTS Market. **Meta title:** Гарантийное обслуживание LUMOS в Чехии | LTS **Meta description:** Гарантийное обслуживание лазера LUMOS после шести месяцев эксплуатации в Чехии. Замена фильтра и охлаждающей жидкости. **Название карточки:** Гарантийное обслуживание LUMOS – Чехия **Описание карточки:** Плановое гарантийное обслуживание лазера LUMOS после шести месяцев эксплуатации. Замена фильтра и охлаждающей жидкости.
+
+Читайте также: [LUMOS после шести месяцев работы. Гарантия, которая не заканчивается обещаниями](https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/).
+
+#### Фотографии обслуживания
+
+![Внутренние компоненты лазера LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-internal-components.webp)
+
+#### Услуги сервиса
+
+- [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+
+#### Связанные статьи
+
+- [LUMOS после шести месяцев работы. Гарантия, которая не заканчивается обещаниями](https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/)
 
 ### smartPULS — восстановление работы IPL-манипулы в Свиднице
 
@@ -30453,6 +30669,143 @@ Laser Tech Service prowadzi [diagnostykę, naprawy i techniczne utrzymanie urzą
 #### Powiązane artykuły
 
 - [Planowy przegląd lasera diodowego – dlaczego jest ważny i co obejmuje?](https://lasertechservice.pl/blog/planowy-przeglad-lasera-diodowego-dlaczego-to-wazne/)
+
+### LUMOS po sześciu miesiącach pracy. Gwarancja, która nie kończy się na obietnicach
+
+Źródło HTML: [LUMOS po sześciu miesiącach pracy. Gwarancja, która nie kończy się na obietnicach](https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/), [English](https://lasertechservice.pl/en/blog/lumos-warranty-maintenance-after-six-months/)
+
+> Pierwsze sześć miesięcy pracy lasera LUMOS. Doświadczenia klienta, przegląd gwarancyjny w Czechach i współpraca Laser Tech Service z LTS Market.
+
+Autor: Dmitrij Zajcew — Laser Tech Service — Główny specjalista techniczny
+
+Data publikacji: 2026-12-07
+
+#### W skrócie
+
+Po sześciu miesiącach użytkowania lasera diodowego LUMOS, dostarczonego przez [LTS Market](https://ltsmarket.pl/), zespół Laser Tech Service przeprowadził planowy przegląd gwarancyjny w Mladá Boleslav w Czechach. Zakres prac obejmował wymianę filtra układu chłodzenia oraz płynu chłodzącego. Urządzenie przez pierwsze pół roku pracowało bez poważnych awarii, a klient jest bardzo zadowolony z zakupu.
+
+![Laser diodowy LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
+
+#### Sprzedaż urządzenia to dopiero początek współpracy
+
+Zakup profesjonalnego lasera do depilacji jest dla właściciela gabinetu inwestycją na lata. Parametry techniczne, komfort pracy i możliwości urządzenia mają duże znaczenie. Jednak równie ważne jest to, co dzieje się po dostarczeniu sprzętu.
+
+Czy sprzedawca pozostaje dostępny? Kto odpowiada za obsługę techniczną? Czy zaplanowane przeglądy rzeczywiście się odbywają?
+
+Właśnie dlatego Laser Tech Service podjął się obsługi gwarancyjnej i pogwarancyjnej urządzeń dostarczanych przez LTS Market.
+
+Dla nas zobowiązania serwisowe nie są wyłącznie zapisem w dokumentacji. Oznaczają konkretne działania, również wtedy, gdy urządzenie działa prawidłowo i nie wymaga naprawy.
+
+#### Pierwsze sześć miesięcy pracy lasera LUMOS
+
+Na początku grudnia 2026 roku odwiedziliśmy klienta w Mladá Boleslav w Czechach. Od zakupu lasera LUMOS minęło pierwsze pół roku.
+
+Był to czas codziennej pracy urządzenia w rzeczywistych warunkach gabinetowych. Nie odnotowano poważnych awarii, a klient był bardzo zadowolony z decyzji o zmianie sprzętu.
+
+Nie przyjechaliśmy więc usuwać usterki. Przyjechaliśmy wykonać zaplanowany przegląd gwarancyjny.
+
+#### Co obejmował przegląd gwarancyjny?
+
+Zakres wykonanych prac był konkretny:
+
+- Wymiana filtra układu chłodzenia.
+
+- Wymiana płynu chłodzącego.
+
+![Filtr układu chłodzenia lasera LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-cooling-filter.webp)
+
+Regularna wymiana elementów eksploatacyjnych pomaga utrzymać odpowiednie warunki pracy układu chłodzenia.
+
+W laserach diodowych [sprawne odprowadzanie ciepła](https://lasertechservice.pl/blog/chlodzenie-lasera-a-skutecznosc-depilacji/) ma znaczenie zarówno dla stabilności pracy urządzenia, jak i dla ograniczenia obciążenia termicznego jego podzespołów.
+
+Nie warto czekać, aż urządzenie zacznie sygnalizować problemy. Istotą [planowej konserwacji](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/) jest ograniczanie ryzyka ich wystąpienia.
+
+#### Z Łady do Mercedesa
+
+Podczas wizyty mieliśmy również okazję porozmawiać z klientem o jego doświadczeniach z urządzeniem.
+
+Różnicę pomiędzy poprzednim laserem a LUMOS porównał do przesiadki z Łady do Mercedesa.
+
+Nie będziemy podawać marki ani modelu poprzedniego urządzenia. Nie chodzi tutaj o krytykę innych producentów, lecz o rzeczywiste doświadczenie osoby, która każdego dnia pracuje ze swoim sprzętem.
+
+Dla zespołu technicznego takie opinie są szczególnie wartościowe. Pokazują, jak urządzenie sprawdza się poza prezentacjami handlowymi, w codziennej pracy gabinetu.
+
+#### Dlaczego sprawne urządzenie również wymaga serwisu?
+
+Brak awarii nie oznacza, że urządzenie nie wymaga konserwacji.
+
+Filtry i płyny eksploatacyjne mają określone wymagania dotyczące wymiany. Regularna obsługa pomaga ograniczyć ryzyko problemów z przepływem cieczy, zanieczyszczeniem układu chłodzenia i nadmiernym obciążeniem jego elementów.
+
+Harmonogram czynności serwisowych powinien uwzględniać wymagania producenta, warunki eksploatacji oraz uzgodnione warunki obsługi.
+
+W przypadku opisywanego urządzenia pierwsza planowa wizyta odbyła się po sześciu miesiącach użytkowania.
+
+![Wewnętrzne podzespoły lasera LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-internal-components.webp)
+
+#### LTS Market i Laser Tech Service – odpowiedzialność po zakupie
+
+LTS Market odpowiada za dostarczenie sprzętu, natomiast Laser Tech Service realizuje uzgodnioną obsługę gwarancyjną i pogwarancyjną.
+
+Takie rozwiązanie zapewnia klientowi ciągłość wsparcia technicznego również po zakończeniu procesu sprzedaży.
+
+Wizyta w Mladá Boleslav jest praktycznym przykładem tej współpracy. Urządzenie działało prawidłowo, klient był zadowolony, a zaplanowane czynności serwisowe zostały wykonane.
+
+Właśnie tak powinna wyglądać odpowiedzialność za dostarczony sprzęt.
+
+#### Dokumentacja wykonanych prac
+
+Szczegóły wizyty oraz dokumentację fotograficzną można znaleźć w naszej realizacji:
+
+**[Gwarancyjny przegląd lasera LUMOS w Mladá Boleslav.](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/)**
+
+#### Najczęściej zadawane pytania
+
+##### Czy sprawny laser diodowy wymaga przeglądu?
+
+Tak. Planowa konserwacja ma charakter profilaktyczny i nie wymaga wystąpienia awarii.
+
+##### Kto realizuje obsługę gwarancyjną urządzeń dostarczanych przez LTS Market?
+
+Laser Tech Service realizuje uzgodnioną obsługę gwarancyjną i pogwarancyjną tych urządzeń.
+
+##### Czy Laser Tech Service wykonuje prace serwisowe w Czechach?
+
+Tak. Przykładem jest planowy przegląd lasera LUMOS wykonany 5 grudnia 2026 roku w Mladá Boleslav.
+
+##### Czy każdy laser wymaga wymiany filtra po sześciu miesiącach?
+
+Nie ma jednego uniwersalnego harmonogramu dla wszystkich urządzeń. Należy uwzględnić wymagania producenta, warunki pracy oraz ustalony plan serwisowy.
+
+##### Czy podczas opisywanej wizyty naprawiano awarię?
+
+Nie. Wizyta miała charakter planowego przeglądu gwarancyjnego i obejmowała wymianę filtra oraz płynu chłodzącego.
+
+#### Podsumowanie
+
+Pierwsze sześć miesięcy eksploatacji lasera LUMOS u naszego klienta w Czechach upłynęło bez poważnych awarii.
+
+Planowy przegląd gwarancyjny został wykonany zgodnie z ustalonym zakresem. Klient jest zadowolony z urządzenia, a współpraca pomiędzy LTS Market i Laser Tech Service znajduje potwierdzenie w rzeczywistych działaniach.
+
+Dla nas dobra obsługa techniczna zaczyna się jeszcze przed wystąpieniem problemu.
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
+- [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
+
+#### Powiązane artykuły
+
+- [Chłodzenie lasera a skuteczność depilacji. Dlaczego sprawny układ chłodzenia jest tak ważny?](https://lasertechservice.pl/blog/chlodzenie-lasera-a-skutecznosc-depilacji/)
+
+#### Powiązane realizacje
+
+- [Gwarancyjny przegląd lasera diodowego LUMOS – Mladá Boleslav, Czechy](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/)
 
 ### Moduł Peltiera w głowicy lasera – jak działa chłodzenie i dlaczego przestaje działać?
 
@@ -40190,6 +40543,143 @@ Laser Tech Service provides [laser equipment diagnostics, repairs and maintenanc
 
 - [Scheduled diode laser maintenance – why does it matter and what does it cover?](https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/)
 
+### LUMOS After Six Months of Operation: A Warranty Backed by Action
+
+HTML source: [LUMOS After Six Months of Operation: A Warranty Backed by Action](https://lasertechservice.pl/en/blog/lumos-warranty-maintenance-after-six-months/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/), [Русский](https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/)
+
+> Six months of LUMOS diode laser operation, customer experience, scheduled warranty maintenance in Czechia and after-sales support from Laser Tech Service.
+
+Author: Dmitry Zaytsev — Laser Tech Service — Chief Technical Specialist
+
+Publication date: 2026-12-07
+
+#### Key takeaways
+
+After six months of operation, a LUMOS diode laser supplied by [LTS Market](https://ltsmarket.pl/) received scheduled warranty maintenance from Laser Tech Service in Mladá Boleslav, Czech Republic. The work included cooling system filter and coolant replacement. The device had operated without major faults during its first six months, and the customer expressed a high level of satisfaction with their purchase.
+
+![LUMOS diode laser](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
+
+#### Selling a device is only the beginning
+
+Purchasing a professional hair removal laser is a long-term investment for an aesthetic clinic. Technical specifications, ease of operation and equipment capabilities are important. However, what happens after delivery matters just as much.
+
+Does the supplier remain available? Who is responsible for technical support? Are scheduled maintenance visits actually carried out?
+
+This is why Laser Tech Service has undertaken warranty and post-warranty service commitments for equipment supplied by LTS Market.
+
+For us, service commitments are more than statements in documentation. They require practical action, even when equipment is working properly and does not need repairs.
+
+#### The first six months of LUMOS operation
+
+In early December 2026, we visited a customer in Mladá Boleslav, Czech Republic. Six months had passed since the purchase of their LUMOS diode laser.
+
+During this period, the device had been used in real aesthetic clinic conditions. No major faults had occurred, and the customer was very satisfied with their decision to upgrade their equipment.
+
+We were not visiting to repair a breakdown. We were there to carry out scheduled warranty maintenance.
+
+#### What did the warranty maintenance include?
+
+Two maintenance tasks were completed:
+
+- Cooling system filter replacement.
+
+- Coolant replacement.
+
+![LUMOS cooling system filter](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-cooling-filter.webp)
+
+Regular replacement of consumables helps maintain appropriate operating conditions within the cooling system.
+
+[Effective heat removal](https://lasertechservice.pl/en/blog/laser-cooling-system-and-hair-removal-performance/) is important for stable diode laser operation and for reducing thermal stress on internal components.
+
+Waiting for faults or error messages is not the purpose of [preventive maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/). Its purpose is to help reduce the risk of such problems occurring.
+
+#### From a Lada to a Mercedes
+
+During the visit, we also discussed the customer's experience of working with the equipment.
+
+The customer compared the difference between their previous laser and LUMOS to upgrading from a Lada to a Mercedes.
+
+We have deliberately chosen not to disclose the manufacturer or model of the previous device. The purpose is not to criticise other manufacturers but to share the personal experience of someone who works with the equipment every day.
+
+For technical specialists, this type of feedback is particularly valuable. It provides insight into how equipment performs in everyday clinic conditions rather than during sales demonstrations.
+
+#### Why does a working laser still require maintenance?
+
+The absence of faults does not mean that equipment no longer requires maintenance.
+
+Filters and operating fluids have specific replacement requirements. Regular servicing helps reduce the risk of restricted coolant circulation, contamination and excessive stress on cooling system components.
+
+Maintenance schedules should take into account manufacturer requirements, operating conditions and agreed service arrangements.
+
+For the device described here, the first scheduled visit took place after six months of operation.
+
+![LUMOS internal components](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-internal-components.webp)
+
+#### LTS Market and Laser Tech Service: responsibility after the sale
+
+LTS Market supplies the equipment, while Laser Tech Service provides the agreed warranty and post-warranty maintenance.
+
+This arrangement helps maintain continuity of technical support after the purchase has been completed.
+
+Our visit to Mladá Boleslav is a practical example of this cooperation. The device was working properly, the customer was satisfied, and the scheduled maintenance was completed.
+
+This is what responsibility for supplied equipment should look like.
+
+#### Service documentation
+
+Details of the service visit and photographs are available in our case study:
+
+**[LUMOS diode laser warranty maintenance in Mladá Boleslav.](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)**
+
+#### Frequently asked questions
+
+##### Does a working diode laser require maintenance?
+
+Yes. Scheduled maintenance is preventive and does not require an existing fault.
+
+##### Who provides warranty maintenance for equipment supplied by LTS Market?
+
+Laser Tech Service provides the agreed warranty and post-warranty maintenance for equipment supplied by LTS Market.
+
+##### Does Laser Tech Service carry out maintenance in the Czech Republic?
+
+Yes. One example is the scheduled LUMOS warranty maintenance completed on 5 December 2026 in Mladá Boleslav.
+
+##### Does every laser require filter replacement after six months?
+
+There is no universal maintenance interval for every device. Manufacturer requirements, operating conditions and agreed service schedules must be considered.
+
+##### Was a fault repaired during this service visit?
+
+No. This was a scheduled warranty maintenance visit involving cooling system filter and coolant replacement.
+
+#### Conclusion
+
+The first six months of LUMOS operation at our customer's clinic in the Czech Republic passed without major faults.
+
+Scheduled warranty maintenance was completed within the agreed scope. The customer is satisfied with the equipment, and the cooperation between LTS Market and Laser Tech Service is demonstrated through practical action.
+
+For us, quality technical support begins before a problem occurs.
+
+#### Service offerings
+
+- [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
+- [Service pricing](https://lasertechservice.pl/en/pricing/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Aesthetic equipment cleaning and maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
+
+#### Related articles
+
+- [Laser Cooling and Hair Removal Performance: Why a Reliable Cooling System Matters](https://lasertechservice.pl/en/blog/laser-cooling-system-and-hair-removal-performance/)
+
+#### Related repairs
+
+- [LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
+
 ### NUBWAY NBW-VSIII: How This Vacuum Massage Machine Works, Its Features and Maintenance Requirements
 
 HTML source: [NUBWAY NBW-VSIII: How This Vacuum Massage Machine Works, Its Features and Maintenance Requirements](https://lasertechservice.pl/en/blog/nubway-nbw-vsiii-features-maintenance/)
@@ -47037,6 +47527,143 @@ Laser Tech Service выполняет [диагностику, ремонт и �
 #### Связанные статьи
 
 - [Плановое обслуживание диодного лазера — почему это важно и что оно включает?](https://lasertechservice.pl/ru/blog/planovoe-obsluzhivanie-diodnogo-lazera-pochemu-eto-vazhno/)
+
+### LUMOS после шести месяцев работы. Гарантия, которая не заканчивается обещаниями
+
+Источник HTML: [LUMOS после шести месяцев работы. Гарантия, которая не заканчивается обещаниями](https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/), [English](https://lasertechservice.pl/en/blog/lumos-warranty-maintenance-after-six-months/)
+
+> Первые шесть месяцев эксплуатации лазера LUMOS. Отзыв клиента, гарантийное обслуживание в Чехии и сотрудничество Laser Tech Service с LTS Market.
+
+Автор: Дмитрий Зайцев — Laser Tech Service — Главный технический специалист
+
+Дата публикации: 2026-12-07
+
+#### Коротко о главном
+
+После шести месяцев эксплуатации диодного лазера LUMOS, поставленного компанией [LTS Market](https://ltsmarket.pl/), специалисты Laser Tech Service провели плановое гарантийное обслуживание в городе Млада-Болеслав, Чехия. Работы включали замену фильтра системы охлаждения и охлаждающей жидкости. За первые полгода аппарат работал без серьёзных неисправностей, а клиент остался очень доволен покупкой.
+
+![Диодный лазер LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
+
+#### Продажа аппарата – только начало сотрудничества
+
+Покупка профессионального лазера для эпиляции является для владельца косметологического кабинета инвестицией на несколько лет. Технические характеристики, комфорт работы и возможности оборудования имеют большое значение. Но не менее важно то, что происходит после поставки аппарата.
+
+Остаётся ли продавец на связи? Кто отвечает за техническое обслуживание? Выполняются ли запланированные сервисные работы?
+
+Именно поэтому Laser Tech Service взял на себя обязательства по гарантийному и послегарантийному обслуживанию оборудования, поставляемого компанией LTS Market.
+
+Для нас сервисные обязательства не ограничиваются записью в документах. Это конкретные действия, в том числе тогда, когда аппарат исправен и не нуждается в ремонте.
+
+#### Первые шесть месяцев эксплуатации LUMOS
+
+В начале декабря 2026 года мы посетили клиента в городе Млада-Болеслав, Чехия. С момента приобретения лазера LUMOS прошло первое полугодие.
+
+За это время аппарат использовался в реальных условиях косметологического кабинета. Серьёзных неисправностей не возникало, а клиент остался очень доволен своим решением заменить оборудование.
+
+Мы приехали не устранять поломку, а выполнить запланированное гарантийное обслуживание.
+
+#### Что входило в гарантийное обслуживание?
+
+В рамках визита были выполнены две работы:
+
+- Замена фильтра системы охлаждения.
+
+- Замена охлаждающей жидкости.
+
+![Фильтр системы охлаждения лазера LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-cooling-filter.webp)
+
+Регулярная замена расходных материалов помогает поддерживать необходимые условия работы системы охлаждения.
+
+Для диодного лазера [эффективный отвод тепла](https://lasertechservice.pl/ru/blog/ohlazhdenie-lazera-i-effektivnost-epilyatsii/) важен как для стабильной работы аппарата, так и для снижения тепловой нагрузки на его компоненты.
+
+Не стоит ждать появления ошибок или неисправностей. Основная задача [планового обслуживания](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/) заключается в снижении риска их возникновения.
+
+#### С «Жигулей» на Mercedes
+
+Во время визита мы также поговорили с клиентом о его впечатлениях от работы с оборудованием.
+
+Разницу между предыдущим аппаратом и LUMOS он сравнил с переходом с «Жигулей» на Mercedes.
+
+Мы намеренно не называем марку и модель предыдущего лазера. Речь идёт не о критике других производителей, а о личном опыте человека, который ежедневно работает с оборудованием.
+
+Для технических специалистов такие отзывы особенно ценны. Они позволяют увидеть, как аппарат показывает себя не на презентации, а в повседневной работе косметологического кабинета.
+
+#### Почему исправный лазер тоже нуждается в обслуживании?
+
+Отсутствие неисправностей не означает, что аппарат не требует технического обслуживания.
+
+Фильтры и эксплуатационные жидкости имеют определённые требования к периодичности замены. Регулярное обслуживание помогает снизить риск нарушения циркуляции жидкости, загрязнения системы охлаждения и повышенной нагрузки на её компоненты.
+
+График обслуживания должен учитывать требования производителя, условия эксплуатации и согласованные сервисные обязательства.
+
+В данном случае первый плановый визит состоялся после шести месяцев использования аппарата.
+
+![Внутренние компоненты лазера LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-internal-components.webp)
+
+#### LTS Market и Laser Tech Service: ответственность после продажи
+
+Компания LTS Market отвечает за поставку оборудования, а Laser Tech Service выполняет согласованное гарантийное и послегарантийное обслуживание.
+
+Такой подход позволяет обеспечить техническую поддержку клиента и после завершения сделки.
+
+Визит в Млада-Болеслав является практическим примером этой работы. Аппарат исправен, клиент доволен, а запланированное обслуживание выполнено.
+
+Именно так должна выглядеть ответственность за поставленное оборудование.
+
+#### Документация выполненных работ
+
+Подробности сервисного визита и фотографии доступны в нашей реализации:
+
+**[Гарантийное обслуживание лазера LUMOS в Млада-Болеславе.](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/)**
+
+#### Часто задаваемые вопросы
+
+##### Нужно ли обслуживать исправный диодный лазер?
+
+Да. Плановое техническое обслуживание имеет профилактический характер и не требует наличия неисправности.
+
+##### Кто выполняет гарантийное обслуживание оборудования LTS Market?
+
+Laser Tech Service выполняет согласованное гарантийное и послегарантийное обслуживание оборудования, поставляемого LTS Market.
+
+##### Выполняет ли Laser Tech Service обслуживание лазеров в Чехии?
+
+Да. Один из примеров — плановое гарантийное обслуживание LUMOS, выполненное 5 декабря 2026 года в городе Млада-Болеслав.
+
+##### Нужно ли менять фильтр каждого лазера через шесть месяцев?
+
+Единого универсального интервала для всех аппаратов нет. Необходимо учитывать требования производителя, условия эксплуатации и согласованный график обслуживания.
+
+##### Устранялась ли неисправность во время описанного визита?
+
+Нет. Визит носил плановый гарантийный характер и включал замену фильтра и охлаждающей жидкости.
+
+#### Заключение
+
+Первые шесть месяцев эксплуатации лазера LUMOS у нашего клиента в Чехии прошли без серьёзных неисправностей.
+
+Плановое гарантийное обслуживание выполнено в согласованном объёме. Клиент доволен оборудованием, а сотрудничество между LTS Market и Laser Tech Service подтверждается реальными действиями.
+
+Для нас качественное техническое обслуживание начинается ещё до появления проблемы.
+
+#### Услуги сервиса
+
+- [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Чистка и техническое обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)
+
+#### Связанные статьи
+
+- [Охлаждение лазера и эффективность эпиляции. Почему исправная система охлаждения так важна?](https://lasertechservice.pl/ru/blog/ohlazhdenie-lazera-i-effektivnost-epilyatsii/)
+
+#### Связанные работы
+
+- [Гарантийное обслуживание диодного лазера LUMOS – Млада-Болеслав, Чехия](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/)
 
 ### Модуль Пельтье в лазерной манипуле: как работает охлаждение и почему оно выходит из строя
 
@@ -59572,6 +60199,7 @@ lok. 320
 - [Serwis lasera diodowego — naprawa okablowania głowicy](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/): Wrocław
 - [Naprawa lasera Nd:YAG — wymiana kryształu i przegląd](https://lasertechservice.pl/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/): Legnica
 - [Serwis lasera Sapphire – wymiana płynu chłodzącego i konserwacja urządzenia](https://lasertechservice.pl/realizacje/serwis-lasera-sapphire-wymiana-plynu/): Legnica
+- [Gwarancyjny przegląd lasera diodowego LUMOS – Mladá Boleslav, Czechy](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/): Mladá Boleslav
 - [Wymiana modułu diodowego lasera po zalaniu – Poznań](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/): Wymiana modułu diodowego lasera po zalaniu – Poznań
 - [Jeden aparat, dwie usterki — wymiana modułu Peltiera i naprawa lasera Nd:YAG](https://lasertechservice.pl/realizacje/wymiana-peltiera-naprawa-lasera-nd-yag/): Wrocław
 - [Wymiana spalonej diody laserowej — naprawa głowicy lasera](https://lasertechservice.pl/realizacje/wymiana-spalonej-diody-laserowej/): Poznań
@@ -59609,6 +60237,7 @@ lok. 320
 - [Polski: Laser Tech Service z nagrodą Złota Firma 2026](https://lasertechservice.pl/blog/laser-tech-service-zlota-firma-2026/) — [Русский](https://lasertechservice.pl/ru/blog/laser-tech-service-zlota-firma-2026/) — [English](https://lasertechservice.pl/en/blog/laser-tech-service-zlota-firma-2026/)
 - [Polski: Lasery dinozaury – dlaczego wiek urządzenia ma znaczenie dla skuteczności zabiegów?](https://lasertechservice.pl/blog/lasery-dinozaury-wiek-stan-techniczny/) — [Русский](https://lasertechservice.pl/ru/blog/lazery-dinozavry-vozrast-tehnicheskoe-sostoyanie/) — [English](https://lasertechservice.pl/en/blog/dinosaur-lasers-age-technical-condition/)
 - [Polski: Lumenis LightSheer DESIRE po 10 latach – dlaczego laser za 200 000 zł nadal może pracować niezawodnie?](https://lasertechservice.pl/blog/lightsheer-desire-chlodzenie-niezawodnosc/) — [Русский](https://lasertechservice.pl/ru/blog/lightsheer-desire-ohlazhdenie-nadezhnost/) — [English](https://lasertechservice.pl/en/blog/lightsheer-desire-cooling-reliability/)
+- [Polski: LUMOS po sześciu miesiącach pracy. Gwarancja, która nie kończy się na obietnicach](https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/) — [Русский](https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/) — [English](https://lasertechservice.pl/en/blog/lumos-warranty-maintenance-after-six-months/)
 - [Polski: Moduł Peltiera w głowicy lasera – jak działa chłodzenie i dlaczego przestaje działać?](https://lasertechservice.pl/blog/modul-peltiera-chlodzenie-glowicy-lasera/) — [Русский](https://lasertechservice.pl/ru/blog/modul-pelte-ohlazhdenie-manipuly-lazera/) — [English](https://lasertechservice.pl/en/blog/peltier-module-laser-handpiece-cooling/)
 - [Polski: Naprawiać stare urządzenie kosmetyczne czy kupić nowe?](https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/) — [Русский](https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/) — [English](https://lasertechservice.pl/en/blog/repair-old-aesthetic-equipment-or-buy-new/)
 - [Polski: NUBWAY NBW-VSIII – jak działa urządzenie do masażu próżniowego i dlaczego warto o nie dbać?](https://lasertechservice.pl/blog/nubway-nbw-vsiii-dzialanie-serwis/) — [Русский](https://lasertechservice.pl/ru/blog/nubway-nbw-vsiii-harakteristiki-obsluzhivanie/) — [English](https://lasertechservice.pl/en/blog/nubway-nbw-vsiii-features-maintenance/)
@@ -59671,6 +60300,7 @@ lok. 320
 - [Polski: Serwis lasera diodowego — naprawa okablowania głowicy](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/)
 - [Polski: Naprawa lasera Nd:YAG — wymiana kryształu i przegląd](https://lasertechservice.pl/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/) — [Русский](https://lasertechservice.pl/ru/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/) — [English](https://lasertechservice.pl/en/case-studies/nd-yag-tattoo-removal-laser-filter-service/)
 - [Polski: Serwis lasera Sapphire – wymiana płynu chłodzącego i konserwacja urządzenia](https://lasertechservice.pl/realizacje/serwis-lasera-sapphire-wymiana-plynu/) — [Русский](https://lasertechservice.pl/ru/realizacje/servis-lasera-sapphire-zamena-zhidkosti/) — [English](https://lasertechservice.pl/en/case-studies/sapphire-coolant-replacement-maintenance/)
+- [Polski: Gwarancyjny przegląd lasera diodowego LUMOS – Mladá Boleslav, Czechy](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/) — [Русский](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/) — [English](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
 - [Polski: smartPULS – przywrócenie działania głowicy IPL w Świdnicy](https://lasertechservice.pl/realizacje/smartpuls-ipl-swidnica/) — [Русский](https://lasertechservice.pl/ru/realizacje/smartpuls-ipl-svidnica/) — [English](https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/)
 - [Polski: Wymiana modułu diodowego lasera po zalaniu – Poznań](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/) — [Русский](https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/) — [English](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)
 - [Polski: Wymiana modułu Peltiera w głowicy lasera ESTETECH – naprawa chłodzenia w Poznaniu](https://lasertechservice.pl/realizacje/wymiana-modulu-peltiera-estetech-poznan/) — [Русский](https://lasertechservice.pl/ru/realizacje/zamena-modulya-pelte-estetech-poznan/) — [English](https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/)

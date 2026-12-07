@@ -12,6 +12,12 @@ Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń l
 
 Konserwacja laserów2026-12-07
 
+## [LUMOS po sześciu miesiącach pracy](https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/)
+
+Pierwsze sześć miesięcy pracy lasera LUMOS. Doświadczenia klienta, przegląd gwarancyjny w Czechach i współpraca Laser Tech Service z LTS Market.
+
+Konserwacja laserów2026-12-07
+
 ## [Opaski w układzie chłodzenia lasera](https://lasertechservice.pl/blog/opaski-zaciskowe-uklad-chlodzenia-lasera/)
 
 Dlaczego opaski zaciskowe w laserach tracą szczelność? Wpływ temperatury, drgań, starzenia przewodów i nieprawidłowego montażu na awarie chłodzenia.
@@ -318,6 +324,7 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [LUMOS po sześciu miesiącach pracy. Gwarancja, która nie kończy się na obietnicach](https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/)
 - [Opaski zaciskowe w laserach kosmetycznych: mały element, duże ryzyko awarii](https://lasertechservice.pl/blog/opaski-zaciskowe-uklad-chlodzenia-lasera/)
 - [Woda za 15 zł czy naprawa za tysiące? Dlaczego woda z kranu niszczy urządzenia kosmetyczne](https://lasertechservice.pl/blog/woda-z-kranu-urzadzenia-kosmetyczne/)
 - [Kontrola Sanepidu w gabinecie depilacji laserowej: wymagania prawne, dokumentacja CE i MDR oraz przygotowanie urządzenia](https://lasertechservice.pl/blog/sanepid-mdr-dokumentacja-lasera/)

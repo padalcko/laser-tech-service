@@ -2302,6 +2302,46 @@
           "status": "published"
         }
       }
+    },
+    {
+      "id": "realizacje:serwis-lumos-mlada-boleslav",
+      "type": "case-study",
+      "x_default": "/realizacje/serwis-lumos-mlada-boleslav/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/serwis-lumos-mlada-boleslav/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/serwis-lumos-mlada-boleslav/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/realizacje/lumos-maintenance-mlada-boleslav/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:lumos-serwis-gwarancyjny-po-szesciu-miesiacach",
+      "type": "article",
+      "x_default": "/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/lumos-warranty-maintenance-after-six-months/",
+          "status": "published"
+        }
+      }
     }
   ]
 }
