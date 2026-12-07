@@ -120,7 +120,7 @@
 
 
 <title>Tap Water and Aesthetic Equipment Damage | LTS</title>
-<meta name="description" content="Can tap water damage autoclaves and aesthetic lasers? Learn how mineral deposits cause equipment failures through a real PLN 1,000 repair." />
+<meta name="description" content="Class B autoclave water, EN 13060:2025 and the limits of TDS testing. See how limescale damaged an autoclave in a real PLN 1,000 repair case." />
 <link rel="canonical" href="https://lasertechservice.pl/en/blog/tap-water-aesthetic-equipment-damage/" />
 <link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/woda-z-kranu-urzadzenia-kosmetyczne/" />
 <link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/" />
@@ -151,7 +151,7 @@
   "@type": "BlogPosting",
   "@id": "https://lasertechservice.pl/en/blog/tap-water-aesthetic-equipment-damage/#article",
   "headline": "PLN 15 for Water or Thousands for Repairs? Why Tap Water Can Damage Aesthetic Equipment",
-  "description": "Can tap water damage autoclaves and aesthetic lasers? Learn how mineral deposits cause equipment failures through a real PLN 1,000 repair.",
+  "description": "Class B autoclave water, EN 13060:2025 and the limits of TDS testing. See how limescale damaged an autoclave in a real PLN 1,000 repair case.",
   "inLanguage": "en",
   "datePublished": "2026-12-07",
   "dateModified": "2026-12-07",
@@ -168,7 +168,18 @@
     "Mineral deposits",
     "Steam generation systems",
     "Laser cooling",
-    "Aesthetic equipment maintenance"
+    "Aesthetic equipment maintenance",
+    "EN 13060:2025",
+    "Steam sterilisation",
+    "Feed water quality",
+    "Electrical conductivity",
+    "Total Dissolved Solids (TDS)",
+    "Distilled water",
+    "Demineralised water",
+    "Water hardness",
+    "Limescale",
+    "Wrocław, Poland",
+    "Laser Tech Service"
   ],
   "author": {
     "@type": "Person",
@@ -180,7 +191,11 @@
       "name": "Laser Tech Service",
       "url": "https://lasertechservice.pl/"
     }
-  }
+  },
+  "citation": [
+    "https://doi.org/10.3403/30462462",
+    "https://tuttnauer.com/sites/default/files/2026-03/MAN205-0503007EN%20Rev.%20ELABSCISTAND-s.pdf#page=15"
+  ]
 }</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -256,6 +271,38 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Follow the manufacturer's instructions, taking equipment construction and operating conditions into account."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the recommended water conductivity for a Class B autoclave?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A typical reference limit is 15 µS/cm at 20°C. Some models require lower conductivity. Always follow the manufacturer's specifications."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What pH should autoclave water have?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A typical reference range is 5–7.5. Some manufacturers specify a narrower range of 5–7."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is water with a TDS reading below 5 ppm suitable for an autoclave?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It may indicate low mineral content, but this reading alone does not demonstrate compliance with all equipment specifications."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does EN 13060 apply to diode lasers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. EN 13060 covers small steam sterilisers. Diode laser coolant specifications are determined by the equipment manufacturer."
       }
     }
   ]
@@ -502,6 +549,34 @@
 <h2>Is filtered or boiled water suitable?</h2>
 <div class="lts-maintenance-table"><table data-markdown="table"><thead><tr><th scope="col">Water or coolant type</th><th scope="col">Use</th></tr></thead><tbody><tr><th scope="row">Tap water</th><td>Not a substitute for manufacturer-specified water.</td></tr><tr><th scope="row">Boiled water</th><td>Does not guarantee removal of dissolved salts.</td></tr><tr><th scope="row">Domestic filtered water</th><td>Does not guarantee the required purity.</td></tr><tr><th scope="row">Bottled drinking water</th><td>May contain substantial amounts of minerals.</td></tr><tr><th scope="row">Distilled water</th><td>Use according to manufacturer requirements.</td></tr><tr><th scope="row">Demineralised water</th><td>Use if it meets manufacturer specifications.</td></tr><tr><th scope="row">Specialist coolant</th><td>Use according to equipment documentation.</td></tr></tbody></table></div><p>Water requirements vary between equipment models.</p>
 <p>The manufacturer&#x27;s technical documentation must determine which fluid is suitable.</p>
+<h2>What water should be used in a Class B autoclave? EN 13060 and water quality specifications</h2>
+<p>Class B autoclaves require distilled or demineralised water that meets the equipment manufacturer's specifications for steam generation.</p>
+<p>European standard EN 13060:2025 covers small steam sterilisers. Annex F provides recommendations concerning water quality for steam sterilisation.</p>
+<p>The following reference values are based on steriliser manufacturer documentation referring to EN 13060.</p>
+<div class="lts-maintenance-table">
+  <table data-markdown="table">
+    <caption>Reference values for autoclave feed water</caption>
+    <thead>
+      <tr><th scope="col">Feed water parameter</th><th scope="col">Reference value</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">Electrical conductivity at 20°C</th><td>≤ 15 µS/cm</td></tr>
+      <tr><th scope="row">pH</th><td>5–7.5</td></tr>
+      <tr><th scope="row">Total hardness</th><td>≤ 0.02 mmol/L</td></tr>
+      <tr><th scope="row">Evaporation residue</th><td>≤ 10 mg/L</td></tr>
+      <tr><th scope="row">Chlorides</th><td>≤ 2 mg/L</td></tr>
+      <tr><th scope="row">Iron</th><td>≤ 0.2 mg/L</td></tr>
+      <tr><th scope="row">Silicon dioxide (SiO₂)</th><td>≤ 1 mg/L</td></tr>
+      <tr><th scope="row">Phosphates</th><td>≤ 0.5 mg/L</td></tr>
+      <tr><th scope="row">Appearance</th><td>Colourless, clear and sediment-free</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Some manufacturers specify stricter limits, such as a pH range of 5–7. Always follow the instructions for the specific autoclave model.</p>
+<h3>Is a TDS meter sufficient to assess water quality?</h3>
+<p>A TDS reading below 5 ppm may be a useful supplementary indication of low mineral content. However, it is not a universal EN 13060 requirement or a direct equivalent of 15 µS/cm electrical conductivity.</p>
+<p>The conversion from conductivity to TDS depends on the meter's conversion factor. A low TDS reading alone does not demonstrate compliance with all water quality specifications.</p>
+<p>Tap water, boiled water, mineral water and water from ordinary household jug filters should not replace the water specified by the autoclave manufacturer.</p>
 <h2>Signs of system contamination</h2>
 <ul><li>Restricted water circulation.</li><li>Equipment overheating.</li><li>Unusual pump noise.</li><li>Increased heating time.</li><li>Insufficient steam generation.</li><li>Visible white or yellowish deposits.</li><li>Repeated error messages.</li><li>Interrupted operating cycles.</li></ul>
 <p>These symptoms require proper diagnosis.</p>
@@ -522,11 +597,20 @@
 <details class="article-faq" data-article-faq open><summary>How much does limescale-related autoclave repair cost?</summary><p>The repair described in this case cost PLN 1,000. Other repairs depend on equipment construction and the extent of the damage.</p></details>
 <details class="article-faq" data-article-faq open><summary>Can limescale permanently damage equipment?</summary><p>Yes. It can restrict circulation, impair heat transfer and damage components. Cleaning cannot resolve every type of failure.</p></details>
 <details class="article-faq" data-article-faq open><summary>How often should equipment water be replaced?</summary><p>Follow the manufacturer&#x27;s instructions, taking equipment construction and operating conditions into account.</p></details>
+<details class="article-faq" data-article-faq open><summary>What is the recommended water conductivity for a Class B autoclave?</summary><p>A typical reference limit is 15 µS/cm at 20°C. Some models require lower conductivity. Always follow the manufacturer's specifications.</p></details>
+<details class="article-faq" data-article-faq open><summary>What pH should autoclave water have?</summary><p>A typical reference range is 5–7.5. Some manufacturers specify a narrower range of 5–7.</p></details>
+<details class="article-faq" data-article-faq open><summary>Is water with a TDS reading below 5 ppm suitable for an autoclave?</summary><p>It may indicate low mineral content, but this reading alone does not demonstrate compliance with all equipment specifications.</p></details>
+<details class="article-faq" data-article-faq open><summary>Does EN 13060 apply to diode lasers?</summary><p>No. EN 13060 covers small steam sterilisers. Diode laser coolant specifications are determined by the equipment manufacturer.</p></details>
 <h2>Conclusion</h2>
 <p>Using the correct water is a fundamental part of <a class="lts-inline-link" href="/en/services/aesthetic-equipment-maintenance/">operating professional aesthetic equipment</a>.</p>
 <p>In this case, the autoclave was restored for PLN 1,000.</p>
 <p>A similar failure could require replacement of expensive components or an entirely new unit.</p>
 <p>Five litres of suitable water costing PLN 15 is an expense that should not be avoided.</p>
+<h2>Technical sources</h2>
+<ol class="lts-resource-list" role="list">
+  <li><a class="lts-resource-link" href="https://doi.org/10.3403/30462462"><svg class="service-link-icon" width="22" height="22" aria-hidden="true" focusable="false"><use href="/img/icons/service-diagnostics.svg#globe"></use></svg><span class="lts-resource-link__text">EN 13060:2025 — Sterilizers for medical purposes — Small steam sterilizers — Requirements and testing</span></a></li>
+  <li><a class="lts-resource-link" href="https://tuttnauer.com/sites/default/files/2026-03/MAN205-0503007EN%20Rev.%20ELABSCISTAND-s.pdf#page=15"><svg class="service-link-icon" width="22" height="22" aria-hidden="true" focusable="false"><use href="/img/icons/service-diagnostics.svg#globe"></use></svg><span class="lts-resource-link__text">Tuttnauer technical documentation, Water Quality section</span></a></li>
+</ol>
 <div class="article-cta"><span class="article-cta__eyebrow">Laser Tech Service</span><h2>Need diagnostics or aesthetic equipment repair?</h2><div class="article-cta__actions"><a class="article-cta__button article-cta__button--primary" href="/en/contact/">Contact Laser Tech Service.</a><a class="article-cta__button article-cta__button--secondary" href="https://wa.me/48790402597" target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div>
 </div></div></article></main>
 

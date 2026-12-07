@@ -6,7 +6,7 @@ Language: English
 
 Other language version: [Polski](https://lasertechservice.pl/blog/woda-z-kranu-urzadzenia-kosmetyczne/), [Русский](https://lasertechservice.pl/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/)
 
-> Can tap water damage autoclaves and aesthetic lasers? Learn how mineral deposits cause equipment failures through a real PLN 1,000 repair.
+> Class B autoclave water, EN 13060:2025 and the limits of TDS testing. See how limescale damaged an autoclave in a real PLN 1,000 repair case.
 
 Author: Dmitry Zaytsev — Laser Tech Service — Chief Technical Specialist
 
@@ -179,6 +179,38 @@ Water requirements vary between equipment models.
 
 The manufacturer's technical documentation must determine which fluid is suitable.
 
+## What water should be used in a Class B autoclave? EN 13060 and water quality specifications
+
+Class B autoclaves require distilled or demineralised water that meets the equipment manufacturer's specifications for steam generation.
+
+European standard EN 13060:2025 covers small steam sterilisers. Annex F provides recommendations concerning water quality for steam sterilisation.
+
+The following reference values are based on steriliser manufacturer documentation referring to EN 13060.
+
+Reference values for autoclave feed water
+
+| Feed water parameter | Reference value |
+| --- | --- |
+| Electrical conductivity at 20°C | ≤ 15 µS/cm |
+| pH | 5–7.5 |
+| Total hardness | ≤ 0.02 mmol/L |
+| Evaporation residue | ≤ 10 mg/L |
+| Chlorides | ≤ 2 mg/L |
+| Iron | ≤ 0.2 mg/L |
+| Silicon dioxide (SiO₂) | ≤ 1 mg/L |
+| Phosphates | ≤ 0.5 mg/L |
+| Appearance | Colourless, clear and sediment-free |
+
+Some manufacturers specify stricter limits, such as a pH range of 5–7. Always follow the instructions for the specific autoclave model.
+
+### Is a TDS meter sufficient to assess water quality?
+
+A TDS reading below 5 ppm may be a useful supplementary indication of low mineral content. However, it is not a universal EN 13060 requirement or a direct equivalent of 15 µS/cm electrical conductivity.
+
+The conversion from conductivity to TDS depends on the meter's conversion factor. A low TDS reading alone does not demonstrate compliance with all water quality specifications.
+
+Tap water, boiled water, mineral water and water from ordinary household jug filters should not replace the water specified by the autoclave manufacturer.
+
 ## Signs of system contamination
 
 - Restricted water circulation.
@@ -245,6 +277,22 @@ Yes. It can restrict circulation, impair heat transfer and damage components. Cl
 
 Follow the manufacturer's instructions, taking equipment construction and operating conditions into account.
 
+### What is the recommended water conductivity for a Class B autoclave?
+
+A typical reference limit is 15 µS/cm at 20°C. Some models require lower conductivity. Always follow the manufacturer's specifications.
+
+### What pH should autoclave water have?
+
+A typical reference range is 5–7.5. Some manufacturers specify a narrower range of 5–7.
+
+### Is water with a TDS reading below 5 ppm suitable for an autoclave?
+
+It may indicate low mineral content, but this reading alone does not demonstrate compliance with all equipment specifications.
+
+### Does EN 13060 apply to diode lasers?
+
+No. EN 13060 covers small steam sterilisers. Diode laser coolant specifications are determined by the equipment manufacturer.
+
 ## Conclusion
 
 Using the correct water is a fundamental part of [operating professional aesthetic equipment](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/).
@@ -254,6 +302,11 @@ In this case, the autoclave was restored for PLN 1,000.
 A similar failure could require replacement of expensive components or an entirely new unit.
 
 Five litres of suitable water costing PLN 15 is an expense that should not be avoided.
+
+## Technical sources
+
+1. [EN 13060:2025 — Sterilizers for medical purposes — Small steam sterilizers — Requirements and testing](https://doi.org/10.3403/30462462)
+2. [Tuttnauer technical documentation, Water Quality section](https://tuttnauer.com/sites/default/files/2026-03/MAN205-0503007EN%20Rev.%20ELABSCISTAND-s.pdf#page=15)
 
 ## Service offerings
 

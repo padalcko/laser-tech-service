@@ -6,7 +6,7 @@ Język: Polski
 
 Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/), [English](https://lasertechservice.pl/en/blog/tap-water-aesthetic-equipment-damage/)
 
-> Czy można używać wody z kranu w autoklawie lub laserze? Poznaj skutki osadów mineralnych na przykładzie rzeczywistej naprawy za 1000 zł.
+> Woda do autoklawu klasy B, EN 13060:2025 i ograniczenia pomiaru TDS. Skutki osadzania się kamienia na przykładzie naprawy za 1000 zł.
 
 Autor: Dmitrij Zajcew — Laser Tech Service — Główny specjalista techniczny
 
@@ -175,6 +175,38 @@ Nie wszystkie urządzenia mają identyczne wymagania dotyczące wody.
 
 Decydujące znaczenie ma dokumentacja techniczna konkretnego modelu.
 
+## Jaka woda do autoklawu klasy B? Parametry techniczne i norma EN 13060
+
+Do wytwarzania pary w autoklawie klasy B należy stosować wodę destylowaną lub demineralizowaną, której parametry odpowiadają wymaganiom producenta urządzenia.
+
+Europejska norma EN 13060:2025 dotyczy małych sterylizatorów parowych. Jej załącznik F zawiera zalecenia dotyczące jakości wody wykorzystywanej do sterylizacji parowej.
+
+Poniższe wartości referencyjne pochodzą z dokumentacji technicznej producenta sterylizatorów odwołującej się do EN 13060.
+
+Parametry referencyjne wody zasilającej autoklaw
+
+| Parametr wody zasilającej | Wartość referencyjna |
+| --- | --- |
+| Przewodność elektryczna w temperaturze 20°C | ≤ 15 µS/cm |
+| pH | 5–7,5 |
+| Twardość całkowita | ≤ 0,02 mmol/l |
+| Sucha pozostałość | ≤ 10 mg/l |
+| Chlorki | ≤ 2 mg/l |
+| Żelazo | ≤ 0,2 mg/l |
+| Dwutlenek krzemu (SiO₂) | ≤ 1 mg/l |
+| Fosforany | ≤ 0,5 mg/l |
+| Wygląd | Bezbarwna, czysta, bez osadu |
+
+Niektórzy producenci określają bardziej rygorystyczne parametry, na przykład pH w zakresie 5–7. Zawsze należy przestrzegać instrukcji konkretnego modelu autoklawu.
+
+### Czy miernik TDS wystarczy do sprawdzenia jakości wody?
+
+Odczyt poniżej 5 ppm może być pomocniczym wskaźnikiem niskiej mineralizacji wody. Nie jest jednak uniwersalnym wymaganiem normy EN 13060 ani bezpośrednim odpowiednikiem przewodności 15 µS/cm.
+
+Przeliczenie przewodności na TDS zależy od współczynnika zastosowanego w mierniku. Niski wynik TDS nie potwierdza również zgodności ze wszystkimi wymaganiami dotyczącymi jakości wody.
+
+Woda wodociągowa, przegotowana, mineralna oraz woda z typowego filtra dzbankowego nie powinny zastępować wody zalecanej przez producenta autoklawu.
+
 ## Objawy zanieczyszczenia układu
 
 - Problemy z przepływem wody.
@@ -239,6 +271,22 @@ Tak. Może doprowadzić do ograniczenia przepływu, przegrzewania i uszkodzenia 
 
 Zgodnie z instrukcją producenta, uwzględniając konstrukcję urządzenia i warunki jego eksploatacji.
 
+### Jaka powinna być przewodność wody do autoklawu klasy B?
+
+Typowa wartość referencyjna wynosi maksymalnie 15 µS/cm w temperaturze 20°C. Niektóre urządzenia wymagają niższej przewodności. Decydujące znaczenie ma instrukcja producenta.
+
+### Jakie pH powinna mieć woda do autoklawu?
+
+Typowy zakres referencyjny wynosi 5–7,5. Niektórzy producenci wymagają pH 5–7.
+
+### Czy woda o TDS poniżej 5 ppm nadaje się do autoklawu?
+
+Taki wynik może wskazywać na niską mineralizację, ale samodzielnie nie potwierdza zgodności wody ze wszystkimi wymaganiami technicznymi urządzenia.
+
+### Czy norma EN 13060 dotyczy również laserów diodowych?
+
+Nie. EN 13060 dotyczy małych sterylizatorów parowych. Parametry cieczy chłodzącej do laserów diodowych określa producent konkretnego urządzenia.
+
 ## Podsumowanie
 
 Odpowiednia woda nie jest kosztownym dodatkiem do profesjonalnego urządzenia.
@@ -250,6 +298,11 @@ W opisanym przypadku udało się przywrócić sprawność autoklawu za 1000 zł.
 Następnym razem podobna awaria może wymagać wymiany kosztownych elementów lub całego urządzenia.
 
 Pięć litrów odpowiedniej wody za 15 zł to wydatek, na którym nie warto oszczędzać.
+
+## Źródła techniczne
+
+1. [EN 13060:2025 — Sterilizers for medical purposes — Small steam sterilizers — Requirements and testing](https://doi.org/10.3403/30462462)
+2. [Tuttnauer — dokumentacja techniczna, rozdział Water Quality](https://tuttnauer.com/sites/default/files/2026-03/MAN205-0503007EN%20Rev.%20ELABSCISTAND-s.pdf#page=15)
 
 ## Usługi serwisowe
 

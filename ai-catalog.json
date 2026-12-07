@@ -1894,7 +1894,7 @@
       "title": "Woda za 15 zł czy naprawa za tysiące? Dlaczego woda z kranu niszczy urządzenia kosmetyczne",
       "language": "pl",
       "canonical_url": "https://lasertechservice.pl/blog/woda-z-kranu-urzadzenia-kosmetyczne/",
-      "description": "Czy można używać wody z kranu w autoklawie lub laserze? Poznaj skutki osadów mineralnych na przykładzie rzeczywistej naprawy za 1000 zł.",
+      "description": "Woda do autoklawu klasy B, EN 13060:2025 i ograniczenia pomiaru TDS. Skutki osadzania się kamienia na przykładzie naprawy za 1000 zł.",
       "author": {
         "@type": "Person",
         "name": "Dmitrij Zajcew",
@@ -1916,7 +1916,18 @@
         "Osady mineralne",
         "Układy wytwarzania pary",
         "Chłodzenie laserów",
-        "Konserwacja urządzeń kosmetycznych"
+        "Konserwacja urządzeń kosmetycznych",
+        "EN 13060:2025",
+        "Sterylizacja parowa",
+        "Jakość wody zasilającej",
+        "Przewodność elektryczna",
+        "Całkowita zawartość substancji rozpuszczonych (TDS)",
+        "Woda destylowana",
+        "Woda demineralizowana",
+        "Twardość wody",
+        "Kamień kotłowy",
+        "Wrocław, Polska",
+        "Laser Tech Service"
       ],
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-07",
@@ -2613,7 +2624,7 @@
       "title": "PLN 15 for Water or Thousands for Repairs? Why Tap Water Can Damage Aesthetic Equipment",
       "language": "en",
       "canonical_url": "https://lasertechservice.pl/en/blog/tap-water-aesthetic-equipment-damage/",
-      "description": "Can tap water damage autoclaves and aesthetic lasers? Learn how mineral deposits cause equipment failures through a real PLN 1,000 repair.",
+      "description": "Class B autoclave water, EN 13060:2025 and the limits of TDS testing. See how limescale damaged an autoclave in a real PLN 1,000 repair case.",
       "author": {
         "@type": "Person",
         "name": "Dmitry Zaytsev",
@@ -2635,7 +2646,18 @@
         "Mineral deposits",
         "Steam generation systems",
         "Laser cooling",
-        "Aesthetic equipment maintenance"
+        "Aesthetic equipment maintenance",
+        "EN 13060:2025",
+        "Steam sterilisation",
+        "Feed water quality",
+        "Electrical conductivity",
+        "Total Dissolved Solids (TDS)",
+        "Distilled water",
+        "Demineralised water",
+        "Water hardness",
+        "Limescale",
+        "Wrocław, Poland",
+        "Laser Tech Service"
       ],
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-07",
@@ -3138,7 +3160,7 @@
       "title": "Вода за 15 злотых или ремонт за тысячи? Почему обычная вода разрушает косметологическое оборудование",
       "language": "ru",
       "canonical_url": "https://lasertechservice.pl/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/",
-      "description": "Почему нельзя заливать обычную воду в автоклав или лазер? Последствия образования накипи на примере реального ремонта за 1000 злотых.",
+      "description": "Вода для автоклава класса B, EN 13060:2025 и ограничения измерения TDS. Последствия образования накипи на примере ремонта за 1000 злотых.",
       "author": {
         "@type": "Person",
         "name": "Дмитрий Зайцев",
@@ -3160,7 +3182,18 @@
         "Минеральные отложения",
         "Системы парообразования",
         "Охлаждение лазеров",
-        "Обслуживание косметологического оборудования"
+        "Обслуживание косметологического оборудования",
+        "EN 13060:2025",
+        "Паровая стерилизация",
+        "Качество питательной воды",
+        "Электропроводность",
+        "Общее содержание растворённых веществ (TDS)",
+        "Дистиллированная вода",
+        "Деминерализованная вода",
+        "Жёсткость воды",
+        "Накипь",
+        "Вроцлав, Польша",
+        "Laser Tech Service"
       ],
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-07",
@@ -7169,5 +7202,5 @@
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
     }
   },
-  "generated_at": "2026-12-07T11:30:49Z"
+  "generated_at": "2026-12-07T11:44:36Z"
 }

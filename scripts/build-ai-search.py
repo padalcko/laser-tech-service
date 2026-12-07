@@ -139,6 +139,9 @@ def render(node, page, seen_images):
             return ''
         lines = ['| ' + ' | '.join(row) + ' |' for row in rows]
         lines.insert(1, '| ' + ' | '.join('---' for _ in rows[0]) + ' |')
+        caption = next(node.all('caption'), None)
+        if caption is not None and caption.text():
+            lines[:0] = [caption.text(), '']
         return '\n\n' + '\n'.join(lines) + '\n\n'
     body = ''.join(render(c, page, seen_images) for c in node.children)
     if node.tag == 'a':
