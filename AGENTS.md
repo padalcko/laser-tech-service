@@ -1,36 +1,99 @@
-# Laser Tech Service publication contract
+# Laser Tech Service permanent project instructions
+
+## Instruction authority
+
+AGENTS.md is the permanent project instruction contract. Read and follow it before implementing any task. All mandatory requirements apply automatically, even when individual task prompts do not repeat them. Do not require the user to repeat permanent SEO, AEO, GEO, localization, publication, design or build requirements. Explicit task-specific user instructions take precedence.
+
+## Credit and token efficiency
+
+Minimizing Codex credit and token consumption is mandatory.
+
+- Perform only the requested task and read only files necessary for implementation.
+- Reuse existing templates, components, generators and registries.
+- Do not repeatedly inspect the entire repository, inspect unrelated pages or historical publications, perform unrelated refactoring, create alternative implementations or make speculative improvements.
+- Do not create reports, screenshots, temporary documentation or dedicated test scripts unless explicitly requested.
+- Do not perform additional verification merely for reassurance or repeat checks already performed by the production build.
+- Do not run browser tests, responsive viewport tests, device emulation, Lighthouse or full-site audits unless explicitly requested. Mobile First and other mandatory implementation requirements do not authorize separate audits.
+- After a successful production build, do not run additional validation commands, builds or checks, or inspect generated validation reports unless diagnosing an actual error or explicitly instructed otherwise.
+- If the build fails, fix the relevant cause and rerun only the necessary build steps.
+- Keep the final response concise.
+
+## Laser Tech Service publication contract
 
 Кожна нова сторінка Laser Tech Service повинна автоматично включатися до production build без ручного редагування списків файлів.
 
 - Edit source HTML outside `dist/`, or the corresponding generator/data in `scripts/` and `content/`. Never edit `dist/` as source.
 - Public HTML routes are discovered recursively outside private directories. PL lives at the root; RU under `ru/`; EN under `en/`. New nested route directories require no packaging list changes. Put photos with public assets or alongside the page.
 - `scripts/public_site.py` defines public file types and private directory exclusions. Do not publish secrets, development configuration, reports, or repository documentation. Do not add another build mechanism.
-- `scripts/site-locales.json` owns curated translation groups and generated AI resources, not the publication inventory. Do not invent translations. New standalone HTML is packaged automatically; self-canonical indexable pages are automatically added to the built sitemap, using their existing hreflang only. Curated AI/translation-group participation still uses the existing content registry.
+- `scripts/site-locales.json` owns curated translation groups and generated AI resources, not the publication inventory. Register actual localized content; never declare nonexistent translations. New standalone HTML is packaged automatically; self-canonical indexable pages are automatically added to the built sitemap, using their existing hreflang only. Curated AI/translation-group participation still uses the existing content registry.
 - `dist/` is ignored and untracked in Git. Netlify builds from source with `npm run build`, publishing `dist`. Keep that single deployment path; GitHub Actions validates but never deploys.
 - Preserve design, content, navigation, SEO, analytics and consent integrations. Packaging preserves HTML and asset bytes.
-- Inspect the production build's `reports/dist-validation.json` and confirm every new route is present. Report local checks separately from remote CI and actual Netlify deployment.
+- Rely on the production build's included publication validation. Inspect `reports/dist-validation.json` only to diagnose an actual error or when explicitly requested. Distinguish local build status from remote CI, actual Netlify deployment and indexing.
 
-## Repository Hygiene and Build Policy
+## Repository Hygiene and Production Build Policy
 
-- Do not create implementation reports, audit reports, screenshots, temporary JSON files or task-specific documentation unless explicitly requested.
-- Do not create dedicated test scripts for individual blog articles or case studies.
-- Reuse existing generators, components and shared validation scripts.
-- Store temporary working files outside the repository.
-- Do not commit generated reports, Python caches, browser test artifacts or the dist directory.
+- Edit only required source files or existing generators, and update applicable existing content registries.
+- For ordinary content updates and new publications, run `npm run build` once. Let the existing pipeline generate `dist/` and all derived resources.
+- Never edit `dist/` as source or create a second build or deployment mechanism.
+- Do not run `validate-dist.py` separately after a successful build; it is included in `build-site.py`. Do not inspect generated validation reports after success unless diagnosing an actual error or explicitly requested.
+- Do not run `test-publication.py` for ordinary content changes. Use it only when the publication pipeline has changed and that check is necessary.
+- If a build fails, fix the relevant cause and rerun only the necessary build steps. Do not add checks or repeat builds after successful completion.
+- Store necessary temporary working files outside the repository. Do not create task-specific documentation or temporary JSON reports.
+- Do not commit generated reports, Python caches, browser artifacts or `dist/`.
 - Keep permanent project documentation in AGENTS.md and docs/DESIGN_SYSTEM.md.
-- For ordinary content updates and new publications, run npm run build once.
-- Do not repeat validate-dist.py after a successful production build because it is already included in build-site.py.
-- Run browser tests only for components affected by the current task.
-- Run test-publication.py only when the publication pipeline has changed.
-- Never perform a full-site audit without explicit user permission.
 - Do not introduce new dependencies, generators or permanent technical files without a justified architectural requirement.
 - Preserve all public routes, language versions, SEO metadata, structured data, AI resources and existing design components.
 - Do not commit, push or deploy without explicit user permission.
 
+## Mandatory localization
+
+- All new public articles, case studies and standard service content must be available in Polish (PL), Russian (RU) and English (EN). Polish is the primary language.
+- Use existing translation groups, route conventions and content registries. Maintain semantic consistency and the same component structure across versions.
+- Localize metadata, headings, CTA, breadcrumbs, FAQ and editorial content. Preserve technical terminology, equipment model names, error codes, stable identifiers and confirmed repair facts.
+- Never invent missing technical information. Do not create language versions explicitly excluded by the current task; reciprocal language references must point only to existing translations.
+
+## Mandatory SEO and publication integration
+
+Every new or modified public page must receive applicable SEO through the existing templates and generators:
+
+- Unique localized title and meta description, one meaningful H1, logical H2/H3 hierarchy and semantic HTML.
+- Self-referencing canonical for indexable pages, correct `lang`, reciprocal hreflang for existing translations and x-default according to existing conventions.
+- Appropriate robots directives, Open Graph and Twitter Card metadata, localized breadcrumbs, meaningful internal links and descriptive alt attributes where images exist.
+- Stable descriptive URLs, correct publication/modification dates and preservation of existing public routes.
+- Automatic sitemap inclusion for eligible pages and participation in applicable localized catalogs, blog/case listings, existing RSS feeds, translation groups and internal publication references through existing sources and registries.
+
+Preserve `robots.txt` and indexing policies. Do not manually maintain packaging inventories for automatically discovered routes, introduce another publication mechanism or manually edit generated sitemap files when the build produces them. Use the existing source inputs required by the current pipeline.
+
+Do not introduce meta keywords, keyword stuffing, hidden SEO text, doorway pages or duplicate pages targeting the same search intent without a justified content requirement. Ordinary content integration does not require a separate SEO audit.
+
+## Mandatory AEO
+
+Structure informational and expert content for direct answers. Use direct answers immediately after relevant question headings, clear definitions, concise summaries, meaningful question-based headings, useful technical tables, structured lists, standalone explanatory paragraphs, relevant FAQ where appropriate and precise terminology. Answers must be understandable without unrelated sections.
+
+Distinguish symptoms, possible causes, diagnostics, repairs and results. Do not add artificial FAQ questions to increase their number, unnecessarily duplicate information or publish developer instructions or SEO terminology in editorial content.
+
+## Mandatory GEO and factual accuracy
+
+Make new content suitable for retrieval, interpretation and citation by generative AI systems. Maintain clear, factual semantic relationships between Laser Tech Service, manufacturers, equipment models and technologies, technical symptoms, confirmed faults, diagnostic procedures, performed repairs, maintenance, technical results, relevant services, actual service locations and confirmed technical authors.
+
+Distinguish confirmed facts, possible causes, manufacturer requirements, general maintenance recommendations, technical observations and actual repair results. Prioritize precise terminology and useful explanations. Never invent measurements, customer statements, certifications, manufacturer requirements or repair outcomes, or add arbitrary numerical claims without supporting information. Do not add competitor names, advertising or competitor links unless explicitly requested.
+
+## Mandatory structured data
+
+Use the existing JSON-LD architecture for every new or modified public page. Apply only relevant existing types, such as Organization, LocalBusiness, WebSite, WebPage, Service, Article/BlogPosting, Person, BreadcrumbList and FAQPage; do not add every type indiscriminately.
+
+Use stable existing `@id` values and preserve relationships between author, publisher, organization, services and pages. Preserve existing organization and author entities without duplicates. Structured data must match visible content, including FAQPage questions and answers. Do not invent ratings, reviews, prices, author qualifications, images or service results. Reuse existing generators and shared components; ordinary publications require no separate structured-data audit.
+
+## Mandatory editorial standards
+
+Use the approved blog template with a meaningful H1, publication date, appropriate confirmed author, clear introduction, structured main content, relevant internal links, technical conclusions where appropriate, FAQ where useful and the standard localized CTA.
+
+Do not require photographs for text-only articles, generate artificial repair photographs or add competitor advertising or unrelated partner promotion. Blog cards follow the text-only shared standard below. Preserve the editorial link patterns below.
+
 ## Еталон оформлення реалізацій
 
 - Єдиний еталон для всіх нових реалізацій PL/RU/EN — `ru/realizacje/przeglad-serwis-pharaon-1470-wroclaw/index.html` (Pharaon 1470).
-- Повторювати структуру, компоненти, CSS-класи, відступи, оформлення галереї, блоку технічної інформації та стандартного CTA еталона. Зберігати власні тексти й фотографії реалізації.
+- Повторювати структуру, компоненти, CSS-класи, відступи, оформлення галереї, блоку технічної інформації та стандартного CTA еталона. Зберігати власні тексти, підтверджені факти ремонту та справжні фотографії реалізації. Не створювати альтернативних макетів. Дати публікації мають відповідати чинному спільному стандарту карток.
 - Авторські підписи, рекламні блоки партнерів та окремі списки SEO-посилань додавати в реалізації лише за прямою вказівкою користувача.
 
 ## Shared blog and case card standard (PL/RU/EN)
@@ -39,12 +102,20 @@
 - Every blog/case card, including About and service-page excerpts, uses the shared `lts-card` component in `css/publication-cards.css`. `scripts/build-publication-cards.py` discovers and normalizes all public cards during the existing build, after content generators. Do not add per-card geometry or locale-specific style fixes.
 - Keep card headings at the shared 20px / 1.4 typography with a three-line reserved block. Write concise, meaningful card-only titles in `scripts/publication-card-titles.json` when needed; do not truncate with ellipsis or hide text. Never alter article H1, body, SEO/GEO, metadata or URLs to fit a card.
 - Preserve the existing brand, original photos and complete descriptions. Shared grid/subgrid tracks align images, categories, titles and descriptions; cards have equal height per row and CTA controls align at the bottom. Service excerpt cards share the same component with their existing symptom/cause/result rows.
-- Every CTA must have visible, localized text and a valid destination; an arrow alone is invalid. Check Primelase and all other cards, not only recent publications.
-- When a task affects publication cards, verify the affected layouts on desktop, tablet and mobile. Titles must actually fit within three lines without clipping; check row alignment, photos, CTA visibility and horizontal overflow. Keep short titles separate from full article titles.
+- Every CTA must have visible, localized text and a valid destination; an arrow alone is invalid.
+- Implement card titles to fit within three lines without clipping, align rows and CTA controls, preserve applicable photos and prevent horizontal overflow through shared responsive components. Keep short titles separate from full article titles. These are implementation requirements; do not inspect unrelated cards or launch browser/viewport checks unless explicitly requested.
 
-### Mandatory UI and Design System Rules
+## Mobile First
 
-All new pages, blog articles, case studies and interactive components must follow the existing Laser Tech Service design system.
+Mobile First is the primary design and development principle. Implement new pages, components and content for mobile devices first and progressively adapt them to larger screens.
+
+Reuse the existing responsive design system; preserve readable typography, logical content order, accessible navigation and CTA controls, mobile contact buttons and appropriate touch targets. Prevent horizontal overflow through existing responsive components, use responsive tables and media, and optimize image sizes and loading behavior. Allow long Polish, Russian and English text to wrap naturally. Avoid unnecessary JavaScript and heavy dependencies; preserve analytics and consent behavior.
+
+Mobile First is an implementation requirement, not an instruction to perform browser testing, viewport checks, screenshots or device emulation. Run those only when explicitly requested.
+
+## Mandatory UI and Design System Rules
+
+`docs/DESIGN_SYSTEM.md` is the authoritative visual design reference. All new pages, blog articles, case studies and interactive components must follow it. Preserve the approved header, footer, navigation, contact controls, publication cards and unrelated pages. Do not create publication-specific CSS when existing components are sufficient. Browser-based design verification requires an explicit request.
 
 Before implementing any visual component, read docs/DESIGN_SYSTEM.md and inspect the relevant existing reusable component.
 
@@ -75,7 +146,7 @@ The following rules are mandatory:
 
 The design system is a permanent project requirement, not an optional recommendation.
 
-### Mandatory Editorial Link Styling
+## Mandatory Editorial Link Styling
 
 Laser Tech Service uses two distinct editorial link patterns: inline links and resource links.
 
@@ -116,6 +187,10 @@ These rules are mandatory and must be followed whenever new editorial content is
 
 ## AI-ready Content Generation
 
+- Every new article, case study, service page or relevant content update must participate in the existing AI generation pipeline. Maintain `llms.txt`, `llms-full.txt`, `ai-catalog.json`, existing Markdown representations, translation registries, applicable `related_services` and other already implemented AI resources.
+- Do not manually duplicate generated content or create additional AI file formats without explicit permission.
+- For case studies, preserve the confirmed city, device, manufacturer/model when known, symptom, fault, performed work, result, publication date, repair date when known and related services. Preserve stable identifiers. Do not invent facts to populate fields; unknown values remain unknown.
+
 - Генеруйте AI-файли з канонічного HTML, чинного реєстру маршрутів і спільних структурованих джерел. Виправляйте генератор або джерело замість ручного редагування згенерованих файлів.
 - Виключайте CTA, контакти, форми, рекламу, навігацію та службові блоки з технічних полів. Дані реалізації мають описувати фактичне місце виконання робіт, причину звернення, виконані роботи й результат, якщо ці відомості підтверджено. Невідомі значення залишайте порожніми.
 - Узгоджуйте зміст локалізацій за чинним ID групи перекладів. Використовуйте однакову технічну термінологію й однакові семантичні зв’язки з послугами у PL, RU та EN. Зберігайте оригінальні назви моделей, повідомлення, коди, URL та ID.
@@ -124,3 +199,7 @@ These rules are mandatory and must be followed whenever new editorial content is
 - Визначайте дату публікації під час створення реалізації. Для старих сторінок без підтвердженої дати використовуйте перше додавання саме цього матеріалу до локальної Git-історії, перевіряючи перейменування й копії шаблонів. Дата публікації не є датою ремонту.
 - Для планового ТО вказуйте причину звернення без вигаданої несправності. Задоволеність клієнта належить до видимого опису, а технічний результат має містити перевірений підсумок або факт завершення робіт. Не додавайте непідтверджених вимірювань і висновків щодо безпечності.
 - Для доповнення викладених фактів використовуйте чинний еталон Pharaon 1470 і видимі позначені факти в реалізації. Авторські підписи й рекламні блоки LTS Market у реалізації не додавайте.
+
+## Final response policy
+
+For ordinary implementation tasks, report only what was implemented, new or modified public URLs if applicable, production build status and actual blockers or unresolved errors. Keep the response concise. Do not provide extensive file inventories, audit tables, implementation reports or repeated summaries of mandatory requirements unless explicitly requested. Do not claim remote deployment or indexing unless confirmed.
