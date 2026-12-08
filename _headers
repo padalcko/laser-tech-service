@@ -176,6 +176,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/blog/nubway-nbw-vsiii-dzialanie-serwis/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/blog/ochrona-optyki-glowicy-laserowej/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /blog/opaski-zaciskowe-uklad-chlodzenia-lasera/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -425,6 +430,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/blog/laser-handpiece-cleaning/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/en/blog/laser-handpiece-optics-maintenance/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /en/blog/laser-handpiece-overheating-long-wires/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -1380,6 +1390,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/ru/blog/uhod-za-optikoy-lazernoy-manipuly/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/index.md
   Content-Type: text/markdown; charset=utf-8

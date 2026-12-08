@@ -10,6 +10,12 @@ Other language version: [Polski](https://lasertechservice.pl/blog/), [Русск
 
 Practical knowledge about servicing, diagnostics, repairs and operation of laser and aesthetic equipment.
 
+Laser maintenance08.12.2026
+
+## [Handpiece Optics — Cleaning and Window Care](https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/)
+
+Learn how to maintain laser handpiece optics, when to replace protective windows, and how proper cleaning helps prevent energy loss and optical damage.
+
 Cooling systems8 December 2026
 
 ## [How Often to Replace Diode Laser Filters?](https://lasertechservice.pl/en/blog/how-often-to-replace-diode-laser-filters/)
@@ -336,6 +342,7 @@ Warranty, work documentation, service history, prompt on-site visits and respons
 
 ## Related articles
 
+- [Laser Handpiece Optics: Cleaning, Inspection and Protective Window Replacement](https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/)
 - [How Often Should Diode Laser Filters Be Replaced? Lessons from a Real Repair](https://lasertechservice.pl/en/blog/how-often-to-replace-diode-laser-filters/)
 - [How a Clogged Filter Can Damage a Diode Laser Pump and Power Supply](https://lasertechservice.pl/en/blog/clogged-filter-diode-laser-pump-failure/)
 - [LUMOS After Six Months of Operation: A Warranty Backed by Action](https://lasertechservice.pl/en/blog/lumos-warranty-maintenance-after-six-months/)

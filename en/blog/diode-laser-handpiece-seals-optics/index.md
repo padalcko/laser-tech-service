@@ -202,6 +202,8 @@ If the housing is damaged, a gap appears or sealing is suspect, have the device 
 
 Frequency depends on the model, usage intensity and manufacturer guidance. Regardless of the schedule, mechanical handpiece damage or changed behaviour should be checked promptly.
 
+[Read more about inspecting and cleaning handpiece optics and replacing protective windows.](https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/)
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
@@ -211,3 +213,4 @@ Frequency depends on the model, usage intensity and manufacturer guidance. Regar
 ## Related articles
 
 - [5 signs that a hair removal laser diode needs inspection or replacement](https://lasertechservice.pl/en/blog/five-signs-laser-diode-needs-inspection/)
+- [Laser Handpiece Optics: Cleaning, Inspection and Protective Window Replacement](https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/)

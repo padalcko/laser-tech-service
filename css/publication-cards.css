@@ -68,6 +68,13 @@
     color: var(--text-soft);
 }
 @supports (grid-template-rows: subgrid) {
+    .blog-grid > .lts-card.lts-card {
+        display: grid;
+        grid-row: span 5;
+        grid-template-rows: subgrid;
+        row-gap: 0;
+    }
+    .blog-grid > .lts-card .lts-card__body { display: contents; }
     :is(.realizacje-grid, .about-cases, .service-cases-grid) > .lts-card.lts-card--case,
     .lts-card--case .realizacja-card__content {
         display: grid;

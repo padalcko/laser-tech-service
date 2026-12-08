@@ -166,6 +166,8 @@ Gdzie można wykonać profesjonalny serwis głowicy lasera w Polsce?
 
 Laser Tech Service wykonuje diagnostykę, naprawy i konserwację głowic laserowych we Wrocławiu oraz świadczy usługi serwisowe na terenie całej Polski.
 
+[Zobacz także, jak kontrolować i czyścić optykę głowicy oraz kiedy wymieniać szybkę ochronną.](https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
@@ -180,6 +182,7 @@ Laser Tech Service wykonuje diagnostykę, naprawy i konserwację głowic laserow
 - [Jak często należy serwisować laser do depilacji? Praktyczny poradnik dla właścicieli salonów](https://lasertechservice.pl/blog/jak-czesto-serwisowac-laser-do-depilacji/)
 - [Chłodzenie lasera a skuteczność depilacji. Dlaczego sprawny układ chłodzenia jest tak ważny?](https://lasertechservice.pl/blog/chlodzenie-lasera-a-skutecznosc-depilacji/)
 - [Ile mocy naprawdę ma Twój laser? Laser Tech Service rozszerza możliwości diagnostyczne](https://lasertechservice.pl/blog/pomiar-mocy-lasera-laserpoint/)
+- [Jak dbać o optykę głowicy laserowej? Czyszczenie, kontrola i wymiana szybki ochronnej](https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/)
 
 ## Powiązane realizacje
 

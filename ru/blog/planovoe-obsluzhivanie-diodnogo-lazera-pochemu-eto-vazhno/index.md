@@ -242,6 +242,8 @@ Laser Tech Service занимается диагностикой, ремонто
 
 Периодичность зависит от конкретного аппарата, интенсивности его использования и рекомендаций производителя. Универсального срока для всех моделей не существует.
 
+[Читайте также об очистке и контроле оптики манипулы и замене защитного стекла.](https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -252,6 +254,7 @@ Laser Tech Service занимается диагностикой, ремонто
 
 - [Сервис головки диодного лазера — почему герметичность и чистая оптика так важны?](https://lasertechservice.pl/ru/blog/obsluzhivanie-manipuly-lazera-germetichnost-optika/)
 - [Подержанный диодный лазер — почему важно покупать устройство с историей обслуживания?](https://lasertechservice.pl/ru/blog/pochemu-vazhno-pokupat-lazer-s-istoriey-servisa/)
+- [Как ухаживать за оптикой лазерной манипулы: очистка, контроль и замена защитного стекла](https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/)
 
 ## Связанные работы
 

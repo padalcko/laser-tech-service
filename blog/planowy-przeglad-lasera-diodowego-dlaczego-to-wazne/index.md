@@ -242,6 +242,8 @@ Tak. Nie wszystkie problemy powodują natychmiastowy błąd. Zabrudzenia, zużyc
 
 Częstotliwość zależy od konkretnego urządzenia, intensywności jego pracy oraz zaleceń producenta. Nie powinno się stosować jednego uniwersalnego terminu dla wszystkich modeli.
 
+[Zobacz także, jak kontrolować i czyścić optykę głowicy oraz kiedy wymieniać szybkę ochronną.](https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
@@ -252,6 +254,7 @@ Częstotliwość zależy od konkretnego urządzenia, intensywności jego pracy o
 
 - [Serwis głowicy lasera diodowego – dlaczego szczelność i czysta optyka są tak ważne?](https://lasertechservice.pl/blog/serwis-glowicy-lasera-diodowego-szczelnosc-optyka/)
 - [Używany laser diodowy – dlaczego warto kupować urządzenie z historią serwisową?](https://lasertechservice.pl/blog/uzywany-laser-diodowy-z-historia-serwisowa/)
+- [Jak dbać o optykę głowicy laserowej? Czyszczenie, kontrola i wymiana szybki ochronnej](https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/)
 
 ## Powiązane realizacje
 

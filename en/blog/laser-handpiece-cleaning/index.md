@@ -166,6 +166,8 @@ Where can I arrange professional laser handpiece servicing in Poland?
 
 Laser Tech Service provides laser handpiece diagnostics, repairs and maintenance in Wrocław and offers servicing throughout Poland.
 
+[Read more about inspecting and cleaning handpiece optics and replacing protective windows.](https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/)
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
@@ -180,6 +182,7 @@ Laser Tech Service provides laser handpiece diagnostics, repairs and maintenance
 - [How Often Should a Laser Hair Removal Machine Be Serviced? A Practical Guide for Clinic Owners](https://lasertechservice.pl/en/blog/laser-hair-removal-maintenance-schedule/)
 - [Laser Cooling and Hair Removal Performance: Why a Reliable Cooling System Matters](https://lasertechservice.pl/en/blog/laser-cooling-system-and-hair-removal-performance/)
 - [How Much Power Does Your Laser Really Deliver? Laser Tech Service Expands Its Diagnostic Capabilities](https://lasertechservice.pl/en/blog/laser-power-measurement-laserpoint/)
+- [Laser Handpiece Optics: Cleaning, Inspection and Protective Window Replacement](https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/)
 
 ## Related repairs
 

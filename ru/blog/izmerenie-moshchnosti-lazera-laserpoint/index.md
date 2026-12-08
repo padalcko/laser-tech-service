@@ -160,6 +160,8 @@ Email: [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
 
 Другие примеры ремонтов, [выполненные работы](https://lasertechservice.pl/ru/realizacje/) и материалы о технологиях индустрии красоты вы найдёте на нашем сайте.
 
+[Читайте также об очистке и контроле оптики манипулы и замене защитного стекла.](https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -167,3 +169,7 @@ Email: [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Чистка и техническое обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
+
+## Связанные статьи
+
+- [Как ухаживать за оптикой лазерной манипулы: очистка, контроль и замена защитного стекла](https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/)

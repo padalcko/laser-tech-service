@@ -2486,6 +2486,26 @@
           "status": "published"
         }
       }
+    },
+    {
+      "id": "blog:ochrona-optyki-glowicy-laserowej",
+      "type": "article",
+      "x_default": "/blog/ochrona-optyki-glowicy-laserowej/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/ochrona-optyki-glowicy-laserowej/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/uhod-za-optikoy-lazernoy-manipuly/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/laser-handpiece-optics-maintenance/",
+          "status": "published"
+        }
+      }
     }
   ]
 }

@@ -122,5 +122,21 @@
     },
     "profile_slug": "dmytro-zaitsev",
     "portrait": "/img/team/dmytro-zaitsev-640w.webp"
+  },
+  "blog:ochrona-optyki-glowicy-laserowej": {
+    "author": "dmytro",
+    "names": {
+      "pl": "Dmitrij Zajcew",
+      "ru": "Дмитрий Зайцев",
+      "en": "Dmitry Zaytsev"
+    },
+    "profile_slug": "dmytro-zaitsev",
+    "portrait": "/img/team/dmytro-zaitsev-640w.webp",
+    "signature_location": "Wrocław",
+    "signature_dates": {
+      "pl": "08.12.2026",
+      "ru": "08.12.2026",
+      "en": "08.12.2026"
+    }
   }
 }

@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Обслуживание лазеров08.12.2026
+
+## [Оптика манипулы — очистка и замена стекла](https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/)
+
+Как ухаживать за оптикой лазерной манипулы, когда менять защитное стекло и как предотвратить снижение мощности, перегрев и дорогостоящий ремонт.
+
 Система охлаждения08.12.2026
 
 ## [Как часто менять фильтры диодного лазера?](https://lasertechservice.pl/ru/blog/kak-chasto-menyat-filtry-diodnogo-lazera/)
@@ -336,6 +342,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Как ухаживать за оптикой лазерной манипулы: очистка, контроль и замена защитного стекла](https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/)
 - [Как часто нужно менять фильтры в диодном лазере? Рекомендации на основе реального ремонта](https://lasertechservice.pl/ru/blog/kak-chasto-menyat-filtry-diodnogo-lazera/)
 - [Как загрязнённый фильтр может привести к поломке помпы и блока питания диодного лазера](https://lasertechservice.pl/ru/blog/zagryaznennyy-filtr-polomka-pompy-lazera/)
 - [LUMOS после шести месяцев работы. Гарантия, которая не заканчивается обещаниями](https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/)

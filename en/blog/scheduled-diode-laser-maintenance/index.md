@@ -242,6 +242,8 @@ Yes. Not every problem causes an immediate error. Contamination, component wear 
 
 Frequency depends on the device, usage intensity and manufacturer recommendations. One universal interval should not be used for every model.
 
+[Read more about inspecting and cleaning handpiece optics and replacing protective windows.](https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/)
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
@@ -252,6 +254,7 @@ Frequency depends on the device, usage intensity and manufacturer recommendation
 
 - [Diode laser handpiece servicing – why are effective seals and clean optics so important?](https://lasertechservice.pl/en/blog/diode-laser-handpiece-seals-optics/)
 - [Used diode lasers – why buy equipment with a service history?](https://lasertechservice.pl/en/blog/used-diode-laser-service-history/)
+- [Laser Handpiece Optics: Cleaning, Inspection and Protective Window Replacement](https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/)
 
 ## Related repairs
 

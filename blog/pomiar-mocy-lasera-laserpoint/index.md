@@ -148,6 +148,8 @@ E-mail: [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
 
 Sprawdź również [nasze realizacje](https://lasertechservice.pl/realizacje/), poznaj przykłady napraw oraz przeczytaj więcej o technologiach stosowanych w branży beauty.
 
+[Zobacz także, jak kontrolować i czyścić optykę głowicy oraz kiedy wymieniać szybkę ochronną.](https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
@@ -155,3 +157,7 @@ Sprawdź również [nasze realizacje](https://lasertechservice.pl/realizacje/), 
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 - [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
+
+## Powiązane artykuły
+
+- [Jak dbać o optykę głowicy laserowej? Czyszczenie, kontrola i wymiana szybki ochronnej](https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/)

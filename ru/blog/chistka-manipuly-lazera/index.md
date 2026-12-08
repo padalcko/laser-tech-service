@@ -166,6 +166,8 @@ Laser Tech Service выполняет [диагностику, ремонт и �
 
 Laser Tech Service выполняет диагностику, ремонт и обслуживание лазерных манипул во Вроцлаве и предоставляет сервисные услуги на территории всей Польши.
 
+[Читайте также об очистке и контроле оптики манипулы и замене защитного стекла.](https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -180,6 +182,7 @@ Laser Tech Service выполняет диагностику, ремонт и о
 - [Как часто необходимо обслуживать лазер для эпиляции? Практическое руководство для владельцев салонов](https://lasertechservice.pl/ru/blog/kak-chasto-obsluzhivat-lazer/)
 - [Охлаждение лазера и эффективность эпиляции. Почему исправная система охлаждения так важна?](https://lasertechservice.pl/ru/blog/ohlazhdenie-lazera-i-effektivnost-epilyatsii/)
 - [Сколько мощности на самом деле выдаёт ваш лазер? Laser Tech Service расширяет возможности диагностики](https://lasertechservice.pl/ru/blog/izmerenie-moshchnosti-lazera-laserpoint/)
+- [Как ухаживать за оптикой лазерной манипулы: очистка, контроль и замена защитного стекла](https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/)
 
 ## Связанные работы
 

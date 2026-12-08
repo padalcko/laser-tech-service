@@ -1710,6 +1710,50 @@
       ]
     },
     {
+      "id": "article:blog:ochrona-optyki-glowicy-laserowej",
+      "title": "Jak dbać o optykę głowicy laserowej? Czyszczenie, kontrola i wymiana szybki ochronnej",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/",
+      "description": "Jak dbać o optykę głowicy laserowej? Sprawdź, kiedy czyścić i wymieniać szybkę ochronną oraz jak zapobiegać spadkom mocy i kosztownym awariom.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "short_answer": "Nie. Nie istnieje jedna częstotliwość wymiany szybki ochronnej odpowiednia dla wszystkich laserów kosmetologicznych.",
+      "related_cases": [
+        "https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/"
+      ],
+      "topics": [
+        "Laser handpiece",
+        "Protective optical window",
+        "Sapphire crystal",
+        "Optical transmission",
+        "Laser energy measurement",
+        "Preventive maintenance",
+        "Laser calibration",
+        "Optical contamination",
+        "Laser handpiece repair"
+      ],
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
       "id": "article:blog:opaski-zaciskowe-uklad-chlodzenia-lasera",
       "title": "Opaski zaciskowe w laserach kosmetycznych: mały element, duże ryzyko awarii",
       "language": "pl",
@@ -2647,6 +2691,50 @@
       "dateModified": "2026-11-24",
       "related_services": [
         "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
+      "id": "article:en:blog:laser-handpiece-optics-maintenance",
+      "title": "Laser Handpiece Optics: Cleaning, Inspection and Protective Window Replacement",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/",
+      "description": "Learn how to maintain laser handpiece optics, when to replace protective windows, and how proper cleaning helps prevent energy loss and optical damage.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "short_answer": "Not necessarily. There is no single protective window replacement interval applicable to every aesthetic laser.",
+      "related_cases": [
+        "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/"
+      ],
+      "topics": [
+        "Laser handpiece",
+        "Protective optical window",
+        "Sapphire crystal",
+        "Optical transmission",
+        "Laser energy measurement",
+        "Preventive maintenance",
+        "Laser calibration",
+        "Optical contamination",
+        "Laser handpiece repair"
+      ],
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
         "service:uslugi:naprawa-ukladow-chlodzenia",
         "service:uslugi:regeneracja-glowic-i-manipulatorow"
       ]
@@ -4042,6 +4130,50 @@
       "related_services": [
         "service:uslugi:regeneracja-glowic-i-manipulatorow",
         "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ]
+    },
+    {
+      "id": "article:ru:blog:uhod-za-optikoy-lazernoy-manipuly",
+      "title": "Как ухаживать за оптикой лазерной манипулы: очистка, контроль и замена защитного стекла",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/",
+      "description": "Как ухаживать за оптикой лазерной манипулы, когда менять защитное стекло и как предотвратить снижение мощности, перегрев и дорогостоящий ремонт.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "short_answer": "Нет. Единого интервала замены защитных стёкол для всех косметологических лазеров не существует.",
+      "related_cases": [
+        "https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/"
+      ],
+      "topics": [
+        "Laser handpiece",
+        "Protective optical window",
+        "Sapphire crystal",
+        "Optical transmission",
+        "Laser energy measurement",
+        "Preventive maintenance",
+        "Laser calibration",
+        "Optical contamination",
+        "Laser handpiece repair"
+      ],
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
       ]
     },
     {
@@ -7833,6 +7965,7 @@
       "https://lasertechservice.pl/blog/modul-peltiera-chlodzenie-glowicy-lasera/": "https://lasertechservice.pl/blog/modul-peltiera-chlodzenie-glowicy-lasera/index.md",
       "https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/": "https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/index.md",
       "https://lasertechservice.pl/blog/nubway-nbw-vsiii-dzialanie-serwis/": "https://lasertechservice.pl/blog/nubway-nbw-vsiii-dzialanie-serwis/index.md",
+      "https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/": "https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/index.md",
       "https://lasertechservice.pl/blog/opaski-zaciskowe-uklad-chlodzenia-lasera/": "https://lasertechservice.pl/blog/opaski-zaciskowe-uklad-chlodzenia-lasera/index.md",
       "https://lasertechservice.pl/blog/pharaon-1470-historia-technologia-lasera/": "https://lasertechservice.pl/blog/pharaon-1470-historia-technologia-lasera/index.md",
       "https://lasertechservice.pl/blog/planowy-przeglad-lasera-diodowego-dlaczego-to-wazne/": "https://lasertechservice.pl/blog/planowy-przeglad-lasera-diodowego-dlaczego-to-wazne/index.md",
@@ -7883,6 +8016,7 @@
       "https://lasertechservice.pl/en/blog/laser-cooling-system-cleaning-overheating/": "https://lasertechservice.pl/en/blog/laser-cooling-system-cleaning-overheating/index.md",
       "https://lasertechservice.pl/en/blog/laser-hair-removal-maintenance-schedule/": "https://lasertechservice.pl/en/blog/laser-hair-removal-maintenance-schedule/index.md",
       "https://lasertechservice.pl/en/blog/laser-handpiece-cleaning/": "https://lasertechservice.pl/en/blog/laser-handpiece-cleaning/index.md",
+      "https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/": "https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/index.md",
       "https://lasertechservice.pl/en/blog/laser-handpiece-overheating-long-wires/": "https://lasertechservice.pl/en/blog/laser-handpiece-overheating-long-wires/index.md",
       "https://lasertechservice.pl/en/blog/laser-power-measurement-laserpoint/": "https://lasertechservice.pl/en/blog/laser-power-measurement-laserpoint/index.md",
       "https://lasertechservice.pl/en/blog/laser-tech-service-zlota-firma-2026/": "https://lasertechservice.pl/en/blog/laser-tech-service-zlota-firma-2026/index.md",
@@ -8074,6 +8208,7 @@
       "https://lasertechservice.pl/ru/blog/sistema-ohlazhdeniya-primelase-hr-excellence/": "https://lasertechservice.pl/ru/blog/sistema-ohlazhdeniya-primelase-hr-excellence/index.md",
       "https://lasertechservice.pl/ru/blog/smartpuls-ipl-linux-30000-vspyshek/": "https://lasertechservice.pl/ru/blog/smartpuls-ipl-linux-30000-vspyshek/index.md",
       "https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/": "https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/index.md",
+      "https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/": "https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/index.md",
       "https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/": "https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/": "https://lasertechservice.pl/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/index.md",
       "https://lasertechservice.pl/ru/blog/zachem-obsluzhivat-diodnyj-lazer-kazhdye-6-mesyatsev/": "https://lasertechservice.pl/ru/blog/zachem-obsluzhivat-diodnyj-lazer-kazhdye-6-mesyatsev/index.md",
@@ -8166,5 +8301,5 @@
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
     }
   },
-  "generated_at": "2026-12-08T10:39:23Z"
+  "generated_at": "2026-12-08T16:17:07Z"
 }

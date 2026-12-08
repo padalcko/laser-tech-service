@@ -10,6 +10,12 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/), [
 
 Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń laserowych oraz kosmetycznych.
 
+Konserwacja laserów08.12.2026
+
+## [Optyka głowicy — czyszczenie i wymiana szybki](https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/)
+
+Jak dbać o optykę głowicy laserowej? Sprawdź, kiedy czyścić i wymieniać szybkę ochronną oraz jak zapobiegać spadkom mocy i kosztownym awariom.
+
 Układ chłodzenia08.12.2026
 
 ## [Jak często wymieniać filtry lasera diodowego?](https://lasertechservice.pl/blog/jak-czesto-wymieniac-filtry-w-laserze-diodowym/)
@@ -336,6 +342,7 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [Jak dbać o optykę głowicy laserowej? Czyszczenie, kontrola i wymiana szybki ochronnej](https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/)
 - [Jak często wymieniać filtry w laserze diodowym? Zalecenia serwisowe na podstawie rzeczywistej awarii](https://lasertechservice.pl/blog/jak-czesto-wymieniac-filtry-w-laserze-diodowym/)
 - [Jak zabrudzony filtr może doprowadzić do awarii pompy i zasilacza lasera diodowego?](https://lasertechservice.pl/blog/zabrudzony-filtr-awaria-pompy-lasera-diodowego/)
 - [LUMOS po sześciu miesiącach pracy. Gwarancja, która nie kończy się na obietnicach](https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/)

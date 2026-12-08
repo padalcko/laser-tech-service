@@ -202,6 +202,8 @@ Jeżeli obudowa jest uszkodzona, pojawiła się szczelina albo istnieje podejrze
 
 Częstotliwość zależy od konkretnego modelu, intensywności użytkowania oraz zaleceń producenta. Niezależnie od harmonogramu przeglądów każde uszkodzenie mechaniczne głowicy lub zmiana sposobu jej pracy warto skontrolować możliwie szybko.
 
+[Zobacz także, jak kontrolować i czyścić optykę głowicy oraz kiedy wymieniać szybkę ochronną.](https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
@@ -211,3 +213,4 @@ Częstotliwość zależy od konkretnego modelu, intensywności użytkowania oraz
 ## Powiązane artykuły
 
 - [5 oznak, że dioda w laserze do depilacji wymaga sprawdzenia lub wymiany](https://lasertechservice.pl/blog/5-oznak-wymiany-diody-w-laserze/)
+- [Jak dbać o optykę głowicy laserowej? Czyszczenie, kontrola i wymiana szybki ochronnej](https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/)

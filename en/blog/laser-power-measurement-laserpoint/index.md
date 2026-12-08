@@ -160,6 +160,8 @@ Email: [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
 
 Explore our other repair cases, [completed projects](https://lasertechservice.pl/en/case-studies/), and articles about technologies used in the beauty industry on our website.
 
+[Read more about inspecting and cleaning handpiece optics and replacing protective windows.](https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/)
+
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
@@ -167,3 +169,7 @@ Explore our other repair cases, [completed projects](https://lasertechservice.pl
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Aesthetic equipment cleaning and maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
+
+## Related articles
+
+- [Laser Handpiece Optics: Cleaning, Inspection and Protective Window Replacement](https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/)
