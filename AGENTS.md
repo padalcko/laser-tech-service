@@ -35,6 +35,7 @@
 
 ## Shared blog and case card standard (PL/RU/EN)
 
+- Never include photos or thumbnails in blog article cards in PL, RU or EN. Blog article cards are text-only.
 - Every blog/case card, including About and service-page excerpts, uses the shared `lts-card` component in `css/publication-cards.css`. `scripts/build-publication-cards.py` discovers and normalizes all public cards during the existing build, after content generators. Do not add per-card geometry or locale-specific style fixes.
 - Keep card headings at the shared 20px / 1.4 typography with a three-line reserved block. Write concise, meaningful card-only titles in `scripts/publication-card-titles.json` when needed; do not truncate with ellipsis or hide text. Never alter article H1, body, SEO/GEO, metadata or URLs to fit a card.
 - Preserve the existing brand, original photos and complete descriptions. Shared grid/subgrid tracks align images, categories, titles and descriptions; cards have equal height per row and CTA controls align at the bottom. Service excerpt cards share the same component with their existing symptom/cause/result rows.

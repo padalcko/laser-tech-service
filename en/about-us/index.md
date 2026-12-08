@@ -156,6 +156,18 @@ We explain the proposed work, available solutions and applicable warranty condit
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![LUMENIX PRO Very Beauty diode laser at the Laser Tech Service workshop in Wrocław](https://lasertechservice.pl/img/realizacje/lumenix-pro/lumenix-pro-front.webp)
+
+LUMENIX PRO Very BeautyWrocławrepair completed
+
+08.12.2026
+
+### [LUMENIX PRO Repair in Wrocław](https://lasertechservice.pl/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/)
+
+LUMENIX PRO Very Beauty diode laser repair in Wrocław, Poland. Water flow sensor and cooling system filter replacement.
+
+[View case study](https://lasertechservice.pl/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/)
+
 ![ML 755 808 1064 nm diode laser during repair in Opole](https://lasertechservice.pl/img/realizacje/diode-laser-cooling-repair-opole/diode-laser-ml-opole.webp)
 
 ML-Photo flash equipmentOpole
@@ -179,18 +191,6 @@ LUMOSMladá Boleslav
 Scheduled warranty maintenance after six months of operation. Cooling system filter and coolant replacement.
 
 [View case study](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
-
-![Adonyss FG2000B diode laser](https://lasertechservice.pl/img/realizacje/adonyss-fg2000b-bielsko-biala/adonyss-fg2000b-front.webp)
-
-Adonyss FG2000BBielsko-Biała
-
-07.12.2026
-
-### [Adonyss FG2000B in Bielsko-Biała](https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/)
-
-On-site Adonyss FG2000B diode laser repair in Bielsko-Biała. Coolant leak repair, hose clamp replacement, filter and coolant renewal.
-
-[View case study](https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/)
 
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
@@ -235,6 +235,6 @@ Warranty duration and conditions depend on the type of repair and the agreed ter
 
 ## Related repairs
 
+- [LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław](https://lasertechservice.pl/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/)
 - [ML Diode Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/)
 - [LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
-- [Adonyss FG2000B Diode Laser Repair in Bielsko-Biała](https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/)

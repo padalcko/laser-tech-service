@@ -97,7 +97,10 @@ def case_card(card, heading, service, details):
     for time in card.all(tag='time'):
         time.parent.children.remove(time)
     if details['badges']:
+        status = next((node for node in meta.all(tag='span') if 'data-card-status' in node.attrs), None)
         meta.children = [''.join(f'<span>{escape(value)}</span>' for value in details['badges'])]
+        if status is not None:
+            meta.children.append(status)
     insert_before(parent, heading, meta)
     if published := details['date']:
         time = markup.element('time', 'lts-card__publication-date', parent)

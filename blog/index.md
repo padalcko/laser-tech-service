@@ -10,6 +10,12 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/), [
 
 Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń laserowych oraz kosmetycznych.
 
+Układ chłodzenia08.12.2026
+
+## [Jak często wymieniać filtry lasera diodowego?](https://lasertechservice.pl/blog/jak-czesto-wymieniac-filtry-w-laserze-diodowym/)
+
+Wymiana filtrów lasera diodowego co 3, 6 lub 12 miesięcy. Poznaj zalecenia serwisowe i przyczyny awarii czujnika przepływu wody.
+
 Układ chłodzenia2026-12-07
 
 ## [Zabrudzony filtr a awaria pompy lasera](https://lasertechservice.pl/blog/zabrudzony-filtr-awaria-pompy-lasera-diodowego/)
@@ -330,6 +336,7 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [Jak często wymieniać filtry w laserze diodowym? Zalecenia serwisowe na podstawie rzeczywistej awarii](https://lasertechservice.pl/blog/jak-czesto-wymieniac-filtry-w-laserze-diodowym/)
 - [Jak zabrudzony filtr może doprowadzić do awarii pompy i zasilacza lasera diodowego?](https://lasertechservice.pl/blog/zabrudzony-filtr-awaria-pompy-lasera-diodowego/)
 - [LUMOS po sześciu miesiącach pracy. Gwarancja, która nie kończy się na obietnicach](https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/)
 - [Opaski zaciskowe w laserach kosmetycznych: mały element, duże ryzyko awarii](https://lasertechservice.pl/blog/opaski-zaciskowe-uklad-chlodzenia-lasera/)

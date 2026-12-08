@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Система охлаждения08.12.2026
+
+## [Как часто менять фильтры диодного лазера?](https://lasertechservice.pl/ru/blog/kak-chasto-menyat-filtry-diodnogo-lazera/)
+
+Замена фильтров диодного лазера каждые 3, 6 или 12 месяцев. Рекомендации сервиса и реальный случай поломки датчика потока воды.
+
 Система охлаждения2026-12-07
 
 ## [Загрязнённый фильтр и поломка помпы](https://lasertechservice.pl/ru/blog/zagryaznennyy-filtr-polomka-pompy-lazera/)
@@ -330,6 +336,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Как часто нужно менять фильтры в диодном лазере? Рекомендации на основе реального ремонта](https://lasertechservice.pl/ru/blog/kak-chasto-menyat-filtry-diodnogo-lazera/)
 - [Как загрязнённый фильтр может привести к поломке помпы и блока питания диодного лазера](https://lasertechservice.pl/ru/blog/zagryaznennyy-filtr-polomka-pompy-lazera/)
 - [LUMOS после шести месяцев работы. Гарантия, которая не заканчивается обещаниями](https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/)
 - [Хомуты в косметологических лазерах: маленькая деталь, большая причина поломки](https://lasertechservice.pl/ru/blog/homuty-sistema-ohlazhdeniya-lazera/)

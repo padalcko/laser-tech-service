@@ -112,5 +112,15 @@
     },
     "profile_slug": "dmytro-zaitsev",
     "portrait": "/img/team/dmytro-zaitsev-640w.webp"
+  },
+  "blog:jak-czesto-wymieniac-filtry-w-laserze-diodowym": {
+    "author": "dmytro",
+    "names": {
+      "pl": "Dmitrij Zajcew",
+      "ru": "Дмитрий Зайцев",
+      "en": "Dmitry Zaytsev"
+    },
+    "profile_slug": "dmytro-zaitsev",
+    "portrait": "/img/team/dmytro-zaitsev-640w.webp"
   }
 }

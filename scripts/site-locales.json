@@ -2445,6 +2445,47 @@
           "status": "published"
         }
       }
+    },
+    {
+      "id": "realizacje:naprawa-lumenix-pro-very-beauty-wroclaw",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/",
+          "status": "published"
+        }
+      },
+      "card_equipment": "LUMENIX PRO Very Beauty"
+    },
+    {
+      "id": "blog:jak-czesto-wymieniac-filtry-w-laserze-diodowym",
+      "type": "article",
+      "x_default": "/blog/jak-czesto-wymieniac-filtry-w-laserze-diodowym/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/jak-czesto-wymieniac-filtry-w-laserze-diodowym/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/kak-chasto-menyat-filtry-diodnogo-lazera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/how-often-to-replace-diode-laser-filters/",
+          "status": "published"
+        }
+      }
     }
   ]
 }

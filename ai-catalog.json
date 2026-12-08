@@ -1392,6 +1392,41 @@
       ]
     },
     {
+      "id": "article:blog:jak-czesto-wymieniac-filtry-w-laserze-diodowym",
+      "title": "Jak często wymieniać filtry w laserze diodowym? Zalecenia serwisowe na podstawie rzeczywistej awarii",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/jak-czesto-wymieniac-filtry-w-laserze-diodowym/",
+      "description": "Wymiana filtrów lasera diodowego co 3, 6 lub 12 miesięcy. Poznaj zalecenia serwisowe i przyczyny awarii czujnika przepływu wody.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "short_answer": "Laser Tech Service zaleca wymianę filtrów układu chłodzenia lasera diodowego co trzy miesiące przy obsłudze 4–5 klientów dziennie, co sześć miesięcy przy obsłudze do trzech klientów dziennie oraz co najmniej raz w roku, gdy urządzenie nie jest używane. Nieużywany laser warto również uruchamiać kontrolnie raz w miesiącu, zgodnie z instrukcją producenta.",
+      "related_cases": [
+        "https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/"
+      ],
+      "topics": [
+        "Układ chłodzenia"
+      ],
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
       "id": "article:blog:jak-kupic-uzywany-laser-do-depilacji",
       "title": "Jak prawidłowo kupić używany laser kosmetyczny i nie stracić pieniędzy?",
       "language": "pl",
@@ -2487,6 +2522,41 @@
       ]
     },
     {
+      "id": "article:en:blog:how-often-to-replace-diode-laser-filters",
+      "title": "How Often Should Diode Laser Filters Be Replaced? Lessons from a Real Repair",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/how-often-to-replace-diode-laser-filters/",
+      "description": "Diode laser filter replacement every 3, 6 or 12 months. Practical maintenance recommendations and a real water flow sensor failure.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "short_answer": "Laser Tech Service recommends replacing diode laser cooling system filters every three months when treating 4–5 clients per day, every six months when treating up to three clients per day, and at least once a year when the device is not in use. An unused laser should also undergo a monthly functional start-up check in accordance with the manufacturer's instructions.",
+      "related_cases": [
+        "https://lasertechservice.pl/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/"
+      ],
+      "topics": [
+        "Cooling systems"
+      ],
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
       "id": "article:en:blog:how-to-buy-a-used-hair-removal-laser",
       "title": "How to buy a used aesthetic laser without wasting money",
       "language": "en",
@@ -3265,6 +3335,41 @@
         "service:uslugi:diagnostyka-laserow-diodowych",
         "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
         "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ]
+    },
+    {
+      "id": "article:ru:blog:kak-chasto-menyat-filtry-diodnogo-lazera",
+      "title": "Как часто нужно менять фильтры в диодном лазере? Рекомендации на основе реального ремонта",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/kak-chasto-menyat-filtry-diodnogo-lazera/",
+      "description": "Замена фильтров диодного лазера каждые 3, 6 или 12 месяцев. Рекомендации сервиса и реальный случай поломки датчика потока воды.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "short_answer": "Laser Tech Service рекомендует менять фильтры системы охлаждения диодного лазера каждые три месяца при обслуживании 4–5 клиентов в день, каждые шесть месяцев при обслуживании до трёх клиентов в день и не реже одного раза в год, если аппарат не используется. Аппарат, который временно не эксплуатируется, рекомендуется запускать в контрольном режиме один раз в месяц согласно инструкции производителя.",
+      "related_cases": [
+        "https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/"
+      ],
+      "topics": [
+        "Система охлаждения"
+      ],
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
       ]
     },
     {
@@ -5185,6 +5290,41 @@
       ]
     },
     {
+      "id": "case:en:realizacje:lumenix-pro-very-beauty-repair-wroclaw",
+      "title": "LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/",
+      "description": "LUMENIX PRO Very Beauty diode laser repair in Wrocław, Poland. Water flow sensor and cooling system filter replacement.",
+      "author": {
+        "@id": "https://lasertechservice.pl/#organization"
+      },
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "city": "Wrocław",
+      "equipment_type": "diode laser",
+      "equipment": {
+        "@type": "Thing",
+        "name": "LUMENIX PRO Very Beauty"
+      },
+      "country": "PL",
+      "service_date": "2026-12-08",
+      "model": "P-808",
+      "cause": "In this case, poor filter condition and contamination within the cooling system caused damage to the sensor.",
+      "fault": [
+        "The faulty sensor prevented the device from starting correctly."
+      ],
+      "performed_work": [
+        "Cooling system diagnostics.",
+        "Identification of the cause of the malfunction.",
+        "Replacement of the faulty water flow sensor.",
+        "Replacement of cooling system filters.",
+        "Functional start-up check."
+      ],
+      "result": [
+        "Replacing the water flow sensor and cooling system filters restored the operation of the laser."
+      ]
+    },
+    {
       "id": "case:en:realizacje:lumos-maintenance-mlada-boleslav",
       "title": "LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic",
       "language": "en",
@@ -5545,6 +5685,41 @@
       ],
       "result": [
         "Usunięto niesprawność układu chłodzenia."
+      ]
+    },
+    {
+      "id": "case:realizacje:naprawa-lumenix-pro-very-beauty-wroclaw",
+      "title": "Naprawa lasera diodowego LUMENIX PRO Very Beauty we Wrocławiu",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/",
+      "description": "Naprawa lasera diodowego LUMENIX PRO Very Beauty we Wrocławiu. Wymiana czujnika przepływu wody i filtrów układu chłodzenia.",
+      "author": {
+        "@id": "https://lasertechservice.pl/#organization"
+      },
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "city": "Wrocław",
+      "equipment_type": "laser diodowy",
+      "equipment": {
+        "@type": "Thing",
+        "name": "LUMENIX PRO Very Beauty"
+      },
+      "country": "PL",
+      "service_date": "2026-12-08",
+      "model": "P-808",
+      "cause": "W tym przypadku przyczyną jego uszkodzenia był niezadowalający stan filtra oraz zanieczyszczenia w układzie chłodzenia.",
+      "fault": [
+        "Awaria czujnika uniemożliwiała prawidłowe uruchomienie urządzenia."
+      ],
+      "performed_work": [
+        "Diagnostyka układu chłodzenia.",
+        "Ustalenie przyczyny problemu z uruchomieniem urządzenia.",
+        "Wymiana uszkodzonego czujnika przepływu wody.",
+        "Wymiana filtrów układu chłodzenia.",
+        "Kontrolne uruchomienie lasera."
+      ],
+      "result": [
+        "Po wymianie czujnika przepływu wody oraz filtrów przywrócono prawidłowe działanie urządzenia."
       ]
     },
     {
@@ -6982,6 +7157,41 @@
       ]
     },
     {
+      "id": "case:ru:realizacje:remont-lumenix-pro-very-beauty-wroclaw",
+      "title": "Ремонт диодного лазера LUMENIX PRO Very Beauty во Вроцлаве",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/",
+      "description": "Ремонт диодного лазера LUMENIX PRO Very Beauty во Вроцлаве. Замена датчика потока воды и фильтров системы охлаждения.",
+      "author": {
+        "@id": "https://lasertechservice.pl/#organization"
+      },
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "city": "Вроцлав",
+      "equipment_type": "диодный лазер",
+      "equipment": {
+        "@type": "Thing",
+        "name": "LUMENIX PRO Very Beauty"
+      },
+      "country": "PL",
+      "service_date": "2026-12-08",
+      "model": "P-808",
+      "cause": "В данном случае причиной повреждения датчика стало неудовлетворительное состояние фильтра и загрязнение системы охлаждения.",
+      "fault": [
+        "Неисправность датчика препятствовала нормальному запуску аппарата."
+      ],
+      "performed_work": [
+        "Диагностика системы охлаждения.",
+        "Определение причины неисправности.",
+        "Замена повреждённого датчика потока воды.",
+        "Замена фильтров системы охлаждения.",
+        "Контрольный запуск аппарата."
+      ],
+      "result": [
+        "После замены датчика потока воды и фильтров работоспособность лазера была восстановлена."
+      ]
+    },
+    {
       "id": "case:ru:realizacje:remont-manipuly-diodnogo-lazera-poznan",
       "title": "Ремонт манипулы диодного лазера 1200 Вт в Познани",
       "language": "ru",
@@ -7607,6 +7817,7 @@
       "https://lasertechservice.pl/blog/filtr-wody-laser-diodowy-kiedy-wymieniac/": "https://lasertechservice.pl/blog/filtr-wody-laser-diodowy-kiedy-wymieniac/index.md",
       "https://lasertechservice.pl/blog/hifu-co-to-jest-jak-dziala-zastosowanie-serwis/": "https://lasertechservice.pl/blog/hifu-co-to-jest-jak-dziala-zastosowanie-serwis/index.md",
       "https://lasertechservice.pl/blog/jak-czesto-serwisowac-laser-do-depilacji/": "https://lasertechservice.pl/blog/jak-czesto-serwisowac-laser-do-depilacji/index.md",
+      "https://lasertechservice.pl/blog/jak-czesto-wymieniac-filtry-w-laserze-diodowym/": "https://lasertechservice.pl/blog/jak-czesto-wymieniac-filtry-w-laserze-diodowym/index.md",
       "https://lasertechservice.pl/blog/jak-kupic-uzywany-laser-do-depilacji/": "https://lasertechservice.pl/blog/jak-kupic-uzywany-laser-do-depilacji/index.md",
       "https://lasertechservice.pl/blog/jaka-woda-do-lasera-diodowego/": "https://lasertechservice.pl/blog/jaka-woda-do-lasera-diodowego/index.md",
       "https://lasertechservice.pl/blog/konserwacja-laserow-kosmetycznych/": "https://lasertechservice.pl/blog/konserwacja-laserow-kosmetycznych/index.md",
@@ -7665,6 +7876,7 @@
       "https://lasertechservice.pl/en/blog/handpiece-connections-overheating-nd-yag-calibration/": "https://lasertechservice.pl/en/blog/handpiece-connections-overheating-nd-yag-calibration/index.md",
       "https://lasertechservice.pl/en/blog/hifu-technology-applications-service/": "https://lasertechservice.pl/en/blog/hifu-technology-applications-service/index.md",
       "https://lasertechservice.pl/en/blog/hose-clamps-laser-cooling-system/": "https://lasertechservice.pl/en/blog/hose-clamps-laser-cooling-system/index.md",
+      "https://lasertechservice.pl/en/blog/how-often-to-replace-diode-laser-filters/": "https://lasertechservice.pl/en/blog/how-often-to-replace-diode-laser-filters/index.md",
       "https://lasertechservice.pl/en/blog/how-to-buy-a-used-hair-removal-laser/": "https://lasertechservice.pl/en/blog/how-to-buy-a-used-hair-removal-laser/index.md",
       "https://lasertechservice.pl/en/blog/industrial-and-technical-laser-service/": "https://lasertechservice.pl/en/blog/industrial-and-technical-laser-service/index.md",
       "https://lasertechservice.pl/en/blog/laser-cooling-system-and-hair-removal-performance/": "https://lasertechservice.pl/en/blog/laser-cooling-system-and-hair-removal-performance/index.md",
@@ -7744,6 +7956,7 @@
       "https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/": "https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/index.md",
       "https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/": "https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/": "https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/index.md",
+      "https://lasertechservice.pl/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/": "https://lasertechservice.pl/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/": "https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/index.md",
       "https://lasertechservice.pl/en/services/": "https://lasertechservice.pl/en/services/index.md",
       "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/": "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/index.md",
@@ -7778,6 +7991,7 @@
       "https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/": "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/index.md",
+      "https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/": "https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-pompy-lasera-e808-praga/": "https://lasertechservice.pl/realizacje/naprawa-pompy-lasera-e808-praga/index.md",
@@ -7822,6 +8036,7 @@
       "https://lasertechservice.pl/ru/blog/hifu-chto-eto-kak-rabotaet-primenenie-servis/": "https://lasertechservice.pl/ru/blog/hifu-chto-eto-kak-rabotaet-primenenie-servis/index.md",
       "https://lasertechservice.pl/ru/blog/homuty-sistema-ohlazhdeniya-lazera/": "https://lasertechservice.pl/ru/blog/homuty-sistema-ohlazhdeniya-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/izmerenie-moshchnosti-lazera-laserpoint/": "https://lasertechservice.pl/ru/blog/izmerenie-moshchnosti-lazera-laserpoint/index.md",
+      "https://lasertechservice.pl/ru/blog/kak-chasto-menyat-filtry-diodnogo-lazera/": "https://lasertechservice.pl/ru/blog/kak-chasto-menyat-filtry-diodnogo-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/kak-chasto-obsluzhivat-lazer/": "https://lasertechservice.pl/ru/blog/kak-chasto-obsluzhivat-lazer/index.md",
       "https://lasertechservice.pl/ru/blog/kak-kupit-bu-lazer-dlya-epilyacii/": "https://lasertechservice.pl/ru/blog/kak-kupit-bu-lazer-dlya-epilyacii/index.md",
       "https://lasertechservice.pl/ru/blog/kakuyu-vodu-zalivat-v-diodnyy-lazer/": "https://lasertechservice.pl/ru/blog/kakuyu-vodu-zalivat-v-diodnyy-lazer/index.md",
@@ -7892,6 +8107,7 @@
       "https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/index.md",
+      "https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/": "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/": "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/": "https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/index.md",
@@ -7950,5 +8166,5 @@
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
     }
   },
-  "generated_at": "2026-12-07T13:03:07Z"
+  "generated_at": "2026-12-08T10:39:23Z"
 }
