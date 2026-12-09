@@ -84,13 +84,14 @@ We discuss a similar wiring role in [why a small cable causes big problems](http
 
 Finding the break explains the symptom; replacing the wire addresses the identified damage. Correct routing, reassembly and repeat testing then allow the result to be assessed. In Poznań, we confirmed restored pedal response after repair.
 
-This is our approach to [laser equipment diagnostics and repair](https://lasertechservice.pl/en/services/): establish the cause, perform the necessary work and verify the result. When reporting a similar problem, describe the device’s response and when it occurs. This helps begin the service discussion but cannot replace examination of the device.
+This is our approach to [CO₂ laser service and diagnostics](https://lasertechservice.pl/en/services/co2-laser-service/): establish the cause, perform the necessary work and verify the result. When reporting a similar problem, describe the device’s response and when it occurs. This helps begin the service discussion but cannot replace examination of the device.
 
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
 - [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [CO₂ laser servicing and repair](https://lasertechservice.pl/en/services/co2-laser-service/)
 
 ## Related repairs
 

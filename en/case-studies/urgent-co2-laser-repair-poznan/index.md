@@ -80,13 +80,14 @@ After locating the break, replacing the wire, reassembly, retesting and maintena
 
 The visible symptom did not directly identify the faulty component. In our article [CO₂ laser not responding to the pedal — why a symptom is not yet a diagnosis](https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/) we explain the importance of successive measurements and why finding one faulty wire can be a more substantial part of the job than replacing it.
 
-Laser Tech Service provides [laser equipment diagnostics, repair and on-site servicing](https://lasertechservice.pl/en/services/) in Poznań and throughout Poland. To discuss your device problem, [contact our service team](https://lasertechservice.pl/en/contact/) and describe the symptoms.
+Laser Tech Service provides [CO₂ laser service and diagnostics](https://lasertechservice.pl/en/services/co2-laser-service/) in Poznań and throughout Poland. To discuss your device problem, [contact our service team](https://lasertechservice.pl/en/contact/) and describe the symptoms.
 
 ## Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
 - [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [CO₂ laser servicing and repair](https://lasertechservice.pl/en/services/co2-laser-service/)
 
 ## Related articles
 

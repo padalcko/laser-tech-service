@@ -84,13 +84,14 @@ Podobną rolę okablowania omawiamy w artykule [dlaczego mały przewód powoduje
 
 Znalezienie przerwy wyjaśnia objaw, a wymiana przewodu usuwa rozpoznane uszkodzenie. Dopiero poprawne ułożenie połączeń, złożenie elementów i ponowny test pozwalają ocenić rezultat wykonanej pracy. W Poznaniu potwierdziliśmy powrót prawidłowej reakcji na pedał po naprawie.
 
-Tak rozumiemy [diagnostykę i naprawę urządzeń laserowych](https://lasertechservice.pl/uslugi/): najpierw ustalić przyczynę, potem wykonać potrzebną pracę i sprawdzić wynik. Jeśli zgłaszasz podobny problem, opisz obserwowaną reakcję aparatu oraz okoliczności jej występowania. Taki opis pomaga rozpocząć rozmowę z serwisem, ale nie zastępuje badania urządzenia.
+Tak rozumiemy [serwis i diagnostyka laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/): najpierw ustalić przyczynę, potem wykonać potrzebną pracę i sprawdzić wynik. Jeśli zgłaszasz podobny problem, opisz obserwowaną reakcję aparatu oraz okoliczności jej występowania. Taki opis pomaga rozpocząć rozmowę z serwisem, ale nie zastępuje badania urządzenia.
 
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
 - [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Serwis i naprawa laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/)
 
 ## Powiązane realizacje
 

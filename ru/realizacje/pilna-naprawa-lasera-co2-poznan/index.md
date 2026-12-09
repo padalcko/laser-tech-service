@@ -80,13 +80,14 @@ CO₂-аппарат перестал нормально реагировать 
 
 Один и тот же симптом может направить внимание на исправную деталь. В отдельной статье [CO₂-лазер не реагирует на педаль: симптом — ещё не диагноз](https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/) разбираем ход поиска и объясняем, почему обнаружить повреждённый провод бывает сложнее, чем заменить его.
 
-Laser Tech Service выполняет [диагностику, ремонт и выездное обслуживание лазерного оборудования](https://lasertechservice.pl/ru/uslugi/) в Познани и по всей Польше. [Свяжитесь с сервисом](https://lasertechservice.pl/ru/kontakt/) и расскажите, как проявляется неисправность.
+Laser Tech Service выполняет [сервис и диагностика CO₂-лазеров](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/) в Познани и по всей Польше. [Свяжитесь с сервисом](https://lasertechservice.pl/ru/kontakt/) и расскажите, как проявляется неисправность.
 
 ## Услуги сервиса
 
 - [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
 - [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Сервис и ремонт лазеров CO₂](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/)
 
 ## Связанные статьи
 

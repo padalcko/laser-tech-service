@@ -80,13 +80,14 @@ Po znalezieniu przerwy, wymianie przewodu, złożeniu, ponownych testach i obsł
 
 Widoczny objaw nie wskazywał bezpośrednio uszkodzonej części. W artykule [laser CO₂ nie reaguje na pedał — dlaczego objaw to jeszcze nie diagnoza](https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/) wyjaśniamy znaczenie kolejnych pomiarów i to, dlaczego znalezienie jednego przewodu bywa ważniejszą częścią pracy niż jego wymiana.
 
-Laser Tech Service wykonuje [diagnostykę, naprawę i wyjazdowy serwis urządzeń laserowych](https://lasertechservice.pl/uslugi/) w Poznaniu i całej Polsce. Aby omówić problem z aparatem, [skontaktuj się z serwisem](https://lasertechservice.pl/kontakt/) i opisz objawy.
+Laser Tech Service wykonuje [serwis i diagnostyka laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/) w Poznaniu i całej Polsce. Aby omówić problem z aparatem, [skontaktuj się z serwisem](https://lasertechservice.pl/kontakt/) i opisz objawy.
 
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
 - [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Serwis i naprawa laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/)
 
 ## Powiązane artykuły
 

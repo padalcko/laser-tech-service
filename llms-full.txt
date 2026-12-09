@@ -17024,13 +17024,14 @@ After locating the break, replacing the wire, reassembly, retesting and maintena
 
 The visible symptom did not directly identify the faulty component. In our article [CO₂ laser not responding to the pedal — why a symptom is not yet a diagnosis](https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/) we explain the importance of successive measurements and why finding one faulty wire can be a more substantial part of the job than replacing it.
 
-Laser Tech Service provides [laser equipment diagnostics, repair and on-site servicing](https://lasertechservice.pl/en/services/) in Poznań and throughout Poland. To discuss your device problem, [contact our service team](https://lasertechservice.pl/en/contact/) and describe the symptoms.
+Laser Tech Service provides [CO₂ laser service and diagnostics](https://lasertechservice.pl/en/services/co2-laser-service/) in Poznań and throughout Poland. To discuss your device problem, [contact our service team](https://lasertechservice.pl/en/contact/) and describe the symptoms.
 
 #### Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
 - [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [CO₂ laser servicing and repair](https://lasertechservice.pl/en/services/co2-laser-service/)
 
 #### Related articles
 
@@ -19437,13 +19438,14 @@ Po znalezieniu przerwy, wymianie przewodu, złożeniu, ponownych testach i obsł
 
 Widoczny objaw nie wskazywał bezpośrednio uszkodzonej części. W artykule [laser CO₂ nie reaguje na pedał — dlaczego objaw to jeszcze nie diagnoza](https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/) wyjaśniamy znaczenie kolejnych pomiarów i to, dlaczego znalezienie jednego przewodu bywa ważniejszą częścią pracy niż jego wymiana.
 
-Laser Tech Service wykonuje [diagnostykę, naprawę i wyjazdowy serwis urządzeń laserowych](https://lasertechservice.pl/uslugi/) w Poznaniu i całej Polsce. Aby omówić problem z aparatem, [skontaktuj się z serwisem](https://lasertechservice.pl/kontakt/) i opisz objawy.
+Laser Tech Service wykonuje [serwis i diagnostyka laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/) w Poznaniu i całej Polsce. Aby omówić problem z aparatem, [skontaktuj się z serwisem](https://lasertechservice.pl/kontakt/) i opisz objawy.
 
 #### Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
 - [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Serwis i naprawa laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/)
 
 #### Powiązane artykuły
 
@@ -23754,13 +23756,14 @@ CO₂-аппарат перестал нормально реагировать 
 
 Один и тот же симптом может направить внимание на исправную деталь. В отдельной статье [CO₂-лазер не реагирует на педаль: симптом — ещё не диагноз](https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/) разбираем ход поиска и объясняем, почему обнаружить повреждённый провод бывает сложнее, чем заменить его.
 
-Laser Tech Service выполняет [диагностику, ремонт и выездное обслуживание лазерного оборудования](https://lasertechservice.pl/ru/uslugi/) в Познани и по всей Польше. [Свяжитесь с сервисом](https://lasertechservice.pl/ru/kontakt/) и расскажите, как проявляется неисправность.
+Laser Tech Service выполняет [сервис и диагностика CO₂-лазеров](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/) в Познани и по всей Польше. [Свяжитесь с сервисом](https://lasertechservice.pl/ru/kontakt/) и расскажите, как проявляется неисправность.
 
 #### Услуги сервиса
 
 - [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
 - [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Сервис и ремонт лазеров CO₂](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/)
 
 #### Связанные статьи
 
@@ -31378,13 +31381,14 @@ Podobną rolę okablowania omawiamy w artykule [dlaczego mały przewód powoduje
 
 Znalezienie przerwy wyjaśnia objaw, a wymiana przewodu usuwa rozpoznane uszkodzenie. Dopiero poprawne ułożenie połączeń, złożenie elementów i ponowny test pozwalają ocenić rezultat wykonanej pracy. W Poznaniu potwierdziliśmy powrót prawidłowej reakcji na pedał po naprawie.
 
-Tak rozumiemy [diagnostykę i naprawę urządzeń laserowych](https://lasertechservice.pl/uslugi/): najpierw ustalić przyczynę, potem wykonać potrzebną pracę i sprawdzić wynik. Jeśli zgłaszasz podobny problem, opisz obserwowaną reakcję aparatu oraz okoliczności jej występowania. Taki opis pomaga rozpocząć rozmowę z serwisem, ale nie zastępuje badania urządzenia.
+Tak rozumiemy [serwis i diagnostyka laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/): najpierw ustalić przyczynę, potem wykonać potrzebną pracę i sprawdzić wynik. Jeśli zgłaszasz podobny problem, opisz obserwowaną reakcję aparatu oraz okoliczności jej występowania. Taki opis pomaga rozpocząć rozmowę z serwisem, ale nie zastępuje badania urządzenia.
 
 #### Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
 - [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Serwis i naprawa laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/)
 
 #### Powiązane realizacje
 
@@ -37904,13 +37908,14 @@ We discuss a similar wiring role in [why a small cable causes big problems](http
 
 Finding the break explains the symptom; replacing the wire addresses the identified damage. Correct routing, reassembly and repeat testing then allow the result to be assessed. In Poznań, we confirmed restored pedal response after repair.
 
-This is our approach to [laser equipment diagnostics and repair](https://lasertechservice.pl/en/services/): establish the cause, perform the necessary work and verify the result. When reporting a similar problem, describe the device’s response and when it occurs. This helps begin the service discussion but cannot replace examination of the device.
+This is our approach to [CO₂ laser service and diagnostics](https://lasertechservice.pl/en/services/co2-laser-service/): establish the cause, perform the necessary work and verify the result. When reporting a similar problem, describe the device’s response and when it occurs. This helps begin the service discussion but cannot replace examination of the device.
 
 #### Service offerings
 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
 - [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [CO₂ laser servicing and repair](https://lasertechservice.pl/en/services/co2-laser-service/)
 
 #### Related repairs
 
@@ -47656,13 +47661,14 @@ CO₂-аппарат в студии медицинской эстетики п�
 
 Обнаружение обрыва объясняет симптом. Замена устраняет выявленное повреждение. Правильная укладка проводки и сборка возвращают узлы в рабочее положение. Повторный тест показывает, восстановилась ли та функция, с которой обратился клиент. В Познани аппарат снова нормально реагировал на педаль после завершения этих этапов.
 
-Именно на такой последовательности строится [диагностика и ремонт лазерного оборудования](https://lasertechservice.pl/ru/uslugi/): установить причину, выполнить необходимую работу и проверить итог. Для обращения в сервис полезно описать, что делает аппарат при нажатии на педаль и когда возникает проблема. Наблюдения помогают начать поиск, а окончательный вывод появляется после проверки оборудования.
+Именно на такой последовательности строится [сервис и диагностика CO₂-лазеров](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/): установить причину, выполнить необходимую работу и проверить итог. Для обращения в сервис полезно описать, что делает аппарат при нажатии на педаль и когда возникает проблема. Наблюдения помогают начать поиск, а окончательный вывод появляется после проверки оборудования.
 
 #### Услуги сервиса
 
 - [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
 - [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Сервис и ремонт лазеров CO₂](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/)
 
 #### Связанные работы
 
