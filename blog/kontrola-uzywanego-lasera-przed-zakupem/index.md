@@ -8,7 +8,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/prov
 
 > Kupujesz używany laser kosmetyczny? Sprawdź jego stan techniczny przed zakupem. Laser Tech Service oferuje profesjonalną weryfikację urządzeń za 2 500 zł.
 
-Autor: Олександр Падалко
+Autor: Oleksandr Padalko
 
 Data publikacji: 2026-11-17
 

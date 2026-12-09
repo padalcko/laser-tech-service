@@ -8,7 +8,7 @@ Other language version: [Polski](https://lasertechservice.pl/blog/kontrola-uzywa
 
 > Buying a used aesthetic laser? Laser Tech Service offers professional equipment inspection and purchasing assistance for 2,500 PLN. Avoid costly hidden defects.
 
-Author: Олександр Падалко
+Author: Oleksandr Padalko
 
 Publication date: 2026-11-17
 

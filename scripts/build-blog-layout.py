@@ -10,8 +10,7 @@ ROOT=Path(__file__).resolve().parents[1]
 spec=importlib.util.spec_from_file_location('case_layout',ROOT/'scripts/build-case-layout.py')
 markup=importlib.util.module_from_spec(spec);spec.loader.exec_module(markup)
 Tree,Node,element=markup.Tree,markup.Node,markup.element
-AUTHOR={'@type':'Person','name':'Олександр Падалко','url':'https://raccoon-studio.com.ua/'}
-SIGNATURE='<div class="article-signature">Олександр Падалко<br /><a href="https://raccoon-studio.com.ua/" target="_blank" rel="noopener noreferrer">Raccoon Seo Studio</a><br />Wrocław, 2026</div>'
+SIGNATURE='<div class="article-signature">{name}<br /><a href="https://raccoon-studio.com.ua/" target="_blank" rel="noopener noreferrer">Raccoon Seo Studio</a><br />Wrocław, 2026</div>'
 REGISTRY=site_locales.load()
 ROUTES=site_locales.index(REGISTRY)
 BLOG_AUTHORS=json.loads((ROOT/'content/blog-authors.json').read_text())
@@ -23,7 +22,11 @@ def authorship(source):
  entry=BLOG_AUTHORS.get(group['id'],'oleksandr')
  key=entry.get('author','oleksandr') if isinstance(entry,dict) else entry
  assert key in ('dmytro','oleksandr'),group['id']
- if key=='oleksandr':return AUTHOR.copy(),SIGNATURE
+ if key=='oleksandr':
+  person=BLOG_AUTHORS['_people'][key];name=person['names'][lang]
+  about=next(page for page in REGISTRY['pages'] if page['id']=='about')['routes']
+  author={'@type':'Person','@id':person['@id'],'name':name,'url':REGISTRY['base_url']+about[lang]['url']+'#'+person['slug']}
+  return author,SIGNATURE.replace('{name}',escape(name))
  home=next(p for p in REGISTRY['pages'] if p['id']=='home')['routes'][lang]['url']
  url=REGISTRY['base_url']+home
  names=entry.get('names',{}) if isinstance(entry,dict) else {}

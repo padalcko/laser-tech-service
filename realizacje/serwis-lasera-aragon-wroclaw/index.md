@@ -8,7 +8,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 > Serwis lasera diodowego Aragon Beauty Planet we Wrocławiu. Wymiana filtra, wody chłodzącej i kontrola układu chłodzenia. Laser Tech Service.
 
-Autor: Олександр Падалко
+Autor: Oleksandr Padalko
 
 Data publikacji: 2026-11-21
 

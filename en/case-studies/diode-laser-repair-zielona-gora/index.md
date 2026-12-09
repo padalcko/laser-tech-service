@@ -63,7 +63,6 @@ This case demonstrates how a relatively small cooling system component can preve
 **Laser Tech Service provides on-site diagnostics, maintenance and repair of professional aesthetic lasers throughout Poland.**
 
 Phone: [+48 790 402 597](tel:+48790402597)
-[https://lasertechservice.pl/en/](https://lasertechservice.pl/en/)
 
 ## Service photos
 

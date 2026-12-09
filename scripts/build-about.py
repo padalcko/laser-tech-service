@@ -6,6 +6,7 @@ from pathlib import Path
 import site_locales as locales
 ROOT=locales.ROOT
 COPY=json.loads((ROOT/'content/about.json').read_text())
+PEOPLE=json.loads((ROOT/'content/blog-authors.json').read_text())['_people']
 IMAGES=json.loads((ROOT/'content/about-images.json').read_text())
 ROUTES={'pl':'/o-nas/','ru':'/ru/o-nas/','en':'/en/about-us/'}
 LABELS={'pl':('O nas','Strona główna','Wyróżnienie Laser Tech Service — 2026','Dla sieci i salonów','Blog'),'ru':('О нас','Главная','Награда Laser Tech Service — 2026','Для сетей и салонов','Блог'),'en':('About Us','Home','Laser Tech Service Recognition — 2026','For Chains & Salons','Blog')}
@@ -56,7 +57,7 @@ def render_main(lang):
     assets = {asset['slug']: asset for asset in IMAGES}
     for slug,idx in zip(section['image_order'],[k for k,x in enumerate(b) if x.startswith('**')]):
      asset = assets[slug]
-     name=b[idx].strip('*');body+=f'<article class="about-person" id="{e(slug)}" data-person="{slug}"><div class="about-portrait">{photo(asset,name)}</div><div class="about-person__body"><h3>{e(name)}</h3><p class="about-role">{e(b[idx+1])}</p>{paras([b[idx+2]])}</div></article>'
+     name=PEOPLE['oleksandr']['names'][lang] if slug==PEOPLE['oleksandr']['slug'] else b[idx].strip('*');body+=f'<article class="about-person" id="{e(slug)}" data-person="{slug}"><div class="about-portrait">{photo(asset,name)}</div><div class="about-person__body"><h3>{e(name)}</h3><p class="about-role">{e(b[idx+1])}</p>{paras([b[idx+2]])}</div></article>'
     body+='</div>'
    elif i==4:
     body+=f'<p class="about-statement">{e(field(b,"Statement"))}</p>'+paras(b[b.index('Body:')+1:])
@@ -104,6 +105,8 @@ def build(check=False):
   head=re.sub(r'<meta property="og:locale:alternate"[^>]*>','',head)
   head+=''.join(f'<meta property="og:locale:alternate" content="{v}" />\n' for l,v in {'pl':'pl_PL','ru':'ru_RU','en':'en_GB'}.items() if l!=lang)
   schemas=[{'@context':'https://schema.org','@type':'AboutPage','@id':canonical+'#webpage','name':h1,'description':desc,'url':canonical,'inLanguage':lang,'isPartOf':{'@id':base+'/#website'},'about':{'@id':base+'/#organization'},'breadcrumb':{'@id':canonical+'#breadcrumb'}}, {'@context':'https://schema.org','@type':'BreadcrumbList','@id':canonical+'#breadcrumb','itemListElement':[{'@type':'ListItem','position':1,'name':LABELS[lang][1],'item':base+route('home',lang)},{'@type':'ListItem','position':2,'name':LABELS[lang][0],'item':canonical}]}]
+  person=PEOPLE['oleksandr']
+  schemas.append({'@context':'https://schema.org','@type':'Person','@id':person['@id'],'name':person['names'][lang],'url':canonical+'#'+person['slug']})
   head=re.sub(r'<script type="application/ld\+json">.*?</script>','',head,flags=re.S)
   head+=''.join('<script type="application/ld+json">\n'+json.dumps(s,ensure_ascii=False,indent=2)+'\n</script>\n' for s in schemas)
   head=head.replace('<link rel="stylesheet" href="/css/partnerzy.css" />','<link rel="stylesheet" href="/css/about.css" />').replace('<link rel="stylesheet" href="/css/blog.css" />','')

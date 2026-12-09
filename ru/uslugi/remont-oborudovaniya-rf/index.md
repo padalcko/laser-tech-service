@@ -113,7 +113,7 @@
 
 Головка RF Alma Accent: документированный ремонт системы охлаждения.
 
-[Описание ремонта на польском](https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/)
+[Подробнее о ремонте Alma Accent](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/)
 
 ## Связанные услуги и материалы
 
@@ -173,3 +173,7 @@
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 - [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/)
 - [Восстановление головок и манипул лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+
+## Связанные работы
+
+- [Ремонт Alma Accent — замена шланга системы охлаждения RF-манипулы](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/)

@@ -57,7 +57,9 @@ Minimizing Codex credit and token consumption is mandatory.
 Every new or modified public page must receive applicable SEO through the existing templates and generators:
 
 - Unique localized title and meta description, one meaningful H1, logical H2/H3 hierarchy and semantic HTML.
-- Self-referencing canonical for indexable pages, correct `lang`, reciprocal hreflang for existing translations and x-default according to existing conventions.
+- Self-referencing canonical for indexable pages, correct `lang`, reciprocal hreflang for existing translations using only `pl`, `ru`, `en` and `x-default`; x-default points to the corresponding published Polish page. Keep HTML and sitemap alternatives consistent; regional codes in other settings remain unchanged.
+- Sitemap lastmod uses an explicit substantive content update, then publication date, then a verified substantive source-content change in Git. Never use build dates, generation dates or unverified file mtime; omit lastmod when no reliable date exists.
+- Internal editorial and case links point to the existing corresponding language version.
 - Appropriate robots directives, Open Graph and Twitter Card metadata, localized breadcrumbs, meaningful internal links and descriptive alt attributes where images exist.
 - Stable descriptive URLs, correct publication/modification dates and preservation of existing public routes.
 - Automatic sitemap inclusion for eligible pages and participation in applicable localized catalogs, blog/case listings, existing RSS feeds, translation groups and internal publication references through existing sources and registries.
@@ -82,7 +84,7 @@ Distinguish confirmed facts, possible causes, manufacturer requirements, general
 
 Use the existing JSON-LD architecture for every new or modified public page. Apply only relevant existing types, such as Organization, LocalBusiness, WebSite, WebPage, Service, Article/BlogPosting, Person, BreadcrumbList and FAQPage; do not add every type indiscriminately.
 
-Use stable existing `@id` values and preserve relationships between author, publisher, organization, services and pages. Preserve existing organization and author entities without duplicates. Structured data must match visible content, including FAQPage questions and answers. Do not invent ratings, reviews, prices, author qualifications, images or service results. Reuse existing generators and shared components; ordinary publications require no separate structured-data audit.
+Use centralized author data and localized names (Oleksandr Padalko in PL/EN, Александр Падалко in RU), with one stable Person `@id` across languages. Use stable existing `@id` values and preserve relationships between author, publisher, organization, services and pages. Preserve existing organization and author entities without duplicates. Structured data must match visible content, including FAQPage questions and answers. Do not invent ratings, reviews, prices, author qualifications, images or service results. Reuse existing generators and shared components; ordinary publications require no separate structured-data audit.
 
 ## Mandatory editorial standards
 
@@ -191,6 +193,7 @@ These rules are mandatory and must be followed whenever new editorial content is
 - Do not manually duplicate generated content or create additional AI file formats without explicit permission.
 - For case studies, preserve the confirmed city, device, manufacturer/model when known, symptom, fault, performed work, result, publication date, repair date when known and related services. Preserve stable identifiers. Do not invent facts to populate fields; unknown values remain unknown.
 
+- Не додавайте сирі службові URL чи метадані до основного тексту реалізацій; штатні CTA та змістовні посилання зберігайте.
 - Генеруйте AI-файли з канонічного HTML, чинного реєстру маршрутів і спільних структурованих джерел. Виправляйте генератор або джерело замість ручного редагування згенерованих файлів.
 - Виключайте CTA, контакти, форми, рекламу, навігацію та службові блоки з технічних полів. Дані реалізації мають описувати фактичне місце виконання робіт, причину звернення, виконані роботи й результат, якщо ці відомості підтверджено. Невідомі значення залишайте порожніми.
 - Узгоджуйте зміст локалізацій за чинним ID групи перекладів. Використовуйте однакову технічну термінологію й однакові семантичні зв’язки з послугами у PL, RU та EN. Зберігайте оригінальні назви моделей, повідомлення, коди, URL та ID.

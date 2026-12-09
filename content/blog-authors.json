@@ -138,5 +138,16 @@
       "ru": "08.12.2026",
       "en": "08.12.2026"
     }
+  },
+  "_people": {
+    "oleksandr": {
+      "names": {
+        "pl": "Oleksandr Padalko",
+        "ru": "Александр Падалко",
+        "en": "Oleksandr Padalko"
+      },
+      "@id": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+      "slug": "oleksandr-padalko"
+    }
   }
 }

@@ -8,7 +8,7 @@ Other language version: [Polski](https://lasertechservice.pl/blog/dlaczego-regul
 
 > Discover how PURE STUDIO Wrocław approaches diode laser maintenance, optical cleaning and laser output verification.
 
-Author: Олександр Падалко
+Author: Oleksandr Padalko
 
 Publication date: 2026-11-10
 

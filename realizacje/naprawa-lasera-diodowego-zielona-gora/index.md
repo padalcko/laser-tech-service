@@ -59,7 +59,6 @@ Ten przypadek pokazuje, że nawet niewielki element układu chłodzenia może za
 **Laser Tech Service wykonuje diagnostykę, naprawy i konserwację laserów kosmetologicznych na terenie Polski, również z dojazdem do klienta.**
 
 Kontakt: [+48 790 402 597](tel:+48790402597)
-[https://lasertechservice.pl/](https://lasertechservice.pl/)
 
 ## Zdjęcia z serwisu
 

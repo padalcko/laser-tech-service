@@ -45,11 +45,41 @@ def index(data):
 
 
 def alternates(group, base):
-    tags = group.get('hreflang', {})
-    result = {tags.get(lang, lang): base + url for lang, url in published(group).items()}
+    result = {lang: base + url for lang, url in published(group).items()}
     if group['x_default'] is not None:
         result['x-default'] = base + group['x_default']
     return result
+
+
+def refresh_hreflang():
+    """The registry owns reciprocal, published language alternatives."""
+    from public_site import public_files, route, BASE, Page
+    from html import escape
+    lookup = index(load())
+    for rel in public_files():
+        if rel.suffix not in ('.html', '.htm'):
+            continue
+        source = (ROOT / rel).read_text()
+        updated = source
+        entry = lookup.get(route(rel))
+        if entry and entry[2] == 'published' and dict(Page(source).alternates) != alternates(entry[0], BASE):
+            links = '\n'.join(f'<link rel="alternate" hreflang="{lang}" href="{escape(url, quote=True)}" />'
+                              for lang, url in alternates(entry[0], BASE).items())
+            pattern = r'<link\b[^>]*\bhreflang=["\'][^"\']+["\'][^>]*>'
+            existing = re.findall(pattern, updated)
+            if existing:
+                updated = updated.replace(existing[0], links, 1)
+                # Remove old peers without matching the newly inserted links.
+                before, after = updated.split(links, 1)
+                updated = before + links + re.sub(pattern, '', after)
+            else:
+                updated = updated.replace('</head>', links + '\n</head>', 1)
+        # Scope normalization strictly to hreflang attributes, including
+        # unregistered public pages. Other regional settings are untouched.
+        updated = re.sub(r'(\bhreflang=["\'])(pl-PL|ru-RU|en-GB|en-US)(["\'])',
+                         lambda m: m[1] + m[2].split('-')[0] + m[3], updated)
+        if updated != source:
+            (ROOT / rel).write_text(updated)
 
 
 def resolve(routes, data):
@@ -113,6 +143,7 @@ def refresh_sitemap():
     old = ET.parse(path)
     previous = {e.findtext(f'{{{ns}}}loc'): e.findtext(f'{{{ns}}}lastmod') for e in old.getroot()}
     dates, pages = {}, {}
+    registered = index(load())
 
     def valid(value):
         from datetime import date
@@ -133,14 +164,16 @@ def refresh_sitemap():
         def git(*args):
             result = subprocess.run(['git', *args], cwd=ROOT, capture_output=True, text=True)
             return result.stdout if result.returncode == 0 else ''
-        row = git('log', '-1', '--format=%H %cs', '--', str(rel)).split()
-        if len(row) != 2:
-            return None
-        revision, day = row
-        committed = content(git('show', f'{revision}:{rel}'))
-        parent = content(git('show', f'{revision}^:{rel}'))
-        if committed and committed == content(source) and committed != parent:
-            return valid(day)
+        rows = git('log', '--format=%H %cd', '--date=short', '--', str(rel)).splitlines()
+        current = content(source)
+        for row in rows:
+            revision, day = row.split()
+            committed = content(git('show', f'{revision}:{rel}'))
+            if not committed or committed != current:
+                return None  # Uncommitted substantive content has no Git date.
+            parent = content(git('show', f'{revision}^:{rel}'))
+            if committed != parent:
+                return valid(day)
         return None
 
     for rel in public_files():
@@ -155,7 +188,7 @@ def refresh_sitemap():
         def collect(value):
             if isinstance(value, dict):
                 # Ignore dates on related entities and reviews.
-                if value.get('@type') in ('WebPage', 'Article', 'BlogPosting', 'CollectionPage'):
+                if value.get('@type') in ('WebPage', 'AboutPage', 'Article', 'BlogPosting', 'CollectionPage'):
                     structured.extend(filter(None, (valid(value.get('dateModified')), valid(value.get('datePublished')))))
                 for child in value.values(): collect(child)
             elif isinstance(value, list):
@@ -166,13 +199,15 @@ def refresh_sitemap():
     # Catalog changes include additions/updates to their canonical descendants.
     for url in pages:
         children = [day for child, day in dates.items() if child != url and child.startswith(url) and day]
-        if children and url != BASE + '/' and len(url.removeprefix(BASE).strip('/').split('/')) <= (2 if '/en/' in url or '/ru/' in url else 1):
+        if children and registered.get(url.removeprefix(BASE), ({},))[0].get('type') in ('services', 'blog', 'case-studies', 'brands'):
             dates[url] = max(children + ([dates[url]] if dates[url] else []))
     tree = ET.Element(f'{{{ns}}}urlset')
     for url, page in sorted(pages.items()):
         entry = ET.SubElement(tree, f'{{{ns}}}url')
         ET.SubElement(entry, f'{{{ns}}}loc').text = url
-        if dates[url]: ET.SubElement(entry, f'{{{ns}}}lastmod').text = dates[url]
+        if dates[url]:
+            ET.SubElement(entry, f'{{{ns}}}lastmod').text = dates[url]
+            if not previous.get(url): print(f'Added content lastmod: {url} {dates[url]}')
         for lang, href in page.alternates:
             ET.SubElement(entry, f'{{{xhtml}}}link', rel='alternate', hreflang=lang, href=href)
     ET.indent(tree, space='  ')
@@ -181,4 +216,5 @@ def refresh_sitemap():
 
 
 if __name__ == '__main__':
+    refresh_hreflang()
     refresh_sitemap()

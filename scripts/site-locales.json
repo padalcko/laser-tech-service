@@ -1360,11 +1360,6 @@
       "id": "realizacje:wymiana-spalonej-diody-laserowej",
       "type": "case-study",
       "x_default": "/realizacje/wymiana-spalonej-diody-laserowej/",
-      "hreflang": {
-        "pl": "pl-PL",
-        "ru": "ru-RU",
-        "en": "en"
-      },
       "routes": {
         "pl": {
           "url": "/realizacje/wymiana-spalonej-diody-laserowej/",
@@ -1389,11 +1384,6 @@
       "id": "blog:spalona-dioda-laserowa-naprawa-glowicy",
       "type": "article",
       "x_default": "/blog/spalona-dioda-laserowa-naprawa-glowicy/",
-      "hreflang": {
-        "pl": "pl-PL",
-        "ru": "ru-RU",
-        "en": "en"
-      },
       "routes": {
         "pl": {
           "url": "/blog/spalona-dioda-laserowa-naprawa-glowicy/",
@@ -1800,11 +1790,6 @@
       "id": "blog:pomiar-mocy-lasera-laserpoint",
       "type": "article",
       "x_default": "/blog/pomiar-mocy-lasera-laserpoint/",
-      "hreflang": {
-        "pl": "pl-PL",
-        "ru": "ru-RU",
-        "en": "en"
-      },
       "routes": {
         "pl": {
           "url": "/blog/pomiar-mocy-lasera-laserpoint/",
@@ -1886,11 +1871,6 @@
       "id": "realizacje:naprawa-lasera-diodowego-zielona-gora",
       "type": "case-study",
       "x_default": "/realizacje/naprawa-lasera-diodowego-zielona-gora/",
-      "hreflang": {
-        "pl": "pl-PL",
-        "ru": "ru",
-        "en": "en"
-      },
       "routes": {
         "pl": {
           "url": "/realizacje/naprawa-lasera-diodowego-zielona-gora/",
@@ -1910,11 +1890,6 @@
       "id": "blog:laser-nie-dziala-czujnik-przeplywu-wody",
       "type": "article",
       "x_default": "/blog/laser-nie-dziala-czujnik-przeplywu-wody/",
-      "hreflang": {
-        "pl": "pl-PL",
-        "ru": "ru",
-        "en": "en"
-      },
       "routes": {
         "pl": {
           "url": "/blog/laser-nie-dziala-czujnik-przeplywu-wody/",
@@ -1934,9 +1909,6 @@
       "id": "realizacje:serwis-lasera-aragon-wroclaw",
       "type": "case-study",
       "x_default": "/realizacje/serwis-lasera-aragon-wroclaw/",
-      "hreflang": {
-        "pl": "pl-PL"
-      },
       "routes": {
         "pl": {
           "url": "/realizacje/serwis-lasera-aragon-wroclaw/",
@@ -1957,9 +1929,6 @@
       "id": "blog:filtr-chlodzenia-lasera-diodowego",
       "type": "article",
       "x_default": "/blog/filtr-chlodzenia-lasera-diodowego/",
-      "hreflang": {
-        "pl": "pl-PL"
-      },
       "routes": {
         "pl": {
           "url": "/blog/filtr-chlodzenia-lasera-diodowego/",
@@ -1979,9 +1948,6 @@
       "id": "blog:przeglad-techniczny-lasera-diodowego-checklista",
       "type": "article",
       "x_default": "/blog/przeglad-techniczny-lasera-diodowego-checklista/",
-      "hreflang": {
-        "pl": "pl-PL"
-      },
       "routes": {
         "pl": {
           "url": "/blog/przeglad-techniczny-lasera-diodowego-checklista/",
@@ -2001,9 +1967,6 @@
       "id": "blog:jaka-woda-do-lasera-diodowego",
       "type": "article",
       "x_default": "/blog/jaka-woda-do-lasera-diodowego/",
-      "hreflang": {
-        "pl": "pl-PL"
-      },
       "routes": {
         "pl": {
           "url": "/blog/jaka-woda-do-lasera-diodowego/",
@@ -2036,11 +1999,6 @@
           "url": "/en/blog/laser-handpiece-cleaning/",
           "status": "published"
         }
-      },
-      "hreflang": {
-        "pl": "pl-PL",
-        "ru": "ru-RU",
-        "en": "en"
       }
     },
     {
@@ -2060,11 +2018,6 @@
           "url": "/en/blog/laser-hair-removal-maintenance-schedule/",
           "status": "published"
         }
-      },
-      "hreflang": {
-        "pl": "pl-PL",
-        "ru": "ru-RU",
-        "en": "en"
       }
     },
     {
@@ -2084,11 +2037,6 @@
           "url": "/en/blog/laser-cooling-system-and-hair-removal-performance/",
           "status": "published"
         }
-      },
-      "hreflang": {
-        "pl": "pl-PL",
-        "ru": "ru-RU",
-        "en": "en"
       }
     },
     {

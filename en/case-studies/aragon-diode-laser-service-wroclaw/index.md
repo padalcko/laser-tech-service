@@ -8,7 +8,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/serwis-l
 
 > Aragon Beauty Planet diode laser maintenance in Wrocław. Cooling filter replacement, coolant renewal and cooling system inspection.
 
-Author: Олександр Падалко
+Author: Oleksandr Padalko
 
 Publication date: 2026-11-21
 

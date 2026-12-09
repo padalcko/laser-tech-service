@@ -8,7 +8,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 > Wymiana łożyska wentylatora lasera Primelase HR Excellence, czyszczenie chłodnicy i kompleksowy przegląd techniczny we Wrocławiu.
 
-Autor: Олександр Падалко
+Autor: Oleksandr Padalko
 
 Data publikacji: 2026-11-25
 

@@ -8,7 +8,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/poch
 
 > PURE STUDIO Wrocław pokazuje, dlaczego konserwacja lasera, czyszczenie optyki i pomiar mocy mają znaczenie dla pracy salonu.
 
-Autor: Олександр Падалко
+Autor: Oleksandr Padalko
 
 Data publikacji: 2026-11-10
 

@@ -6,8 +6,44 @@ from html.parser import HTMLParser
 from html import escape, unescape
 from pathlib import Path
 import site_locales
-import re, argparse
+import re, argparse, json
 ROOT = Path(__file__).resolve().parents[1]
+AUTHOR_PERSON = json.loads((ROOT / 'content/blog-authors.json').read_text())['_people']['oleksandr']
+AUTHOR_NAMES = set(AUTHOR_PERSON['names'].values()) | {'Олександр Падалко'}
+
+def normalize_author(source, lang):
+    """Normalize existing authorship only; never add a visible case byline."""
+    name = AUTHOR_PERSON['names'][lang]
+    about = next(g for g in site_locales.load()['pages'] if g['id'] == 'about')
+    profile = 'https://lasertechservice.pl' + about['routes'][lang]['url'] + '#' + AUTHOR_PERSON['slug']
+    authored = False
+    def schema(match):
+        nonlocal authored
+        data = json.loads(match[1])
+        changed = False
+        def visit(node):
+            nonlocal authored, changed
+            if isinstance(node, dict):
+                author = node.get('author')
+                if isinstance(author, dict) and author.get('@type') == 'Person' and author.get('name') in AUTHOR_NAMES:
+                    authored = True
+                if node.get('@type') == 'Person' and node.get('name') in AUTHOR_NAMES:
+                    values = {'name': name, '@id': AUTHOR_PERSON['@id'], 'url': profile}
+                    if any(node.get(k) != v for k, v in values.items()):
+                        node.update(values)
+                        changed = True
+                for child in node.values(): visit(child)
+            elif isinstance(node, list):
+                for child in node: visit(child)
+        visit(data)
+        return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False, indent=2) + '</script>' if changed else match[0]
+    source = re.sub(r'<script\b[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', schema, source, flags=re.S)
+    if authored:
+        source = re.sub(r'<meta\b[^>]*name="author"[^>]*>', '<meta name="author" content="' + escape(name) + '" />', source)
+        def signature(match):
+            return re.sub('|'.join(re.escape(n) for n in AUTHOR_NAMES), name, match[0])
+        source = re.sub(r'<div class="article-signature"[^>]*>.*?</div>', signature, source, flags=re.S)
+    return source
 VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
 class Node:
     def __init__(self, tag='', attrs=(), raw='', parent=None):
@@ -101,7 +137,7 @@ def run():
     en=next(p for p in (ROOT/'en/case-studies').glob('*/index.html') if 'pharaon' in str(p));refs['en']=en.read_text()
     changed=[]
     for p in paths():
-        source=p.read_text();lang=re.search(r'<html[^>]*lang="([^"]+)"',source).group(1);updated=transform(source,refs[lang])
+        source=p.read_text();lang=re.search(r'<html[^>]*lang="([^"]+)"',source).group(1);updated=transform(normalize_author(source,lang),refs[lang])
         if source!=updated:
             changed.append(str(p.relative_to(ROOT)))
             if not args.check:p.write_text(updated)

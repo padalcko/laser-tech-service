@@ -8,7 +8,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/beau
 
 > Beauty Planet 3D Contour – co potrafi urządzenie 5 w 1, jakie technologie oferuje, jakie ma znaczenie dla gabinetu i co zrobić w przypadku awarii vacuum lub RF.
 
-Autor: Олександр Падалко
+Autor: Oleksandr Padalko
 
 Data publikacji: 2026-09-14
 

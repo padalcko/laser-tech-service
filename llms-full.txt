@@ -5928,7 +5928,7 @@ Laser Tech Service выполняет профессиональную диаг�
 
 Головка RF Alma Accent: документированный ремонт системы охлаждения.
 
-[Описание ремонта на польском](https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/)
+[Подробнее о ремонте Alma Accent](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/)
 
 #### Связанные услуги и материалы
 
@@ -5988,6 +5988,10 @@ Laser Tech Service выполняет профессиональную диаг�
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 - [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/)
 - [Восстановление головок и манипул лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+
+#### Связанные работы
+
+- [Ремонт Alma Accent — замена шланга системы охлаждения RF-манипулы](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/)
 
 ### Ремонт сенсорных экранов и панелей управления
 
@@ -12535,7 +12539,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/serwis-l
 
 > Aragon Beauty Planet diode laser maintenance in Wrocław. Cooling filter replacement, coolant renewal and cooling system inspection.
 
-Author: Олександр Падалко
+Author: Oleksandr Padalko
 
 Publication date: 2026-11-21
 
@@ -14019,7 +14023,6 @@ This case demonstrates how a relatively small cooling system component can preve
 **Laser Tech Service provides on-site diagnostics, maintenance and repair of professional aesthetic lasers throughout Poland.**
 
 Phone: [+48 790 402 597](tel:+48790402597)
-[https://lasertechservice.pl/en/](https://lasertechservice.pl/en/)
 
 #### Service photos
 
@@ -16550,7 +16553,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-
 
 > Cooling fan bearing replacement, radiator cleaning and comprehensive maintenance of a Primelase HR Excellence diode laser in Wrocław.
 
-Author: Олександр Падалко
+Author: Oleksandr Padalko
 
 Publication date: 2026-11-25
 
@@ -18128,7 +18131,6 @@ Ten przypadek pokazuje, że nawet niewielki element układu chłodzenia może za
 **Laser Tech Service wykonuje diagnostykę, naprawy i konserwację laserów kosmetologicznych na terenie Polski, również z dojazdem do klienta.**
 
 Kontakt: [+48 790 402 597](tel:+48790402597)
-[https://lasertechservice.pl/](https://lasertechservice.pl/)
 
 #### Zdjęcia z serwisu
 
@@ -19026,7 +19028,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 > Wymiana łożyska wentylatora lasera Primelase HR Excellence, czyszczenie chłodnicy i kompleksowy przegląd techniczny we Wrocławiu.
 
-Autor: Олександр Падалко
+Autor: Oleksandr Padalko
 
 Data publikacji: 2026-11-25
 
@@ -20623,7 +20625,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 > Serwis lasera diodowego Aragon Beauty Planet we Wrocławiu. Wymiana filtra, wody chłodzącej i kontrola układu chłodzenia. Laser Tech Service.
 
-Autor: Олександр Падалко
+Autor: Oleksandr Padalko
 
 Data publikacji: 2026-11-21
 
@@ -23425,7 +23427,7 @@ Laser Tech Service выполняет диагностику, ремонт и т
 
 > Обслуживание диодного лазера Aragon Beauty Planet во Вроцлаве. Замена фильтра, охлаждающей воды и проверка системы охлаждения.
 
-Автор: Олександр Падалко
+Автор: Александр Падалко
 
 Дата публикации: 2026-11-21
 
@@ -24250,7 +24252,6 @@ Pharaon 1470 · LSO Medical · Denica · Wrocław
 **Laser Tech Service выполняет выездную диагностику, ремонт и техническое обслуживание косметологических лазеров по всей Польше.**
 
 Телефон: [+48 790 402 597](tel:+48790402597)
-[https://lasertechservice.pl/ru/](https://lasertechservice.pl/ru/)
 
 #### Фотографии ремонта
 
@@ -25267,7 +25268,7 @@ Unique Light System E808
 
 > Замена подшипника вентилятора Primelase HR Excellence, очистка радиатора и полное техническое обслуживание лазера во Вроцлаве.
 
-Автор: Олександр Падалко
+Автор: Александр Падалко
 
 Дата публикации: 2026-11-25
 
@@ -27425,7 +27426,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/beau
 
 > Beauty Planet 3D Contour – co potrafi urządzenie 5 w 1, jakie technologie oferuje, jakie ma znaczenie dla gabinetu i co zrobić w przypadku awarii vacuum lub RF.
 
-Autor: Олександр Падалко
+Autor: Oleksandr Padalko
 
 Data publikacji: 2026-09-14
 
@@ -28883,7 +28884,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/poch
 
 > PURE STUDIO Wrocław pokazuje, dlaczego konserwacja lasera, czyszczenie optyki i pomiar mocy mają znaczenie dla pracy salonu.
 
-Autor: Олександр Падалко
+Autor: Oleksandr Padalko
 
 Data publikacji: 2026-11-10
 
@@ -29170,7 +29171,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/poch
 
 > Dlaczego profesjonalny serwis urządzeń kosmetycznych ma znaczenie? Gwarancja, szybki dojazd, dokumentacja napraw, historia serwisowa i większa wartość urządzenia.
 
-Autor: Олександр Падалко
+Autor: Oleksandr Padalko
 
 Data publikacji: 2026-09-08
 
@@ -30216,7 +30217,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/kak-
 
 > Planujesz zakup używanego lasera do depilacji? Sprawdź stan diody, historię serwisową i koszty napraw. Porady Laser Tech Service i oferty LTS Market.
 
-Autor: Олександр Падалко
+Autor: Oleksandr Padalko
 
 Zakup urządzenia do gabinetu w Polsce to poważna inwestycja. Używany laser może pomóc uruchomić salon lub rozszerzyć ofertę, ale niska cena nie zawsze oznacza oszczędność. Przed decyzją trzeba sprawdzić stan techniczny, dokumenty i koszty dalszej eksploatacji. Ten poradnik prowadzi od oceny ogłoszenia do niezależnej diagnostyki i porównania sposobów finansowania.
 
@@ -30914,7 +30915,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/prov
 
 > Kupujesz używany laser kosmetyczny? Sprawdź jego stan techniczny przed zakupem. Laser Tech Service oferuje profesjonalną weryfikację urządzeń za 2 500 zł.
 
-Autor: Олександр Падалко
+Autor: Oleksandr Padalko
 
 Data publikacji: 2026-11-17
 
@@ -31685,7 +31686,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/lase
 
 > Laser Tech Service otrzymał nagrodę Złota Firma 2026. Dziękujemy za zaufanie do naszego serwisu laserów i urządzeń kosmetycznych we Wrocławiu i całej Polsce.
 
-Autor: Олександр Падалко
+Autor: Oleksandr Padalko
 
 Data publikacji: 2026-10-02
 
@@ -35598,7 +35599,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/poch
 
 > Kupujesz używany laser diodowy? Sprawdź, dlaczego historia serwisowa, dokumentacja urządzenia i późniejsze wsparcie techniczne są ważniejsze niż sama niska cena.
 
-Autor: Олександр Падалко
+Autor: Oleksandr Padalko
 
 Data publikacji: 2026-09-09
 
@@ -37326,7 +37327,7 @@ Other language version: [Polski](https://lasertechservice.pl/blog/beauty-planet-
 
 > Beauty Planet 3D Contour – the capabilities of this 5-in-1 device, its technologies, its role in a clinic and what to do if vacuum or RF fails.
 
-Author: Олександр Падалко
+Author: Oleksandr Padalko
 
 Publication date: 2026-09-14
 
@@ -40721,7 +40722,7 @@ Other language version: [Polski](https://lasertechservice.pl/blog/jak-kupic-uzyw
 
 > Planning to buy a used hair removal laser? Check diode condition, service history and repair costs. Guidance from Laser Tech Service and LTS Market listings.
 
-Author: Олександр Падалко
+Author: Oleksandr Padalko
 
 Buying equipment for a clinic in Poland is a substantial investment. A used laser can help launch a business or expand its services, but a low price does not always mean a saving. Technical condition, documents and future running costs need checking before a decision. This guide covers assessing a listing, independent diagnostics and comparing financing options.
 
@@ -42582,7 +42583,7 @@ Other language version: [Polski](https://lasertechservice.pl/blog/laser-tech-ser
 
 > Laser Tech Service has received the Złota Firma 2026 award. Thank you for trusting our laser and aesthetic equipment servicing in Wrocław and throughout Poland.
 
-Author: Олександр Падалко
+Author: Oleksandr Padalko
 
 Publication date: 2026-10-02
 
@@ -43710,7 +43711,7 @@ Other language version: [Polski](https://lasertechservice.pl/blog/dlaczego-warto
 
 > Why does professional aesthetic equipment servicing matter? Repair warranties, on-site visits, repair documentation, service history and equipment value.
 
-Author: Олександр Падалко
+Author: Oleksandr Padalko
 
 Publication date: 2026-09-08
 
@@ -45236,7 +45237,7 @@ Other language version: [Polski](https://lasertechservice.pl/blog/kontrola-uzywa
 
 > Buying a used aesthetic laser? Laser Tech Service offers professional equipment inspection and purchasing assistance for 2,500 PLN. Avoid costly hidden defects.
 
-Author: Олександр Падалко
+Author: Oleksandr Padalko
 
 Publication date: 2026-11-17
 
@@ -45385,7 +45386,7 @@ Other language version: [Polski](https://lasertechservice.pl/blog/uzywany-laser-
 
 > Buying a used diode laser? Learn why service history, documentation and continuing technical support matter more than a low price alone.
 
-Author: Олександр Падалко
+Author: Oleksandr Padalko
 
 Publication date: 2026-09-09
 
@@ -46530,7 +46531,7 @@ Other language version: [Polski](https://lasertechservice.pl/blog/dlaczego-regul
 
 > Discover how PURE STUDIO Wrocław approaches diode laser maintenance, optical cleaning and laser output verification.
 
-Author: Олександр Падалко
+Author: Oleksandr Padalko
 
 Publication date: 2026-11-10
 
@@ -46983,7 +46984,7 @@ Laser Tech Service занимается диагностикой, обслужи
 
 > Beauty Planet 3D Contour — что умеет аппарат 5 в 1, какие технологии объединяет, чем полезен для салона и что делать при неисправности vacuum или RF.
 
-Автор: Олександр Падалко
+Автор: Александр Падалко
 
 Дата публикации: 2026-09-14
 
@@ -49081,7 +49082,7 @@ Laser Tech Service выполняет профессиональную диаг�
 
 > Покупаете б/у лазер в Польше? Узнайте, как проверить диод, охлаждение и историю ремонта, сравнить расходы и заказать диагностику в Laser Tech Service.
 
-Автор: Олександр Падалко
+Автор: Александр Падалко
 
 Оборудование для косметологического бизнеса в Польше требует серьёзных вложений. Подержанный лазер может подойти для нового салона или расширения услуг, однако низкая цена не всегда означает экономию. До покупки важно разобраться в техническом состоянии, документах и будущих расходах. Здесь собраны вопросы к продавцу, направления независимой проверки и принципы сравнения вариантов финансирования.
 
@@ -49505,7 +49506,7 @@ Laser Tech Service занимается диагностикой, обслужи
 
 > Laser Tech Service получил награду Złota Firma 2026. Спасибо за доверие к нашему сервису лазеров и косметологического оборудования во Вроцлаве и по всей Польше.
 
-Автор: Олександр Падалко
+Автор: Александр Падалко
 
 Дата публикации: 2026-10-02
 
@@ -52935,7 +52936,7 @@ Laser Tech Service занимается диагностикой, ремонто
 
 > Почему профессиональный сервис косметологического оборудования имеет значение: гарантия, быстрый выезд, документация ремонта, сервисная история и сохранение стоимости оборудования.
 
-Автор: Олександр Падалко
+Автор: Александр Падалко
 
 Дата публикации: 2026-09-08
 
@@ -53093,7 +53094,7 @@ Laser Tech Service занимается диагностикой, ремонто
 
 > На примере PURE STUDIO во Вроцлаве рассказываем о профилактике диодных лазеров, очистке оптики и контроле мощности.
 
-Автор: Олександр Падалко
+Автор: Александр Падалко
 
 Дата публикации: 2026-11-10
 
@@ -53220,7 +53221,7 @@ Laser Tech Service выполняет диагностику, ремонт, во
 
 > Покупаете подержанный диодный лазер? Объясняем, почему история обслуживания, техническое состояние и дальнейшая сервисная поддержка важнее одной только низкой цены.
 
-Автор: Олександр Падалко
+Автор: Александр Падалко
 
 Дата публикации: 2026-09-09
 
@@ -53756,7 +53757,7 @@ Laser Tech Service выполняет диагностику, ремонт, за
 
 > Покупаете подержанный косметологический лазер? Laser Tech Service проверит техническое состояние аппарата и поможет избежать дорогостоящего ремонта. Цена 2 500 zł.
 
-Автор: Олександр Падалко
+Автор: Александр Падалко
 
 Дата публикации: 2026-11-17
 
