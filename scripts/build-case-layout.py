@@ -49,6 +49,8 @@ def paths():
 RESULT=re.compile(r'^(rezultat|wynik|efekt|podsumowanie|result|outcome|summary|результат|итог)',re.I)
 def transform(source,reference):
     match=re.search(r'<main\b.*?</main>',source,re.S);tree=Tree(match.group()); main=tree.root.all(tag='main')[0]
+    if re.search(r'(?:Meta title|Meta description|Tytuł karty|Opis karty|Card title|Card description):', main.text(), re.I):
+        raise ValueError('Case metadata must be stored outside visible main content')
     if main.attrs.get('data-case-layout')=='pharaon':return source
     main.set('data-case-layout','pharaon')
     for n in main.all('case-photo--compact'):

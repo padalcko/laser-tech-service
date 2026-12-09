@@ -1,6 +1,6 @@
 # LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław
 
-HTML source: [LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław](https://lasertechservice.pl/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/)
+HTML source: [LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)
 
 Language: English
 

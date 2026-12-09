@@ -17,12 +17,13 @@ PAGE_HEAD = re.compile(
 )
 
 
-def brand_cards(brands, route, base):
+def brand_cards(brands, route, base, lang):
     cards, items = [], []
     for position, brand in enumerate(brands, 1):
         name, asset = escape(brand['name']), escape(brand['asset'])
         label = f'<span class="brand-card__name">{name}</span>'
-        image = f'<span class="brand-card__media"><img src="{asset}" width="320" height="120" alt="" loading="lazy" decoding="async"></span>'
+        alt = escape(brand.get('alt', {}).get(lang, ''), quote=True)
+        image = f'<span class="brand-card__media"><img src="{asset}" width="320" height="120" alt="{alt}" loading="lazy" decoding="async"></span>'
         item = {'@type': 'Brand', 'name': brand['name']}
         target = route(brand['landingGroup']) if brand.get('landingGroup') else None
         if target:
@@ -201,7 +202,7 @@ def build():
             return locales.published(groups[group_id]).get(lang)
 
         copy = data['localizations'][lang]
-        cards, items = brand_cards(brands, route, base)
+        cards, items = brand_cards(brands, route, base, lang)
         main = render_main(lang, copy, brands, cards, route, data['relatedGroups'])
         meta = metadata(group, lang, copy, data, items, base, route('home'))
         shell = (root / route('kontakt').lstrip('/') / 'index.html').read_text()

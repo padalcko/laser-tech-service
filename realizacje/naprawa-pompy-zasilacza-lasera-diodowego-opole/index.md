@@ -4,7 +4,7 @@
 
 Język: Polski
 
-Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/), [English](https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/)
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/), [English](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)
 
 > Brak przepływu wody w laserze diodowym ML w Opolu. Diagnostyka, wymiana pompy, montaż zasilacza i wymiana zanieczyszczonego filtra.
 

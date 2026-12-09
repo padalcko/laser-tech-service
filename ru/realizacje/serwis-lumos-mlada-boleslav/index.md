@@ -4,7 +4,7 @@
 
 Язык: Русский
 
-Версия на другом языке: [Polski](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/), [English](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
+Версия на другом языке: [Polski](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/), [English](https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/)
 
 > Гарантийное обслуживание лазера LUMOS после шести месяцев эксплуатации в Чехии. Замена фильтра и охлаждающей жидкости.
 
@@ -52,7 +52,7 @@ LUMOS · ALIS TECH · Млада-Болеслав
 
 ## Результат
 
-Плановое гарантийное обслуживание выполнено в согласованном объёме. Laser Tech Service выполнил свои сервисные обязательства по обслуживанию оборудования, поставленного LTS Market. **Meta title:** Гарантийное обслуживание LUMOS в Чехии | LTS **Meta description:** Гарантийное обслуживание лазера LUMOS после шести месяцев эксплуатации в Чехии. Замена фильтра и охлаждающей жидкости. **Название карточки:** Гарантийное обслуживание LUMOS – Чехия **Описание карточки:** Плановое гарантийное обслуживание лазера LUMOS после шести месяцев эксплуатации. Замена фильтра и охлаждающей жидкости.
+Плановое гарантийное обслуживание выполнено в согласованном объёме. Laser Tech Service выполнил свои сервисные обязательства по обслуживанию оборудования, поставленного LTS Market.
 
 Читайте также: [LUMOS после шести месяцев работы. Гарантия, которая не заканчивается обещаниями](https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/).
 

@@ -88,7 +88,7 @@ This is what responsibility for supplied equipment should look like.
 
 Details of the service visit and photographs are available in our case study:
 
-**[LUMOS diode laser warranty maintenance in Mladá Boleslav.](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)**
+**[LUMOS diode laser warranty maintenance in Mladá Boleslav.](https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/)**
 
 ## Frequently asked questions
 
@@ -133,4 +133,4 @@ For us, quality technical support begins before a problem occurs.
 
 ## Related repairs
 
-- [LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
+- [LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic](https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/)

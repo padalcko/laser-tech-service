@@ -2262,7 +2262,7 @@
       },
       "short_answer": "A contaminated diode laser cooling filter can restrict water circulation, increase the risk of pump failure and contribute to power supply damage. Regular filter replacement and cooling system maintenance help reduce the likelihood of expensive repairs and unexpected equipment downtime.",
       "related_cases": [
-        "https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/"
+        "https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/"
       ],
       "topics": [
         "Diode laser",
@@ -2538,7 +2538,7 @@
       },
       "short_answer": "A leaking cooling hose connection can result in coolant loss, laser module overheating, pump damage or liquid reaching electronic components. Hose clamps can lose effectiveness over time because of temperature cycling, hose ageing, vibration and incorrect installation. Their condition should be assessed during scheduled laser maintenance.",
       "related_cases": [
-        "https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/"
+        "https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/"
       ],
       "topics": [
         "Adonyss FG2000B",
@@ -2587,7 +2587,7 @@
       },
       "short_answer": "Laser Tech Service recommends replacing diode laser cooling system filters every three months when treating 4–5 clients per day, every six months when treating up to three clients per day, and at least once a year when the device is not in use. An unused laser should also undergo a monthly functional start-up check in accordance with the manufacturer's instructions.",
       "related_cases": [
-        "https://lasertechservice.pl/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/"
+        "https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/"
       ],
       "topics": [
         "Cooling systems"
@@ -2854,7 +2854,7 @@
       },
       "short_answer": "After six months of operation, a LUMOS diode laser supplied by LTS Market received scheduled warranty maintenance from Laser Tech Service in Mladá Boleslav, Czech Republic. The work included cooling system filter and coolant replacement. The device had operated without major faults during its first six months, and the customer expressed a high level of satisfaction with their purchase.",
       "related_cases": [
-        "https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/"
+        "https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/"
       ],
       "topics": [
         "LUMOS",
@@ -3076,7 +3076,7 @@
       },
       "short_answer": "Tap water contains dissolved minerals that can form deposits inside cooling and steam generation systems. These deposits can restrict water flow, reduce heat transfer and damage expensive components. Aesthetic equipment should only be operated with water or coolant that meets the manufacturer's specifications.",
       "related_cases": [
-        "https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/"
+        "https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/"
       ],
       "topics": [
         "NBio B Class",
@@ -4349,6 +4349,32 @@
       ]
     },
     {
+      "id": "case:en:case-studies:adonyss-fg2000b-laser-repair-bielsko-biala",
+      "title": "Adonyss FG2000B Diode Laser Repair in Bielsko-Biała",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/",
+      "description": "On-site Adonyss FG2000B diode laser repair in Bielsko-Biała. Coolant leak repair, hose clamp replacement, filter and coolant renewal.",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "city": "Bielsko-Biała",
+      "equipment_type": "Diode laser",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Adonyss FG2000B"
+      },
+      "country": "PL",
+      "model": "Adonyss FG2000B",
+      "fault": [
+        "Coolant leak from a cooling system hose. No error messages displayed."
+      ],
+      "performed_work": [
+        "Leak repair, replacement of all cooling system hose clamps, the filter and coolant."
+      ],
+      "result": [
+        "Coolant leak resolved. On-site service work completed."
+      ]
+    },
+    {
       "id": "case:en:case-studies:alma-accent-cooling-hose-repair-gorlitz",
       "title": "Alma Accent repair — RF handpiece cooling hose replacement",
       "language": "en",
@@ -4505,6 +4531,66 @@
       ]
     },
     {
+      "id": "case:en:case-studies:class-b-autoclave-repair-wroclaw",
+      "title": "NBio B Class Autoclave Repair in Wrocław: Error 8 and Limescale Removal",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/",
+      "description": "NBio B Class autoclave repair in Wrocław. Limescale removal, restored steam generation and a completed test cycle. Repair cost: PLN 1,000.",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "city": "Wrocław",
+      "equipment_type": "Class B autoclave",
+      "equipment": "NBio B Class autoclave repair",
+      "country": "PL",
+      "model": "NBio B Class",
+      "error_code": "8",
+      "cause": "Mineral deposits. The customer had used ordinary water instead of distilled water.",
+      "heating_elements_replaced": false,
+      "service_provider": "Laser Tech Service",
+      "repair_cost": {
+        "amount": 1000,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "authorised_repair_quote": {
+        "amount": 2500,
+        "currency": "PLN",
+        "source": "customer_reported",
+        "independently_verified": false
+      },
+      "new_equipment_price": {
+        "amount": 5000,
+        "currency": "PLN",
+        "approximate": true
+      },
+      "savings_vs_reported_quote": {
+        "amount": 1500,
+        "currency": "PLN",
+        "percentage": 60.0
+      },
+      "savings_vs_new_equipment": {
+        "amount": 4000,
+        "currency": "PLN",
+        "percentage": 80.0
+      },
+      "fault": [
+        "Impaired steam generation"
+      ],
+      "performed_work": [
+        "Equipment dismantling.",
+        "Steam generation system diagnostics.",
+        "Mineral deposit removal.",
+        "Controlled chemical cleaning.",
+        "Equipment reassembly.",
+        "Operating parameter adjustment.",
+        "Test cycle execution."
+      ],
+      "result": [
+        "Steam generation was restored without replacing the heating elements.",
+        "Following reassembly and adjustment, the autoclave completed a test cycle without the previously observed error 8."
+      ]
+    },
+    {
       "id": "case:en:case-studies:diode-laser-handpiece-repair-poznan",
       "title": "1200 W Diode Laser Handpiece Repair in Poznan",
       "language": "en",
@@ -4613,6 +4699,43 @@
       ],
       "result": [
         "The damaged filter was replaced, the cooling system was refilled with fresh coolant, and equipment servicing was completed."
+      ]
+    },
+    {
+      "id": "case:en:case-studies:diode-laser-pump-power-supply-repair-opole",
+      "title": "ML Diode Laser Cooling System Repair in Opole",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/",
+      "description": "ML diode laser water flow failure in Opole, Poland. Cooling system diagnostics, pump replacement, dedicated power supply and filter replacement.",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "city": "Opole",
+      "equipment_type": "Diode laser",
+      "equipment": {
+        "@type": "Thing",
+        "name": "ML-Photo flash equipment",
+        "description": "ML 755/808/1064 nm diode laser"
+      },
+      "country": "PL",
+      "manufacturer": "Weifang Mingliang Electronics Co., Ltd.",
+      "region": "Opolskie",
+      "model": "ML-Photo flash equipment",
+      "cause": "The underlying problem was contamination and restricted circulation within the water cooling system.",
+      "fault": [
+        "The customer reported a complete loss of water circulation in the diode laser cooling system.",
+        "The device displayed a water flow reading of 0.0 L/min. The circulation pump failed to start.",
+        "The failure affected both the circulation pump and its power supply."
+      ],
+      "performed_work": [
+        "Cooling system diagnostics.",
+        "Pump power supply diagnostics.",
+        "Installation of a dedicated pump power supply.",
+        "Replacement of the faulty circulation pump.",
+        "Replacement of the contaminated and damaged filter.",
+        "Equipment restart and operational checks."
+      ],
+      "result": [
+        "Water circulation and equipment functionality were restored. The device returned to operation."
       ]
     },
     {
@@ -4999,6 +5122,81 @@
       ]
     },
     {
+      "id": "case:en:case-studies:lumenix-pro-very-beauty-repair-wroclaw",
+      "title": "LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/",
+      "description": "LUMENIX PRO Very Beauty diode laser repair in Wrocław, Poland. Water flow sensor and cooling system filter replacement.",
+      "author": {
+        "@id": "https://lasertechservice.pl/#organization"
+      },
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "city": "Wrocław",
+      "equipment_type": "diode laser",
+      "equipment": {
+        "@type": "Thing",
+        "name": "LUMENIX PRO Very Beauty"
+      },
+      "country": "PL",
+      "service_date": "2026-12-08",
+      "model": "P-808",
+      "cause": "In this case, poor filter condition and contamination within the cooling system caused damage to the sensor.",
+      "fault": [
+        "The faulty sensor prevented the device from starting correctly."
+      ],
+      "performed_work": [
+        "Cooling system diagnostics.",
+        "Identification of the cause of the malfunction.",
+        "Replacement of the faulty water flow sensor.",
+        "Replacement of cooling system filters.",
+        "Functional start-up check."
+      ],
+      "result": [
+        "Replacing the water flow sensor and cooling system filters restored the operation of the laser."
+      ]
+    },
+    {
+      "id": "case:en:case-studies:lumos-maintenance-mlada-boleslav",
+      "title": "LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/",
+      "description": "Scheduled LUMOS diode laser warranty maintenance after six months of operation in Mladá Boleslav. Filter and coolant replacement.",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-09",
+      "city": "Mladá Boleslav",
+      "equipment_type": "diode laser",
+      "equipment": {
+        "@type": "Thing",
+        "name": "LUMOS",
+        "description": "ALIS TECH"
+      },
+      "country": "CZ",
+      "service_case_id": "lumos-warranty-maintenance-mlada-boleslav-2026-12-05",
+      "service_date": "2026-12-05",
+      "brand": "ALIS TECH",
+      "region": "Středočeský kraj",
+      "service_type": "scheduled_warranty_maintenance",
+      "equipment_supplier": "LTS Market",
+      "service_provider": "Laser Tech Service",
+      "operating_period_months": 6,
+      "major_faults_reported": false,
+      "customer_feedback": "The customer expressed a high level of satisfaction with the equipment and their daily experience of working with the LUMOS laser.",
+      "model": "LUMOS",
+      "fault": [],
+      "performed_work": [
+        "Cooling system filter replacement.",
+        "Coolant replacement."
+      ],
+      "result": [
+        "Scheduled warranty maintenance was completed within the agreed scope."
+      ],
+      "cover": "https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp",
+      "related_articles": [
+        "https://lasertechservice.pl/en/blog/lumos-warranty-maintenance-after-six-months/"
+      ]
+    },
+    {
       "id": "case:en:case-studies:multipolar-rf-repair-lublin",
       "title": "Multipolar RF equipment repair in Lublin",
       "language": "en",
@@ -5296,204 +5494,6 @@
       ],
       "result": [
         "The damaged cable was replaced and restored control response checked."
-      ]
-    },
-    {
-      "id": "case:en:realizacje:adonyss-fg2000b-laser-repair-bielsko-biala",
-      "title": "Adonyss FG2000B Diode Laser Repair in Bielsko-Biała",
-      "language": "en",
-      "canonical_url": "https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/",
-      "description": "On-site Adonyss FG2000B diode laser repair in Bielsko-Biała. Coolant leak repair, hose clamp replacement, filter and coolant renewal.",
-      "datePublished": "2026-12-07",
-      "dateModified": "2026-12-07",
-      "city": "Bielsko-Biała",
-      "equipment_type": "Diode laser",
-      "equipment": {
-        "@type": "Thing",
-        "name": "Adonyss FG2000B"
-      },
-      "country": "PL",
-      "model": "Adonyss FG2000B",
-      "fault": [
-        "Coolant leak from a cooling system hose. No error messages displayed."
-      ],
-      "performed_work": [
-        "Leak repair, replacement of all cooling system hose clamps, the filter and coolant."
-      ],
-      "result": [
-        "Coolant leak resolved. On-site service work completed."
-      ]
-    },
-    {
-      "id": "case:en:realizacje:class-b-autoclave-repair-wroclaw",
-      "title": "NBio B Class Autoclave Repair in Wrocław: Error 8 and Limescale Removal",
-      "language": "en",
-      "canonical_url": "https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/",
-      "description": "NBio B Class autoclave repair in Wrocław. Limescale removal, restored steam generation and a completed test cycle. Repair cost: PLN 1,000.",
-      "datePublished": "2026-12-07",
-      "dateModified": "2026-12-07",
-      "city": "Wrocław",
-      "equipment_type": "Class B autoclave",
-      "equipment": "NBio B Class autoclave repair",
-      "country": "PL",
-      "model": "NBio B Class",
-      "error_code": "8",
-      "cause": "Mineral deposits. The customer had used ordinary water instead of distilled water.",
-      "heating_elements_replaced": false,
-      "service_provider": "Laser Tech Service",
-      "repair_cost": {
-        "amount": 1000,
-        "currency": "PLN",
-        "status": "actual_completed_repair"
-      },
-      "authorised_repair_quote": {
-        "amount": 2500,
-        "currency": "PLN",
-        "source": "customer_reported",
-        "independently_verified": false
-      },
-      "new_equipment_price": {
-        "amount": 5000,
-        "currency": "PLN",
-        "approximate": true
-      },
-      "savings_vs_reported_quote": {
-        "amount": 1500,
-        "currency": "PLN",
-        "percentage": 60.0
-      },
-      "savings_vs_new_equipment": {
-        "amount": 4000,
-        "currency": "PLN",
-        "percentage": 80.0
-      },
-      "fault": [
-        "Impaired steam generation"
-      ],
-      "performed_work": [
-        "Equipment dismantling.",
-        "Steam generation system diagnostics.",
-        "Mineral deposit removal.",
-        "Controlled chemical cleaning.",
-        "Equipment reassembly.",
-        "Operating parameter adjustment.",
-        "Test cycle execution."
-      ],
-      "result": [
-        "Steam generation was restored without replacing the heating elements.",
-        "Following reassembly and adjustment, the autoclave completed a test cycle without the previously observed error 8."
-      ]
-    },
-    {
-      "id": "case:en:realizacje:diode-laser-pump-power-supply-repair-opole",
-      "title": "ML Diode Laser Cooling System Repair in Opole",
-      "language": "en",
-      "canonical_url": "https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/",
-      "description": "ML diode laser water flow failure in Opole, Poland. Cooling system diagnostics, pump replacement, dedicated power supply and filter replacement.",
-      "datePublished": "2026-12-07",
-      "dateModified": "2026-12-07",
-      "city": "Opole",
-      "equipment_type": "Diode laser",
-      "equipment": {
-        "@type": "Thing",
-        "name": "ML-Photo flash equipment",
-        "description": "ML 755/808/1064 nm diode laser"
-      },
-      "country": "PL",
-      "manufacturer": "Weifang Mingliang Electronics Co., Ltd.",
-      "region": "Opolskie",
-      "model": "ML-Photo flash equipment",
-      "cause": "The underlying problem was contamination and restricted circulation within the water cooling system.",
-      "fault": [
-        "The customer reported a complete loss of water circulation in the diode laser cooling system.",
-        "The device displayed a water flow reading of 0.0 L/min. The circulation pump failed to start.",
-        "The failure affected both the circulation pump and its power supply."
-      ],
-      "performed_work": [
-        "Cooling system diagnostics.",
-        "Pump power supply diagnostics.",
-        "Installation of a dedicated pump power supply.",
-        "Replacement of the faulty circulation pump.",
-        "Replacement of the contaminated and damaged filter.",
-        "Equipment restart and operational checks."
-      ],
-      "result": [
-        "Water circulation and equipment functionality were restored. The device returned to operation."
-      ]
-    },
-    {
-      "id": "case:en:realizacje:lumenix-pro-very-beauty-repair-wroclaw",
-      "title": "LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław",
-      "language": "en",
-      "canonical_url": "https://lasertechservice.pl/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/",
-      "description": "LUMENIX PRO Very Beauty diode laser repair in Wrocław, Poland. Water flow sensor and cooling system filter replacement.",
-      "author": {
-        "@id": "https://lasertechservice.pl/#organization"
-      },
-      "datePublished": "2026-12-08",
-      "dateModified": "2026-12-08",
-      "city": "Wrocław",
-      "equipment_type": "diode laser",
-      "equipment": {
-        "@type": "Thing",
-        "name": "LUMENIX PRO Very Beauty"
-      },
-      "country": "PL",
-      "service_date": "2026-12-08",
-      "model": "P-808",
-      "cause": "In this case, poor filter condition and contamination within the cooling system caused damage to the sensor.",
-      "fault": [
-        "The faulty sensor prevented the device from starting correctly."
-      ],
-      "performed_work": [
-        "Cooling system diagnostics.",
-        "Identification of the cause of the malfunction.",
-        "Replacement of the faulty water flow sensor.",
-        "Replacement of cooling system filters.",
-        "Functional start-up check."
-      ],
-      "result": [
-        "Replacing the water flow sensor and cooling system filters restored the operation of the laser."
-      ]
-    },
-    {
-      "id": "case:en:realizacje:lumos-maintenance-mlada-boleslav",
-      "title": "LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic",
-      "language": "en",
-      "canonical_url": "https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/",
-      "description": "Scheduled LUMOS diode laser warranty maintenance after six months of operation in Mladá Boleslav. Filter and coolant replacement.",
-      "datePublished": "2026-12-07",
-      "dateModified": "2026-12-07",
-      "city": "Mladá Boleslav",
-      "equipment_type": "diode laser",
-      "equipment": {
-        "@type": "Thing",
-        "name": "LUMOS",
-        "description": "ALIS TECH"
-      },
-      "country": "CZ",
-      "service_case_id": "lumos-warranty-maintenance-mlada-boleslav-2026-12-05",
-      "service_date": "2026-12-05",
-      "brand": "ALIS TECH",
-      "region": "Středočeský kraj",
-      "service_type": "scheduled_warranty_maintenance",
-      "equipment_supplier": "LTS Market",
-      "service_provider": "Laser Tech Service",
-      "operating_period_months": 6,
-      "major_faults_reported": false,
-      "customer_feedback": "The customer expressed a high level of satisfaction with the equipment and their daily experience of working with the LUMOS laser.",
-      "model": "LUMOS",
-      "fault": [],
-      "performed_work": [
-        "Cooling system filter replacement.",
-        "Coolant replacement."
-      ],
-      "result": [
-        "Scheduled warranty maintenance was completed within the agreed scope."
-      ],
-      "cover": "https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp",
-      "related_articles": [
-        "https://lasertechservice.pl/en/blog/lumos-warranty-maintenance-after-six-months/"
       ]
     },
     {
@@ -6501,7 +6501,7 @@
       "canonical_url": "https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/",
       "description": "Gwarancyjny przegląd lasera LUMOS po sześciu miesiącach pracy w Mladá Boleslav. Wymiana filtra i płynu chłodzącego.",
       "datePublished": "2026-12-07",
-      "dateModified": "2026-12-07",
+      "dateModified": "2026-12-09",
       "city": "Mladá Boleslav",
       "equipment_type": "laser diodowy",
       "equipment": {
@@ -7705,7 +7705,7 @@
       "canonical_url": "https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/",
       "description": "Гарантийное обслуживание лазера LUMOS после шести месяцев эксплуатации в Чехии. Замена фильтра и охлаждающей жидкости.",
       "datePublished": "2026-12-07",
-      "dateModified": "2026-12-07",
+      "dateModified": "2026-12-09",
       "city": "Млада-Болеслав",
       "equipment_type": "диодный лазер",
       "equipment": {
@@ -8262,16 +8262,19 @@
       "https://lasertechservice.pl/en/case-studies/": "https://lasertechservice.pl/en/case-studies/index.md",
       "https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/": "https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/index.md",
       "https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/": "https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/index.md",
+      "https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/": "https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/index.md",
       "https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/": "https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/index.md",
       "https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/": "https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/": "https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/": "https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/index.md",
       "https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/": "https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/index.md",
+      "https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/": "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/index.md",
       "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/": "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/": "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/index.md",
       "https://lasertechservice.pl/en/case-studies/diode-laser-overheating-gliwice-water-filter/": "https://lasertechservice.pl/en/case-studies/diode-laser-overheating-gliwice-water-filter/index.md",
+      "https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/": "https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/index.md",
       "https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/": "https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/index.md",
       "https://lasertechservice.pl/en/case-studies/diode-laser-service-pure-studio-wroclaw/": "https://lasertechservice.pl/en/case-studies/diode-laser-service-pure-studio-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/e808-laser-cooling-pump-repair-prague/": "https://lasertechservice.pl/en/case-studies/e808-laser-cooling-pump-repair-prague/index.md",
@@ -8287,6 +8290,8 @@
       "https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/longer-laser-engraver-calibration/": "https://lasertechservice.pl/en/case-studies/longer-laser-engraver-calibration/index.md",
       "https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/": "https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/index.md",
+      "https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/index.md",
+      "https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/": "https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/index.md",
       "https://lasertechservice.pl/en/case-studies/multipolar-rf-repair-lublin/": "https://lasertechservice.pl/en/case-studies/multipolar-rf-repair-lublin/index.md",
       "https://lasertechservice.pl/en/case-studies/nd-yag-tattoo-removal-laser-filter-service/": "https://lasertechservice.pl/en/case-studies/nd-yag-tattoo-removal-laser-filter-service/index.md",
       "https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-repair-wroclaw/index.md",
@@ -8303,11 +8308,6 @@
       "https://lasertechservice.pl/en/error-codes/": "https://lasertechservice.pl/en/error-codes/index.md",
       "https://lasertechservice.pl/en/partners/": "https://lasertechservice.pl/en/partners/index.md",
       "https://lasertechservice.pl/en/pricing/": "https://lasertechservice.pl/en/pricing/index.md",
-      "https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/": "https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/index.md",
-      "https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/": "https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/index.md",
-      "https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/": "https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/index.md",
-      "https://lasertechservice.pl/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/": "https://lasertechservice.pl/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/index.md",
-      "https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/": "https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/index.md",
       "https://lasertechservice.pl/en/services/": "https://lasertechservice.pl/en/services/index.md",
       "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/": "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/index.md",
       "https://lasertechservice.pl/en/services/co2-laser-service/": "https://lasertechservice.pl/en/services/co2-laser-service/index.md",
@@ -8519,5 +8519,5 @@
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
     }
   },
-  "generated_at": "2026-12-09T11:20:49Z"
+  "generated_at": "2026-12-09T11:50:40Z"
 }

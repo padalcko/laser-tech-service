@@ -20,29 +20,41 @@ Below is a selection of equipment brands whose servicing requirements can be dis
 
 Explore [diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/), [laser equipment repairs](https://lasertechservice.pl/en/services/), [aesthetic equipment maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/) and [cooling system repairs](https://lasertechservice.pl/en/services/laser-cooling-system-repair/). See our [case studies](https://lasertechservice.pl/en/case-studies/) and [error code database](https://lasertechservice.pl/en/error-codes/) for technical examples.
 
-- Lumenis
+- ![Lumenis laser equipment brand](https://lasertechservice.pl/img/marki/lumenis.svg)
+Lumenis
 
-- Alma
+- ![Alma laser equipment brand](https://lasertechservice.pl/img/marki/alma.svg)
+Alma
 
-- Candela
+- ![Candela laser equipment brand](https://lasertechservice.pl/img/marki/candela.svg)
+Candela
 
-- Cynosure
+- ![Cynosure laser equipment brand](https://lasertechservice.pl/img/marki/cynosure.svg)
+Cynosure
 
-- DEKA
+- ![DEKA laser equipment brand](https://lasertechservice.pl/img/marki/deka.svg)
+DEKA
 
-- Fotona
+- ![Fotona laser equipment brand](https://lasertechservice.pl/img/marki/fotona.svg)
+Fotona
 
-- Asclepion
+- ![Asclepion laser equipment brand](https://lasertechservice.pl/img/marki/asclepion.svg)
+Asclepion
 
-- Quanta System
+- ![Quanta System laser equipment brand](https://lasertechservice.pl/img/marki/quanta-system.svg)
+Quanta System
 
-- Nubway
+- ![Nubway aesthetic equipment brand](https://lasertechservice.pl/img/marki/nubway.svg)
+Nubway
 
-- BTL
+- ![BTL aesthetic equipment brand](https://lasertechservice.pl/img/marki/btl.svg)
+BTL
 
-- LPG
+- ![LPG aesthetic equipment brand](https://lasertechservice.pl/img/marki/lpg.svg)
+LPG
 
-- Lutronic
+- ![Lutronic laser equipment brand](https://lasertechservice.pl/img/marki/lutronic.svg)
+Lutronic
 
 Examples of completed repairs: [Lumenis](https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/), [Alma](https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/), [Nubway](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-repair-wroclaw/).
 

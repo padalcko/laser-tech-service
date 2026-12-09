@@ -4,7 +4,7 @@
 
 Język: Polski
 
-Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/), [English](https://lasertechservice.pl/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/)
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/), [English](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)
 
 > Naprawa lasera diodowego LUMENIX PRO Very Beauty we Wrocławiu. Wymiana czujnika przepływu wody i filtrów układu chłodzenia.
 

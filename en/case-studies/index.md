@@ -22,11 +22,11 @@ LUMENIX PRO Very BeautyWrocławrepair completed
 
 08.12.2026
 
-## [LUMENIX PRO Repair in Wrocław](https://lasertechservice.pl/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/)
+## [LUMENIX PRO Repair in Wrocław](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)
 
 LUMENIX PRO Very Beauty diode laser repair in Wrocław, Poland. Water flow sensor and cooling system filter replacement.
 
-[View case study](https://lasertechservice.pl/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/)
+[View case study](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)
 
 ![ML 755 808 1064 nm diode laser during repair in Opole](https://lasertechservice.pl/img/realizacje/diode-laser-cooling-repair-opole/diode-laser-ml-opole.webp)
 
@@ -34,11 +34,11 @@ ML-Photo flash equipmentOpole
 
 07.12.2026
 
-## [ML Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/)
+## [ML Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)
 
 ML diode laser repair in Opole. Circulation pump replacement, dedicated power supply installation and contaminated filter replacement.
 
-[View case study](https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/)
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)
 
 ![LUMOS diode laser](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
 
@@ -46,11 +46,11 @@ LUMOSMladá Boleslav
 
 07.12.2026
 
-## [LUMOS Warranty Maintenance – Czech Republic](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
+## [LUMOS Warranty Maintenance – Czech Republic](https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/)
 
 Scheduled warranty maintenance after six months of operation. Cooling system filter and coolant replacement.
 
-[View case study](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
+[View case study](https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/)
 
 ![Adonyss FG2000B diode laser](https://lasertechservice.pl/img/realizacje/adonyss-fg2000b-bielsko-biala/adonyss-fg2000b-front.webp)
 
@@ -58,11 +58,11 @@ Adonyss FG2000BBielsko-Biała
 
 07.12.2026
 
-## [Adonyss FG2000B in Bielsko-Biała](https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/)
+## [Adonyss FG2000B in Bielsko-Biała](https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/)
 
 On-site Adonyss FG2000B diode laser repair in Bielsko-Biała. Coolant leak repair, hose clamp replacement, filter and coolant renewal.
 
-[View case study](https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/)
+[View case study](https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/)
 
 ![NBio B Class autoclave at Laser Tech Service in Wrocław](https://lasertechservice.pl/img/realizacje/autoklaw-klasy-b-wroclaw/04-class-b-autoclave.webp)
 
@@ -70,11 +70,11 @@ NBio B ClassWrocław
 
 07.12.2026
 
-## [NBio B Class Autoclave Repair](https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/)
+## [NBio B Class Autoclave Repair](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)
 
 Restoration of a NBio B Class autoclave affected by mineral deposits caused by the use of ordinary water instead of distilled water.
 
-[View case study](https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/)
+[View case study](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)
 
 ![E-Light 10 IPL RF device control panel](https://lasertechservice.pl/img/realizacje/elight-10/elight-10-panel-sterowania.webp)
 
@@ -566,11 +566,11 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
-- [LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław](https://lasertechservice.pl/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/)
-- [ML Diode Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/)
-- [LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
-- [Adonyss FG2000B Diode Laser Repair in Bielsko-Biała](https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/)
-- [NBio B Class Autoclave Repair in Wrocław: Error 8 and Limescale Removal](https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/)
+- [LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)
+- [ML Diode Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)
+- [LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic](https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/)
+- [Adonyss FG2000B Diode Laser Repair in Bielsko-Biała](https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/)
+- [NBio B Class Autoclave Repair in Wrocław: Error 8 and Limescale Removal](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)
 - [E-Light 10 IPL Mainboard and Handpiece Repair in Wrocław](https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/)
 - [1200 W Diode Laser Handpiece Repair in Poznan](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
 - [LONGER Laser Engraver Calibration for Cutting and Engraving](https://lasertechservice.pl/en/case-studies/longer-laser-engraver-calibration/)

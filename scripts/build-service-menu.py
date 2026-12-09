@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Keep shared service menu entries and the localized footer brands link in sync."""
+"""Keep approved service submenu links and remove the unapproved footer brands block."""
 import argparse
 import json
 import re
@@ -7,7 +7,6 @@ from html import escape
 import site_locales as locales
 
 B2B_LABELS = {'pl': 'Dla sieci i salonów', 'ru': 'Для сетей и салонов', 'en': 'For Chains & Salons'}
-SERVICE_LABELS = {'pl': 'Usługi', 'ru': 'Услуги', 'en': 'Services'}
 FOOTER_LINK = re.compile(r'\n[ \t]*<li data-footer-brands>.*?</li>', re.S)
 
 
@@ -47,16 +46,8 @@ def main():
         block = block.removesuffix('</ul>') + f'<li>{brand_link}</li></ul>'
         updated = source[:menu.start()] + block + source[menu.end():]
 
-        # The shared footer uses labeled links in its existing contact column.
-        footer = re.search(r'<ul class="footer__contact-list">.*?</ul>', updated, re.S)
-        assert footer, f'Missing footer link list: {path}'
-        items = FOOTER_LINK.sub('', footer[0])
-        entry = (f'              <li data-footer-brands>\n'
-                 f'                <span class="footer__label">{SERVICE_LABELS[lang]}</span>\n'
-                 f'                {brand_link}\n'
-                 f'              </li>\n')
-        items = re.sub(r'([ \t]*</ul>)$', lambda match: entry + match[0], items)
-        updated = updated[:footer.start()] + items + updated[footer.end():]
+        # Restore the approved footer without altering its other markup or styles.
+        updated = FOOTER_LINK.sub('', updated)
 
         if route == '/404.html':
             match = re.search(r'(<script id="error-locales" type="application/json">)(.*?)(</script>)', updated, re.S)
@@ -71,7 +62,7 @@ def main():
             stale.append(str(path.relative_to(locales.ROOT)))
             if not args.check:
                 path.write_text(updated)
-    print(f'Service menus and footer links: {len(targets)}; {"stale" if args.check else "updated"}: {len(stale)}')
+    print(f'Service menus and restored footers: {len(targets)}; {"stale" if args.check else "updated"}: {len(stale)}')
     if args.check and stale:
         raise SystemExit(1)
 

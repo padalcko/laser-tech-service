@@ -4,7 +4,7 @@
 
 Язык: Русский
 
-Версия на другом языке: [Polski](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/), [English](https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/)
+Версия на другом языке: [Polski](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/), [English](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)
 
 > Отсутствие потока воды в диодном лазере ML в Ополе. Диагностика, замена помпы, блока питания и загрязнённого фильтра.
 

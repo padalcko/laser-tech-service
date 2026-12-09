@@ -1,6 +1,6 @@
 # Adonyss FG2000B Diode Laser Repair in Bielsko-Biała
 
-HTML source: [Adonyss FG2000B Diode Laser Repair in Bielsko-Biała](https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/)
+HTML source: [Adonyss FG2000B Diode Laser Repair in Bielsko-Biała](https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/)
 
 Language: English
 

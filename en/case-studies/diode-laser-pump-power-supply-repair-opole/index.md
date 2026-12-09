@@ -1,6 +1,6 @@
 # ML Diode Laser Cooling System Repair in Opole
 
-HTML source: [ML Diode Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/)
+HTML source: [ML Diode Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)
 
 Language: English
 

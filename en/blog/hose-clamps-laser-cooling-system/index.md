@@ -206,7 +206,7 @@ This case demonstrates why laser diagnostics should not be limited to reading er
 
 The specific material ageing mechanism responsible for this particular leak was not established through laboratory testing.
 
-**Read the complete service case:** [Adonyss FG2000B Diode Laser Repair in Bielsko-Biała](https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/).
+**Read the complete service case:** [Adonyss FG2000B Diode Laser Repair in Bielsko-Biała](https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/).
 
 ## What should be assessed during cooling system maintenance?
 
@@ -328,4 +328,4 @@ In laser servicing, the absence of an error message does not mean the absence of
 
 ## Related repairs
 
-- [Adonyss FG2000B Diode Laser Repair in Bielsko-Biała](https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/)
+- [Adonyss FG2000B Diode Laser Repair in Bielsko-Biała](https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/)

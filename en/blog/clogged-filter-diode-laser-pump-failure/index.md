@@ -32,7 +32,7 @@ Once the replacement pump was installed, water circulation resumed. However, a h
 
 Three components ultimately required replacement: the filter, circulation pump and pump power supply.
 
-The complete repair is described in our case study: [Diode laser cooling system repair in Opole](https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/).
+The complete repair is described in our case study: [Diode laser cooling system repair in Opole](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/).
 
 ![Installation of a dedicated cooling pump power supply](https://lasertechservice.pl/img/realizacje/diode-laser-cooling-repair-opole/dedicated-pump-power-supply.webp)
 
@@ -172,4 +172,4 @@ Preventive maintenance helps reduce the risk of similar failures and unexpected 
 
 ## Related repairs
 
-- [ML Diode Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/)
+- [ML Diode Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)

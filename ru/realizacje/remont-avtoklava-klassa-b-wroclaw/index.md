@@ -4,7 +4,7 @@
 
 Язык: Русский
 
-Версия на другом языке: [Polski](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/), [English](https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/)
+Версия на другом языке: [Polski](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/), [English](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)
 
 > Ремонт автоклава NBio B Class во Вроцлаве. Удаление накипи, восстановление парообразования и контрольный запуск. Стоимость ремонта 1000 PLN.
 

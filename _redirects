@@ -1,3 +1,10 @@
+# Canonical English case-study routes
+/en/realizacje/class-b-autoclave-repair-wroclaw/ /en/case-studies/class-b-autoclave-repair-wroclaw/ 301!
+/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/ /en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/ 301!
+/en/realizacje/lumos-maintenance-mlada-boleslav/ /en/case-studies/lumos-maintenance-mlada-boleslav/ 301!
+/en/realizacje/diode-laser-pump-power-supply-repair-opole/ /en/case-studies/diode-laser-pump-power-supply-repair-opole/ 301!
+/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/ /en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/ 301!
+
 # Permanent redirects from legacy service and contact URLs
 /uslugi.html       /uslugi/       301!
 /kontakt.html      /kontakt/      301!

@@ -203,3 +203,11 @@ These rules are mandatory and must be followed whenever new editorial content is
 ## Final response policy
 
 For ordinary implementation tasks, report only what was implemented, new or modified public URLs if applicable, production build status and actual blockers or unresolved errors. Keep the response concise. Do not provide extensive file inventories, audit tables, implementation reports or repeated summaries of mandatory requirements unless explicitly requested. Do not claim remote deployment or indexing unless confirmed.
+
+## Approved global components
+
+Header і Footer є затвердженими глобальними компонентами сайту. Заборонено самовільно змінювати їхню структуру, дизайн, геометрію, навігацію, кількість колонок, додавати або видаляти посилання, заголовки чи інші елементи. Будь-які зміни цих компонентів дозволені виключно за прямою вказівкою власника завдання. Створення нових сторінок, послуг, каталогів, статей та реалізацій не є підставою для зміни Header або Footer.
+
+## Canonical AI files
+
+AI-файли llms.txt, llms-full.txt та ai-catalog.json мають єдині канонічні версії в корені сайту. Під час оновлення існуючі файли перезаписуються. Заборонено створювати нумеровані копії, резервні файли, історичні дублікати та альтернативні версії. Історія змін зберігається виключно в Git. Штатні копії у production-каталозі допускаються лише тоді, коли цього вимагає архітектура збірки.

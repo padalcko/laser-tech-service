@@ -40,7 +40,7 @@ We replaced the faulty sensor and the cooling system filters. The device subsequ
 
 This case demonstrates how neglecting a relatively simple maintenance procedure can result in complete equipment downtime.
 
-Further details are available in our case study “[LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław](https://lasertechservice.pl/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/)”.
+Further details are available in our case study “[LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)”.
 
 ## Recommended filter replacement intervals
 
@@ -144,4 +144,4 @@ Yes. Laser Tech Service provides diagnostics, repair and maintenance of LUMENIX 
 
 ## Related repairs
 
-- [LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław](https://lasertechservice.pl/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/)
+- [LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)

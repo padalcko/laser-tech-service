@@ -4,7 +4,7 @@
 
 Język: Polski
 
-Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/), [English](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/), [English](https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/)
 
 > Gwarancyjny przegląd lasera LUMOS po sześciu miesiącach pracy w Mladá Boleslav. Wymiana filtra i płynu chłodzącego.
 
@@ -52,7 +52,7 @@ Różnicę pomiędzy poprzednim urządzeniem a LUMOS porównał do przesiadki z 
 
 ## Rezultat
 
-Planowy przegląd gwarancyjny został wykonany w ustalonym zakresie. Laser Tech Service zrealizował zobowiązania serwisowe związane z obsługą urządzenia dostarczonego przez LTS Market. **Meta title:** Serwis gwarancyjny LUMOS w Czechach | Laser Tech Service **Meta description:** Gwarancyjny przegląd lasera LUMOS po sześciu miesiącach pracy w Mladá Boleslav. Wymiana filtra i płynu chłodzącego. **Tytuł karty:** Serwis gwarancyjny LUMOS – Czechy **Opis karty:** Planowy przegląd gwarancyjny lasera LUMOS po sześciu miesiącach eksploatacji. Wymiana filtra i płynu chłodzącego.
+Planowy przegląd gwarancyjny został wykonany w ustalonym zakresie. Laser Tech Service zrealizował zobowiązania serwisowe związane z obsługą urządzenia dostarczonego przez LTS Market.
 
 Przeczytaj także: [LUMOS po sześciu miesiącach pracy. Gwarancja, która nie kończy się na obietnicach](https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/).
 

@@ -78,7 +78,7 @@ The autoclave completed a test cycle without the previously observed error.
 
 In this case, replacing the heating elements or purchasing a new unit was avoided.
 
-[Read the complete NBio B Class autoclave repair case study from Wrocław.](https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/)
+[Read the complete NBio B Class autoclave repair case study from Wrocław.](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)
 
 ## How much does saving on water really cost?
 
@@ -322,4 +322,4 @@ Five litres of suitable water costing PLN 15 is an expense that should not be av
 
 ## Related repairs
 
-- [NBio B Class Autoclave Repair in Wrocław: Error 8 and Limescale Removal](https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/)
+- [NBio B Class Autoclave Repair in Wrocław: Error 8 and Limescale Removal](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)

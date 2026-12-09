@@ -1,6 +1,6 @@
 # LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic
 
-HTML source: [LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic](https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/)
+HTML source: [LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic](https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/)
 
 Language: English
 
@@ -52,7 +52,7 @@ The customer compared the transition from their previous device to LUMOS to upgr
 
 ## Result
 
-Scheduled warranty maintenance was completed within the agreed scope. Laser Tech Service fulfilled its service commitments for the equipment supplied by LTS Market. **Meta title:** LUMOS Warranty Maintenance in Czech Republic | LTS **Meta description:** Scheduled LUMOS diode laser warranty maintenance after six months of operation in Mladá Boleslav. Filter and coolant replacement. **Card title:** LUMOS Warranty Maintenance – Czech Republic **Card description:** Scheduled warranty maintenance after six months of operation. Cooling system filter and coolant replacement.
+Scheduled warranty maintenance was completed within the agreed scope. Laser Tech Service fulfilled its service commitments for the equipment supplied by LTS Market.
 
 Read more: [LUMOS After Six Months of Operation: A Warranty Backed by Action](https://lasertechservice.pl/en/blog/lumos-warranty-maintenance-after-six-months/).
 

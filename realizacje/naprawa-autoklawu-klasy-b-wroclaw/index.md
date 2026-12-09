@@ -4,7 +4,7 @@
 
 Język: Polski
 
-Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/), [English](https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/)
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/), [English](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)
 
 > Naprawa autoklawu NBio B Class we Wrocławiu. Usunięcie kamienia, przywrócenie wytwarzania pary i zakończenie cyklu kontrolnego. Koszt: 1000 zł.
 

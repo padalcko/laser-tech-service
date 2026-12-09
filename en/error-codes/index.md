@@ -1306,7 +1306,7 @@ Excessive water injections or lack of water. Incomplete cycle. Load is not steri
 
 **Safety** Treat the load from an incomplete cycle as non-sterile.
 
-- [Documented repair](https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/)
+- [Documented repair](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)
 
 ### Water Flow Error — Coolant circulation fault
 
@@ -1792,7 +1792,7 @@ Diagnostic details
 
 - [LONGER](https://lasertechservice.pl/en/case-studies/longer-laser-engraver-calibration/)
 
-- [NBio B Class](https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/)
+- [NBio B Class](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)
 
 [Equipment diagnostics and repair](https://lasertechservice.pl/en/services/)
 
@@ -1872,7 +1872,7 @@ External links point to copies of manufacturer documentation hosted on third-par
 
 - [Lumenis LightSheer DESIRE](https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/)
 
-- [NBio B Class](https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/)
+- [NBio B Class](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)
 
 Published 2026-12-03
 Catalogue updated 2026-12-07
@@ -1887,7 +1887,7 @@ Catalogue updated 2026-12-07
 
 - [Laser Cooling Pump Repair — Unique Light System E808 in Prague](https://lasertechservice.pl/en/case-studies/e808-laser-cooling-pump-repair-prague/)
 - [Lumenis LightSheer DESIRE Cooling System Repair – Tubing Replacement and Coolant Circulation Restoration](https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/)
-- [NBio B Class Autoclave Repair in Wrocław: Error 8 and Limescale Removal](https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/)
+- [NBio B Class Autoclave Repair in Wrocław: Error 8 and Limescale Removal](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)
 - [Primelase HR Excellence Cooling Fan Bearing Replacement in Wrocław](https://lasertechservice.pl/en/case-studies/primelase-hr-excellence-fan-repair-wroclaw/)
 - [Pharaon 1470 maintenance and servicing — Wrocław](https://lasertechservice.pl/en/case-studies/pharaon-1470-maintenance-wroclaw/)
 - [Aragon Diode Laser Maintenance in Wrocław — Cooling Filter and Water Replacement](https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/)

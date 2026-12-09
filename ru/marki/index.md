@@ -20,29 +20,41 @@ Laser Tech Service выполняет диагностику, ремонт и т
 
 Подробнее о наших услугах: [диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/), [ремонт лазерного оборудования](https://lasertechservice.pl/ru/uslugi/), [техническое обслуживание аппаратов](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/) и [ремонт систем охлаждения](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/). Также доступны [примеры работ](https://lasertechservice.pl/ru/realizacje/) и [база кодов ошибок](https://lasertechservice.pl/ru/kody-oshibok/).
 
-- Lumenis
+- ![Бренд лазерного оборудования Lumenis](https://lasertechservice.pl/img/marki/lumenis.svg)
+Lumenis
 
-- Alma
+- ![Бренд лазерного оборудования Alma](https://lasertechservice.pl/img/marki/alma.svg)
+Alma
 
-- Candela
+- ![Бренд лазерного оборудования Candela](https://lasertechservice.pl/img/marki/candela.svg)
+Candela
 
-- Cynosure
+- ![Бренд лазерного оборудования Cynosure](https://lasertechservice.pl/img/marki/cynosure.svg)
+Cynosure
 
-- DEKA
+- ![Бренд лазерного оборудования DEKA](https://lasertechservice.pl/img/marki/deka.svg)
+DEKA
 
-- Fotona
+- ![Бренд лазерного оборудования Fotona](https://lasertechservice.pl/img/marki/fotona.svg)
+Fotona
 
-- Asclepion
+- ![Бренд лазерного оборудования Asclepion](https://lasertechservice.pl/img/marki/asclepion.svg)
+Asclepion
 
-- Quanta System
+- ![Бренд лазерного оборудования Quanta System](https://lasertechservice.pl/img/marki/quanta-system.svg)
+Quanta System
 
-- Nubway
+- ![Бренд косметологического оборудования Nubway](https://lasertechservice.pl/img/marki/nubway.svg)
+Nubway
 
-- BTL
+- ![Бренд косметологического оборудования BTL](https://lasertechservice.pl/img/marki/btl.svg)
+BTL
 
-- LPG
+- ![Бренд косметологического оборудования LPG](https://lasertechservice.pl/img/marki/lpg.svg)
+LPG
 
-- Lutronic
+- ![Бренд лазерного оборудования Lutronic](https://lasertechservice.pl/img/marki/lutronic.svg)
+Lutronic
 
 Примеры выполненных ремонтов: [Lumenis](https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/), [Alma](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/), [Nubway](https://lasertechservice.pl/ru/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/).
 

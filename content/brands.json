@@ -1,6 +1,7 @@
 [
   {
     "name": "Lumenis",
+    "alt": {"pl": "Marka urządzeń laserowych Lumenis", "ru": "Бренд лазерного оборудования Lumenis", "en": "Lumenis laser equipment brand"},
     "asset": "/img/marki/lumenis.svg",
     "asset_type": "neutral vector text label, not official logo",
     "service_evidence": "case in supplied archive",
@@ -8,6 +9,7 @@
   },
   {
     "name": "Alma",
+    "alt": {"pl": "Marka urządzeń laserowych Alma", "ru": "Бренд лазерного оборудования Alma", "en": "Alma laser equipment brand"},
     "asset": "/img/marki/alma.svg",
     "asset_type": "neutral vector text label, not official logo",
     "service_evidence": "case in supplied archive",
@@ -15,42 +17,49 @@
   },
   {
     "name": "Candela",
+    "alt": {"pl": "Marka urządzeń laserowych Candela", "ru": "Бренд лазерного оборудования Candela", "en": "Candela laser equipment brand"},
     "asset": "/img/marki/candela.svg",
     "asset_type": "neutral vector text label, not official logo",
     "service_evidence": "requires business confirmation"
   },
   {
     "name": "Cynosure",
+    "alt": {"pl": "Marka urządzeń laserowych Cynosure", "ru": "Бренд лазерного оборудования Cynosure", "en": "Cynosure laser equipment brand"},
     "asset": "/img/marki/cynosure.svg",
     "asset_type": "neutral vector text label, not official logo",
     "service_evidence": "requires business confirmation"
   },
   {
     "name": "DEKA",
+    "alt": {"pl": "Marka urządzeń laserowych DEKA", "ru": "Бренд лазерного оборудования DEKA", "en": "DEKA laser equipment brand"},
     "asset": "/img/marki/deka.svg",
     "asset_type": "neutral vector text label, not official logo",
     "service_evidence": "requires business confirmation"
   },
   {
     "name": "Fotona",
+    "alt": {"pl": "Marka urządzeń laserowych Fotona", "ru": "Бренд лазерного оборудования Fotona", "en": "Fotona laser equipment brand"},
     "asset": "/img/marki/fotona.svg",
     "asset_type": "neutral vector text label, not official logo",
     "service_evidence": "requires business confirmation"
   },
   {
     "name": "Asclepion",
+    "alt": {"pl": "Marka urządzeń laserowych Asclepion", "ru": "Бренд лазерного оборудования Asclepion", "en": "Asclepion laser equipment brand"},
     "asset": "/img/marki/asclepion.svg",
     "asset_type": "neutral vector text label, not official logo",
     "service_evidence": "requires business confirmation"
   },
   {
     "name": "Quanta System",
+    "alt": {"pl": "Marka urządzeń laserowych Quanta System", "ru": "Бренд лазерного оборудования Quanta System", "en": "Quanta System laser equipment brand"},
     "asset": "/img/marki/quanta-system.svg",
     "asset_type": "neutral vector text label, not official logo",
     "service_evidence": "requires business confirmation"
   },
   {
     "name": "Nubway",
+    "alt": {"pl": "Marka urządzeń kosmetycznych Nubway", "ru": "Бренд косметологического оборудования Nubway", "en": "Nubway aesthetic equipment brand"},
     "asset": "/img/marki/nubway.svg",
     "asset_type": "neutral vector text label, not official logo",
     "service_evidence": "case in supplied archive",
@@ -58,18 +67,21 @@
   },
   {
     "name": "BTL",
+    "alt": {"pl": "Marka urządzeń kosmetycznych BTL", "ru": "Бренд косметологического оборудования BTL", "en": "BTL aesthetic equipment brand"},
     "asset": "/img/marki/btl.svg",
     "asset_type": "neutral vector text label, not official logo",
     "service_evidence": "requires business confirmation"
   },
   {
     "name": "LPG",
+    "alt": {"pl": "Marka urządzeń kosmetycznych LPG", "ru": "Бренд косметологического оборудования LPG", "en": "LPG aesthetic equipment brand"},
     "asset": "/img/marki/lpg.svg",
     "asset_type": "neutral vector text label, not official logo",
     "service_evidence": "requires business confirmation"
   },
   {
     "name": "Lutronic",
+    "alt": {"pl": "Marka urządzeń laserowych Lutronic", "ru": "Бренд лазерного оборудования Lutronic", "en": "Lutronic laser equipment brand"},
     "asset": "/img/marki/lutronic.svg",
     "asset_type": "neutral vector text label, not official logo",
     "service_evidence": "requires business confirmation"

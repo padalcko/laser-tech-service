@@ -1,6 +1,6 @@
 # NBio B Class Autoclave Repair in Wrocław: Error 8 and Limescale Removal
 
-HTML source: [NBio B Class Autoclave Repair in Wrocław: Error 8 and Limescale Removal](https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/)
+HTML source: [NBio B Class Autoclave Repair in Wrocław: Error 8 and Limescale Removal](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)
 
 Language: English
 

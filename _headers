@@ -586,6 +586,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /en/case-studies/alma-accent-cooling-hose-repair-gorlitz/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -616,6 +621,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/en/case-studies/class-b-autoclave-repair-wroclaw/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /en/case-studies/diode-laser-handpiece-repair-poznan/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -635,6 +645,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/case-studies/diode-laser-overheating-gliwice-water-filter/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/en/case-studies/diode-laser-pump-power-supply-repair-opole/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /en/case-studies/diode-laser-repair-zielona-gora/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -710,6 +725,16 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/en/case-studies/lumos-maintenance-mlada-boleslav/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /en/case-studies/multipolar-rf-repair-lublin/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -790,31 +815,6 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/pricing/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
-
-/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/index.md
-  Content-Type: text/markdown; charset=utf-8
-  X-Content-Type-Options: nosniff
-  Link: <https://lasertechservice.pl/en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
-
-/en/realizacje/class-b-autoclave-repair-wroclaw/index.md
-  Content-Type: text/markdown; charset=utf-8
-  X-Content-Type-Options: nosniff
-  Link: <https://lasertechservice.pl/en/realizacje/class-b-autoclave-repair-wroclaw/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
-
-/en/realizacje/diode-laser-pump-power-supply-repair-opole/index.md
-  Content-Type: text/markdown; charset=utf-8
-  X-Content-Type-Options: nosniff
-  Link: <https://lasertechservice.pl/en/realizacje/diode-laser-pump-power-supply-repair-opole/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
-
-/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/index.md
-  Content-Type: text/markdown; charset=utf-8
-  X-Content-Type-Options: nosniff
-  Link: <https://lasertechservice.pl/en/realizacje/lumenix-pro-very-beauty-repair-wroclaw/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
-
-/en/realizacje/lumos-maintenance-mlada-boleslav/index.md
-  Content-Type: text/markdown; charset=utf-8
-  X-Content-Type-Options: nosniff
-  Link: <https://lasertechservice.pl/en/realizacje/lumos-maintenance-mlada-boleslav/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /en/services/index.md
   Content-Type: text/markdown; charset=utf-8
