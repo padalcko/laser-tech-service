@@ -114,13 +114,14 @@ for path in resources:
     if not robot.can_fetch('*',B+'/'+str(path.relative_to(R))):problem('blocked_resources',str(path))
 ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9','x':'http://www.w3.org/1999/xhtml'}
 entries=ET.parse(R/'sitemap.xml').findall('s:url',ns);seen=set()
+inventory=ai.publication_inventory()
 for e in entries:
     u=e.find('s:loc',ns).text
     if u in seen:problem('duplicate_canonical',u)
     seen.add(u);link(u,R/'sitemap.xml')
-    if u not in lookup or not u.endswith('/') or u.endswith('.md'):problem('sitemap_problems',u);continue
-    if {x.get('hreflang'):x.get('href') for x in e.findall('x:link',ns)}!=lookup[u]['alternates']:problem('sitemap_problems',u)
-if seen!=set(lookup):problem('sitemap_problems','inventory mismatch')
+    if u not in inventory:problem('sitemap_problems',u);continue
+    if {x.get('hreflang'):x.get('href') for x in e.findall('x:link',ns)}!=dict(inventory[u].alternates):problem('sitemap_problems',u)
+if seen!=set(inventory):problem('sitemap_problems','inventory mismatch')
 # Every current indexable HTML file must be discoverable (not only existing sitemap rows).
 for path,tree in allhtml.items():
     meta={n.attrs.get('name'):n.attrs.get('content','') for n in tree.all('meta')}

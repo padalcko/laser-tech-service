@@ -44,6 +44,7 @@ Minimizing Codex credit and token consumption is mandatory.
 - Do not introduce new dependencies, generators or permanent technical files without a justified architectural requirement.
 - Preserve all public routes, language versions, SEO metadata, structured data, AI resources and existing design components.
 - Do not commit, push or deploy without explicit user permission.
+- A successful local publication verification must include every mandatory command in the current `.github/workflows/build.yml`, including both the production build and `test:build` (or their exact Python equivalents when npm is unavailable). Never report full publication readiness while a mandatory CI stage is unexecuted or failing; distinguish local checks from an actual remote workflow run. Git-based content dates require full checkout history (`fetch-depth: 0`); shallow history must not supply guessed lastmod dates.
 
 ## Mandatory localization
 

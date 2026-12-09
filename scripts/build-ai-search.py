@@ -64,6 +64,19 @@ class Parser(HTMLParser):
 def absolute(value, canonical):
     return quote(urljoin(canonical, value), safe=':/?#&=%+@,;~!$\'*-._')
 
+def publication_inventory():
+    """All self-canonical public HTML, independent of curated AI membership."""
+    from public_site import public_files, Page, route
+    inventory = {}
+    for rel in public_files(ROOT):
+        if rel.suffix not in ('.html', '.htm'):
+            continue
+        page = Page((ROOT / rel).read_text(encoding='utf-8'))
+        url = BASE + route(rel)
+        if not page.noindex and page.canonicals == [url]:
+            inventory[url] = page
+    return inventory
+
 def discover():
     registry = site_locales.load(ROOT / 'scripts/site-locales.json')
     routes = site_locales.index(registry)
@@ -71,9 +84,12 @@ def discover():
     urls = [e.text for e in sitemap.findall('s:url/s:loc', NS)]
     assert len(urls) == len(set(urls)), 'Duplicate sitemap URLs'
     expected = {BASE + url for url, (_, _, status) in routes.items() if status == 'published'}
-    assert set(urls) == expected, 'Sitemap and published registry routes differ'
+    # Public routes are discovered automatically; the registry curates only
+    # translation groups and AI representations. Planned routes remain excluded.
+    standalone = {url for url in publication_inventory() if urlsplit(url).path not in routes}
+    assert set(urls) == expected | standalone, 'Sitemap and canonical public routes differ'
     pages = []
-    for url in sorted(urls):
+    for url in sorted(expected):
         assert url.startswith(BASE + '/') and url.endswith('/'), url
         path = ROOT / urlsplit(url).path.lstrip('/') / 'index.html'
         source = path.read_text(encoding='utf-8')

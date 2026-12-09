@@ -76,6 +76,8 @@ def future_read(path, *args, **kwargs):
     if path.suffix == '.html' and path.name == 'index.html':
         route = '/' + str(path.parent.relative_to(ai.ROOT)).strip('.')
         route = route.rstrip('/') + '/'
+        if route not in future_index:
+            return source_read(path, *args, **kwargs)
         group, lang, _ = future_index[route]
         links = ''.join(f'<link rel="alternate" hreflang="{l}" href="{u}">' for l, u in locales.alternates(group, ai.BASE).items())
         if lang == 'en':

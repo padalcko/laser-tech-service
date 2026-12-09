@@ -164,6 +164,10 @@ def refresh_sitemap():
         def git(*args):
             result = subprocess.run(['git', *args], cwd=ROOT, capture_output=True, text=True)
             return result.stdout if result.returncode == 0 else ''
+        # A shallow boundary can look like a root commit: unavailable parent
+        # content is not proof of a substantive update. CI fetches full history.
+        if git('rev-parse', '--is-shallow-repository').strip() == 'true':
+            return None
         rows = git('log', '--format=%H %cd', '--date=short', '--', str(rel)).splitlines()
         current = content(source)
         for row in rows:
