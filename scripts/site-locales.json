@@ -8,6 +8,25 @@
   },
   "pages": [
     {
+      "id": "brands",
+      "type": "brands",
+      "x_default": "/marki/",
+      "routes": {
+        "pl": {
+          "url": "/marki/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/marki/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/brands/",
+          "status": "published"
+        }
+      }
+    },
+    {
       "id": "error-codes",
       "type": "error-codes",
       "x_default": "/kody-bledow/",

@@ -18,7 +18,7 @@ VOID = set('area base br col embed hr img input link meta param source track wbr
 SKIP = set('head script style nav footer menu noscript form input select textarea button svg'.split())
 SKIP_CLASSES = {'menu', 'language-switcher', 'article-back', 'article-meta', 'case-tags',
                 'article-category', 'article-signature', 'article-cta', 'realizacje-cta',
-                'map-section', 'case-video-wrapper', 'faq-question__icon', 'devices-carousel'}
+                'map-section', 'case-video-wrapper', 'faq-question__icon', 'devices-carousel', 'brands-cta'}
 SCHEMA_RE = re.compile(r'<script\b[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', re.S)
 BEGIN, END = '<!-- AI resources: generated -->', '<!-- /AI resources -->'
 
@@ -276,6 +276,10 @@ The website is published in Polish and Russian. HTML pages are the canonical sou
     for p in pages:
         if p['page_type'] == 'error-codes':
             out += item(p['route_group']['routes'][p['lang']]['url'], p['meta']['description'], True)
+    out+='\n## Supported Brands\n\n'
+    for p in pages:
+        if p['page_type'] == 'brands':
+            out += f'- [{p["title"]}]({p["canonical"]}): {p["meta"]["description"]} [Markdown]({p["md"]})\n'
     out+='\n## Services\n\n'
     out+=item('/uslugi/','Diagnostics, diode replacement, handpieces, cooling, power supplies, electronics and preventive maintenance; Wrocław and Poland.',True)
     out+=item('/ru/uslugi/','Russian representation of the services page.',True)
@@ -302,7 +306,7 @@ The website is published in Polish and Russian. HTML pages are the canonical sou
     out+='\n## Partners\n\n'+item('/partnerzy/','Partners: LALI Skin (skin aesthetics and laser hair removal, Poznań), VELORA Studio (laser hair removal, Wrocław), Pracownia Urody Anna Ratajek (beauty salon, Wrocław), AnnVi (cosmetology and podology, Wrocław), Magia Kosmetyczna (beauty salon, Bydgoszcz), Cuprum Laser Tech (laser surface cleaning) and Cuprum Beauty Lab (diode laser hair removal, Lubin).',True)
     out+='\n## Contact\n\n'+item('/kontakt/','Marsz. Józefa Piłsudskiego 74 lok. 320, 50-020 Wrocław, Poland; +48 790 402 597; contact@lasertechservice.pl.',True)
     out+='\n## Languages\n\n'+item('/','Polish website.')+item('/ru/','Russian website.')
-    out+='\n## Important Resources\n\n- [Expanded site text]('+BASE+'/llms-full.txt): Company, services, equipment, cases, articles, locations, partners, contact and language map.\n- [Machine-readable business catalog]('+BASE+'/ai-catalog.json): Structured JSON catalog of services, pricing, articles, case studies and error codes.\n- [XML sitemap]('+BASE+'/sitemap.xml): Canonical HTML pages and language equivalents.\n- [Crawler rules]('+BASE+'/robots.txt): Access rules; independent from this resource map.\n'
+    out+='\n## Important Resources\n\n- [Expanded site text]('+BASE+'/llms-full.txt): Company, services, supported brands, equipment, cases, articles, locations, partners, contact and language map.\n- [Machine-readable business catalog]('+BASE+'/ai-catalog.json): Structured JSON catalog of services, pricing, supported brands, articles, case studies and error codes.\n- [XML sitemap]('+BASE+'/sitemap.xml): Canonical HTML pages and language equivalents.\n- [Crawler rules]('+BASE+'/robots.txt): Access rules; independent from this resource map.\n'
     out+='\n## Optional\n\n'
     for path,desc in [('/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/','Diode module replacement after coolant ingress in Poznań.'),('/blog/dlaczego-nie-warto-samodzielnie-wymieniac-uszczelek-w-laserze/','Seal replacement risks and the related water-damage case.'),('/realizacje/naprawa-3000-nain-bloku-zasilania/','Power-supply repair with links to the recorded videos.')]:out+=item(path,desc,True)
     extra = [p for p in pages if p['lang'] not in ('pl', 'ru')]
@@ -310,7 +314,7 @@ The website is published in Polish and Russian. HTML pages are the canonical sou
         out = out.replace('published in Polish and Russian.', 'published in ' + ', '.join(dict.fromkeys(p['languages'][p['lang']] for p in pages)) + '.')
         out += '\n## Additional published language pages\n\n'
         for p in extra:
-            if p['page_type'] == 'error-codes' or p['kind'] == 'service' and p['page_type'] != 'services':
+            if p['page_type'] in ('error-codes', 'brands') or p['kind'] == 'service' and p['page_type'] != 'services':
                 continue  # Already included above.
             out += f'- [{p["title"]}]({p["md"]}): {p["meta"].get("description", "")}\n'
     return out
@@ -319,6 +323,7 @@ def full_text(pages, representations):
     out='# Laser Tech Service — expanded site text\n\nCanonical HTML remains the source of truth. Page content below retains its Polish or Russian language.\n'
     sections=[('Company',lambda p:p['page_type'] in ('home','about')),
               ('Services',lambda p:p['kind']=='service'),
+              ('Supported Brands',lambda p:p['page_type']=='brands'),
               ('Repair Cases',lambda p:p['kind']=='case'),
               ('Knowledge Articles',lambda p:p['kind']=='article'),
               ('Error Codes',lambda p:p['page_type']=='error-codes'),

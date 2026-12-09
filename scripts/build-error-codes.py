@@ -4,7 +4,6 @@ from collections import Counter
 from html import escape
 import json
 import re
-from xml.etree import ElementTree as ET
 
 import site_locales as locales
 
@@ -267,30 +266,6 @@ def render_page(group, lang, copy, data, groups):
     return head + metadata(group, lang, copy, data, home) + '</head>' + body
 
 
-def update_sitemap(group, modified):
-    path = ROOT / 'sitemap.xml'
-    source = path.read_text()
-    ns = 'http://www.sitemaps.org/schemas/sitemap/0.9'
-    xhtml = 'http://www.w3.org/1999/xhtml'
-    ET.register_namespace('html', xhtml)
-    tree = ET.fromstring(source)
-    alternates = locales.alternates(group, BASE)
-    group_urls = {BASE + route for route in locales.published(group).values()}
-    current = {el.findtext(f'{{{ns}}}loc'): el for el in tree}
-    for url in sorted(group_urls):
-        entry = current.get(url)
-        if entry is None:
-            entry = ET.SubElement(tree, f'{{{ns}}}url')
-        entry.clear()
-        ET.SubElement(entry, f'{{{ns}}}loc').text = url
-        ET.SubElement(entry, f'{{{ns}}}lastmod').text = modified
-        for lang, href in alternates.items():
-            ET.SubElement(entry, f'{{{xhtml}}}link', rel='alternate', hreflang=lang, href=href)
-    ET.indent(tree, space='  ')
-    result = ET.tostring(tree, encoding='utf-8', xml_declaration=True).decode()
-    write(path, result)
-
-
 def main():
     registry = locales.load()
     groups = {g['id']: g for g in registry['pages']}
@@ -312,7 +287,7 @@ def main():
     assert ids, 'The directory must contain published records'
     for lang, url in locales.published(group).items():
         write(ROOT / url.lstrip('/') / 'index.html', render_page(group, lang, copy[lang], data, groups))
-    update_sitemap(group, data['dateModified'])
+    locales.update_sitemap(group, data['dateModified'])
     print(f'Error-code directory: {len(ids)} entries in {len(copy)} languages')
 
 

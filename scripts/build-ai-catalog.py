@@ -213,16 +213,36 @@ def build(pages):
             'datePublished': collection['datePublished'], 'dateModified': collection['dateModified'],
             'entry_count': items['numberOfItems'],
         })
+    supported_brands = []
+    for p in pages:
+        if p['page_type'] != 'brands':
+            continue
+        collection = schema(p, {'CollectionPage'})
+        service = schema(p, {'Service'})
+        items = schema(p, {'ItemList'})
+        faq = schema(p, {'FAQPage'})
+        independent = next(n.text() for n in p['tags'] if n.has('brands-independent'))
+        supported_brands.append({
+            'id': identifier('brands', p['canonical']), 'page_type': p['page_type'],
+            'title': collection['name'], 'language': p['lang'], 'canonical_url': p['canonical'],
+            'description': collection['description'], 'markdown_url': p['md'],
+            'datePublished': collection['datePublished'], 'dateModified': collection['dateModified'],
+            'service_description': service['description'], 'brands': [entry['item']['name'] for entry in items['itemListElement']],
+            'technologies': service['category'], 'service_area': service['areaServed']['name'],
+            'service_city': collection['contentLocation']['name'], 'independent_service': independent,
+            'faq': [{'question': entry['name'], 'answer': entry['acceptedAnswer']['text']} for entry in faq['mainEntity']],
+        })
     resources = {'sitemap': BASE + '/sitemap.xml', 'llms': BASE + '/llms.txt', 'llms_full': BASE + '/llms-full.txt',
                  'markdown': {p['canonical']: p['md'] for p in pages}}
     return {'schema_version': '1.0', 'catalog_type': 'business_content_catalog', 'business': business, 'languages': [lang for lang in homepage['languages'] if any(p['lang'] == lang for p in pages)],
             'services': sorted(services, key=lambda x:x['id']), 'articles': sorted(articles, key=lambda x:x['id']),
-            'case_studies': sorted(cases, key=lambda x:x['id']), 'error_codes': error_codes, 'resources': resources}
+            'case_studies': sorted(cases, key=lambda x:x['id']), 'error_codes': error_codes,
+            'supported_brands': supported_brands, 'resources': resources}
 
 
 def validate(catalog, pages):
     published = {p['canonical']: p for p in pages}
-    ids = [r['id'] for group in ('services', 'articles', 'case_studies', 'error_codes') for r in catalog[group]]
+    ids = [r['id'] for group in ('services', 'articles', 'case_studies', 'error_codes', 'supported_brands') for r in catalog[group]]
     assert len(ids) == len(set(ids)), 'Duplicate IDs'
     for group in ('articles', 'case_studies'):
         expected = {p['canonical'] for p in pages if p['kind'] == ('article' if group == 'articles' else 'case')}
@@ -235,6 +255,16 @@ def validate(catalog, pages):
         page = published[r['canonical_url']]
         entries = [n for n in page['tags'] if n.has('error-card')]
         assert r['language'] == page['lang'] and r['entry_count'] == len(entries), page['canonical']
+    expected = {p['canonical'] for p in pages if p['page_type'] == 'brands'}
+    assert {r['canonical_url'] for r in catalog['supported_brands']} == expected
+    for r in catalog['supported_brands']:
+        page = published[r['canonical_url']]
+        assert r['language'] == page['lang']
+        assert r['brands'] == [n.text() for n in page['tags'] if n.has('brand-card__name')], page['canonical']
+        assert [(entry['question'], entry['answer']) for entry in r['faq']] == [
+            (next(n.all('summary')).text(), next(n.all('p')).text())
+            for n in page['tags'] if n.has('article-faq')
+        ], page['canonical']
     for r in catalog['services']:
         for lang, loc in r['localizations'].items():
             assert published[loc['url']]['lang'] == lang

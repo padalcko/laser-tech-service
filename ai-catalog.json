@@ -7925,6 +7925,221 @@
       "entry_count": 108
     }
   ],
+  "supported_brands": [
+    {
+      "id": "brands:en:brands",
+      "page_type": "brands",
+      "title": "Supported brands",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/brands/",
+      "description": "Independent cosmetic laser and aesthetic equipment servicing in Poland. Diagnostics, repairs and maintenance for multiple brands. Wrocław service centre.",
+      "markdown_url": "https://lasertechservice.pl/en/brands/index.md",
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "service_description": "Laser Tech Service provides diagnostics, repairs and maintenance for cosmetic lasers and aesthetic equipment from almost all manufacturers available on the Polish market. The scope of work is determined by the technology, design and technical condition of each device, regardless of its brand, model or age.",
+      "brands": [
+        "Lumenis",
+        "Alma",
+        "Candela",
+        "Cynosure",
+        "DEKA",
+        "Fotona",
+        "Asclepion",
+        "Quanta System",
+        "Nubway",
+        "BTL",
+        "LPG",
+        "Lutronic"
+      ],
+      "technologies": [
+        "Diode lasers",
+        "Nd:YAG",
+        "CO₂",
+        "Picosecond lasers",
+        "IPL",
+        "RF"
+      ],
+      "service_area": "Poland",
+      "service_city": "Wrocław",
+      "independent_service": "Laser Tech Service provides independent servicing. Brand names are used solely to identify equipment and do not imply manufacturer authorization or official partnerships.",
+      "faq": [
+        {
+          "question": "Does Laser Tech Service repair lasers from all brands?",
+          "answer": "Laser Tech Service services equipment from many manufacturers available on the Polish market. Repair feasibility depends on the device design, type of fault and availability of spare parts."
+        },
+        {
+          "question": "Do you service equipment from Chinese manufacturers?",
+          "answer": "Yes. We also service equipment from Chinese manufacturers, OEM devices and machines sold under distributors' private labels. The scope of work is assessed individually based on the model and technical condition."
+        },
+        {
+          "question": "Do you repair equipment after the warranty expires?",
+          "answer": "Yes. We provide post-warranty repairs and maintenance for cosmetic and laser equipment, including devices purchased from other distributors."
+        },
+        {
+          "question": "Do you repair older cosmetic laser models?",
+          "answer": "Yes, provided that the technical condition of the equipment and availability of spare parts allow the repair. Repair feasibility and cost-effectiveness are assessed individually."
+        },
+        {
+          "question": "What equipment technologies does Laser Tech Service support?",
+          "answer": "We service diode lasers, Nd:YAG, CO₂ and picosecond lasers, IPL and RF devices, as well as other equipment used in cosmetology and aesthetic medicine."
+        },
+        {
+          "question": "Can I request service for a brand that is not listed?",
+          "answer": "Yes. The brand list is not exhaustive. Contact us with the manufacturer, device model and a description of the technical problem."
+        },
+        {
+          "question": "Does Laser Tech Service provide repairs throughout Poland?",
+          "answer": "Laser Tech Service provides servicing throughout Poland. Depending on the fault, repairs may be carried out at the customer's location or at our service workshop in Wrocław."
+        },
+        {
+          "question": "Is Laser Tech Service an authorized service centre for all listed brands?",
+          "answer": "No. Laser Tech Service provides independent servicing. A brand's inclusion on this page does not imply manufacturer authorization or official partnership."
+        }
+      ]
+    },
+    {
+      "id": "brands:marki",
+      "page_type": "brands",
+      "title": "Obsługiwane marki",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/marki/",
+      "description": "Serwis laserów kosmetycznych i urządzeń wielu marek w Polsce. Diagnostyka, naprawa i konserwacja laserów, IPL i RF. Laser Tech Service Wrocław.",
+      "markdown_url": "https://lasertechservice.pl/marki/index.md",
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "service_description": "Laser Tech Service zapewnia diagnostykę, naprawę i konserwację laserów oraz urządzeń kosmetycznych niemal wszystkich producentów dostępnych na polskim rynku. Dobieramy zakres prac do technologii, konstrukcji i stanu technicznego urządzenia, niezależnie od jego marki, modelu czy wieku.",
+      "brands": [
+        "Lumenis",
+        "Alma",
+        "Candela",
+        "Cynosure",
+        "DEKA",
+        "Fotona",
+        "Asclepion",
+        "Quanta System",
+        "Nubway",
+        "BTL",
+        "LPG",
+        "Lutronic"
+      ],
+      "technologies": [
+        "Lasery diodowe",
+        "Nd:YAG",
+        "CO₂",
+        "Lasery pikosekundowe",
+        "IPL",
+        "RF"
+      ],
+      "service_area": "Polska",
+      "service_city": "Wrocław",
+      "independent_service": "Laser Tech Service świadczy niezależne usługi serwisowe. Nazwy marek służą wyłącznie identyfikacji urządzeń i nie oznaczają autoryzacji ani oficjalnego partnerstwa z ich producentami.",
+      "faq": [
+        {
+          "question": "Czy Laser Tech Service naprawia lasery wszystkich marek?",
+          "answer": "Laser Tech Service obsługuje urządzenia wielu producentów dostępnych na polskim rynku. Możliwość naprawy konkretnego aparatu zależy od jego konstrukcji, rodzaju usterki oraz dostępności części zamiennych."
+        },
+        {
+          "question": "Czy serwisujecie urządzenia chińskich producentów?",
+          "answer": "Tak. Obsługujemy również urządzenia chińskich producentów, sprzęt OEM oraz aparaty sprzedawane pod markami dystrybutorów. Zakres prac ustalamy indywidualnie na podstawie modelu i stanu technicznego urządzenia."
+        },
+        {
+          "question": "Czy naprawiacie urządzenia po zakończeniu gwarancji?",
+          "answer": "Tak. Wykonujemy naprawy i przeglądy pogwarancyjne urządzeń kosmetycznych oraz laserowych, również zakupionych u innych dystrybutorów."
+        },
+        {
+          "question": "Czy naprawiacie starsze modele laserów kosmetycznych?",
+          "answer": "Tak, jeżeli stan techniczny urządzenia oraz dostępność części pozwalają na przeprowadzenie naprawy. Możliwość i opłacalność naprawy oceniamy indywidualnie."
+        },
+        {
+          "question": "Jakie technologie urządzeń obsługuje Laser Tech Service?",
+          "answer": "Obsługujemy między innymi lasery diodowe, Nd:YAG, CO₂, lasery pikosekundowe, urządzenia IPL, RF oraz inne urządzenia stosowane w kosmetologii i medycynie estetycznej."
+        },
+        {
+          "question": "Czy można zamówić serwis urządzenia marki, której nie ma na liście?",
+          "answer": "Tak. Lista marek nie jest zamknięta. Wystarczy skontaktować się z nami, podać producenta, model urządzenia oraz opisać problem techniczny."
+        },
+        {
+          "question": "Czy Laser Tech Service realizuje naprawy na terenie całej Polski?",
+          "answer": "Laser Tech Service realizuje usługi serwisowe na terenie Polski. W zależności od rodzaju usterki naprawa może odbyć się u klienta lub w warsztacie serwisowym we Wrocławiu."
+        },
+        {
+          "question": "Czy Laser Tech Service jest autoryzowanym serwisem wszystkich wymienionych marek?",
+          "answer": "Nie. Laser Tech Service świadczy niezależne usługi serwisowe. Obecność marki na stronie nie oznacza autoryzacji ani oficjalnego partnerstwa z producentem."
+        }
+      ]
+    },
+    {
+      "id": "brands:ru:marki",
+      "page_type": "brands",
+      "title": "Обслуживаемые бренды",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/marki/",
+      "description": "Диагностика, ремонт и обслуживание косметологических лазеров и оборудования различных брендов по всей Польше. Laser Tech Service, Вроцлав.",
+      "markdown_url": "https://lasertechservice.pl/ru/marki/index.md",
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "service_description": "Laser Tech Service выполняет диагностику, ремонт и техническое обслуживание лазеров и косметологического оборудования практически всех производителей, представленных на польском рынке. Объём работ определяется технологией, конструкцией и техническим состоянием аппарата независимо от его бренда, модели и возраста.",
+      "brands": [
+        "Lumenis",
+        "Alma",
+        "Candela",
+        "Cynosure",
+        "DEKA",
+        "Fotona",
+        "Asclepion",
+        "Quanta System",
+        "Nubway",
+        "BTL",
+        "LPG",
+        "Lutronic"
+      ],
+      "technologies": [
+        "Диодные лазеры",
+        "Nd:YAG",
+        "CO₂",
+        "Пикосекундные лазеры",
+        "IPL",
+        "RF"
+      ],
+      "service_area": "Польша",
+      "service_city": "Wrocław",
+      "independent_service": "Laser Tech Service предоставляет независимые сервисные услуги. Названия брендов используются исключительно для идентификации оборудования и не означают авторизацию или официальное партнёрство с производителями.",
+      "faq": [
+        {
+          "question": "Ремонтирует ли Laser Tech Service лазеры всех брендов?",
+          "answer": "Laser Tech Service обслуживает оборудование многих производителей, представленных на польском рынке. Возможность ремонта конкретного аппарата зависит от его конструкции, характера неисправности и доступности запасных частей."
+        },
+        {
+          "question": "Обслуживаете ли вы оборудование китайских производителей?",
+          "answer": "Да. Мы также обслуживаем оборудование китайских производителей, аппараты OEM и устройства, продаваемые под торговыми марками дистрибьюторов. Объём работ определяется индивидуально с учётом модели и технического состояния аппарата."
+        },
+        {
+          "question": "Ремонтируете ли вы оборудование после окончания гарантии?",
+          "answer": "Да. Мы выполняем послегарантийный ремонт и техническое обслуживание косметологического и лазерного оборудования, в том числе приобретённого у других дистрибьюторов."
+        },
+        {
+          "question": "Ремонтируете ли вы старые модели косметологических лазеров?",
+          "answer": "Да, если техническое состояние оборудования и доступность запасных частей позволяют выполнить ремонт. Возможность и экономическую целесообразность ремонта мы оцениваем индивидуально."
+        },
+        {
+          "question": "С какими технологиями работает Laser Tech Service?",
+          "answer": "Мы обслуживаем диодные лазеры, Nd:YAG, CO₂, пикосекундные лазеры, аппараты IPL, RF и другое оборудование, применяемое в косметологии и эстетической медицине."
+        },
+        {
+          "question": "Можно ли заказать обслуживание аппарата бренда, которого нет в списке?",
+          "answer": "Да. Перечень брендов не является исчерпывающим. Свяжитесь с нами, укажите производителя, модель аппарата и опишите техническую проблему."
+        },
+        {
+          "question": "Выполняет ли Laser Tech Service ремонт по всей Польше?",
+          "answer": "Laser Tech Service оказывает сервисные услуги на территории Польши. В зависимости от характера неисправности ремонт может выполняться у клиента или в сервисной мастерской во Вроцлаве."
+        },
+        {
+          "question": "Является ли Laser Tech Service авторизованным сервисом всех перечисленных брендов?",
+          "answer": "Нет. Laser Tech Service предоставляет независимые сервисные услуги. Наличие бренда на странице не означает авторизацию или официальное партнёрство с производителем."
+        }
+      ]
+    }
+  ],
   "resources": {
     "sitemap": "https://lasertechservice.pl/sitemap.xml",
     "llms": "https://lasertechservice.pl/llms.txt",
@@ -8043,6 +8258,7 @@
       "https://lasertechservice.pl/en/blog/why-handpiece-cooling-tubes-leak/": "https://lasertechservice.pl/en/blog/why-handpiece-cooling-tubes-leak/index.md",
       "https://lasertechservice.pl/en/blog/why-laser-diode-modules-fail/": "https://lasertechservice.pl/en/blog/why-laser-diode-modules-fail/index.md",
       "https://lasertechservice.pl/en/blog/why-regular-laser-maintenance-matters-pure-studio/": "https://lasertechservice.pl/en/blog/why-regular-laser-maintenance-matters-pure-studio/index.md",
+      "https://lasertechservice.pl/en/brands/": "https://lasertechservice.pl/en/brands/index.md",
       "https://lasertechservice.pl/en/case-studies/": "https://lasertechservice.pl/en/case-studies/index.md",
       "https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/": "https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/index.md",
       "https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/": "https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/index.md",
@@ -8111,6 +8327,7 @@
       "https://lasertechservice.pl/en/services/touchscreen-control-panel-repair/": "https://lasertechservice.pl/en/services/touchscreen-control-panel-repair/index.md",
       "https://lasertechservice.pl/kody-bledow/": "https://lasertechservice.pl/kody-bledow/index.md",
       "https://lasertechservice.pl/kontakt/": "https://lasertechservice.pl/kontakt/index.md",
+      "https://lasertechservice.pl/marki/": "https://lasertechservice.pl/marki/index.md",
       "https://lasertechservice.pl/o-nas/": "https://lasertechservice.pl/o-nas/index.md",
       "https://lasertechservice.pl/partnerzy/": "https://lasertechservice.pl/partnerzy/index.md",
       "https://lasertechservice.pl/realizacje/": "https://lasertechservice.pl/realizacje/index.md",
@@ -8216,6 +8433,7 @@
       "https://lasertechservice.pl/ru/blog/zamena-vody-v-lazere-dlya-epilyacii/": "https://lasertechservice.pl/ru/blog/zamena-vody-v-lazere-dlya-epilyacii/index.md",
       "https://lasertechservice.pl/ru/kody-oshibok/": "https://lasertechservice.pl/ru/kody-oshibok/index.md",
       "https://lasertechservice.pl/ru/kontakt/": "https://lasertechservice.pl/ru/kontakt/index.md",
+      "https://lasertechservice.pl/ru/marki/": "https://lasertechservice.pl/ru/marki/index.md",
       "https://lasertechservice.pl/ru/o-nas/": "https://lasertechservice.pl/ru/o-nas/index.md",
       "https://lasertechservice.pl/ru/partnerzy/": "https://lasertechservice.pl/ru/partnerzy/index.md",
       "https://lasertechservice.pl/ru/realizacje/": "https://lasertechservice.pl/ru/realizacje/index.md",
@@ -8301,5 +8519,5 @@
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
     }
   },
-  "generated_at": "2026-12-08T16:17:07Z"
+  "generated_at": "2026-12-09T11:20:49Z"
 }

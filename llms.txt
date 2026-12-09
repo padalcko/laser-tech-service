@@ -26,6 +26,12 @@ The website is published in Polski, English, Русский. HTML pages are the 
 - [Kody błędów laserów i urządzeń kosmetologicznych](https://lasertechservice.pl/kody-bledow/index.md): Sprawdź kody błędów laserów diodowych, IPL, CO2, Nd:YAG i urządzeń RF. Przyczyny usterek, diagnostyka i dokumentacja techniczna Laser Tech Service.
 - [Коды ошибок лазеров и косметологического оборудования](https://lasertechservice.pl/ru/kody-oshibok/index.md): Расшифровка кодов ошибок диодных лазеров, IPL, CO2, Nd:YAG и RF. Причины неисправностей, диагностика и техническая база Laser Tech Service.
 
+## Supported Brands
+
+- [Cosmetic laser servicing for all brands](https://lasertechservice.pl/en/brands/): Independent cosmetic laser and aesthetic equipment servicing in Poland. Diagnostics, repairs and maintenance for multiple brands. Wrocław service centre. [Markdown](https://lasertechservice.pl/en/brands/index.md)
+- [Serwis laserów kosmetycznych wszystkich marek](https://lasertechservice.pl/marki/): Serwis laserów kosmetycznych i urządzeń wielu marek w Polsce. Diagnostyka, naprawa i konserwacja laserów, IPL i RF. Laser Tech Service Wrocław. [Markdown](https://lasertechservice.pl/marki/index.md)
+- [Сервис косметологических лазеров всех брендов](https://lasertechservice.pl/ru/marki/): Диагностика, ремонт и обслуживание косметологических лазеров и оборудования различных брендов по всей Польше. Laser Tech Service, Вроцлав. [Markdown](https://lasertechservice.pl/ru/marki/index.md)
+
 ## Services
 
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/index.md): Diagnostics, diode replacement, handpieces, cooling, power supplies, electronics and preventive maintenance; Wrocław and Poland.
@@ -219,8 +225,8 @@ The website is published in Polski, English, Русский. HTML pages are the 
 
 ## Important Resources
 
-- [Expanded site text](https://lasertechservice.pl/llms-full.txt): Company, services, equipment, cases, articles, locations, partners, contact and language map.
-- [Machine-readable business catalog](https://lasertechservice.pl/ai-catalog.json): Structured JSON catalog of services, pricing, articles, case studies and error codes.
+- [Expanded site text](https://lasertechservice.pl/llms-full.txt): Company, services, supported brands, equipment, cases, articles, locations, partners, contact and language map.
+- [Machine-readable business catalog](https://lasertechservice.pl/ai-catalog.json): Structured JSON catalog of services, pricing, supported brands, articles, case studies and error codes.
 - [XML sitemap](https://lasertechservice.pl/sitemap.xml): Canonical HTML pages and language equivalents.
 - [Crawler rules](https://lasertechservice.pl/robots.txt): Access rules; independent from this resource map.
 

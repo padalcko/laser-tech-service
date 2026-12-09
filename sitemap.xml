@@ -2795,4 +2795,28 @@
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/" />
   </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://lasertechservice.pl/en/brands/</ns0:loc>
+    <ns0:lastmod>2026-12-09</ns0:lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/marki/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/marki/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/brands/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/marki/" />
+  </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://lasertechservice.pl/marki/</ns0:loc>
+    <ns0:lastmod>2026-12-09</ns0:lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/marki/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/marki/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/brands/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/marki/" />
+  </ns0:url>
+  <ns0:url>
+    <ns0:loc>https://lasertechservice.pl/ru/marki/</ns0:loc>
+    <ns0:lastmod>2026-12-09</ns0:lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/marki/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/marki/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/brands/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/marki/" />
+  </ns0:url>
 </ns0:urlset>

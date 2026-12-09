@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Lumenis",
+    "asset": "/img/marki/lumenis.svg",
+    "asset_type": "neutral vector text label, not official logo",
+    "service_evidence": "case in supplied archive",
+    "caseGroup": "realizacje:naprawa-lumenis-lightsheer-desire-olesnica"
+  },
+  {
+    "name": "Alma",
+    "asset": "/img/marki/alma.svg",
+    "asset_type": "neutral vector text label, not official logo",
+    "service_evidence": "case in supplied archive",
+    "caseGroup": "realizacje:naprawa-alma-accent-gorlitz"
+  },
+  {
+    "name": "Candela",
+    "asset": "/img/marki/candela.svg",
+    "asset_type": "neutral vector text label, not official logo",
+    "service_evidence": "requires business confirmation"
+  },
+  {
+    "name": "Cynosure",
+    "asset": "/img/marki/cynosure.svg",
+    "asset_type": "neutral vector text label, not official logo",
+    "service_evidence": "requires business confirmation"
+  },
+  {
+    "name": "DEKA",
+    "asset": "/img/marki/deka.svg",
+    "asset_type": "neutral vector text label, not official logo",
+    "service_evidence": "requires business confirmation"
+  },
+  {
+    "name": "Fotona",
+    "asset": "/img/marki/fotona.svg",
+    "asset_type": "neutral vector text label, not official logo",
+    "service_evidence": "requires business confirmation"
+  },
+  {
+    "name": "Asclepion",
+    "asset": "/img/marki/asclepion.svg",
+    "asset_type": "neutral vector text label, not official logo",
+    "service_evidence": "requires business confirmation"
+  },
+  {
+    "name": "Quanta System",
+    "asset": "/img/marki/quanta-system.svg",
+    "asset_type": "neutral vector text label, not official logo",
+    "service_evidence": "requires business confirmation"
+  },
+  {
+    "name": "Nubway",
+    "asset": "/img/marki/nubway.svg",
+    "asset_type": "neutral vector text label, not official logo",
+    "service_evidence": "case in supplied archive",
+    "caseGroup": "realizacje:naprawa-nubway-nbw-vsiii-wroclaw"
+  },
+  {
+    "name": "BTL",
+    "asset": "/img/marki/btl.svg",
+    "asset_type": "neutral vector text label, not official logo",
+    "service_evidence": "requires business confirmation"
+  },
+  {
+    "name": "LPG",
+    "asset": "/img/marki/lpg.svg",
+    "asset_type": "neutral vector text label, not official logo",
+    "service_evidence": "requires business confirmation"
+  },
+  {
+    "name": "Lutronic",
+    "asset": "/img/marki/lutronic.svg",
+    "asset_type": "neutral vector text label, not official logo",
+    "service_evidence": "requires business confirmation"
+  }
+]
