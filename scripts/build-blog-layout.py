@@ -21,6 +21,14 @@ def authorship(source):
  # New publications retain their existing default until explicitly classified.
  entry=BLOG_AUTHORS.get(group['id'],'oleksandr')
  key=entry.get('author','oleksandr') if isinstance(entry,dict) else entry
+ if key not in ('dmytro','oleksandr') and key in BLOG_AUTHORS['_people']:
+  person=BLOG_AUTHORS['_people'][key]
+  name=person['names'][lang];title=person['job_titles'][lang]
+  author={'@type':'Person','@id':person['@id'],'name':name,'jobTitle':title,
+          'worksFor':{'@id':REGISTRY['base_url']+'/#organization'}}
+  home=next(p for p in REGISTRY['pages'] if p['id']=='home')['routes'][lang]['url']
+  signature=f'<div class="article-signature" id="{escape(person["slug"])}">{escape(name)}<br /><a href="{REGISTRY["base_url"]+home}">Laser Tech Service</a><br />{escape(title)}</div>'
+  return author,signature
  assert key in ('dmytro','oleksandr'),group['id']
  if key=='oleksandr':
   person=BLOG_AUTHORS['_people'][key];name=person['names'][lang]

@@ -138,6 +138,22 @@
 
 [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/) — условия ремонта от 600 zł.
 
+![Замена диодного модуля — Вроцлав](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
+
+Диодный лазерВроцлав
+
+10.12.2026
+
+### Замена диодного модуля — Вроцлав
+
+**Симптом:** Повреждённый, сгоревший диодный модуль в манипуле профессионального лазера для эпиляции.
+
+**Причина:** Первоначальная причина повреждения не подтверждена в описании ремонта.
+
+**Результат:** Повреждённый диодный модуль заменён новым. Ремонт завершён 10 декабря 2026 года в течение одного дня.
+
+[Полное описание →](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
+
 ![Замена модуля после залития — Познань](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
 Диодный лазерПознань
@@ -244,6 +260,7 @@ ESTETECHПознань
 
 ## Связанные работы
 
+- [Замена сгоревшего диодного модуля в манипуле лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
 - [Замена диодного модуля лазера после залития — Познань](https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
 - [Обслуживание манипулы диодного лазера — очистка и восстановление герметичности](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
 - [Замена модуля Пельтье в манипуле лазера ESTETECH — ремонт системы охлаждения в Познани](https://lasertechservice.pl/ru/realizacje/zamena-modulya-pelte-estetech-poznan/)

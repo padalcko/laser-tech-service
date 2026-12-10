@@ -16,6 +16,18 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Technik Laser Tech Service podczas naprawy głowicy laserowej we Wrocławiu](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
+
+Laser diodowyWrocławnaprawa zakończona
+
+10.12.2026
+
+## [Wymiana modułu diodowego – Wrocław](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)
+
+Wymiana spalonego modułu diodowego w głowicy lasera do depilacji. Naprawa wykonana w jeden dzień w centrum Laser Tech Service we Wrocławiu.
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)
+
 ![Laser ESTETECH z otwartą obudową w serwisie](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
 ESTETECH / ARAGON PLUSWrocławnaprawa zakończona
@@ -578,6 +590,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Wymiana spalonego modułu diodowego w głowicy lasera – Wrocław](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)
 - [Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)
 - [Naprawa lasera diodowego LUMENIX PRO Very Beauty we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/)
 - [Naprawa układu chłodzenia lasera diodowego ML w Opolu](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/)

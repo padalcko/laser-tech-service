@@ -16,6 +16,18 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Специалист Laser Tech Service во время ремонта лазерной манипулы во Вроцлаве](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
+
+Диодный лазерВроцлавремонт завершён
+
+10.12.2026
+
+## [Замена диодного модуля — Вроцлав](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
+
+Замена сгоревшего диодного модуля в манипуле лазера для эпиляции. Ремонт выполнен за один день в сервисном центре Laser Tech Service.
+
+[Подробнее о ремонте](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
+
 ![Лазер ESTETECH с открытым корпусом в сервисе](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
 ESTETECH / ARAGON PLUSВроцлавремонт завершён
@@ -578,6 +590,7 @@ ML-ND YAG LASER A1Легница
 
 ## Связанные работы
 
+- [Замена сгоревшего диодного модуля в манипуле лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
 - [Ремонт двух диодных лазеров ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
 - [Ремонт диодного лазера LUMENIX PRO Very Beauty во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/)
 - [Ремонт системы охлаждения диодного лазера ML в Ополе](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/)

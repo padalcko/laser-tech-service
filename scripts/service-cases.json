@@ -145,6 +145,38 @@
     "cases": [
       {
         "pages": {
+          "pl": "/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/",
+          "ru": "/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/",
+          "en": "/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/"
+        },
+        "image": {
+          "src": "/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp",
+          "width": "810",
+          "height": "1440"
+        },
+        "content": {
+          "pl": {
+            "title": "Wymiana modułu diodowego – Wrocław",
+            "symptom": "Uszkodzony, spalony moduł diodowy w głowicy profesjonalnego lasera do depilacji.",
+            "cause": "Pierwotna przyczyna uszkodzenia nie została potwierdzona w opisie realizacji.",
+            "result": "Uszkodzony moduł diodowy wymieniono na nowy. Naprawę zakończono 10 grudnia 2026 roku w ciągu jednego dnia."
+          },
+          "ru": {
+            "title": "Замена диодного модуля — Вроцлав",
+            "symptom": "Повреждённый, сгоревший диодный модуль в манипуле профессионального лазера для эпиляции.",
+            "cause": "Первоначальная причина повреждения не подтверждена в описании ремонта.",
+            "result": "Повреждённый диодный модуль заменён новым. Ремонт завершён 10 декабря 2026 года в течение одного дня."
+          },
+          "en": {
+            "title": "Diode module replacement – Wrocław",
+            "symptom": "Damaged, burned diode module in a professional laser hair removal handpiece.",
+            "cause": "The underlying cause of the damage is not confirmed in the case description.",
+            "result": "The damaged diode module was replaced with a new one. The repair was completed within one day on 10 December 2026."
+          }
+        }
+      },
+      {
+        "pages": {
           "pl": "/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/",
           "ru": "/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/"
         },
@@ -366,6 +398,38 @@
       "ru": "/ru/uslugi/zamena-i-kalibrovka-lazernyh-diodov/"
     },
     "cases": [
+      {
+        "pages": {
+          "pl": "/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/",
+          "ru": "/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/",
+          "en": "/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/"
+        },
+        "image": {
+          "src": "/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp",
+          "width": "810",
+          "height": "1440"
+        },
+        "content": {
+          "pl": {
+            "title": "Wymiana modułu diodowego – Wrocław",
+            "symptom": "Uszkodzony, spalony moduł diodowy w głowicy profesjonalnego lasera do depilacji.",
+            "cause": "Pierwotna przyczyna uszkodzenia nie została potwierdzona w opisie realizacji.",
+            "result": "Uszkodzony moduł diodowy wymieniono na nowy. Naprawę zakończono 10 grudnia 2026 roku w ciągu jednego dnia."
+          },
+          "ru": {
+            "title": "Замена диодного модуля — Вроцлав",
+            "symptom": "Повреждённый, сгоревший диодный модуль в манипуле профессионального лазера для эпиляции.",
+            "cause": "Первоначальная причина повреждения не подтверждена в описании ремонта.",
+            "result": "Повреждённый диодный модуль заменён новым. Ремонт завершён 10 декабря 2026 года в течение одного дня."
+          },
+          "en": {
+            "title": "Diode module replacement – Wrocław",
+            "symptom": "Damaged, burned diode module in a professional laser hair removal handpiece.",
+            "cause": "The underlying cause of the damage is not confirmed in the case description.",
+            "result": "The damaged diode module was replaced with a new one. The repair was completed within one day on 10 December 2026."
+          }
+        }
+      },
       {
         "pages": {
           "pl": "/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/",

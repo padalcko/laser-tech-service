@@ -1399,6 +1399,41 @@
       "related_services": []
     },
     {
+      "id": "article:blog:dobor-modulu-diodowego-do-glowicy-lasera",
+      "title": "Jak dobrać moduł diodowy do głowicy lasera? Kompatybilność i kontrola po wymianie",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/dobor-modulu-diodowego-do-glowicy-lasera/",
+      "description": "Nie każdy moduł diodowy pasuje do każdej głowicy. Poznaj kryteria kompatybilności, zasady profesjonalnej wymiany i kontroli lasera po naprawie.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/#person-vadym-donchak",
+        "name": "Vadym Donchak",
+        "jobTitle": "Młodszy specjalista techniczny",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "short_answer": "Wymiana diod w laserze do depilacji wymaga dobrania komponentu zgodnego z konstrukcją głowicy, układem zasilania, chłodzeniem oraz parametrami optycznymi urządzenia. Podobny wygląd dwóch modułów nie oznacza, że można je stosować zamiennie. Profesjonalna regeneracja głowicy laserowej polega nie tylko na wymianie uszkodzonego elementu, ale również na ocenie jego współpracy z pozostałymi podzespołami.",
+      "related_cases": [
+        "https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/",
+        "https://lasertechservice.pl/realizacje/wymiana-spalonej-diody-laserowej/",
+        "https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/"
+      ],
+      "topics": [
+        "Diode module compatibility",
+        "Laser handpiece refurbishment",
+        "Optical output assessment"
+      ],
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ]
+    },
+    {
       "id": "article:blog:filtr-chlodzenia-lasera-diodowego",
       "title": "Filtr układu chłodzenia lasera diodowego. Dlaczego jego regularna wymiana jest tak ważna?",
       "language": "pl",
@@ -2309,6 +2344,41 @@
       "dateModified": "2026-10-26",
       "related_services": [
         "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ]
+    },
+    {
+      "id": "article:en:blog:choosing-compatible-diode-laser-handpiece-module",
+      "title": "Choosing a diode laser handpiece module: compatibility and post-replacement assessment",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/choosing-compatible-diode-laser-handpiece-module/",
+      "description": "Learn what determines diode laser module compatibility, when handpiece refurbishment makes sense and which parameters should be assessed after replacement.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/#person-vadym-donchak",
+        "name": "Vadym Donchak",
+        "jobTitle": "Junior Technical Specialist",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "short_answer": "Replacing a diode module in a laser hair removal device requires a component compatible with the handpiece design, power supply, cooling system and optical characteristics. Two modules may look similar without being interchangeable. Professional laser handpiece refurbishment involves more than replacing a damaged component. Compatibility with the remaining systems must also be considered.",
+      "related_cases": [
+        "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/",
+        "https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/",
+        "https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/"
+      ],
+      "topics": [
+        "Diode module compatibility",
+        "Laser handpiece refurbishment",
+        "Optical output assessment"
+      ],
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
         "service:uslugi:regeneracja-glowic-i-manipulatorow",
         "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
       ]
@@ -4175,6 +4245,41 @@
       "related_services": []
     },
     {
+      "id": "article:ru:blog:podbor-diodnogo-modulya-dlya-manipuly-lazera",
+      "title": "Как подобрать диодный модуль для манипулы лазера? Совместимость и контроль после замены",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/podbor-diodnogo-modulya-dlya-manipuly-lazera/",
+      "description": "Совместимость диодных модулей, критерии их подбора, профессиональная замена и контроль параметров лазера после ремонта.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/#person-vadym-donchak",
+        "name": "Вадим Дончак",
+        "jobTitle": "Младший технический специалист",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "short_answer": "Замена диодов в лазере для эпиляции требует подбора компонента, соответствующего конструкции манипулы, системе питания, охлаждению и оптическим параметрам оборудования. Внешнее сходство двух модулей не означает их взаимозаменяемость. Профессиональная регенерация манипулы предполагает не только замену неисправной детали, но и оценку её совместимости с остальными компонентами устройства.",
+      "related_cases": [
+        "https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/",
+        "https://lasertechservice.pl/ru/realizacje/zamena-sgorevshego-lazernogo-dioda/",
+        "https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/"
+      ],
+      "topics": [
+        "Diode module compatibility",
+        "Laser handpiece refurbishment",
+        "Optical output assessment"
+      ],
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ]
+    },
+    {
       "id": "article:ru:blog:podklyuchenie-manipul-peregrev-kalibrovka-nd-yag",
       "title": "Один аппарат, две поломки: как неправильное подключение манипул приводит к перегреву и почему Nd:YAG требует калибровки",
       "language": "ru",
@@ -4807,6 +4912,52 @@
       "result": [
         "Steam generation was restored without replacing the heating elements.",
         "Following reassembly and adjustment, the autoclave completed a test cycle without the previously observed error 8."
+      ]
+    },
+    {
+      "id": "case:en:case-studies:diode-laser-handpiece-module-replacement-wroclaw",
+      "title": "Replacement of a burned diode laser module in a handpiece in Wrocław",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/",
+      "description": "Replacement of a burned diode module in a laser hair removal handpiece. Same-day repair at the Laser Tech Service centre in Wrocław, Poland.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/#person-vadym-donchak",
+        "name": "Vadym Donchak",
+        "jobTitle": "Junior Technical Specialist",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "city": "Wrocław",
+      "equipment_type": "Professional diode laser for hair removal",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Professional diode laser hair removal handpiece"
+      },
+      "country": "PL",
+      "service_case_id": "diode-module-replacement-wroclaw",
+      "service_date": "2026-12-10",
+      "service_provider": "Laser Tech Service",
+      "fault": [
+        "Damaged, burned diode module in a professional laser hair removal handpiece."
+      ],
+      "performed_work": [
+        "Handpiece disassembly, removal of the damaged diode module and installation of a new component at the Laser Tech Service centre in Wrocław."
+      ],
+      "result": [
+        "The damaged diode module was replaced with a new one. The repair was completed within one day on 10 December 2026."
+      ],
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ],
+      "cover": "https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp",
+      "related_articles": [
+        "https://lasertechservice.pl/en/blog/choosing-compatible-diode-laser-handpiece-module/"
       ]
     },
     {
@@ -6887,6 +7038,52 @@
       ]
     },
     {
+      "id": "case:realizacje:wymiana-modulu-diodowego-glowicy-lasera-wroclaw",
+      "title": "Wymiana spalonego modułu diodowego w głowicy lasera – Wrocław",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/",
+      "description": "Wymiana spalonego modułu diodowego w głowicy lasera do depilacji. Naprawa wykonana w jeden dzień w centrum Laser Tech Service we Wrocławiu.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/#person-vadym-donchak",
+        "name": "Vadym Donchak",
+        "jobTitle": "Młodszy specjalista techniczny",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "city": "Wrocław",
+      "equipment_type": "Profesjonalny laser diodowy do depilacji",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Głowica profesjonalnego lasera diodowego do depilacji"
+      },
+      "country": "PL",
+      "service_case_id": "diode-module-replacement-wroclaw",
+      "service_date": "2026-12-10",
+      "service_provider": "Laser Tech Service",
+      "fault": [
+        "Uszkodzony, spalony moduł diodowy w głowicy profesjonalnego lasera do depilacji."
+      ],
+      "performed_work": [
+        "Demontaż głowicy, usunięcie uszkodzonego modułu diodowego i montaż nowego komponentu w centrum serwisowym Laser Tech Service we Wrocławiu."
+      ],
+      "result": [
+        "Uszkodzony moduł diodowy wymieniono na nowy. Naprawę zakończono 10 grudnia 2026 roku w ciągu jednego dnia."
+      ],
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ],
+      "cover": "https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp",
+      "related_articles": [
+        "https://lasertechservice.pl/blog/dobor-modulu-diodowego-do-glowicy-lasera/"
+      ]
+    },
+    {
       "id": "case:realizacje:wymiana-modulu-diodowego-lasera-po-zalaniu-poznan",
       "title": "Wymiana modułu diodowego lasera po zalaniu – Poznań",
       "language": "pl",
@@ -8167,6 +8364,52 @@
       ]
     },
     {
+      "id": "case:ru:realizacje:zamena-diodnogo-modulya-manipuly-lazera-wroclaw",
+      "title": "Замена сгоревшего диодного модуля в манипуле лазера во Вроцлаве",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/",
+      "description": "Замена сгоревшего диодного модуля в манипуле лазера для эпиляции. Ремонт выполнен за один день в сервисном центре Laser Tech Service.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/#person-vadym-donchak",
+        "name": "Вадим Дончак",
+        "jobTitle": "Младший технический специалист",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "city": "Вроцлав",
+      "equipment_type": "Профессиональный диодный лазер для эпиляции",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Манипула профессионального диодного лазера для эпиляции"
+      },
+      "country": "PL",
+      "service_case_id": "diode-module-replacement-wroclaw",
+      "service_date": "2026-12-10",
+      "service_provider": "Laser Tech Service",
+      "fault": [
+        "Повреждённый, сгоревший диодный модуль в манипуле профессионального лазера для эпиляции."
+      ],
+      "performed_work": [
+        "Разборка манипулы, демонтаж повреждённого диодного модуля и установка нового компонента в сервисном центре Laser Tech Service во Вроцлаве."
+      ],
+      "result": [
+        "Повреждённый диодный модуль заменён новым. Ремонт завершён 10 декабря 2026 года в течение одного дня."
+      ],
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ],
+      "cover": "https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp",
+      "related_articles": [
+        "https://lasertechservice.pl/ru/blog/podbor-diodnogo-modulya-dlya-manipuly-lazera/"
+      ]
+    },
+    {
       "id": "case:ru:realizacje:zamena-modulya-pelte-estetech-poznan",
       "title": "Замена модуля Пельтье в манипуле лазера ESTETECH — ремонт системы охлаждения в Познани",
       "language": "ru",
@@ -8545,6 +8788,7 @@
       "https://lasertechservice.pl/blog/dlaczego-regularny-serwis-lasera-jest-wazny-pure-studio/": "https://lasertechservice.pl/blog/dlaczego-regularny-serwis-lasera-jest-wazny-pure-studio/index.md",
       "https://lasertechservice.pl/blog/dlaczego-serwisowac-laser-diodowy-co-6-miesiecy/": "https://lasertechservice.pl/blog/dlaczego-serwisowac-laser-diodowy-co-6-miesiecy/index.md",
       "https://lasertechservice.pl/blog/dlaczego-warto-korzystac-z-profesjonalnego-serwisu/": "https://lasertechservice.pl/blog/dlaczego-warto-korzystac-z-profesjonalnego-serwisu/index.md",
+      "https://lasertechservice.pl/blog/dobor-modulu-diodowego-do-glowicy-lasera/": "https://lasertechservice.pl/blog/dobor-modulu-diodowego-do-glowicy-lasera/index.md",
       "https://lasertechservice.pl/blog/filtr-chlodzenia-lasera-diodowego/": "https://lasertechservice.pl/blog/filtr-chlodzenia-lasera-diodowego/index.md",
       "https://lasertechservice.pl/blog/filtr-wody-laser-diodowy-kiedy-wymieniac/": "https://lasertechservice.pl/blog/filtr-wody-laser-diodowy-kiedy-wymieniac/index.md",
       "https://lasertechservice.pl/blog/hifu-co-to-jest-jak-dziala-zastosowanie-serwis/": "https://lasertechservice.pl/blog/hifu-co-to-jest-jak-dziala-zastosowanie-serwis/index.md",
@@ -8593,6 +8837,7 @@
       "https://lasertechservice.pl/en/blog/aesthetic-laser-maintenance/": "https://lasertechservice.pl/en/blog/aesthetic-laser-maintenance/index.md",
       "https://lasertechservice.pl/en/blog/beauty-planet-3d-contour-features-service/": "https://lasertechservice.pl/en/blog/beauty-planet-3d-contour-features-service/index.md",
       "https://lasertechservice.pl/en/blog/burned-out-laser-diode-handpiece-repair/": "https://lasertechservice.pl/en/blog/burned-out-laser-diode-handpiece-repair/index.md",
+      "https://lasertechservice.pl/en/blog/choosing-compatible-diode-laser-handpiece-module/": "https://lasertechservice.pl/en/blog/choosing-compatible-diode-laser-handpiece-module/index.md",
       "https://lasertechservice.pl/en/blog/clogged-filter-diode-laser-pump-failure/": "https://lasertechservice.pl/en/blog/clogged-filter-diode-laser-pump-failure/index.md",
       "https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/": "https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/index.md",
       "https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/": "https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/index.md",
@@ -8657,6 +8902,7 @@
       "https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/": "https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/index.md",
       "https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/": "https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/index.md",
+      "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/": "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/": "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/index.md",
       "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/": "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/": "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/index.md",
@@ -8759,6 +9005,7 @@
       "https://lasertechservice.pl/realizacje/serwis-lasera-sapphire-wymiana-plynu/": "https://lasertechservice.pl/realizacje/serwis-lasera-sapphire-wymiana-plynu/index.md",
       "https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/": "https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/index.md",
       "https://lasertechservice.pl/realizacje/smartpuls-ipl-swidnica/": "https://lasertechservice.pl/realizacje/smartpuls-ipl-swidnica/index.md",
+      "https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/": "https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/": "https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/index.md",
       "https://lasertechservice.pl/realizacje/wymiana-modulu-peltiera-estetech-poznan/": "https://lasertechservice.pl/realizacje/wymiana-modulu-peltiera-estetech-poznan/index.md",
       "https://lasertechservice.pl/realizacje/wymiana-peltiera-naprawa-lasera-nd-yag/": "https://lasertechservice.pl/realizacje/wymiana-peltiera-naprawa-lasera-nd-yag/index.md",
@@ -8806,6 +9053,7 @@
       "https://lasertechservice.pl/ru/blog/pochemu-stoit-polzovatsya-professionalnym-servisom/": "https://lasertechservice.pl/ru/blog/pochemu-stoit-polzovatsya-professionalnym-servisom/index.md",
       "https://lasertechservice.pl/ru/blog/pochemu-vazhno-obsluzhivat-lazer-pure-studio/": "https://lasertechservice.pl/ru/blog/pochemu-vazhno-obsluzhivat-lazer-pure-studio/index.md",
       "https://lasertechservice.pl/ru/blog/pochemu-vazhno-pokupat-lazer-s-istoriey-servisa/": "https://lasertechservice.pl/ru/blog/pochemu-vazhno-pokupat-lazer-s-istoriey-servisa/index.md",
+      "https://lasertechservice.pl/ru/blog/podbor-diodnogo-modulya-dlya-manipuly-lazera/": "https://lasertechservice.pl/ru/blog/podbor-diodnogo-modulya-dlya-manipuly-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/podklyuchenie-manipul-peregrev-kalibrovka-nd-yag/": "https://lasertechservice.pl/ru/blog/podklyuchenie-manipul-peregrev-kalibrovka-nd-yag/index.md",
       "https://lasertechservice.pl/ru/blog/povrezhdennyj-kabel-manipuly/": "https://lasertechservice.pl/ru/blog/povrezhdennyj-kabel-manipuly/index.md",
       "https://lasertechservice.pl/ru/blog/proverka-bu-lazera-pered-pokupkoy/": "https://lasertechservice.pl/ru/blog/proverka-bu-lazera-pered-pokupkoy/index.md",
@@ -8869,6 +9117,7 @@
       "https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/": "https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/index.md",
       "https://lasertechservice.pl/ru/realizacje/smartpuls-ipl-svidnica/": "https://lasertechservice.pl/ru/realizacje/smartpuls-ipl-svidnica/index.md",
       "https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/": "https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/index.md",
+      "https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/": "https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/zamena-modulya-pelte-estetech-poznan/": "https://lasertechservice.pl/ru/realizacje/zamena-modulya-pelte-estetech-poznan/index.md",
       "https://lasertechservice.pl/ru/realizacje/zamena-pelte-remont-lazera-nd-yag/": "https://lasertechservice.pl/ru/realizacje/zamena-pelte-remont-lazera-nd-yag/index.md",
       "https://lasertechservice.pl/ru/realizacje/zamena-sgorevshego-lazernogo-dioda/": "https://lasertechservice.pl/ru/realizacje/zamena-sgorevshego-lazernogo-dioda/index.md",
@@ -8911,5 +9160,5 @@
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
     }
   },
-  "generated_at": "2026-12-10T14:20:15Z"
+  "generated_at": "2026-12-10T14:40:30Z"
 }

@@ -138,6 +138,22 @@ We check the repaired systems before returning the equipment.
 
 [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/) — repair terms from EUR 165.
 
+![Diode module replacement – Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
+
+Diode laserWrocław
+
+10.12.2026
+
+### Diode module replacement – Wrocław
+
+**Symptom:** Damaged, burned diode module in a professional laser hair removal handpiece.
+
+**Cause:** The underlying cause of the damage is not confirmed in the case description.
+
+**Result:** The damaged diode module was replaced with a new one. The repair was completed within one day on 10 December 2026.
+
+[Full case study →](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
+
 ![Module replacement after liquid ingress — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
 Diode laserPoznań
@@ -244,6 +260,7 @@ Diagnostic findings, the extent of damage, compatible parts availability and req
 
 ## Related repairs
 
+- [Replacement of a burned diode laser module in a handpiece in Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
 - [Flood-damaged laser diode module replacement – Poznań](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)
 - [Diode laser handpiece servicing — cleaning and resealing](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)
 - [ESTETECH laser handpiece Peltier module replacement – cooling repair in Poznań](https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/)

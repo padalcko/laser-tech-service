@@ -10,6 +10,12 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/), [
 
 Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń laserowych oraz kosmetycznych.
 
+Moduły diodowe i głowice10.12.2026
+
+## [Dobór modułu diodowego do głowicy](https://lasertechservice.pl/blog/dobor-modulu-diodowego-do-glowicy-lasera/)
+
+Nie każdy moduł diodowy pasuje do każdej głowicy. Poznaj kryteria kompatybilności, zasady profesjonalnej wymiany i kontroli lasera po naprawie.
+
 Układ chłodzenia10.12.2026
 
 ## [Brak przepływu wody: biofilm, filtr i pompa](https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/)
@@ -354,6 +360,7 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [Jak dobrać moduł diodowy do głowicy lasera? Kompatybilność i kontrola po wymianie](https://lasertechservice.pl/blog/dobor-modulu-diodowego-do-glowicy-lasera/)
 - [Dlaczego laser diodowy traci przepływ wody? Biofilm, zanieczyszczone filtry i awarie pomp](https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/)
 - [Dlaczego laser pikosekundowy traci moc? Przyczyny, diagnostyka i serwis](https://lasertechservice.pl/blog/dlaczego-laser-pikosekundowy-traci-moc/)
 - [Jak dbać o optykę głowicy laserowej? Czyszczenie, kontrola i wymiana szybki ochronnej](https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/)

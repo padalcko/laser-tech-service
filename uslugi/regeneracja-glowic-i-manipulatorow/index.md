@@ -138,6 +138,22 @@ Weryfikujemy działanie naprawionych układów przed przekazaniem sprzętu.
 
 [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/) — warunki naprawy od 600 zł.
 
+![Wymiana modułu diodowego – Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
+
+Laser diodowyWrocław
+
+10.12.2026
+
+### Wymiana modułu diodowego – Wrocław
+
+**Objaw:** Uszkodzony, spalony moduł diodowy w głowicy profesjonalnego lasera do depilacji.
+
+**Przyczyna:** Pierwotna przyczyna uszkodzenia nie została potwierdzona w opisie realizacji.
+
+**Rezultat:** Uszkodzony moduł diodowy wymieniono na nowy. Naprawę zakończono 10 grudnia 2026 roku w ciągu jednego dnia.
+
+[Pełna realizacja →](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)
+
 ![Wymiana modułu po zalaniu — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
 Laser diodowyPoznań
@@ -244,6 +260,7 @@ Od wyniku diagnostyki, zakresu uszkodzeń, dostępności kompatybilnych części
 
 ## Powiązane realizacje
 
+- [Wymiana spalonego modułu diodowego w głowicy lasera – Wrocław](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)
 - [Wymiana modułu diodowego lasera po zalaniu – Poznań](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
 - [Serwis głowicy lasera diodowego – czyszczenie i przywrócenie szczelności](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
 - [Wymiana modułu Peltiera w głowicy lasera ESTETECH – naprawa chłodzenia w Poznaniu](https://lasertechservice.pl/realizacje/wymiana-modulu-peltiera-estetech-poznan/)

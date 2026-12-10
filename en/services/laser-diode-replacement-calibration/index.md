@@ -111,6 +111,22 @@ We discuss the faults found and agree the repair before proceeding.
 
 ## Laser diode module replacement example
 
+![Diode module replacement – Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
+
+Diode laserWrocław
+
+10.12.2026
+
+### Diode module replacement – Wrocław
+
+**Symptom:** Damaged, burned diode module in a professional laser hair removal handpiece.
+
+**Cause:** The underlying cause of the damage is not confirmed in the case description.
+
+**Result:** The damaged diode module was replaced with a new one. The repair was completed within one day on 10 December 2026.
+
+[Full case study →](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
+
 ![Module replacement after liquid ingress — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
 Diode laserPoznań
@@ -190,6 +206,7 @@ Engineer travel is charged separately. [+48 790 402 597](tel:+48790402597) · [c
 
 ## Related repairs
 
+- [Replacement of a burned diode laser module in a handpiece in Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
 - [Flood-damaged laser diode module replacement – Poznań](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)
 
 ## Related articles

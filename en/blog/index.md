@@ -10,6 +10,12 @@ Other language version: [Polski](https://lasertechservice.pl/blog/), [Русск
 
 Practical knowledge about servicing, diagnostics, repairs and operation of laser and aesthetic equipment.
 
+Diode Modules and Handpieces10.12.2026
+
+## [Choosing a compatible diode module](https://lasertechservice.pl/en/blog/choosing-compatible-diode-laser-handpiece-module/)
+
+Learn what determines diode laser module compatibility, when handpiece refurbishment makes sense and which parameters should be assessed after replacement.
+
 Cooling System10.12.2026
 
 ## [Water Flow Errors: Biofilm, Filters and Pumps](https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/)
@@ -354,6 +360,7 @@ Warranty, work documentation, service history, prompt on-site visits and respons
 
 ## Related articles
 
+- [Choosing a diode laser handpiece module: compatibility and post-replacement assessment](https://lasertechservice.pl/en/blog/choosing-compatible-diode-laser-handpiece-module/)
 - [Why does a diode laser lose water flow? Biofilm, contaminated filters and pump failure](https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/)
 - [Why Does a Picosecond Laser Lose Power? Causes, Diagnostics and Repair](https://lasertechservice.pl/en/blog/why-picosecond-laser-loses-power/)
 - [Laser Handpiece Optics: Cleaning, Inspection and Protective Window Replacement](https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/)

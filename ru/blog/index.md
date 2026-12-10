@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Диодные модули и манипулы10.12.2026
+
+## [Подбор диодного модуля для манипулы](https://lasertechservice.pl/ru/blog/podbor-diodnogo-modulya-dlya-manipuly-lazera/)
+
+Совместимость диодных модулей, критерии их подбора, профессиональная замена и контроль параметров лазера после ремонта.
+
 Система охлаждения10.12.2026
 
 ## [Нет потока воды: биоплёнка, фильтр и помпа](https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/)
@@ -354,6 +360,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Как подобрать диодный модуль для манипулы лазера? Совместимость и контроль после замены](https://lasertechservice.pl/ru/blog/podbor-diodnogo-modulya-dlya-manipuly-lazera/)
 - [Почему в диодном лазере пропадает поток воды? Биоплёнка, загрязнённые фильтры и неисправность помпы](https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/)
 - [Почему пикосекундный лазер теряет мощность? Причины, диагностика и ремонт](https://lasertechservice.pl/ru/blog/pochemu-pikosekundnyy-lazer-teryaet-moshchnost/)
 - [Как ухаживать за оптикой лазерной манипулы: очистка, контроль и замена защитного стекла](https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/)

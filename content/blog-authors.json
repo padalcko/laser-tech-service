@@ -148,6 +148,20 @@
       },
       "@id": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
       "slug": "oleksandr-padalko"
+    },
+    "vadym": {
+      "names": {
+        "pl": "Vadym Donchak",
+        "ru": "Вадим Дончак",
+        "en": "Vadym Donchak"
+      },
+      "job_titles": {
+        "pl": "Młodszy specjalista techniczny",
+        "ru": "Младший технический специалист",
+        "en": "Junior Technical Specialist"
+      },
+      "@id": "https://lasertechservice.pl/#person-vadym-donchak",
+      "slug": "vadym-donchak"
     }
   },
   "blog:dlaczego-laser-pikosekundowy-traci-moc": {
@@ -169,5 +183,7 @@
     },
     "profile_slug": "dmytro-zaitsev",
     "portrait": "/img/team/dmytro-zaitsev-640w.webp"
-  }
+  },
+  "blog:dobor-modulu-diodowego-do-glowicy-lasera": "vadym",
+  "realizacje:wymiana-modulu-diodowego-glowicy-lasera-wroclaw": "vadym"
 }

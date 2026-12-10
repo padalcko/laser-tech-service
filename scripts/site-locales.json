@@ -2534,6 +2534,56 @@
           "status": "published"
         }
       }
+    },
+    {
+      "id": "realizacje:wymiana-modulu-diodowego-glowicy-lasera-wroclaw",
+      "type": "case-study",
+      "x_default": "/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/",
+          "status": "published"
+        }
+      },
+      "card_equipment": {
+        "pl": "Laser diodowy",
+        "ru": "Диодный лазер",
+        "en": "Diode laser"
+      },
+      "related_services": [
+        "service:uslugi:wymiana-i-kalibracja-diod-laserowych",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:diagnostyka-laserow-diodowych"
+      ]
+    },
+    {
+      "id": "blog:dobor-modulu-diodowego-do-glowicy-lasera",
+      "type": "article",
+      "x_default": "/blog/dobor-modulu-diodowego-do-glowicy-lasera/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/dobor-modulu-diodowego-do-glowicy-lasera/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/podbor-diodnogo-modulya-dlya-manipuly-lazera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/choosing-compatible-diode-laser-handpiece-module/",
+          "status": "published"
+        }
+      }
     }
   ]
 }
