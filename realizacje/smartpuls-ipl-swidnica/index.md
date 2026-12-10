@@ -16,7 +16,7 @@ Do Laser Tech Service zgłosił się klient ze Świdnicy z problemem dotyczącym
 
 ![Urządzenie smartPULS z głowicą IPL i włączonym panelem sterowania w Świdnicy](https://lasertechservice.pl/img/realizacje/smartpuls-swidnica/smartpuls-ipl-device-service-swidnica.webp)
 
-- Urządzenie: smartPULS
+- Urządzenie: IPL · smartPULS
 
 - Miejsce: Świdnica · Dolnośląskie
 

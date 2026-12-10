@@ -126,7 +126,7 @@ Naprawa płyty głównej i głowicy IPL urządzenia E-Light 10 HW-IPL-B3 w centr
 
 ![Poznań](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
 
-laser diodowy do depilacji · oznaczenie 1200 WPoznań
+Laser diodowy do depilacji · oznaczenie 1200 WPoznań
 
 30.11.2026
 

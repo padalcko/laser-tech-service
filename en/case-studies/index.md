@@ -126,7 +126,7 @@ Mainboard and IPL handpiece repair for the E-Light 10 HW-IPL-B3 at the Laser Tec
 
 ![Poznan](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
 
-diode hair removal laser · marked 1200 WPoznań
+Diode hair removal laser · marked 1200 WPoznań
 
 30.11.2026
 

@@ -18,7 +18,7 @@ On-site HIFU device maintenance in Görlitz, Germany. One handpiece was not work
 
 ![Servicing a HIFU KIMED K1-W1601 in Görlitz](https://lasertechservice.pl/img/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz.webp)
 
-- Manufacturer: KIMED Co., Ltd.
+- Manufacturer: KIMED Co., Ltd
 
 - Model: K1-W1601
 

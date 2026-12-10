@@ -22,7 +22,7 @@ An E-Light 10 aesthetic device, model HW-IPL-B3, was received at the Laser Tech 
 
 - Technology: IPL + RF
 
-- Service: mainboard and IPL handpiece repair
+- Service: Mainboard and IPL handpiece repair
 
 ## Repairing an older-generation IPL device
 

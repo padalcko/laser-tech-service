@@ -4825,7 +4825,7 @@
       "datePublished": "2026-12-10",
       "dateModified": "2026-12-10",
       "city": "Wrocław",
-      "equipment_type": "professional aesthetic device with an IPL handpiece.",
+      "equipment_type": "Professional aesthetic device with an IPL handpiece",
       "equipment": {
         "@type": "Thing",
         "name": "Aesthetic equipment with IPL handpiece"
@@ -4971,13 +4971,13 @@
       "equipment_type": null,
       "equipment": null,
       "fault": [
-        "Burned-out laser diode."
+        "Burned-out laser diode"
       ],
       "performed_work": [
         "The handpiece was disassembled, the failed diode removed, and a working replacement installed."
       ],
       "result": [
-        "The laser handpiece is working again."
+        "The laser handpiece is working again"
       ]
     },
     {
@@ -5126,7 +5126,7 @@
       "datePublished": "2026-11-30",
       "dateModified": "2026-11-30",
       "city": "Poznań",
-      "equipment_type": "diode hair removal laser · marked 1200 W",
+      "equipment_type": "Diode hair removal laser · marked 1200 W",
       "equipment": null,
       "fault": [
         "The trigger button signal wire was damaged, and the diode module power cable was broken."
@@ -5714,7 +5714,7 @@
       "datePublished": "2026-12-08",
       "dateModified": "2026-12-08",
       "city": "Wrocław",
-      "equipment_type": "diode laser",
+      "equipment_type": "Diode laser",
       "equipment": {
         "@type": "Thing",
         "name": "LUMENIX PRO Very Beauty"
@@ -5746,7 +5746,7 @@
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-09",
       "city": "Mladá Boleslav",
-      "equipment_type": "diode laser",
+      "equipment_type": "Diode laser",
       "equipment": {
         "@type": "Thing",
         "name": "LUMOS",
@@ -6041,7 +6041,7 @@
       "datePublished": "2026-11-06",
       "dateModified": "2026-12-03",
       "city": "Świdnica",
-      "equipment_type": "smartPULS",
+      "equipment_type": "IPL · smartPULS",
       "equipment": {
         "@type": "Thing",
         "name": "smartPULS IPL"
@@ -6305,7 +6305,7 @@
       "datePublished": "2026-11-30",
       "dateModified": "2026-11-30",
       "city": "Poznań",
-      "equipment_type": "laser diodowy do depilacji · oznaczenie 1200 W",
+      "equipment_type": "Laser diodowy do depilacji · oznaczenie 1200 W",
       "equipment": null,
       "fault": [
         "Uszkodzony był przewód sygnałowy przycisku aktywacji, a przewód zasilający moduł diodowy był przerwany."
@@ -6467,7 +6467,7 @@
       "datePublished": "2026-12-08",
       "dateModified": "2026-12-08",
       "city": "Wrocław",
-      "equipment_type": "laser diodowy",
+      "equipment_type": "Laser diodowy",
       "equipment": {
         "@type": "Thing",
         "name": "LUMENIX PRO Very Beauty"
@@ -6811,7 +6811,7 @@
       "datePublished": "2026-12-10",
       "dateModified": "2026-12-10",
       "city": "Wrocław",
-      "equipment_type": "profesjonalny aparat kosmetyczny z głowicą IPL.",
+      "equipment_type": "Profesjonalny aparat kosmetyczny z głowicą IPL",
       "equipment": {
         "@type": "Thing",
         "name": "Urządzenie kosmetyczne z głowicą IPL"
@@ -7188,7 +7188,7 @@
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-09",
       "city": "Mladá Boleslav",
-      "equipment_type": "laser diodowy",
+      "equipment_type": "Laser diodowy",
       "equipment": {
         "@type": "Thing",
         "name": "LUMOS",
@@ -7228,7 +7228,7 @@
       "datePublished": "2026-11-06",
       "dateModified": "2026-12-03",
       "city": "Świdnica",
-      "equipment_type": "smartPULS",
+      "equipment_type": "IPL · smartPULS",
       "equipment": {
         "@type": "Thing",
         "name": "smartPULS IPL"
@@ -7384,13 +7384,13 @@
       "equipment_type": null,
       "equipment": null,
       "fault": [
-        "Spalona dioda laserowa."
+        "Spalona dioda laserowa"
       ],
       "performed_work": [
         "Rozebrano głowicę, zdemontowano uszkodzoną diodę i zamontowano sprawny zamiennik."
       ],
       "result": [
-        "Głowica laserowa ponownie działa."
+        "Głowica laserowa ponownie działa"
       ]
     },
     {
@@ -8086,7 +8086,7 @@
       "datePublished": "2026-12-08",
       "dateModified": "2026-12-08",
       "city": "Вроцлав",
-      "equipment_type": "диодный лазер",
+      "equipment_type": "Диодный лазер",
       "equipment": {
         "@type": "Thing",
         "name": "LUMENIX PRO Very Beauty"
@@ -8118,7 +8118,7 @@
       "datePublished": "2026-11-30",
       "dateModified": "2026-11-30",
       "city": "Познань",
-      "equipment_type": "диодный лазер для эпиляции · маркировка 1200 Вт",
+      "equipment_type": "Диодный лазер для эпиляции · маркировка 1200 Вт",
       "equipment": null,
       "fault": [
         "Сигнальный провод кнопки запуска был повреждён, а кабель питания диодного модуля оборван."
@@ -8493,7 +8493,7 @@
       "datePublished": "2026-12-07",
       "dateModified": "2026-12-09",
       "city": "Млада-Болеслав",
-      "equipment_type": "диодный лазер",
+      "equipment_type": "Диодный лазер",
       "equipment": {
         "@type": "Thing",
         "name": "LUMOS",
@@ -8567,7 +8567,7 @@
       "datePublished": "2026-12-10",
       "dateModified": "2026-12-10",
       "city": "Вроцлав",
-      "equipment_type": "профессиональный косметологический аппарат с IPL-манипулой.",
+      "equipment_type": "Профессиональный косметологический аппарат с IPL-манипулой",
       "equipment": {
         "@type": "Thing",
         "name": "Косметологический аппарат с IPL-манипулой"
@@ -8738,13 +8738,13 @@
       "equipment_type": null,
       "equipment": null,
       "fault": [
-        "Сгорел лазерный диод."
+        "Сгорел лазерный диод"
       ],
       "performed_work": [
         "Манипулу разобрали, демонтировали неисправный диод и установили исправный."
       ],
       "result": [
-        "Манипула снова работает."
+        "Манипула снова работает"
       ]
     },
     {
@@ -9421,5 +9421,5 @@
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
     }
   },
-  "generated_at": "2026-12-10T15:11:00Z"
+  "generated_at": "2026-12-10T15:35:01Z"
 }

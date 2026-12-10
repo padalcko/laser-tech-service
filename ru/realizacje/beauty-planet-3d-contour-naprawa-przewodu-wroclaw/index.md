@@ -20,7 +20,7 @@ Beauty Planet 3D Contour в studio Tiamo во Вроцлаве включалс�
 
 - Аппарат: Beauty Planet 3D Contour
 
-- Клиент: studio Tiamo
+- Клиент: Studio Tiamo
 
 - Проблема: Не работал вакуум манипулы
 

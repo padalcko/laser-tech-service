@@ -16,7 +16,7 @@ A client from Świdnica contacted Laser Tech Service after the IPL handpiece of 
 
 ![smartPULS device with IPL handpiece and active control panel in Świdnica](https://lasertechservice.pl/img/realizacje/smartpuls-swidnica/smartpuls-ipl-device-service-swidnica.webp)
 
-- Device: smartPULS
+- Device: IPL · smartPULS
 
 - Location: Świdnica · Dolnośląskie
 

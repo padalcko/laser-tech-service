@@ -14,11 +14,11 @@
 
 ![Отдельный модуль лазерного диода рядом с открытой манипулой](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/wymiana-spalonej-diody-laserowej.webp)
 
-- Проблема: Сгорел лазерный диод.
+- Проблема: Сгорел лазерный диод
 
-- Выполненные работы: Разборка манипулы и замена неисправного диода.
+- Выполненные работы: Разборка манипулы и замена неисправного диода
 
-- Результат: Манипула снова работает.
+- Результат: Манипула снова работает
 
 ![Специалист Laser Tech Service работает с разобранной лазерной манипулой](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/serwis-laserow-wymiana-diody-laserowej.webp)
 

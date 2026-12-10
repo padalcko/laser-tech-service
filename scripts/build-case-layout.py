@@ -83,11 +83,32 @@ def paths():
     registered = {url for url, (_, _, status) in site_locales.index(site_locales.load()).items() if status == 'published'}
     return sorted(p for folder in ['realizacje','ru/realizacje','en/case-studies'] for p in (ROOT/folder).glob('*/index.html') if '/' + p.parent.relative_to(ROOT).as_posix() + '/' in registered)
 RESULT=re.compile(r'^(rezultat|wynik|efekt|podsumowanie|result|outcome|summary|результат|итог)',re.I)
+def normalize_info_values(main):
+    """Keep fact values compact while preserving inline semantic markup."""
+    for item in main.all('case-info__item'):
+        for value in item.all(tag='strong'):
+            leaves = []
+            def collect(node):
+                for index, child in enumerate(node.children):
+                    if isinstance(child, Node):
+                        collect(child)
+                    elif child.strip():
+                        leaves.append((node, index))
+            collect(value)
+            if not leaves:
+                continue
+            first, index = leaves[0]
+            first.children[index] = re.sub(r'\S', lambda m: m[0].upper(), first.children[index], count=1)
+            last, index = leaves[-1]
+            last.children[index] = re.sub(r'\.(\s*)$', r'\1', last.children[index])
+
 def transform(source,reference):
     match=re.search(r'<main\b.*?</main>',source,re.S);tree=Tree(match.group()); main=tree.root.all(tag='main')[0]
     if re.search(r'(?:Meta title|Meta description|Tytuł karty|Opis karty|Card title|Card description):', main.text(), re.I):
         raise ValueError('Case metadata must be stored outside visible main content')
-    if main.attrs.get('data-case-layout')=='pharaon':return source
+    normalize_info_values(main)
+    if main.attrs.get('data-case-layout')=='pharaon':
+        return source[:match.start()]+tree.root.render()+source[match.end():]
     main.set('data-case-layout','pharaon')
     for n in main.all('case-photo--compact'):
         n.classes(*[c for c in n.attrs['class'].split() if c!='case-photo--compact'])

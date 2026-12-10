@@ -14,11 +14,11 @@ A laser handpiece with a burned-out laser diode was brought to Laser Tech Servic
 
 ![Separate laser diode module beside the open handpiece](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/wymiana-spalonej-diody-laserowej.webp)
 
-- Problem: Burned-out laser diode.
+- Problem: Burned-out laser diode
 
-- Repair: Handpiece disassembly and replacement of the damaged laser diode.
+- Repair: Handpiece disassembly and replacement of the damaged laser diode
 
-- Result: The laser handpiece is working again.
+- Result: The laser handpiece is working again
 
 ![Laser Tech Service technician working on an open laser handpiece](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/serwis-laserow-wymiana-diody-laserowej.webp)
 

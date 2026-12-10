@@ -24,21 +24,21 @@ The on-site technical inspection took place in November 2026 at the customer’s
 
 ## Case summary
 
-- Service type: on-site technical inspection.
+- Service type: On-site technical inspection
 
-- Equipment: professional aesthetic device with an IPL handpiece.
+- Equipment: Professional aesthetic device with an IPL handpiece
 
-- Technical condition: unsatisfactory.
+- Technical condition: Unsatisfactory
 
-- Handpiece condition: extensive wear and contamination.
+- Handpiece condition: Extensive wear and contamination
 
-- Cooling system: visible contamination.
+- Cooling system: Visible contamination
 
-- Pneumatic system: contaminated filter.
+- Pneumatic system: Contaminated filter
 
-- Work performed: visual inspection and condition assessment.
+- Work performed: Visual inspection and condition assessment
 
-- Outcome: repair declined due to equipment condition and concerns regarding continued operation.
+- Outcome: Repair declined: equipment condition and concerns about continued operation
 
 ![Worn aesthetic equipment handpiece enclosure](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/01-zuzyta-obudowa-glowicy.webp)
 

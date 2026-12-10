@@ -20,7 +20,7 @@ Beauty Planet 3D Contour w studio Tiamo we Wrocławiu włączał się i wygląda
 
 - Urządzenie: Beauty Planet 3D Contour
 
-- Klient: studio Tiamo
+- Klient: Studio Tiamo
 
 - Problem: Brak vacuum w manipule
 

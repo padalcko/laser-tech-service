@@ -24,21 +24,21 @@ Wyjazdowy przegląd techniczny przeprowadzono w listopadzie 2026 roku w salonie 
 
 ## W skrócie
 
-- Rodzaj realizacji: wyjazdowy przegląd techniczny.
+- Rodzaj realizacji: Wyjazdowy przegląd techniczny
 
-- Urządzenie: profesjonalny aparat kosmetyczny z głowicą IPL.
+- Urządzenie: Profesjonalny aparat kosmetyczny z głowicą IPL
 
-- Stan techniczny: niezadowalający.
+- Stan techniczny: Niezadowalający
 
-- Stan głowic: znaczne zużycie i zabrudzenie.
+- Stan głowic: Znaczne zużycie i zabrudzenie
 
-- Układ chłodzenia: widoczne zanieczyszczenia.
+- Układ chłodzenia: Widoczne zanieczyszczenia
 
-- Układ pneumatyczny: zabrudzony filtr.
+- Układ pneumatyczny: Zabrudzony filtr
 
-- Wykonane prace: oględziny i ocena stanu urządzenia.
+- Wykonane prace: Oględziny i ocena stanu urządzenia
 
-- Rezultat: odmowa naprawy ze względu na stan techniczny i ryzyko dalszej eksploatacji.
+- Rezultat: Odmowa naprawy: stan techniczny i ryzyko dalszej eksploatacji
 
 ![Zużyta obudowa głowicy urządzenia kosmetycznego](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/01-zuzyta-obudowa-glowicy.webp)
 

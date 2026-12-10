@@ -18,11 +18,11 @@ Do centralnego serwisu Laser Tech Service we Wrocławiu trafiło urządzenie E-L
 
 - Urządzenie: E-Light 10 · HW-IPL-B3
 
-- Lokalizacja: centralny serwis Laser Tech Service, Wrocław
+- Lokalizacja: Centralny serwis Laser Tech Service, Wrocław
 
 - Technologia: IPL + RF
 
-- Zakres: naprawa płyty głównej i głowicy IPL
+- Zakres: Naprawa płyty głównej i głowicy IPL
 
 ## Naprawa urządzenia IPL starszej generacji
 

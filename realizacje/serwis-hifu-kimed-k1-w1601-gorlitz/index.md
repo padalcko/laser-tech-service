@@ -18,7 +18,7 @@ Obsługa techniczna urządzenia HIFU wykonana bezpośrednio u klienta w Görlitz
 
 ![Serwis urządzenia HIFU KIMED K1-W1601 w Görlitz](https://lasertechservice.pl/img/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz.webp)
 
-- Producent: KIMED Co., Ltd.
+- Producent: KIMED Co., Ltd
 
 - Model: K1-W1601
 

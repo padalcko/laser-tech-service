@@ -20,13 +20,13 @@ Po pierwszych sześciu miesiącach użytkowania lasera diodowego LUMOS, dostarcz
 
 - Producent: ALIS TECH
 
-- Typ urządzenia: laser diodowy
+- Typ urządzenia: Laser diodowy
 
 - Miejsce realizacji: Mladá Boleslav, Czechy
 
 - Data realizacji: 05.12.2026
 
-- Rodzaj serwisu: planowy przegląd gwarancyjny
+- Rodzaj serwisu: Planowy przegląd gwarancyjny
 
 ![Tylny panel lasera LUMOS z komorą filtra](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-rear-filter-compartment.webp)
 

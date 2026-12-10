@@ -18,7 +18,7 @@ KIMED K1-W1601 · HIFU
 
 ![Обслуживание HIFU KIMED K1-W1601 в Гёрлице](https://lasertechservice.pl/img/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz.webp)
 
-- Производитель: KIMED Co., Ltd.
+- Производитель: KIMED Co., Ltd
 
 - Модель: K1-W1601
 

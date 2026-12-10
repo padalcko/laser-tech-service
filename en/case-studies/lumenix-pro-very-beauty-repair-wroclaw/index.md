@@ -22,7 +22,7 @@ Diagnostics revealed a faulty water flow sensor and deteriorated cooling system 
 
 - Model: P-808
 
-- Technology: diode laser
+- Technology: Diode laser
 
 - Wavelengths: 755, 808 and 1064 nm
 
@@ -30,7 +30,7 @@ Diagnostics revealed a faulty water flow sensor and deteriorated cooling system 
 
 - Repair date: 8 December 2026
 
-- Status: repair completed
+- Status: Repair completed
 
 ![Internal components and cooling system of the LUMENIX PRO laser](https://lasertechservice.pl/img/realizacje/lumenix-pro/lumenix-pro-internal-components.webp)
 

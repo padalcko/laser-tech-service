@@ -14,11 +14,11 @@ Do serwisu Laser Tech Service trafiła głowica laserowa z uszkodzoną diodą. D
 
 ![Oddzielny moduł diody laserowej obok otwartej manipuły](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/wymiana-spalonej-diody-laserowej.webp)
 
-- Problem: Spalona dioda laserowa.
+- Problem: Spalona dioda laserowa
 
-- Wykonane prace: Demontaż głowicy i wymiana uszkodzonej diody.
+- Wykonane prace: Demontaż głowicy i wymiana uszkodzonej diody
 
-- Rezultat: Głowica laserowa ponownie działa.
+- Rezultat: Głowica laserowa ponownie działa
 
 ![Specjalista Laser Tech Service przy rozebranej manipule laserowej](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/serwis-laserow-wymiana-diody-laserowej.webp)
 

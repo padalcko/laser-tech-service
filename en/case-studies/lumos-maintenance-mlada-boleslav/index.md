@@ -20,13 +20,13 @@ Following the first six months of operation of a LUMOS diode laser supplied by L
 
 - Manufacturer: ALIS TECH
 
-- Device type: diode laser
+- Device type: Diode laser
 
 - Service location: Mladá Boleslav, Czech Republic
 
 - Service date: 5 December 2026
 
-- Service type: scheduled warranty maintenance
+- Service type: Scheduled warranty maintenance
 
 ![LUMOS rear panel with filter compartment](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-rear-filter-compartment.webp)
 

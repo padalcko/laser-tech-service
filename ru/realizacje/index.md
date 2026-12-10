@@ -126,7 +126,7 @@ E-Light 10 · HW-IPL-B3Вроцлав
 
 ![Познань](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
 
-диодный лазер для эпиляции · маркировка 1200 ВтПознань
+Диодный лазер для эпиляции · маркировка 1200 ВтПознань
 
 30.11.2026
 

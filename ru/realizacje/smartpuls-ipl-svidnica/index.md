@@ -16,7 +16,7 @@
 
 ![Аппарат smartPULS с IPL-манипулой и включённой панелью управления в Свиднице](https://lasertechservice.pl/img/realizacje/smartpuls-swidnica/smartpuls-ipl-device-service-swidnica.webp)
 
-- Аппарат: smartPULS
+- Аппарат: IPL · smartPULS
 
 - Место: Świdnica · Dolnośląskie
 

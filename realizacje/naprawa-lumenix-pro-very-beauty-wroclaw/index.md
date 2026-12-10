@@ -22,15 +22,15 @@ Przeprowadzona diagnostyka wykazała uszkodzenie czujnika przepływu wody oraz n
 
 - Model: P-808
 
-- Technologia: laser diodowy
+- Technologia: Laser diodowy
 
 - Długości fal: 755, 808 i 1064 nm
 
-- Lokalizacja: warsztat Laser Tech Service, Wrocław
+- Lokalizacja: Warsztat Laser Tech Service, Wrocław
 
 - Data realizacji: 08.12.2026
 
-- Status: naprawa zakończona
+- Status: Naprawa zakończona
 
 ![Wewnętrzne podzespoły i układ chłodzenia lasera LUMENIX PRO](https://lasertechservice.pl/img/realizacje/lumenix-pro/lumenix-pro-internal-components.webp)
 

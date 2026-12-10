@@ -18,13 +18,13 @@ Właścicielka gabinetu kosmetologicznego w Poznaniu zgłosiła problem z dział
 
 ![Laser diodowy do depilacji podczas serwisu w Poznaniu.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
 
-- Urządzenie: laser diodowy do depilacji · oznaczenie 1200 W
+- Urządzenie: Laser diodowy do depilacji · oznaczenie 1200 W
 
 - Lokalizacja: Poznań
 
-- Usługa: naprawa głowicy z dojazdem do klienta
+- Usługa: Naprawa głowicy z dojazdem do klienta
 
-- Czas realizacji: około 2,5 godziny
+- Czas realizacji: Około 2,5 godziny
 
 ![Moduł diodowy z oznaczeniem 1200 W.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/modul-diodowy-1200w.webp)
 

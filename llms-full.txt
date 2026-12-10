@@ -12641,21 +12641,21 @@ The on-site technical inspection took place in November 2026 at the customer’s
 
 #### Case summary
 
-- Service type: on-site technical inspection.
+- Service type: On-site technical inspection
 
-- Equipment: professional aesthetic device with an IPL handpiece.
+- Equipment: Professional aesthetic device with an IPL handpiece
 
-- Technical condition: unsatisfactory.
+- Technical condition: Unsatisfactory
 
-- Handpiece condition: extensive wear and contamination.
+- Handpiece condition: Extensive wear and contamination
 
-- Cooling system: visible contamination.
+- Cooling system: Visible contamination
 
-- Pneumatic system: contaminated filter.
+- Pneumatic system: Contaminated filter
 
-- Work performed: visual inspection and condition assessment.
+- Work performed: Visual inspection and condition assessment
 
-- Outcome: repair declined due to equipment condition and concerns regarding continued operation.
+- Outcome: Repair declined: equipment condition and concerns about continued operation
 
 ![Worn aesthetic equipment handpiece enclosure](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/01-zuzyta-obudowa-glowicy.webp)
 
@@ -13246,11 +13246,11 @@ A laser handpiece with a burned-out laser diode was brought to Laser Tech Servic
 
 ![Separate laser diode module beside the open handpiece](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/wymiana-spalonej-diody-laserowej.webp)
 
-- Problem: Burned-out laser diode.
+- Problem: Burned-out laser diode
 
-- Repair: Handpiece disassembly and replacement of the damaged laser diode.
+- Repair: Handpiece disassembly and replacement of the damaged laser diode
 
-- Result: The laser handpiece is working again.
+- Result: The laser handpiece is working again
 
 ![Laser Tech Service technician working on an open laser handpiece](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/serwis-laserow-wymiana-diody-laserowej.webp)
 
@@ -13793,13 +13793,13 @@ The owner of a beauty clinic in Poznan contacted Laser Tech Service because her 
 
 ![Diode hair removal laser during servicing in Poznan.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
 
-- Equipment: diode hair removal laser · marked 1200 W
+- Equipment: Diode hair removal laser · marked 1200 W
 
 - Location: Poznan, Poland
 
-- Service: on-site laser handpiece repair
+- Service: On-site laser handpiece repair
 
-- Repair duration: approximately 2.5 hours
+- Repair duration: Approximately 2.5 hours
 
 ![Diode laser module marked 1200 W.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/modul-diodowy-1200w.webp)
 
@@ -14841,7 +14841,7 @@ An E-Light 10 aesthetic device, model HW-IPL-B3, was received at the Laser Tech 
 
 - Technology: IPL + RF
 
-- Service: mainboard and IPL handpiece repair
+- Service: Mainboard and IPL handpiece repair
 
 #### Repairing an older-generation IPL device
 
@@ -15673,7 +15673,7 @@ On-site HIFU device maintenance in Görlitz, Germany. One handpiece was not work
 
 ![Servicing a HIFU KIMED K1-W1601 in Görlitz](https://lasertechservice.pl/img/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz.webp)
 
-- Manufacturer: KIMED Co., Ltd.
+- Manufacturer: KIMED Co., Ltd
 
 - Model: K1-W1601
 
@@ -16257,7 +16257,7 @@ Diagnostics revealed a faulty water flow sensor and deteriorated cooling system 
 
 - Model: P-808
 
-- Technology: diode laser
+- Technology: Diode laser
 
 - Wavelengths: 755, 808 and 1064 nm
 
@@ -16265,7 +16265,7 @@ Diagnostics revealed a faulty water flow sensor and deteriorated cooling system 
 
 - Repair date: 8 December 2026
 
-- Status: repair completed
+- Status: Repair completed
 
 ![Internal components and cooling system of the LUMENIX PRO laser](https://lasertechservice.pl/img/realizacje/lumenix-pro/lumenix-pro-internal-components.webp)
 
@@ -16345,13 +16345,13 @@ Following the first six months of operation of a LUMOS diode laser supplied by L
 
 - Manufacturer: ALIS TECH
 
-- Device type: diode laser
+- Device type: Diode laser
 
 - Service location: Mladá Boleslav, Czech Republic
 
 - Service date: 5 December 2026
 
-- Service type: scheduled warranty maintenance
+- Service type: Scheduled warranty maintenance
 
 ![LUMOS rear panel with filter compartment](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-rear-filter-compartment.webp)
 
@@ -17598,7 +17598,7 @@ A client from Świdnica contacted Laser Tech Service after the IPL handpiece of 
 
 ![smartPULS device with IPL handpiece and active control panel in Świdnica](https://lasertechservice.pl/img/realizacje/smartpuls-swidnica/smartpuls-ipl-device-service-swidnica.webp)
 
-- Device: smartPULS
+- Device: IPL · smartPULS
 
 - Location: Świdnica · Dolnośląskie
 
@@ -17787,7 +17787,7 @@ Beauty Planet 3D Contour w studio Tiamo we Wrocławiu włączał się i wygląda
 
 - Urządzenie: Beauty Planet 3D Contour
 
-- Klient: studio Tiamo
+- Klient: Studio Tiamo
 
 - Problem: Brak vacuum w manipule
 
@@ -18601,13 +18601,13 @@ Właścicielka gabinetu kosmetologicznego w Poznaniu zgłosiła problem z dział
 
 ![Laser diodowy do depilacji podczas serwisu w Poznaniu.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
 
-- Urządzenie: laser diodowy do depilacji · oznaczenie 1200 W
+- Urządzenie: Laser diodowy do depilacji · oznaczenie 1200 W
 
 - Lokalizacja: Poznań
 
-- Usługa: naprawa głowicy z dojazdem do klienta
+- Usługa: Naprawa głowicy z dojazdem do klienta
 
-- Czas realizacji: około 2,5 godziny
+- Czas realizacji: Około 2,5 godziny
 
 ![Moduł diodowy z oznaczeniem 1200 W.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/modul-diodowy-1200w.webp)
 
@@ -18737,11 +18737,11 @@ Do centralnego serwisu Laser Tech Service we Wrocławiu trafiło urządzenie E-L
 
 - Urządzenie: E-Light 10 · HW-IPL-B3
 
-- Lokalizacja: centralny serwis Laser Tech Service, Wrocław
+- Lokalizacja: Centralny serwis Laser Tech Service, Wrocław
 
 - Technologia: IPL + RF
 
-- Zakres: naprawa płyty głównej i głowicy IPL
+- Zakres: Naprawa płyty głównej i głowicy IPL
 
 #### Naprawa urządzenia IPL starszej generacji
 
@@ -19252,15 +19252,15 @@ Przeprowadzona diagnostyka wykazała uszkodzenie czujnika przepływu wody oraz n
 
 - Model: P-808
 
-- Technologia: laser diodowy
+- Technologia: Laser diodowy
 
 - Długości fal: 755, 808 i 1064 nm
 
-- Lokalizacja: warsztat Laser Tech Service, Wrocław
+- Lokalizacja: Warsztat Laser Tech Service, Wrocław
 
 - Data realizacji: 08.12.2026
 
-- Status: naprawa zakończona
+- Status: Naprawa zakończona
 
 ![Wewnętrzne podzespoły i układ chłodzenia lasera LUMENIX PRO](https://lasertechservice.pl/img/realizacje/lumenix-pro/lumenix-pro-internal-components.webp)
 
@@ -20677,21 +20677,21 @@ Wyjazdowy przegląd techniczny przeprowadzono w listopadzie 2026 roku w salonie 
 
 #### W skrócie
 
-- Rodzaj realizacji: wyjazdowy przegląd techniczny.
+- Rodzaj realizacji: Wyjazdowy przegląd techniczny
 
-- Urządzenie: profesjonalny aparat kosmetyczny z głowicą IPL.
+- Urządzenie: Profesjonalny aparat kosmetyczny z głowicą IPL
 
-- Stan techniczny: niezadowalający.
+- Stan techniczny: Niezadowalający
 
-- Stan głowic: znaczne zużycie i zabrudzenie.
+- Stan głowic: Znaczne zużycie i zabrudzenie
 
-- Układ chłodzenia: widoczne zanieczyszczenia.
+- Układ chłodzenia: Widoczne zanieczyszczenia
 
-- Układ pneumatyczny: zabrudzony filtr.
+- Układ pneumatyczny: Zabrudzony filtr
 
-- Wykonane prace: oględziny i ocena stanu urządzenia.
+- Wykonane prace: Oględziny i ocena stanu urządzenia
 
-- Rezultat: odmowa naprawy ze względu na stan techniczny i ryzyko dalszej eksploatacji.
+- Rezultat: Odmowa naprawy: stan techniczny i ryzyko dalszej eksploatacji
 
 ![Zużyta obudowa głowicy urządzenia kosmetycznego](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/01-zuzyta-obudowa-glowicy.webp)
 
@@ -21430,7 +21430,7 @@ Obsługa techniczna urządzenia HIFU wykonana bezpośrednio u klienta w Görlitz
 
 ![Serwis urządzenia HIFU KIMED K1-W1601 w Görlitz](https://lasertechservice.pl/img/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz.webp)
 
-- Producent: KIMED Co., Ltd.
+- Producent: KIMED Co., Ltd
 
 - Model: K1-W1601
 
@@ -22553,13 +22553,13 @@ Po pierwszych sześciu miesiącach użytkowania lasera diodowego LUMOS, dostarcz
 
 - Producent: ALIS TECH
 
-- Typ urządzenia: laser diodowy
+- Typ urządzenia: Laser diodowy
 
 - Miejsce realizacji: Mladá Boleslav, Czechy
 
 - Data realizacji: 05.12.2026
 
-- Rodzaj serwisu: planowy przegląd gwarancyjny
+- Rodzaj serwisu: Planowy przegląd gwarancyjny
 
 ![Tylny panel lasera LUMOS z komorą filtra](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-rear-filter-compartment.webp)
 
@@ -22621,7 +22621,7 @@ Do Laser Tech Service zgłosił się klient ze Świdnicy z problemem dotyczącym
 
 ![Urządzenie smartPULS z głowicą IPL i włączonym panelem sterowania w Świdnicy](https://lasertechservice.pl/img/realizacje/smartpuls-swidnica/smartpuls-ipl-device-service-swidnica.webp)
 
-- Urządzenie: smartPULS
+- Urządzenie: IPL · smartPULS
 
 - Miejsce: Świdnica · Dolnośląskie
 
@@ -23165,11 +23165,11 @@ Do serwisu Laser Tech Service trafiła głowica laserowa z uszkodzoną diodą. D
 
 ![Oddzielny moduł diody laserowej obok otwartej manipuły](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/wymiana-spalonej-diody-laserowej.webp)
 
-- Problem: Spalona dioda laserowa.
+- Problem: Spalona dioda laserowa
 
-- Wykonane prace: Demontaż głowicy i wymiana uszkodzonej diody.
+- Wykonane prace: Demontaż głowicy i wymiana uszkodzonej diody
 
-- Rezultat: Głowica laserowa ponownie działa.
+- Rezultat: Głowica laserowa ponownie działa
 
 ![Specjalista Laser Tech Service przy rozebranej manipule laserowej](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/serwis-laserow-wymiana-diody-laserowej.webp)
 
@@ -23330,7 +23330,7 @@ Beauty Planet 3D Contour в studio Tiamo во Вроцлаве включалс�
 
 - Аппарат: Beauty Planet 3D Contour
 
-- Клиент: studio Tiamo
+- Клиент: Studio Tiamo
 
 - Проблема: Не работал вакуум манипулы
 
@@ -25770,11 +25770,11 @@ E-Light 10 · HW-IPL-B3 · IPL + RF · Wrocław
 
 - Аппарат: E-Light 10 · HW-IPL-B3
 
-- Место: центральный сервис Laser Tech Service, Вроцлав
+- Место: Центральный сервис Laser Tech Service, Вроцлав
 
 - Технология: IPL + RF
 
-- Работы: ремонт основной платы и манипулы IPL
+- Работы: Ремонт основной платы и манипулы IPL
 
 #### Ремонт аппарата IPL предыдущего поколения
 
@@ -26085,15 +26085,15 @@ Lumenis LightSheer DESIRE
 
 - Модель: P-808
 
-- Технология: диодный лазер
+- Технология: Диодный лазер
 
 - Длины волн: 755, 808 и 1064 нм
 
-- Место ремонта: мастерская Laser Tech Service, Вроцлав
+- Место ремонта: Мастерская Laser Tech Service, Вроцлав
 
 - Дата ремонта: 08.12.2026
 
-- Статус: ремонт выполнен
+- Статус: Ремонт выполнен
 
 ![Внутренние компоненты и система охлаждения лазера LUMENIX PRO](https://lasertechservice.pl/img/realizacje/lumenix-pro/lumenix-pro-internal-components.webp)
 
@@ -26171,13 +26171,13 @@ Lumenis LightSheer DESIRE
 
 ![Диодный лазер во время сервисного обслуживания в Познани.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
 
-- Оборудование: диодный лазер для эпиляции · маркировка 1200 Вт
+- Оборудование: Диодный лазер для эпиляции · маркировка 1200 Вт
 
 - Город: Познань
 
-- Услуга: ремонт манипулы с выездом к клиенту
+- Услуга: Ремонт манипулы с выездом к клиенту
 
-- Продолжительность ремонта: около 2,5 часа
+- Продолжительность ремонта: Около 2,5 часа
 
 ![Диодный модуль с маркировкой 1200 Вт.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/modul-diodowy-1200w.webp)
 
@@ -27405,7 +27405,7 @@ KIMED K1-W1601 · HIFU
 
 ![Обслуживание HIFU KIMED K1-W1601 в Гёрлице](https://lasertechservice.pl/img/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz.webp)
 
-- Производитель: KIMED Co., Ltd.
+- Производитель: KIMED Co., Ltd
 
 - Модель: K1-W1601
 
@@ -27946,13 +27946,13 @@ LUMOS · ALIS TECH · Млада-Болеслав
 
 - Производитель: ALIS TECH
 
-- Тип аппарата: диодный лазер
+- Тип аппарата: Диодный лазер
 
 - Место выполнения работ: Млада-Болеслав, Чехия
 
 - Дата: 05.12.2026
 
-- Вид обслуживания: плановое гарантийное обслуживание
+- Вид обслуживания: Плановое гарантийное обслуживание
 
 ![Задняя панель лазера LUMOS с отсеком фильтра](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-rear-filter-compartment.webp)
 
@@ -28014,7 +28014,7 @@ LUMOS · ALIS TECH · Млада-Болеслав
 
 ![Аппарат smartPULS с IPL-манипулой и включённой панелью управления в Свиднице](https://lasertechservice.pl/img/realizacje/smartpuls-swidnica/smartpuls-ipl-device-service-swidnica.webp)
 
-- Аппарат: smartPULS
+- Аппарат: IPL · smartPULS
 
 - Место: Świdnica · Dolnośląskie
 
@@ -28112,21 +28112,21 @@ Laser Tech Service обслуживает косметологические а�
 
 #### Коротко о главном
 
-- Вид работ: выездной технический осмотр.
+- Вид работ: Выездной технический осмотр
 
-- Оборудование: профессиональный косметологический аппарат с IPL-манипулой.
+- Оборудование: Профессиональный косметологический аппарат с IPL-манипулой
 
-- Техническое состояние: неудовлетворительное.
+- Техническое состояние: Неудовлетворительное
 
-- Состояние манипул: значительное загрязнение и износ.
+- Состояние манипул: Значительное загрязнение и износ
 
-- Система охлаждения: видимые загрязнения.
+- Система охлаждения: Видимые загрязнения
 
-- Пневматическая система: загрязнённый фильтр.
+- Пневматическая система: Загрязнённый фильтр
 
-- Выполненные работы: осмотр и оценка состояния аппарата.
+- Выполненные работы: Осмотр и оценка состояния аппарата
 
-- Результат: отказ от ремонта из-за технического состояния и рисков дальнейшей эксплуатации.
+- Результат: Отказ от ремонта: техническое состояние и риски дальнейшей эксплуатации
 
 ![Изношенный корпус манипулы косметологического аппарата](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/01-zuzyta-obudowa-glowicy.webp)
 
@@ -28708,11 +28708,11 @@ ESTETECH
 
 ![Отдельный модуль лазерного диода рядом с открытой манипулой](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/wymiana-spalonej-diody-laserowej.webp)
 
-- Проблема: Сгорел лазерный диод.
+- Проблема: Сгорел лазерный диод
 
-- Выполненные работы: Разборка манипулы и замена неисправного диода.
+- Выполненные работы: Разборка манипулы и замена неисправного диода
 
-- Результат: Манипула снова работает.
+- Результат: Манипула снова работает
 
 ![Специалист Laser Tech Service работает с разобранной лазерной манипулой](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/serwis-laserow-wymiana-diody-laserowej.webp)
 
@@ -67816,7 +67816,7 @@ lok. 320
 - [Naprawa głowicy lasera diodowego 1200 W w Poznaniu](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/): LokalizacjaPoznań
 - [Naprawa płyty głównej i głowicy IPL E-Light 10 we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/): Wrocław
 - [Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/): Wrocław
-- [Naprawa lasera diodowego LUMENIX PRO Very Beauty we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/): Lokalizacjawarsztat Laser Tech Service, Wrocław
+- [Naprawa lasera diodowego LUMENIX PRO Very Beauty we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/): LokalizacjaWarsztat Laser Tech Service, Wrocław
 - [Naprawa urządzenia Multipolar RF w Lublinie](https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/): Lokalizacja Lublin
 - [Naprawa NUBWAY NBW-VSIII – serwis RF i układu podciśnienia](https://lasertechservice.pl/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/): Wrocław
 - [Naprawa pompy chłodzenia lasera Unique Light System E808 w Pradze](https://lasertechservice.pl/realizacje/naprawa-pompy-lasera-e808-praga/): MiastoPraga, Czechy

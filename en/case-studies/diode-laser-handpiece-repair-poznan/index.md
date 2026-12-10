@@ -18,13 +18,13 @@ The owner of a beauty clinic in Poznan contacted Laser Tech Service because her 
 
 ![Diode hair removal laser during servicing in Poznan.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
 
-- Equipment: diode hair removal laser · marked 1200 W
+- Equipment: Diode hair removal laser · marked 1200 W
 
 - Location: Poznan, Poland
 
-- Service: on-site laser handpiece repair
+- Service: On-site laser handpiece repair
 
-- Repair duration: approximately 2.5 hours
+- Repair duration: Approximately 2.5 hours
 
 ![Diode laser module marked 1200 W.](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/modul-diodowy-1200w.webp)
 
