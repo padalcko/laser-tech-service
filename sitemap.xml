@@ -41,6 +41,14 @@
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/beauty-planet-3d-contour-mozliwosci-serwis/" />
   </url>
   <url>
+    <loc>https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/" />
+  </url>
+  <url>
     <loc>https://lasertechservice.pl/blog/chlodzenie-lasera-a-skutecznosc-depilacji/</loc>
     <lastmod>2026-11-24</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/chlodzenie-lasera-a-skutecznosc-depilacji/" />
@@ -601,6 +609,14 @@
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/filtr-wody-laser-diodowy-kiedy-wymieniac/" />
   </url>
   <url>
+    <loc>https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/" />
+  </url>
+  <url>
     <loc>https://lasertechservice.pl/en/blog/five-signs-laser-diode-needs-inspection/</loc>
     <lastmod>2026-09-10</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/5-oznak-wymiany-diody-w-laserze/" />
@@ -930,7 +946,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/" />
@@ -1095,6 +1111,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/przeglad-estelase-power-p808l/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/estelase-power-p808l-maintenance/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/przeglad-estelase-power-p808l/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/</loc>
@@ -1498,7 +1522,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/" />
@@ -1583,6 +1607,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/</loc>
@@ -1895,6 +1927,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/beauty-planet-3d-contour-vozmozhnosti-servis/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/beauty-planet-3d-contour-features-service/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/beauty-planet-3d-contour-mozliwosci-serwis/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/blog/chek-list-obsluzhivaniya-diodnogo-lasera/</loc>
@@ -2354,7 +2394,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/" />
@@ -2519,6 +2559,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/</loc>

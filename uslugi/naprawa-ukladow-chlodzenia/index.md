@@ -99,6 +99,22 @@ Kontrola przepływu, szczelności i temperatury po naprawie.
 
 ## Przykład wykonanych prac
 
+![Naprawa ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
+
+ESTETECH / ARAGON PLUSWrocław
+
+10.12.2026
+
+### Naprawa ESTETECH i ARAGON PLUS we Wrocławiu
+
+**Objaw:** Brak prawidłowego przepływu wody w dwóch laserach diodowych.
+
+**Przyczyna:** Zanieczyszczenie filtrów i układów chłodzenia.
+
+**Rezultat:** Naprawy zakończono 10.12.2026 w ciągu jednego dnia; wymieniono niesprawną pompę jednego aparatu.
+
+[Pełna realizacja →](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)
+
 ![Wymiana wentylatorów chłodzenia — Wrocław](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
 Laser kosmetologicznyWrocław
@@ -170,4 +186,5 @@ Diagnostyka jest bezpłatna przy zleceniu naprawy lub obsługi przez specjalist�
 
 ## Powiązane realizacje
 
+- [Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)
 - [Wymiana wentylatorów chłodzenia lasera i konserwacja urządzenia — Wrocław](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)

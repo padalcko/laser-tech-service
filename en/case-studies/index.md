@@ -16,6 +16,18 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![ESTETECH laser with its enclosure open at the service centre](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
+
+ESTETECH / ARAGON PLUSWrocławrepair completed
+
+10.12.2026
+
+## [ESTETECH and ARAGON PLUS Repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
+
+Same-day repair of two diode lasers in Wrocław with contaminated cooling circuits, clogged filters and one failed circulation pump.
+
+[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
+
 ![LUMENIX PRO Very Beauty diode laser at the Laser Tech Service workshop in Wrocław](https://lasertechservice.pl/img/realizacje/lumenix-pro/lumenix-pro-front.webp)
 
 LUMENIX PRO Very BeautyWrocławrepair completed
@@ -566,6 +578,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [ESTETECH and ARAGON PLUS diode laser repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
 - [LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)
 - [ML Diode Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)
 - [LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic](https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/)

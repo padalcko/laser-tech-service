@@ -108,6 +108,22 @@
 
 [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/) — условия ремонта от 600 zł.
 
+![Ремонт ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
+
+ESTETECH / ARAGON PLUSВроцлав
+
+10.12.2026
+
+### Ремонт ESTETECH и ARAGON PLUS во Вроцлаве
+
+**Симптом:** Отсутствие нормального потока воды в двух диодных лазерах.
+
+**Причина:** Загрязнение фильтров и систем охлаждения.
+
+**Результат:** Ремонты завершены 10.12.2026 за один день; неисправная помпа одного аппарата заменена.
+
+[Полное описание →](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
+
 ![Замена модуля после залития — Познань](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
 Диодный лазерПознань
@@ -201,6 +217,7 @@
 
 ## Связанные работы
 
+- [Ремонт двух диодных лазеров ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
 - [Замена диодного модуля лазера после залития — Познань](https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
 - [Обслуживание манипулы диодного лазера — очистка и восстановление герметичности](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
 - [Замена вентиляторов охлаждения лазерного аппарата и техническое обслуживание во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/)

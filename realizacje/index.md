@@ -16,6 +16,18 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Laser ESTETECH z otwartą obudową w serwisie](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
+
+ESTETECH / ARAGON PLUSWrocławnaprawa zakończona
+
+10.12.2026
+
+## [Naprawa ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)
+
+Naprawa dwóch laserów diodowych we Wrocławiu w jeden dzień. Zatkane filtry, brak przepływu wody i wymiana uszkodzonej pompy.
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)
+
 ![Laser diodowy LUMENIX PRO Very Beauty w warsztacie Laser Tech Service we Wrocławiu](https://lasertechservice.pl/img/realizacje/lumenix-pro/lumenix-pro-front.webp)
 
 LUMENIX PRO Very BeautyWrocławnaprawa zakończona
@@ -566,6 +578,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)
 - [Naprawa lasera diodowego LUMENIX PRO Very Beauty we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/)
 - [Naprawa układu chłodzenia lasera diodowego ML w Opolu](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/)
 - [Gwarancyjny przegląd lasera diodowego LUMOS – Mladá Boleslav, Czechy](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/)

@@ -108,6 +108,22 @@ These documented cases show why symptoms must be traced to their cause. The fan 
 
 [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/) — repair terms from EUR 165.
 
+![ESTETECH and ARAGON PLUS Repair in Wrocław](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
+
+ESTETECH / ARAGON PLUSWrocław
+
+10.12.2026
+
+### ESTETECH and ARAGON PLUS Repair in Wrocław
+
+**Symptom:** Insufficient water flow in two diode lasers.
+
+**Cause:** Contaminated filters and cooling circuits.
+
+**Result:** Both repairs were completed on 10 December 2026 within one day; one failed pump was replaced.
+
+[Full case study →](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
+
 ![Module replacement after liquid ingress — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
 Diode laserPoznań
@@ -201,6 +217,7 @@ Engineer travel is charged separately, including when you commission a repair. [
 
 ## Related repairs
 
+- [ESTETECH and ARAGON PLUS diode laser repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
 - [Flood-damaged laser diode module replacement – Poznań](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)
 - [Diode laser handpiece servicing — cleaning and resealing](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)
 - [Laser cooling fan replacement and device maintenance — Wrocław](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)

@@ -10,6 +10,12 @@ Other language version: [Polski](https://lasertechservice.pl/blog/), [Русск
 
 Practical knowledge about servicing, diagnostics, repairs and operation of laser and aesthetic equipment.
 
+Cooling System10.12.2026
+
+## [Water Flow Errors: Biofilm, Filters and Pumps](https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/)
+
+Learn how contaminated filters, dark deposits, biofilm and pump failures can restrict diode laser cooling and trigger water flow errors.
+
 Laser Diagnostics10.12.2026
 
 ## [Why Does a Picosecond Laser Lose Power?](https://lasertechservice.pl/en/blog/why-picosecond-laser-loses-power/)
@@ -348,6 +354,7 @@ Warranty, work documentation, service history, prompt on-site visits and respons
 
 ## Related articles
 
+- [Why does a diode laser lose water flow? Biofilm, contaminated filters and pump failure](https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/)
 - [Why Does a Picosecond Laser Lose Power? Causes, Diagnostics and Repair](https://lasertechservice.pl/en/blog/why-picosecond-laser-loses-power/)
 - [Laser Handpiece Optics: Cleaning, Inspection and Protective Window Replacement](https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/)
 - [How Often Should Diode Laser Filters Be Replaced? Lessons from a Real Repair](https://lasertechservice.pl/en/blog/how-often-to-replace-diode-laser-filters/)

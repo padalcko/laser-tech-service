@@ -2493,6 +2493,47 @@
           "status": "published"
         }
       }
+    },
+    {
+      "id": "realizacje:naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/",
+          "status": "published"
+        }
+      },
+      "card_equipment": "ESTETECH / ARAGON PLUS"
+    },
+    {
+      "id": "blog:biofilm-brak-przeplywu-wody-laser-diodowy",
+      "type": "article",
+      "x_default": "/blog/biofilm-brak-przeplywu-wody-laser-diodowy/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/biofilm-brak-przeplywu-wody-laser-diodowy/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/",
+          "status": "published"
+        }
+      }
     }
   ]
 }

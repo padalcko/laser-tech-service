@@ -10,6 +10,12 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/), [
 
 Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń laserowych oraz kosmetycznych.
 
+Układ chłodzenia10.12.2026
+
+## [Brak przepływu wody: biofilm, filtr i pompa](https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/)
+
+Czarny osad w przewodach lasera, biofilm, zatkane filtry i awarie pomp. Poznaj przyczyny problemów z przepływem wody w laserze diodowym.
+
 Diagnostyka laserów10.12.2026
 
 ## [Dlaczego laser pikosekundowy traci moc?](https://lasertechservice.pl/blog/dlaczego-laser-pikosekundowy-traci-moc/)
@@ -348,6 +354,7 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [Dlaczego laser diodowy traci przepływ wody? Biofilm, zanieczyszczone filtry i awarie pomp](https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/)
 - [Dlaczego laser pikosekundowy traci moc? Przyczyny, diagnostyka i serwis](https://lasertechservice.pl/blog/dlaczego-laser-pikosekundowy-traci-moc/)
 - [Jak dbać o optykę głowicy laserowej? Czyszczenie, kontrola i wymiana szybki ochronnej](https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/)
 - [Jak często wymieniać filtry w laserze diodowym? Zalecenia serwisowe na podstawie rzeczywistej awarii](https://lasertechservice.pl/blog/jak-czesto-wymieniac-filtry-w-laserze-diodowym/)

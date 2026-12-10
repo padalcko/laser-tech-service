@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Система охлаждения10.12.2026
+
+## [Нет потока воды: биоплёнка, фильтр и помпа](https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/)
+
+Чёрный налёт в трубках, биоплёнка, засорённые фильтры и неисправность помпы. Причины нарушения циркуляции воды в диодном лазере.
+
 Диагностика лазеров10.12.2026
 
 ## [Почему пикосекундный лазер теряет мощность?](https://lasertechservice.pl/ru/blog/pochemu-pikosekundnyy-lazer-teryaet-moshchnost/)
@@ -348,6 +354,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Почему в диодном лазере пропадает поток воды? Биоплёнка, загрязнённые фильтры и неисправность помпы](https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/)
 - [Почему пикосекундный лазер теряет мощность? Причины, диагностика и ремонт](https://lasertechservice.pl/ru/blog/pochemu-pikosekundnyy-lazer-teryaet-moshchnost/)
 - [Как ухаживать за оптикой лазерной манипулы: очистка, контроль и замена защитного стекла](https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/)
 - [Как часто нужно менять фильтры в диодном лазере? Рекомендации на основе реального ремонта](https://lasertechservice.pl/ru/blog/kak-chasto-menyat-filtry-diodnogo-lazera/)

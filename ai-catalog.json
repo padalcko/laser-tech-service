@@ -1163,6 +1163,48 @@
       ]
     },
     {
+      "id": "article:blog:biofilm-brak-przeplywu-wody-laser-diodowy",
+      "title": "Dlaczego laser diodowy traci przepływ wody? Biofilm, zanieczyszczone filtry i awarie pomp",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/",
+      "description": "Czarny osad w przewodach lasera, biofilm, zatkane filtry i awarie pomp. Poznaj przyczyny problemów z przepływem wody w laserze diodowym.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "short_answer": "Brak przepływu wody w laserze diodowym może być skutkiem zanieczyszczenia filtra, nagromadzenia osadów w przewodach, awarii pompy lub innych nieprawidłowości w układzie chłodzenia. Jednym z problemów, które mogą rozwijać się wewnątrz obiegu przez dłuższy czas, jest biofilm. Zanieczyszczenia biologiczne oraz inne osady mogą ograniczać przepływ cieczy, pogarszać warunki chłodzenia i zwiększać ryzyko kosztownych awarii.",
+      "related_cases": [
+        "https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/",
+        "https://lasertechservice.pl/realizacje/serwis-lasera-aragon-wroclaw/"
+      ],
+      "topics": [
+        "ESTETECH",
+        "ARAGON PLUS",
+        "Diode laser",
+        "Cooling system",
+        "Water flow",
+        "Biofilm",
+        "Circulation pump"
+      ],
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:serwis-laserow-pikosekundowych"
+      ]
+    },
+    {
       "id": "article:blog:chlodzenie-lasera-a-skutecznosc-depilacji",
       "title": "Chłodzenie lasera a skuteczność depilacji. Dlaczego sprawny układ chłodzenia jest tak ważny?",
       "language": "pl",
@@ -2487,6 +2529,48 @@
       ]
     },
     {
+      "id": "article:en:blog:diode-laser-water-flow-error-biofilm-pump-failure",
+      "title": "Why does a diode laser lose water flow? Biofilm, contaminated filters and pump failure",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/",
+      "description": "Learn how contaminated filters, dark deposits, biofilm and pump failures can restrict diode laser cooling and trigger water flow errors.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "short_answer": "Insufficient water flow in a diode laser can result from a clogged filter, deposits inside the tubing, circulation pump failure or other cooling system faults. One potential source of contamination is biofilm formation. Biological and other deposits can restrict coolant circulation, reduce cooling performance and increase the risk of component failure.",
+      "related_cases": [
+        "https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/",
+        "https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/"
+      ],
+      "topics": [
+        "ESTETECH",
+        "ARAGON PLUS",
+        "Diode laser",
+        "Cooling system",
+        "Water flow",
+        "Biofilm",
+        "Circulation pump"
+      ],
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:serwis-laserow-pikosekundowych"
+      ]
+    },
+    {
       "id": "article:en:blog:five-signs-laser-diode-needs-inspection",
       "title": "5 signs that a hair removal laser diode needs inspection or replacement",
       "language": "en",
@@ -3342,6 +3426,48 @@
         "service:uslugi:naprawa-urzadzen-lpg",
         "service:uslugi:naprawa-urzadzen-rf",
         "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
+      "id": "article:ru:blog:biofilm-otsutstvie-potoka-vody-diodnyy-lazer",
+      "title": "Почему в диодном лазере пропадает поток воды? Биоплёнка, загрязнённые фильтры и неисправность помпы",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/",
+      "description": "Чёрный налёт в трубках, биоплёнка, засорённые фильтры и неисправность помпы. Причины нарушения циркуляции воды в диодном лазере.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "short_answer": "Отсутствие потока воды в диодном лазере может быть следствием засорения фильтра, накопления отложений в трубках, неисправности помпы или других нарушений работы системы охлаждения. Одной из возможных причин загрязнения водяного контура является образование биоплёнки. Биологические и другие загрязнения способны ограничивать циркуляцию жидкости и повышать риск повреждения компонентов аппарата.",
+      "related_cases": [
+        "https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/",
+        "https://lasertechservice.pl/ru/realizacje/obsluzhivanie-lasera-aragon-vrotslav/"
+      ],
+      "topics": [
+        "ESTETECH",
+        "ARAGON PLUS",
+        "Diode laser",
+        "Cooling system",
+        "Water flow",
+        "Biofilm",
+        "Circulation pump"
+      ],
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:serwis-laserow-pikosekundowych"
       ]
     },
     {
@@ -4952,6 +5078,60 @@
       ]
     },
     {
+      "id": "case:en:case-studies:estetech-aragon-plus-diode-laser-repair-wroclaw",
+      "title": "ESTETECH and ARAGON PLUS diode laser repair in Wrocław",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/",
+      "description": "Same-day repair of two diode lasers in Wrocław with contaminated cooling circuits, clogged filters and one failed circulation pump.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "city": "Wrocław",
+      "equipment_type": "Diode laser",
+      "equipment": [
+        "ESTETECH",
+        "ARAGON PLUS",
+        "Diode laser",
+        "Cooling system",
+        "Water flow",
+        "Biofilm",
+        "Circulation pump"
+      ],
+      "country": "PL",
+      "service_case_id": "estetech-aragon-plus-wroclaw",
+      "service_date": "2026-12-10",
+      "brand": "ESTETECH / ARAGON PLUS",
+      "service_provider": "Laser Tech Service",
+      "fault": [
+        "Contaminated cooling systems and filters in two diode lasers, insufficient water flow, dark deposits inside the tubing and one failed circulation pump."
+      ],
+      "performed_work": [
+        "Diagnostics of two separate ESTETECH and ARAGON PLUS diode lasers at the Laser Tech Service centre in Wrocław. The causes of restricted circulation were identified and one failed circulation pump was replaced."
+      ],
+      "result": [
+        "Both repair jobs were completed on 10 December 2026 at the Laser Tech Service centre in Wrocław.",
+        "The common cause of insufficient coolant circulation was identified, and the failed circulation pump in one device was replaced.",
+        "The turnaround for this case was one day."
+      ],
+      "cover": "https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp",
+      "related_articles": [
+        "https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/"
+      ]
+    },
+    {
       "id": "case:en:case-studies:estetech-peltier-module-replacement-poznan",
       "title": "ESTETECH laser handpiece Peltier module replacement – cooling repair in Poznań",
       "language": "en",
@@ -5880,6 +6060,61 @@
       ],
       "result": [
         "Laser odzyskał sprawność i mógł wrócić do pracy w salonie."
+      ]
+    },
+    {
+      "id": "case:realizacje:naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw",
+      "title": "Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/",
+      "description": "Naprawa dwóch laserów diodowych we Wrocławiu w jeden dzień. Zatkane filtry, brak przepływu wody i wymiana uszkodzonej pompy.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "city": "Wrocław",
+      "equipment_type": "Laser diodowy",
+      "equipment": [
+        "ESTETECH",
+        "ARAGON PLUS",
+        "Diode laser",
+        "Cooling system",
+        "Water flow",
+        "Biofilm",
+        "Circulation pump"
+      ],
+      "country": "PL",
+      "service_case_id": "estetech-aragon-plus-wroclaw",
+      "service_date": "2026-12-10",
+      "brand": "ESTETECH / ARAGON PLUS",
+      "service_provider": "Laser Tech Service",
+      "cause": "Przyczyna: zanieczyszczone filtry i układy chłodzenia.",
+      "fault": [
+        "Zanieczyszczenie układów chłodzenia i filtrów dwóch laserów diodowych, brak prawidłowego przepływu wody, ciemne osady w przewodach oraz niesprawna pompa w jednym urządzeniu."
+      ],
+      "performed_work": [
+        "Diagnostyka dwóch oddzielnych laserów diodowych ESTETECH i ARAGON PLUS w centrum serwisowym Laser Tech Service we Wrocławiu. Ustalono przyczyny zaburzonej cyrkulacji i wymieniono niesprawną pompę jednego urządzenia."
+      ],
+      "result": [
+        "Prace serwisowe obu urządzeń zakończono 10 grudnia 2026 roku w centrum serwisowym Laser Tech Service we Wrocławiu.",
+        "Zdiagnozowano wspólną przyczynę problemów z cyrkulacją cieczy oraz wymieniono niesprawną pompę w jednym z urządzeń.",
+        "Cała realizacja została zakończona w ciągu jednego dnia."
+      ],
+      "cover": "https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp",
+      "related_articles": [
+        "https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/"
       ]
     },
     {
@@ -7303,6 +7538,61 @@
       ]
     },
     {
+      "id": "case:ru:realizacje:remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw",
+      "title": "Ремонт двух диодных лазеров ESTETECH и ARAGON PLUS во Вроцлаве",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/",
+      "description": "Ремонт двух диодных лазеров во Вроцлаве за один день. Засорение фильтров, отсутствие потока воды и замена неисправной помпы.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "city": "Вроцлав",
+      "equipment_type": "Диодный лазер",
+      "equipment": [
+        "ESTETECH",
+        "ARAGON PLUS",
+        "Diode laser",
+        "Cooling system",
+        "Water flow",
+        "Biofilm",
+        "Circulation pump"
+      ],
+      "country": "PL",
+      "service_case_id": "estetech-aragon-plus-wroclaw",
+      "service_date": "2026-12-10",
+      "brand": "ESTETECH / ARAGON PLUS",
+      "service_provider": "Laser Tech Service",
+      "cause": "Причина: загрязнение фильтров и системы охлаждения.",
+      "fault": [
+        "Загрязнение систем охлаждения и фильтров двух диодных лазеров, отсутствие необходимого потока воды, тёмные отложения в трубках и неисправность помпы в одном аппарате."
+      ],
+      "performed_work": [
+        "Диагностика двух отдельных диодных лазеров ESTETECH и ARAGON PLUS в сервисном центре Laser Tech Service во Вроцлаве. Установлены причины нарушения циркуляции и заменена неисправная помпа одного аппарата."
+      ],
+      "result": [
+        "Работы по обоим аппаратам завершены 10 декабря 2026 года в сервисном центре Laser Tech Service во Вроцлаве.",
+        "Установлена общая причина нарушения циркуляции охлаждающей жидкости, заменена неисправная помпа одного аппарата.",
+        "Продолжительность реализации составила один день."
+      ],
+      "cover": "https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp",
+      "related_articles": [
+        "https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/"
+      ]
+    },
+    {
       "id": "case:ru:realizacje:remont-ipl-elight-10-wroclaw",
       "title": "Ремонт платы управления и манипулы IPL E-Light 10 во Вроцлаве",
       "language": "ru",
@@ -8243,6 +8533,7 @@
       "https://lasertechservice.pl/blog/3000-nain-laser-historia-konstrukcja-serwis/": "https://lasertechservice.pl/blog/3000-nain-laser-historia-konstrukcja-serwis/index.md",
       "https://lasertechservice.pl/blog/5-oznak-wymiany-diody-w-laserze/": "https://lasertechservice.pl/blog/5-oznak-wymiany-diody-w-laserze/index.md",
       "https://lasertechservice.pl/blog/beauty-planet-3d-contour-mozliwosci-serwis/": "https://lasertechservice.pl/blog/beauty-planet-3d-contour-mozliwosci-serwis/index.md",
+      "https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/": "https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/index.md",
       "https://lasertechservice.pl/blog/chlodzenie-lasera-a-skutecznosc-depilacji/": "https://lasertechservice.pl/blog/chlodzenie-lasera-a-skutecznosc-depilacji/index.md",
       "https://lasertechservice.pl/blog/czyszczenie-glowicy-lasera/": "https://lasertechservice.pl/blog/czyszczenie-glowicy-lasera/index.md",
       "https://lasertechservice.pl/blog/czyszczenie-ukladu-chlodzenia-lasera-wentylatory-przegrzanie/": "https://lasertechservice.pl/blog/czyszczenie-ukladu-chlodzenia-lasera-wentylatory-przegrzanie/index.md",
@@ -8313,6 +8604,7 @@
       "https://lasertechservice.pl/en/blog/diode-laser-maintenance-checklist/": "https://lasertechservice.pl/en/blog/diode-laser-maintenance-checklist/index.md",
       "https://lasertechservice.pl/en/blog/diode-laser-not-starting-water-flow-sensor/": "https://lasertechservice.pl/en/blog/diode-laser-not-starting-water-flow-sensor/index.md",
       "https://lasertechservice.pl/en/blog/diode-laser-water-filter-replacement/": "https://lasertechservice.pl/en/blog/diode-laser-water-filter-replacement/index.md",
+      "https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/": "https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/index.md",
       "https://lasertechservice.pl/en/blog/five-signs-laser-diode-needs-inspection/": "https://lasertechservice.pl/en/blog/five-signs-laser-diode-needs-inspection/index.md",
       "https://lasertechservice.pl/en/blog/hair-removal-laser-cooling-water-maintenance/": "https://lasertechservice.pl/en/blog/hair-removal-laser-cooling-water-maintenance/index.md",
       "https://lasertechservice.pl/en/blog/handpiece-connections-overheating-nd-yag-calibration/": "https://lasertechservice.pl/en/blog/handpiece-connections-overheating-nd-yag-calibration/index.md",
@@ -8375,6 +8667,7 @@
       "https://lasertechservice.pl/en/case-studies/e808-laser-cooling-pump-repair-prague/": "https://lasertechservice.pl/en/case-studies/e808-laser-cooling-pump-repair-prague/index.md",
       "https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/estelase-power-p808l-maintenance/": "https://lasertechservice.pl/en/case-studies/estelase-power-p808l-maintenance/index.md",
+      "https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/": "https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/index.md",
       "https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/": "https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/index.md",
       "https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/": "https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/index.md",
@@ -8436,6 +8729,7 @@
       "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/": "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/": "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/index.md",
+      "https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/": "https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/index.md",
@@ -8475,6 +8769,7 @@
       "https://lasertechservice.pl/ru/blog/3000-nain-lazer-istoriya-konstrukciya-servis/": "https://lasertechservice.pl/ru/blog/3000-nain-lazer-istoriya-konstrukciya-servis/index.md",
       "https://lasertechservice.pl/ru/blog/5-priznakov-zameny-dioda-v-lazere/": "https://lasertechservice.pl/ru/blog/5-priznakov-zameny-dioda-v-lazere/index.md",
       "https://lasertechservice.pl/ru/blog/beauty-planet-3d-contour-vozmozhnosti-servis/": "https://lasertechservice.pl/ru/blog/beauty-planet-3d-contour-vozmozhnosti-servis/index.md",
+      "https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/": "https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/index.md",
       "https://lasertechservice.pl/ru/blog/chek-list-obsluzhivaniya-diodnogo-lasera/": "https://lasertechservice.pl/ru/blog/chek-list-obsluzhivaniya-diodnogo-lasera/index.md",
       "https://lasertechservice.pl/ru/blog/chistka-manipuly-lazera/": "https://lasertechservice.pl/ru/blog/chistka-manipuly-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/": "https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/index.md",
@@ -8553,6 +8848,7 @@
       "https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/": "https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/": "https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/index.md",
+      "https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/index.md",
@@ -8615,5 +8911,5 @@
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
     }
   },
-  "generated_at": "2026-12-10T13:32:56Z"
+  "generated_at": "2026-12-10T14:20:15Z"
 }

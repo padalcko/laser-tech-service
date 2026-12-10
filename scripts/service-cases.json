@@ -7,6 +7,38 @@
     "cases": [
       {
         "pages": {
+          "pl": "/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/",
+          "ru": "/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/",
+          "en": "/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/"
+        },
+        "image": {
+          "src": "/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp",
+          "width": "810",
+          "height": "1440"
+        },
+        "content": {
+          "pl": {
+            "title": "Naprawa ESTETECH i ARAGON PLUS we Wrocławiu",
+            "symptom": "Brak prawidłowego przepływu wody w dwóch laserach diodowych.",
+            "cause": "Zanieczyszczenie filtrów i układów chłodzenia.",
+            "result": "Naprawy zakończono 10.12.2026 w ciągu jednego dnia; wymieniono niesprawną pompę jednego aparatu."
+          },
+          "ru": {
+            "title": "Ремонт ESTETECH и ARAGON PLUS во Вроцлаве",
+            "symptom": "Отсутствие нормального потока воды в двух диодных лазерах.",
+            "cause": "Загрязнение фильтров и систем охлаждения.",
+            "result": "Ремонты завершены 10.12.2026 за один день; неисправная помпа одного аппарата заменена."
+          },
+          "en": {
+            "title": "ESTETECH and ARAGON PLUS Repair in Wrocław",
+            "symptom": "Insufficient water flow in two diode lasers.",
+            "cause": "Contaminated filters and cooling circuits.",
+            "result": "Both repairs were completed on 10 December 2026 within one day; one failed pump was replaced."
+          }
+        }
+      },
+      {
+        "pages": {
           "pl": "/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/",
           "ru": "/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/"
         },
@@ -377,6 +409,38 @@
       "ru": "/ru/uslugi/remont-sistem-ohlazhdeniya/"
     },
     "cases": [
+      {
+        "pages": {
+          "pl": "/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/",
+          "ru": "/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/",
+          "en": "/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/"
+        },
+        "image": {
+          "src": "/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp",
+          "width": "810",
+          "height": "1440"
+        },
+        "content": {
+          "pl": {
+            "title": "Naprawa ESTETECH i ARAGON PLUS we Wrocławiu",
+            "symptom": "Brak prawidłowego przepływu wody w dwóch laserach diodowych.",
+            "cause": "Zanieczyszczenie filtrów i układów chłodzenia.",
+            "result": "Naprawy zakończono 10.12.2026 w ciągu jednego dnia; wymieniono niesprawną pompę jednego aparatu."
+          },
+          "ru": {
+            "title": "Ремонт ESTETECH и ARAGON PLUS во Вроцлаве",
+            "symptom": "Отсутствие нормального потока воды в двух диодных лазерах.",
+            "cause": "Загрязнение фильтров и систем охлаждения.",
+            "result": "Ремонты завершены 10.12.2026 за один день; неисправная помпа одного аппарата заменена."
+          },
+          "en": {
+            "title": "ESTETECH and ARAGON PLUS Repair in Wrocław",
+            "symptom": "Insufficient water flow in two diode lasers.",
+            "cause": "Contaminated filters and cooling circuits.",
+            "result": "Both repairs were completed on 10 December 2026 within one day; one failed pump was replaced."
+          }
+        }
+      },
       {
         "pages": {
           "pl": "/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/",

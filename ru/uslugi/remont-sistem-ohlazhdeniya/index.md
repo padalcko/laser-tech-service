@@ -99,6 +99,22 @@
 
 ## Пример выполненных работ
 
+![Ремонт ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
+
+ESTETECH / ARAGON PLUSВроцлав
+
+10.12.2026
+
+### Ремонт ESTETECH и ARAGON PLUS во Вроцлаве
+
+**Симптом:** Отсутствие нормального потока воды в двух диодных лазерах.
+
+**Причина:** Загрязнение фильтров и систем охлаждения.
+
+**Результат:** Ремонты завершены 10.12.2026 за один день; неисправная помпа одного аппарата заменена.
+
+[Полное описание →](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
+
 ![Замена вентиляторов охлаждения — Вроцлав](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
 Косметологический лазерВроцлав
@@ -170,4 +186,5 @@
 
 ## Связанные работы
 
+- [Ремонт двух диодных лазеров ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
 - [Замена вентиляторов охлаждения лазерного аппарата и техническое обслуживание во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/)

@@ -99,6 +99,22 @@ Flow, leak and temperature checks after repair.
 
 ## An example of our work
 
+![ESTETECH and ARAGON PLUS Repair in Wrocław](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
+
+ESTETECH / ARAGON PLUSWrocław
+
+10.12.2026
+
+### ESTETECH and ARAGON PLUS Repair in Wrocław
+
+**Symptom:** Insufficient water flow in two diode lasers.
+
+**Cause:** Contaminated filters and cooling circuits.
+
+**Result:** Both repairs were completed on 10 December 2026 within one day; one failed pump was replaced.
+
+[Full case study →](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
+
 ![Cooling fan replacement — Wrocław](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
 Aesthetic laserWrocław
@@ -170,4 +186,5 @@ Diagnostics are free when you commission repair or maintenance from Laser Tech S
 
 ## Related repairs
 
+- [ESTETECH and ARAGON PLUS diode laser repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
 - [Laser cooling fan replacement and device maintenance — Wrocław](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)
