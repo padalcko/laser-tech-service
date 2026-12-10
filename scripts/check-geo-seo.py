@@ -28,7 +28,14 @@ for p in pages:
     if norm(re.sub('<[^>]*>','',answer)) not in visible:issues['faq_answer_not_visible'].append(url)
    if v.get('@type') in ['Article','BlogPosting']:
     if v.get('datePublished','')>v.get('dateModified','9999'):issues['date_order'].append(url)
- for field in ['og:title','og:description','og:image','og:url']:
+ # Text-only articles intentionally have no cover or social image.
+ # Require og:image when an article actually contains imagery; other page
+ # types retain their existing metadata requirements.
+ fields=['og:title','og:description','og:url']
+ content=next(p['tree'].all('main'),main)
+ if p['kind']!='article' or any(content.all('img')):
+  fields.append('og:image')
+ for field in fields:
   if not p['meta'].get(field):issues['missing_'+field].append(url)
 for p in pages:
  if not incoming[p['canonical']]:issues['orphan'].append(p['canonical'])

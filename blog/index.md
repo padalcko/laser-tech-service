@@ -10,6 +10,12 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/), [
 
 Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń laserowych oraz kosmetycznych.
 
+Diagnostyka laserów10.12.2026
+
+## [Dlaczego laser pikosekundowy traci moc?](https://lasertechservice.pl/blog/dlaczego-laser-pikosekundowy-traci-moc/)
+
+Laser pikosekundowy traci moc? Poznaj przyczyny spadku energii impulsu, problemy z optyką, chłodzeniem i elektroniką oraz metody diagnostyki.
+
 Konserwacja laserów08.12.2026
 
 ## [Optyka głowicy — czyszczenie i wymiana szybki](https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/)
@@ -342,6 +348,7 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [Dlaczego laser pikosekundowy traci moc? Przyczyny, diagnostyka i serwis](https://lasertechservice.pl/blog/dlaczego-laser-pikosekundowy-traci-moc/)
 - [Jak dbać o optykę głowicy laserowej? Czyszczenie, kontrola i wymiana szybki ochronnej](https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/)
 - [Jak często wymieniać filtry w laserze diodowym? Zalecenia serwisowe na podstawie rzeczywistej awarii](https://lasertechservice.pl/blog/jak-czesto-wymieniac-filtry-w-laserze-diodowym/)
 - [Jak zabrudzony filtr może doprowadzić do awarii pompy i zasilacza lasera diodowego?](https://lasertechservice.pl/blog/zabrudzony-filtr-awaria-pompy-lasera-diodowego/)

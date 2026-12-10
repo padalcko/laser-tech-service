@@ -1213,6 +1213,37 @@
       ]
     },
     {
+      "id": "article:blog:dlaczego-laser-pikosekundowy-traci-moc",
+      "title": "Dlaczego laser pikosekundowy traci moc? Przyczyny, diagnostyka i serwis",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/dlaczego-laser-pikosekundowy-traci-moc/",
+      "description": "Laser pikosekundowy traci moc? Poznaj przyczyny spadku energii impulsu, problemy z optyką, chłodzeniem i elektroniką oraz metody diagnostyki.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "topics": [
+        "Diagnostyka laserów"
+      ],
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "related_services": [
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki",
+        "service:uslugi:serwis-laserow-pikosekundowych"
+      ]
+    },
+    {
       "id": "article:blog:dlaczego-maly-przewod-powoduje-duze-problemy",
       "title": "Dlaczego mały przewód powoduje duże problemy?",
       "language": "pl",
@@ -3216,6 +3247,37 @@
       ]
     },
     {
+      "id": "article:en:blog:why-picosecond-laser-loses-power",
+      "title": "Why Does a Picosecond Laser Lose Power? Causes, Diagnostics and Repair",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/why-picosecond-laser-loses-power/",
+      "description": "Discover why picosecond lasers lose pulse energy, how optical and cooling faults affect performance, and when professional laser diagnostics are needed.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "topics": [
+        "Laser Diagnostics"
+      ],
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "related_services": [
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki",
+        "service:uslugi:serwis-laserow-pikosekundowych"
+      ]
+    },
+    {
       "id": "article:en:blog:why-regular-laser-maintenance-matters-pure-studio",
       "title": "Why We Value Beauty Studios That Take Laser Maintenance Seriously: PURE STUDIO in Wrocław",
       "language": "en",
@@ -3877,6 +3939,37 @@
       "dateModified": "2026-10-05",
       "related_services": [
         "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
+      "id": "article:ru:blog:pochemu-pikosekundnyy-lazer-teryaet-moshchnost",
+      "title": "Почему пикосекундный лазер теряет мощность? Причины, диагностика и ремонт",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/pochemu-pikosekundnyy-lazer-teryaet-moshchnost/",
+      "description": "Причины снижения энергии пикосекундного лазера: оптика, охлаждение, электроника и источник излучения. Профессиональная диагностика и ремонт.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "topics": [
+        "Диагностика лазеров"
+      ],
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "related_services": [
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki",
+        "service:uslugi:serwis-laserow-pikosekundowych"
       ]
     },
     {
@@ -8153,6 +8246,7 @@
       "https://lasertechservice.pl/blog/chlodzenie-lasera-a-skutecznosc-depilacji/": "https://lasertechservice.pl/blog/chlodzenie-lasera-a-skutecznosc-depilacji/index.md",
       "https://lasertechservice.pl/blog/czyszczenie-glowicy-lasera/": "https://lasertechservice.pl/blog/czyszczenie-glowicy-lasera/index.md",
       "https://lasertechservice.pl/blog/czyszczenie-ukladu-chlodzenia-lasera-wentylatory-przegrzanie/": "https://lasertechservice.pl/blog/czyszczenie-ukladu-chlodzenia-lasera-wentylatory-przegrzanie/index.md",
+      "https://lasertechservice.pl/blog/dlaczego-laser-pikosekundowy-traci-moc/": "https://lasertechservice.pl/blog/dlaczego-laser-pikosekundowy-traci-moc/index.md",
       "https://lasertechservice.pl/blog/dlaczego-maly-przewod-powoduje-duze-problemy/": "https://lasertechservice.pl/blog/dlaczego-maly-przewod-powoduje-duze-problemy/index.md",
       "https://lasertechservice.pl/blog/dlaczego-nie-warto-samodzielnie-wymieniac-uszczelek-w-laserze/": "https://lasertechservice.pl/blog/dlaczego-nie-warto-samodzielnie-wymieniac-uszczelek-w-laserze/index.md",
       "https://lasertechservice.pl/blog/dlaczego-pala-sie-moduly-diodowe-w-laserach/": "https://lasertechservice.pl/blog/dlaczego-pala-sie-moduly-diodowe-w-laserach/index.md",
@@ -8257,6 +8351,7 @@
       "https://lasertechservice.pl/en/blog/why-diode-laser-maintenance-every-six-months-matters/": "https://lasertechservice.pl/en/blog/why-diode-laser-maintenance-every-six-months-matters/index.md",
       "https://lasertechservice.pl/en/blog/why-handpiece-cooling-tubes-leak/": "https://lasertechservice.pl/en/blog/why-handpiece-cooling-tubes-leak/index.md",
       "https://lasertechservice.pl/en/blog/why-laser-diode-modules-fail/": "https://lasertechservice.pl/en/blog/why-laser-diode-modules-fail/index.md",
+      "https://lasertechservice.pl/en/blog/why-picosecond-laser-loses-power/": "https://lasertechservice.pl/en/blog/why-picosecond-laser-loses-power/index.md",
       "https://lasertechservice.pl/en/blog/why-regular-laser-maintenance-matters-pure-studio/": "https://lasertechservice.pl/en/blog/why-regular-laser-maintenance-matters-pure-studio/index.md",
       "https://lasertechservice.pl/en/brands/": "https://lasertechservice.pl/en/brands/index.md",
       "https://lasertechservice.pl/en/case-studies/": "https://lasertechservice.pl/en/case-studies/index.md",
@@ -8410,6 +8505,7 @@
       "https://lasertechservice.pl/ru/blog/planovoe-obsluzhivanie-diodnogo-lazera-pochemu-eto-vazhno/": "https://lasertechservice.pl/ru/blog/planovoe-obsluzhivanie-diodnogo-lazera-pochemu-eto-vazhno/index.md",
       "https://lasertechservice.pl/ru/blog/pochemu-malenkiy-kabel-sozdayot-bolshie-problemy/": "https://lasertechservice.pl/ru/blog/pochemu-malenkiy-kabel-sozdayot-bolshie-problemy/index.md",
       "https://lasertechservice.pl/ru/blog/pochemu-ne-stoit-samostoyatelno-menyat-uplotneniya-v-lazere/": "https://lasertechservice.pl/ru/blog/pochemu-ne-stoit-samostoyatelno-menyat-uplotneniya-v-lazere/index.md",
+      "https://lasertechservice.pl/ru/blog/pochemu-pikosekundnyy-lazer-teryaet-moshchnost/": "https://lasertechservice.pl/ru/blog/pochemu-pikosekundnyy-lazer-teryaet-moshchnost/index.md",
       "https://lasertechservice.pl/ru/blog/pochemu-protekayut-trubki-ohlazhdeniya-manipuly/": "https://lasertechservice.pl/ru/blog/pochemu-protekayut-trubki-ohlazhdeniya-manipuly/index.md",
       "https://lasertechservice.pl/ru/blog/pochemu-sgorayut-diodnye-moduli-v-lazerah/": "https://lasertechservice.pl/ru/blog/pochemu-sgorayut-diodnye-moduli-v-lazerah/index.md",
       "https://lasertechservice.pl/ru/blog/pochemu-stoit-polzovatsya-professionalnym-servisom/": "https://lasertechservice.pl/ru/blog/pochemu-stoit-polzovatsya-professionalnym-servisom/index.md",
@@ -8519,5 +8615,5 @@
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
     }
   },
-  "generated_at": "2026-12-09T11:50:40Z"
+  "generated_at": "2026-12-10T13:32:56Z"
 }

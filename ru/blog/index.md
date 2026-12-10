@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Диагностика лазеров10.12.2026
+
+## [Почему пикосекундный лазер теряет мощность?](https://lasertechservice.pl/ru/blog/pochemu-pikosekundnyy-lazer-teryaet-moshchnost/)
+
+Причины снижения энергии пикосекундного лазера: оптика, охлаждение, электроника и источник излучения. Профессиональная диагностика и ремонт.
+
 Обслуживание лазеров08.12.2026
 
 ## [Оптика манипулы — очистка и замена стекла](https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/)
@@ -342,6 +348,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Почему пикосекундный лазер теряет мощность? Причины, диагностика и ремонт](https://lasertechservice.pl/ru/blog/pochemu-pikosekundnyy-lazer-teryaet-moshchnost/)
 - [Как ухаживать за оптикой лазерной манипулы: очистка, контроль и замена защитного стекла](https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/)
 - [Как часто нужно менять фильтры в диодном лазере? Рекомендации на основе реального ремонта](https://lasertechservice.pl/ru/blog/kak-chasto-menyat-filtry-diodnogo-lazera/)
 - [Как загрязнённый фильтр может привести к поломке помпы и блока питания диодного лазера](https://lasertechservice.pl/ru/blog/zagryaznennyy-filtr-polomka-pompy-lazera/)

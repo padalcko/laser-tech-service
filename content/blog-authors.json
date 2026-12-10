@@ -149,5 +149,15 @@
       "@id": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
       "slug": "oleksandr-padalko"
     }
+  },
+  "blog:dlaczego-laser-pikosekundowy-traci-moc": {
+    "author": "dmytro",
+    "names": {
+      "pl": "Dmitrij Zajcew",
+      "ru": "Дмитрий Зайцев",
+      "en": "Dmitry Zaytsev"
+    },
+    "profile_slug": "dmytro-zaitsev",
+    "portrait": "/img/team/dmytro-zaitsev-640w.webp"
   }
 }

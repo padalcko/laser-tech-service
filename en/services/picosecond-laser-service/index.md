@@ -99,6 +99,8 @@ Energy stability and auxiliary system checks after the agreed repair.
 
 ## Related services and reading
 
+- [Why Does a Picosecond Laser Lose Power?](https://lasertechservice.pl/en/blog/why-picosecond-laser-loses-power/)
+
 - [Nd:YAG laser servicing and repair](https://lasertechservice.pl/en/services/nd-yag-laser-service/)
 
 - [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
@@ -149,3 +151,7 @@ Diagnostics are free when you commission repair or maintenance from Laser Tech S
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 - [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)
 - [Laser handpiece and applicator refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+
+## Related articles
+
+- [Why Does a Picosecond Laser Lose Power? Causes, Diagnostics and Repair](https://lasertechservice.pl/en/blog/why-picosecond-laser-loses-power/)

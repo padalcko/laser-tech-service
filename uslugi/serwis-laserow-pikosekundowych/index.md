@@ -99,6 +99,8 @@ Kontrola stabilności energii i pracy układów pomocniczych po uzgodnionej napr
 
 ## Powiązane usługi i materiały
 
+- [Dlaczego laser pikosekundowy traci moc?](https://lasertechservice.pl/blog/dlaczego-laser-pikosekundowy-traci-moc/)
+
 - [Serwis i naprawa laserów Nd:YAG](https://lasertechservice.pl/uslugi/serwis-laserow-nd-yag/)
 
 - [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
@@ -149,3 +151,7 @@ Diagnostyka jest bezpłatna przy zleceniu naprawy lub obsługi przez specjalist�
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 - [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)
 - [Regeneracja głowic i manipulatorów laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+
+## Powiązane artykuły
+
+- [Dlaczego laser pikosekundowy traci moc? Przyczyny, diagnostyka i serwis](https://lasertechservice.pl/blog/dlaczego-laser-pikosekundowy-traci-moc/)

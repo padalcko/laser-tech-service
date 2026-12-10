@@ -4,19 +4,54 @@
 
 AGENTS.md is the permanent project instruction contract. Read and follow it before implementing any task. All mandatory requirements apply automatically, even when individual task prompts do not repeat them. Do not require the user to repeat permanent SEO, AEO, GEO, localization, publication, design or build requirements. Explicit task-specific user instructions take precedence.
 
-## Credit and token efficiency
+## Token and credit efficiency
 
-Minimizing Codex credit and token consumption is mandatory.
+Основна мета агента — виконання конкретного завдання користувача з мінімально необхідним використанням токенів, кредитів, інструментів та обчислювальних ресурсів.
 
-- Perform only the requested task and read only files necessary for implementation.
-- Reuse existing templates, components, generators and registries.
-- Do not repeatedly inspect the entire repository, inspect unrelated pages or historical publications, perform unrelated refactoring, create alternative implementations or make speculative improvements.
-- Do not create reports, screenshots, temporary documentation or dedicated test scripts unless explicitly requested.
-- Do not perform additional verification merely for reassurance or repeat checks already performed by the production build.
-- Do not run browser tests, responsive viewport tests, device emulation, Lighthouse or full-site audits unless explicitly requested. Mobile First and other mandatory implementation requirements do not authorize separate audits.
-- After a successful production build, do not run additional validation commands, builds or checks, or inspect generated validation reports unless diagnosing an actual error or explicitly instructed otherwise.
-- If the build fails, fix the relevant cause and rerun only the necessary build steps.
-- Keep the final response concise.
+Не розширювати обсяг завдання самостійно.
+
+Для контентних завдань, включно з публікацією статей, реалізацій, перекладів, фотографій, зміною метаданих, перелінкуванням та оновленням AI-артефактів, заборонено без прямої вказівки користувача:
+
+- Виконувати повторні збірки без технічної необхідності.
+- Запускати `npm run test:build`.
+- Запускати `npm test`.
+- Запускати lint.
+- Запускати unit-тести.
+- Запускати інтеграційні тести.
+- Запускати E2E-тести.
+- Створювати нові тести.
+- Запускати SEO-валідатори.
+- Запускати Lighthouse.
+- Використовувати Playwright, Puppeteer або інші браузерні інструменти для перевірки сайту.
+- Створювати скриншоти.
+- Перевіряти сайт на різних розмірах екрана.
+- Проводити повний аудит репозиторію.
+- Проводити повний SEO/AEO/GEO-аудит.
+- Повторно перевіряти незмінені файли та компоненти.
+- Повторно аналізувати вже відому архітектуру проєкту.
+- Проводити повторне дослідження семантики та конкурентів.
+- Створювати допоміжні скрипти без необхідності.
+- Створювати додаткові звіти.
+- Встановлювати нові залежності.
+- Виконувати рефакторинг, не пов'язаний із завданням.
+
+Працювати виключно з файлами, необхідними для виконання поточного завдання.
+
+Використовувати наявні компоненти, шаблони, реєстри та механізми генерації.
+
+Необхідні контентні артефакти оновлювати через чинний механізм генерації в обов’язковій фінальній production-збірці. Не запускати окремо генератори, які вже виконує штатна збірка, та не дублювати операції.
+
+Обов’язкова фінальна production-збірка є частиною виконання завдання, а не додатковим тестуванням. Її запуск не дозволяє додаткові тести, аудити або повторні збірки без технічної необхідності.
+
+Автоматичне тестування залишити наявному GitHub Actions.
+
+Не видаляти, не відключати, не послаблювати та не змінювати чинні тести, валідатори й CI/CD-процеси.
+
+Локальні тести та додаткові перевірки виконувати лише за прямою вказівкою користувача.
+
+Якщо виконання завдання неможливе без додаткової операції, що виходить за встановлені обмеження, коротко повідомити про блокер, а не розширювати завдання самостійно.
+
+Цей розділ має пріоритет над загальними рекомендаціями щодо локального тестування, аудитів та перевірок у AGENTS.md.
 
 ## Laser Tech Service publication contract
 
@@ -33,18 +68,18 @@ Minimizing Codex credit and token consumption is mandatory.
 ## Repository Hygiene and Production Build Policy
 
 - Edit only required source files or existing generators, and update applicable existing content registries.
-- For ordinary content updates and new publications, run `npm run build` once. Let the existing pipeline generate `dist/` and all derived resources.
+- Після завершення будь-яких змін у сайті, включно зі статтями, реалізаціями, перекладами, фотографіями, метаданими та перелінкуванням, обов’язково виконати одну фінальну production-збірку через штатну команду `npm run build`.
+- `dist/` завжди має містити актуальну версію сайту. Завдання зі змінами, які впливають на готовий сайт, не завершене без успішної фінальної production-збірки. Окремий дозвіл користувача на цю збірку не потрібний.
 - Never edit `dist/` as source or create a second build or deployment mechanism.
-- Do not run `validate-dist.py` separately after a successful build; it is included in `build-site.py`. Do not inspect generated validation reports after success unless diagnosing an actual error or explicitly requested.
-- Do not run `test-publication.py` for ordinary content changes. Use it only when the publication pipeline has changed and that check is necessary.
-- If a build fails, fix the relevant cause and rerun only the necessary build steps. Do not add checks or repeat builds after successful completion.
+- Publication validation remains included in `build-site.py`; do not launch it separately or inspect generated validation reports without an explicit user request.
+- Якщо фінальна збірка завершилася помилкою, усунути причину, пов’язану з поточними змінами, та повторити збірку. Не запускати додаткові перевірки чи повторні збірки після успішного завершення без технічної необхідності.
 - Store necessary temporary working files outside the repository. Do not create task-specific documentation or temporary JSON reports.
 - Do not commit generated reports, Python caches, browser artifacts or `dist/`.
 - Keep permanent project documentation in AGENTS.md and docs/DESIGN_SYSTEM.md.
 - Do not introduce new dependencies, generators or permanent technical files without a justified architectural requirement.
 - Preserve all public routes, language versions, SEO metadata, structured data, AI resources and existing design components.
 - Do not commit, push or deploy without explicit user permission.
-- A successful local publication verification must include every mandatory command in the current `.github/workflows/build.yml`, including both the production build and `test:build` (or their exact Python equivalents when npm is unavailable). Never report full publication readiness while a mandatory CI stage is unexecuted or failing; distinguish local checks from an actual remote workflow run. Git-based content dates require full checkout history (`fetch-depth: 0`); shallow history must not supply guessed lastmod dates.
+- Existing GitHub Actions retains all mandatory build and test stages unchanged. The final production build is mandatory locally; additional test stages, including `npm run test:build`, require an explicit user request. Report only checks actually performed and distinguish source changes, local checks, remote CI, deployment and indexing. Git-based content dates require full checkout history (`fetch-depth: 0`); shallow history must not supply guessed lastmod dates.
 
 ## Mandatory localization
 
@@ -86,6 +121,42 @@ Distinguish confirmed facts, possible causes, manufacturer requirements, general
 Use the existing JSON-LD architecture for every new or modified public page. Apply only relevant existing types, such as Organization, LocalBusiness, WebSite, WebPage, Service, Article/BlogPosting, Person, BreadcrumbList and FAQPage; do not add every type indiscriminately.
 
 Use centralized author data and localized names (Oleksandr Padalko in PL/EN, Александр Падалко in RU), with one stable Person `@id` across languages. Use stable existing `@id` values and preserve relationships between author, publisher, organization, services and pages. Preserve existing organization and author entities without duplicates. Structured data must match visible content, including FAQPage questions and answers. Do not invent ratings, reviews, prices, author qualifications, images or service results. Reuse existing generators and shared components; ordinary publications require no separate structured-data audit.
+
+## Image relevance and technical authenticity
+
+- Усі фотографії повинні безпосередньо відповідати темі матеріалу, типу обладнання, технічному компоненту або описаному процесу.
+- Заборонено використовувати фотографії іншого обладнання для ілюстрації конкретної технології, несправності або ремонту.
+- Заборонено використовувати фотографії діодних лазерів для ілюстрації специфічної конструкції пікосекундних, CO₂, ND:YAG та IPL-систем і навпаки.
+- Заборонено використовувати нерелевантні фотографії як умовні приклади.
+- Заборонено використовувати випадкові фотографії з інших статей для заповнення шаблону.
+- Заборонено використовувати нейтральні фотографії, декоративні заглушки та інші зображення, які не несуть інформаційної цінності для конкретного матеріалу.
+- Заборонено вигадувати підписи, які намагаються виправдати використання нерелевантної фотографії.
+- Заборонено створювати фіктивні фотографії виконаних ремонтів, діагностики, вимірювань або технічного обслуговування.
+- ALT, caption, title та інші описи зображень повинні відповідати виключно їхньому фактичному змісту.
+- SEO-оптимізація зображення не повинна суперечити його фактичному змісту.
+- Не шукати та не генерувати нові зображення без відповідного завдання користувача.
+- Якщо релевантної фотографії немає, публікувати матеріал без фотографії.
+- Відсутність фотографії не є помилкою або блокером публікації.
+- Не вигадувати реалізації, клієнтів, результати ремонтів, вимірювання, технічні характеристики, ціни, відгуки, статистику або інші фактичні відомості.
+
+Правило поширюється на всі мовні версії та всі типи контенту:
+
+- Blog.
+- Realizacje.
+- Usługi.
+- Marki.
+- Сторінки партнерів.
+- Обкладинки.
+- Картки матеріалів.
+- Open Graph.
+- Twitter Card.
+- JSON-LD.
+- Markdown.
+- AI-каталоги.
+
+Технічна достовірність має вищий пріоритет, ніж декоративне оформлення, SEO-ключі або заповнення шаблону.
+
+**No image is better than a misleading image.**
 
 ## Mandatory editorial standards
 
@@ -206,7 +277,7 @@ These rules are mandatory and must be followed whenever new editorial content is
 
 ## Final response policy
 
-For ordinary implementation tasks, report only what was implemented, new or modified public URLs if applicable, production build status and actual blockers or unresolved errors. Keep the response concise. Do not provide extensive file inventories, audit tables, implementation reports or repeated summaries of mandatory requirements unless explicitly requested. Do not claim remote deployment or indexing unless confirmed.
+For ordinary implementation tasks, report only what was implemented, new or modified public URLs if applicable, and actual blockers or unresolved errors. Report the mandatory final production build status and whether additional tests were run. Do not launch additional tests to prepare the final response. Keep the response concise. Do not provide extensive file inventories, audit tables, implementation reports or repeated summaries of mandatory requirements unless explicitly requested. Do not claim remote deployment or indexing unless confirmed.
 
 ## Approved global components
 

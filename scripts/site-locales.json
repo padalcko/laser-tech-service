@@ -2473,6 +2473,26 @@
           "status": "published"
         }
       }
+    },
+    {
+      "id": "blog:dlaczego-laser-pikosekundowy-traci-moc",
+      "type": "article",
+      "x_default": "/blog/dlaczego-laser-pikosekundowy-traci-moc/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/dlaczego-laser-pikosekundowy-traci-moc/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/pochemu-pikosekundnyy-lazer-teryaet-moshchnost/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/why-picosecond-laser-loses-power/",
+          "status": "published"
+        }
+      }
     }
   ]
 }

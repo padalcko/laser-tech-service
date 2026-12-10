@@ -10,6 +10,12 @@ Other language version: [Polski](https://lasertechservice.pl/blog/), [Русск
 
 Practical knowledge about servicing, diagnostics, repairs and operation of laser and aesthetic equipment.
 
+Laser Diagnostics10.12.2026
+
+## [Why Does a Picosecond Laser Lose Power?](https://lasertechservice.pl/en/blog/why-picosecond-laser-loses-power/)
+
+Discover why picosecond lasers lose pulse energy, how optical and cooling faults affect performance, and when professional laser diagnostics are needed.
+
 Laser maintenance08.12.2026
 
 ## [Handpiece Optics — Cleaning and Window Care](https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/)
@@ -342,6 +348,7 @@ Warranty, work documentation, service history, prompt on-site visits and respons
 
 ## Related articles
 
+- [Why Does a Picosecond Laser Lose Power? Causes, Diagnostics and Repair](https://lasertechservice.pl/en/blog/why-picosecond-laser-loses-power/)
 - [Laser Handpiece Optics: Cleaning, Inspection and Protective Window Replacement](https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/)
 - [How Often Should Diode Laser Filters Be Replaced? Lessons from a Real Repair](https://lasertechservice.pl/en/blog/how-often-to-replace-diode-laser-filters/)
 - [How a Clogged Filter Can Damage a Diode Laser Pump and Power Supply](https://lasertechservice.pl/en/blog/clogged-filter-diode-laser-pump-failure/)
