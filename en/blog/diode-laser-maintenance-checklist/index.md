@@ -12,6 +12,8 @@ Author: Dmytro Zaitsev
 
 Publication date: 2026-11-21
 
+For criteria for stopping equipment operation or declining repair, read [When to stop using an aesthetic laser](https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/).
+
 ![Aragon Beauty Planet laser handpiece and display during servicing](https://lasertechservice.pl/img/realizacje/aragon-wroclaw/laser-aragon-beauty-planet-diagnostyka.webp)
 
 ## Why every clinic needs a maintenance checklist
@@ -145,11 +147,12 @@ Laser Tech Service provides diode laser maintenance and repairs throughout Polan
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 - [Aesthetic equipment cleaning and maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
 
+## Related articles
+
+- [Aesthetic laser technical inspection: when should equipment be taken out of operation?](https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/)
+- [Diode Laser Cooling Filters: Why Regular Replacement Matters](https://lasertechservice.pl/en/blog/diode-laser-cooling-filter-maintenance/)
+- [What Water Should You Use in a Diode Laser Cooling System?](https://lasertechservice.pl/en/blog/diode-laser-cooling-water-guide/)
+
 ## Related repairs
 
 - [Aragon Diode Laser Maintenance in Wrocław — Cooling Filter and Water Replacement](https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/)
-
-## Related articles
-
-- [Diode Laser Cooling Filters: Why Regular Replacement Matters](https://lasertechservice.pl/en/blog/diode-laser-cooling-filter-maintenance/)
-- [What Water Should You Use in a Diode Laser Cooling System?](https://lasertechservice.pl/en/blog/diode-laser-cooling-water-guide/)

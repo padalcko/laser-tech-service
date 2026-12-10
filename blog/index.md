@@ -10,6 +10,12 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/), [
 
 Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń laserowych oraz kosmetycznych.
 
+Przegląd techniczny10.12.2026
+
+## [Kiedy wycofać laser z eksploatacji?](https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/)
+
+Przegląd techniczny lasera kosmetycznego we Wrocławiu: ocena stanu głowic, chłodzenia i elektroniki. Kiedy przerwać eksploatację lub odmówić naprawy?
+
 Moduły diodowe i głowice10.12.2026
 
 ## [Dobór modułu diodowego do głowicy](https://lasertechservice.pl/blog/dobor-modulu-diodowego-do-glowicy-lasera/)
@@ -360,6 +366,7 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [Przegląd techniczny lasera kosmetycznego – kiedy należy wycofać urządzenie z eksploatacji?](https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/)
 - [Jak dobrać moduł diodowy do głowicy lasera? Kompatybilność i kontrola po wymianie](https://lasertechservice.pl/blog/dobor-modulu-diodowego-do-glowicy-lasera/)
 - [Dlaczego laser diodowy traci przepływ wody? Biofilm, zanieczyszczone filtry i awarie pomp](https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/)
 - [Dlaczego laser pikosekundowy traci moc? Przyczyny, diagnostyka i serwis](https://lasertechservice.pl/blog/dlaczego-laser-pikosekundowy-traci-moc/)

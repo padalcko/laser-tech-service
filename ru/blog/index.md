@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Технический осмотр10.12.2026
+
+## [Когда прекратить эксплуатацию лазера?](https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/)
+
+Технический осмотр косметологического лазера во Вроцлаве: оценка манипул, охлаждения и электроники. Когда прекратить эксплуатацию или отказаться от ремонта?
+
 Диодные модули и манипулы10.12.2026
 
 ## [Подбор диодного модуля для манипулы](https://lasertechservice.pl/ru/blog/podbor-diodnogo-modulya-dlya-manipuly-lazera/)
@@ -360,6 +366,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Технический осмотр косметологического лазера — когда необходимо прекратить эксплуатацию?](https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/)
 - [Как подобрать диодный модуль для манипулы лазера? Совместимость и контроль после замены](https://lasertechservice.pl/ru/blog/podbor-diodnogo-modulya-dlya-manipuly-lazera/)
 - [Почему в диодном лазере пропадает поток воды? Биоплёнка, загрязнённые фильтры и неисправность помпы](https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/)
 - [Почему пикосекундный лазер теряет мощность? Причины, диагностика и ремонт](https://lasertechservice.pl/ru/blog/pochemu-pikosekundnyy-lazer-teryaet-moshchnost/)

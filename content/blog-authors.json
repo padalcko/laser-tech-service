@@ -147,7 +147,12 @@
         "en": "Oleksandr Padalko"
       },
       "@id": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
-      "slug": "oleksandr-padalko"
+      "slug": "oleksandr-padalko",
+      "job_titles": {
+        "pl": "Frontend Developer & SEO Engineer",
+        "ru": "Frontend Developer & SEO Engineer",
+        "en": "Frontend Developer & SEO Engineer"
+      }
     },
     "vadym": {
       "names": {
@@ -185,5 +190,13 @@
     "portrait": "/img/team/dmytro-zaitsev-640w.webp"
   },
   "blog:dobor-modulu-diodowego-do-glowicy-lasera": "vadym",
-  "realizacje:wymiana-modulu-diodowego-glowicy-lasera-wroclaw": "vadym"
+  "realizacje:wymiana-modulu-diodowego-glowicy-lasera-wroclaw": "vadym",
+  "blog:przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie": {
+    "author": "oleksandr",
+    "profile_signature": true
+  },
+  "realizacje:przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy": {
+    "author": "oleksandr",
+    "profile_signature": true
+  }
 }

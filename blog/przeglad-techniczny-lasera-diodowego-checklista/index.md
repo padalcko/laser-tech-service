@@ -12,6 +12,8 @@ Autor: Dmytro Zaitsev
 
 Data publikacji: 2026-11-21
 
+O tym, kiedy stan urządzenia uzasadnia przerwanie eksploatacji lub odmowę naprawy, piszemy w artykule [Kiedy wycofać laser z eksploatacji?](https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/).
+
 ![Głowica i ekran lasera Aragon Beauty Planet podczas serwisu](https://lasertechservice.pl/img/realizacje/aragon-wroclaw/laser-aragon-beauty-planet-diagnostyka.webp)
 
 ## Dlaczego warto mieć listę kontrolną?
@@ -143,11 +145,12 @@ Laser Tech Service wykonuje przeglądy techniczne laserów kosmetologicznych we 
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 - [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
 
+## Powiązane artykuły
+
+- [Przegląd techniczny lasera kosmetycznego – kiedy należy wycofać urządzenie z eksploatacji?](https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/)
+- [Filtr układu chłodzenia lasera diodowego. Dlaczego jego regularna wymiana jest tak ważna?](https://lasertechservice.pl/blog/filtr-chlodzenia-lasera-diodowego/)
+- [Jaka woda do lasera diodowego? Woda destylowana, dejonizowana i przewodność elektryczna](https://lasertechservice.pl/blog/jaka-woda-do-lasera-diodowego/)
+
 ## Powiązane realizacje
 
 - [Serwis lasera diodowego Aragon we Wrocławiu. Wymiana filtra i konserwacja układu chłodzenia](https://lasertechservice.pl/realizacje/serwis-lasera-aragon-wroclaw/)
-
-## Powiązane artykuły
-
-- [Filtr układu chłodzenia lasera diodowego. Dlaczego jego regularna wymiana jest tak ważna?](https://lasertechservice.pl/blog/filtr-chlodzenia-lasera-diodowego/)
-- [Jaka woda do lasera diodowego? Woda destylowana, dejonizowana i przewodność elektryczna](https://lasertechservice.pl/blog/jaka-woda-do-lasera-diodowego/)

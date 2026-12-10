@@ -156,6 +156,18 @@ We explain the proposed work, available solutions and applicable warranty condit
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![Internal aesthetic equipment components during condition assessment](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
+
+Equipment with IPL handpieceWrocławinspection completed — repair declined
+
+10.12.2026
+
+### [Equipment inspection – repair declined](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
+
+On-site aesthetic equipment inspection at a customer salon in Wrocław, Poland. Extensive wear and contamination led Laser Tech Service to decline repair.
+
+[View case study](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
+
 ![Laser Tech Service technician repairing a laser handpiece in Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
 Diode laserWrocławrepair completed
@@ -179,18 +191,6 @@ ESTETECH / ARAGON PLUSWrocławrepair completed
 Same-day repair of two diode lasers in Wrocław with contaminated cooling circuits, clogged filters and one failed circulation pump.
 
 [View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
-
-![LUMENIX PRO Very Beauty diode laser at the Laser Tech Service workshop in Wrocław](https://lasertechservice.pl/img/realizacje/lumenix-pro/lumenix-pro-front.webp)
-
-LUMENIX PRO Very BeautyWrocławrepair completed
-
-08.12.2026
-
-### [LUMENIX PRO Repair in Wrocław](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)
-
-LUMENIX PRO Very Beauty diode laser repair in Wrocław, Poland. Water flow sensor and cooling system filter replacement.
-
-[View case study](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)
 
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
@@ -235,6 +235,6 @@ Warranty duration and conditions depend on the type of repair and the agreed ter
 
 ## Related repairs
 
+- [Technical inspection of aesthetic equipment: why we declined the repair](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
 - [Replacement of a burned diode laser module in a handpiece in Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
 - [ESTETECH and ARAGON PLUS diode laser repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
-- [LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)

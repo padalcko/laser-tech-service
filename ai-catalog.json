@@ -1977,11 +1977,47 @@
         "Układ chłodzenia"
       ],
       "datePublished": "2026-11-21",
-      "dateModified": "2026-11-21",
+      "dateModified": "2026-12-10",
       "related_services": [
         "service:uslugi:diagnostyka-laserow-diodowych",
         "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
         "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
+      "id": "article:blog:przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie",
+      "title": "Przegląd techniczny lasera kosmetycznego – kiedy należy wycofać urządzenie z eksploatacji?",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/",
+      "description": "Przegląd techniczny lasera kosmetycznego we Wrocławiu: ocena stanu głowic, chłodzenia i elektroniki. Kiedy przerwać eksploatację lub odmówić naprawy?",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "url": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "short_answer": "",
+      "related_cases": [
+        "https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/"
+      ],
+      "topics": [
+        "Aesthetic equipment inspection",
+        "IPL equipment",
+        "Equipment maintenance",
+        "Repair feasibility",
+        "Treatment handpiece"
+      ],
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:serwis-ipl"
       ]
     },
     {
@@ -2316,6 +2352,42 @@
       ]
     },
     {
+      "id": "article:en:blog:aesthetic-laser-technical-inspection-when-to-stop-using-equipment",
+      "title": "Aesthetic laser technical inspection: when should equipment be taken out of operation?",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/",
+      "description": "Aesthetic laser technical inspections in Wrocław: assessing handpieces, cooling and electronics, and deciding when to stop operation or decline repair.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "url": "https://lasertechservice.pl/en/about-us/#oleksandr-padalko",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "short_answer": "",
+      "related_cases": [
+        "https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/"
+      ],
+      "topics": [
+        "Aesthetic equipment inspection",
+        "IPL equipment",
+        "Equipment maintenance",
+        "Repair feasibility",
+        "Treatment handpiece"
+      ],
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:serwis-ipl"
+      ]
+    },
+    {
       "id": "article:en:blog:beauty-planet-3d-contour-features-service",
       "title": "Beauty Planet 3D Contour – what does it do, how does it work and is it worth having in a clinic?",
       "language": "en",
@@ -2556,7 +2628,7 @@
         "Cooling system"
       ],
       "datePublished": "2026-11-21",
-      "dateModified": "2026-11-21",
+      "dateModified": "2026-12-10",
       "related_services": [
         "service:uslugi:diagnostyka-laserow-diodowych",
         "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
@@ -3550,7 +3622,7 @@
         "Система охлаждения"
       ],
       "datePublished": "2026-11-21",
-      "dateModified": "2026-11-21",
+      "dateModified": "2026-12-10",
       "related_services": [
         "service:uslugi:diagnostyka-laserow-diodowych",
         "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
@@ -4457,6 +4529,42 @@
       ]
     },
     {
+      "id": "article:ru:blog:tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu",
+      "title": "Технический осмотр косметологического лазера — когда необходимо прекратить эксплуатацию?",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/",
+      "description": "Технический осмотр косметологического лазера во Вроцлаве: оценка манипул, охлаждения и электроники. Когда прекратить эксплуатацию или отказаться от ремонта?",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+        "name": "Александр Падалко",
+        "url": "https://lasertechservice.pl/ru/o-nas/#oleksandr-padalko",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "short_answer": "",
+      "related_cases": [
+        "https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/"
+      ],
+      "topics": [
+        "Aesthetic equipment inspection",
+        "IPL equipment",
+        "Equipment maintenance",
+        "Repair feasibility",
+        "Treatment handpiece"
+      ],
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:serwis-ipl"
+      ]
+    },
+    {
       "id": "article:ru:blog:uhod-za-optikoy-lazernoy-manipuly",
       "title": "Как ухаживать за оптикой лазерной манипулы: очистка, контроль и замена защитного стекла",
       "language": "ru",
@@ -4696,6 +4804,55 @@
       ],
       "result": [
         "Coolant leak resolved. On-site service work completed."
+      ]
+    },
+    {
+      "id": "case:en:case-studies:aesthetic-equipment-inspection-repair-declined",
+      "title": "Technical inspection of aesthetic equipment: why we declined the repair",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/",
+      "description": "On-site aesthetic equipment inspection at a customer salon in Wrocław, Poland. Extensive wear and contamination led Laser Tech Service to decline repair.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "url": "https://lasertechservice.pl/en/about-us/#oleksandr-padalko",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "city": "Wrocław",
+      "equipment_type": "professional aesthetic device with an IPL handpiece.",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Aesthetic equipment with IPL handpiece"
+      },
+      "country": "PL",
+      "service_case_id": "technical-inspection-repair-declined",
+      "service_date": "2026-11",
+      "service_type": "on-site technical inspection",
+      "service_provider": "Laser Tech Service",
+      "fault": [
+        "Extensive wear and contamination of aesthetic equipment, unsatisfactory treatment handpiece condition and contamination of cooling, ventilation and pneumatic filter components."
+      ],
+      "performed_work": [
+        "On-site visual inspection of aesthetic equipment, assessment of treatment handpieces, internal components and overall repair feasibility."
+      ],
+      "result": [
+        "Inspection completed. Repair was declined due to the unsatisfactory technical and hygienic condition of the equipment. Continued operation is not recommended without an appropriate assessment of whether the device can be safely restored."
+      ],
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:serwis-ipl"
+      ],
+      "cover": "https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp",
+      "related_articles": [
+        "https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/"
       ]
     },
     {
@@ -6636,6 +6793,55 @@
       ]
     },
     {
+      "id": "case:realizacje:przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy",
+      "title": "Przegląd techniczny urządzenia kosmetycznego – dlaczego odmówiliśmy naprawy?",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/",
+      "description": "Wyjazdowy przegląd urządzenia kosmetycznego w salonie klienta we Wrocławiu. Zużycie, zabrudzone głowice i chłodzenie — dlaczego odmówiliśmy naprawy?",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "url": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "city": "Wrocław",
+      "equipment_type": "profesjonalny aparat kosmetyczny z głowicą IPL.",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Urządzenie kosmetyczne z głowicą IPL"
+      },
+      "country": "PL",
+      "service_case_id": "technical-inspection-repair-declined",
+      "service_date": "2026-11",
+      "service_type": "on-site technical inspection",
+      "service_provider": "Laser Tech Service",
+      "fault": [
+        "Znaczne zużycie i zanieczyszczenie urządzenia kosmetycznego, niezadowalający stan głowic zabiegowych, zabrudzenia układu chłodzenia, wentylacji i filtra pneumatycznego."
+      ],
+      "performed_work": [
+        "Wyjazdowe oględziny urządzenia kosmetycznego, ocena stanu głowic zabiegowych, podzespołów wewnętrznych oraz ogólnej zasadności dalszej naprawy."
+      ],
+      "result": [
+        "Oględziny zakończono. Ze względu na niezadowalający stan techniczny i higieniczny urządzenia odstąpiono od naprawy. Nie rekomenduje się dalszej eksploatacji bez odpowiedniej oceny możliwości bezpiecznego przywrócenia sprzętu do pracy."
+      ],
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:serwis-ipl"
+      ],
+      "cover": "https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp",
+      "related_articles": [
+        "https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/"
+      ]
+    },
+    {
       "id": "case:realizacje:przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow",
       "title": "Przegrzewanie głowicy lasera w Lubinie — naprawa przewodów diody laserowej",
       "language": "pl",
@@ -8343,6 +8549,55 @@
       ]
     },
     {
+      "id": "case:ru:realizacje:tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta",
+      "title": "Технический осмотр косметологического аппарата — почему мы отказались от ремонта?",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/",
+      "description": "Выездной осмотр аппарата в салоне клиента во Вроцлаве, Польша. Загрязнение, изношенные манипулы и неудовлетворительное состояние: причины отказа от ремонта.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+        "name": "Александр Падалко",
+        "url": "https://lasertechservice.pl/ru/o-nas/#oleksandr-padalko",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "city": "Вроцлав",
+      "equipment_type": "профессиональный косметологический аппарат с IPL-манипулой.",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Косметологический аппарат с IPL-манипулой"
+      },
+      "country": "PL",
+      "service_case_id": "technical-inspection-repair-declined",
+      "service_date": "2026-11",
+      "service_type": "on-site technical inspection",
+      "service_provider": "Laser Tech Service",
+      "fault": [
+        "Значительный износ и загрязнение косметологического аппарата, неудовлетворительное состояние рабочих манипул, загрязнение системы охлаждения, вентиляции и пневматического фильтра."
+      ],
+      "performed_work": [
+        "Выездной осмотр косметологического аппарата, оценка состояния рабочих манипул, внутренних компонентов и общей целесообразности дальнейшего ремонта."
+      ],
+      "result": [
+        "Осмотр завершён. Из-за неудовлетворительного технического и гигиенического состояния оборудования принято решение отказаться от ремонта. Дальнейшая эксплуатация не рекомендуется без надлежащей оценки возможности безопасного восстановления аппарата."
+      ],
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:serwis-ipl"
+      ],
+      "cover": "https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp",
+      "related_articles": [
+        "https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/"
+      ]
+    },
+    {
       "id": "case:ru:realizacje:wymiana-modulu-diodowego-lasera-po-zalaniu-poznan",
       "title": "Замена диодного модуля лазера после залития — Познань",
       "language": "ru",
@@ -8816,6 +9071,7 @@
       "https://lasertechservice.pl/blog/podlaczenie-glowic-przegrzewanie-kalibracja-nd-yag/": "https://lasertechservice.pl/blog/podlaczenie-glowic-przegrzewanie-kalibracja-nd-yag/index.md",
       "https://lasertechservice.pl/blog/pomiar-mocy-lasera-laserpoint/": "https://lasertechservice.pl/blog/pomiar-mocy-lasera-laserpoint/index.md",
       "https://lasertechservice.pl/blog/przeglad-techniczny-lasera-diodowego-checklista/": "https://lasertechservice.pl/blog/przeglad-techniczny-lasera-diodowego-checklista/index.md",
+      "https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/": "https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/index.md",
       "https://lasertechservice.pl/blog/przegrzewanie-glowicy-lasera-zbyt-dlugie-przewody/": "https://lasertechservice.pl/blog/przegrzewanie-glowicy-lasera-zbyt-dlugie-przewody/index.md",
       "https://lasertechservice.pl/blog/sanepid-mdr-dokumentacja-lasera/": "https://lasertechservice.pl/blog/sanepid-mdr-dokumentacja-lasera/index.md",
       "https://lasertechservice.pl/blog/serwis-glowicy-lasera-diodowego-szczelnosc-optyka/": "https://lasertechservice.pl/blog/serwis-glowicy-lasera-diodowego-szczelnosc-optyka/index.md",
@@ -8835,6 +9091,7 @@
       "https://lasertechservice.pl/en/blog/": "https://lasertechservice.pl/en/blog/index.md",
       "https://lasertechservice.pl/en/blog/3000-nain-laser-history-design-service/": "https://lasertechservice.pl/en/blog/3000-nain-laser-history-design-service/index.md",
       "https://lasertechservice.pl/en/blog/aesthetic-laser-maintenance/": "https://lasertechservice.pl/en/blog/aesthetic-laser-maintenance/index.md",
+      "https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/": "https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/index.md",
       "https://lasertechservice.pl/en/blog/beauty-planet-3d-contour-features-service/": "https://lasertechservice.pl/en/blog/beauty-planet-3d-contour-features-service/index.md",
       "https://lasertechservice.pl/en/blog/burned-out-laser-diode-handpiece-repair/": "https://lasertechservice.pl/en/blog/burned-out-laser-diode-handpiece-repair/index.md",
       "https://lasertechservice.pl/en/blog/choosing-compatible-diode-laser-handpiece-module/": "https://lasertechservice.pl/en/blog/choosing-compatible-diode-laser-handpiece-module/index.md",
@@ -8895,6 +9152,7 @@
       "https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/": "https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/index.md",
       "https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/": "https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/index.md",
       "https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/": "https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/index.md",
+      "https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/": "https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/index.md",
       "https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/": "https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/index.md",
       "https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/": "https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/": "https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/index.md",
@@ -8990,6 +9248,7 @@
       "https://lasertechservice.pl/realizacje/przeglad-estelase-power-p808l/": "https://lasertechservice.pl/realizacje/przeglad-estelase-power-p808l/index.md",
       "https://lasertechservice.pl/realizacje/przeglad-serwis-pharaon-1470-wroclaw/": "https://lasertechservice.pl/realizacje/przeglad-serwis-pharaon-1470-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/": "https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/index.md",
+      "https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/": "https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/index.md",
       "https://lasertechservice.pl/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/": "https://lasertechservice.pl/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/index.md",
       "https://lasertechservice.pl/realizacje/przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra/": "https://lasertechservice.pl/realizacje/przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra/index.md",
       "https://lasertechservice.pl/realizacje/serwis-cavi-shape-advanced-wroclaw/": "https://lasertechservice.pl/realizacje/serwis-cavi-shape-advanced-wroclaw/index.md",
@@ -9064,6 +9323,7 @@
       "https://lasertechservice.pl/ru/blog/sistema-ohlazhdeniya-primelase-hr-excellence/": "https://lasertechservice.pl/ru/blog/sistema-ohlazhdeniya-primelase-hr-excellence/index.md",
       "https://lasertechservice.pl/ru/blog/smartpuls-ipl-linux-30000-vspyshek/": "https://lasertechservice.pl/ru/blog/smartpuls-ipl-linux-30000-vspyshek/index.md",
       "https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/": "https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/index.md",
+      "https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/": "https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/index.md",
       "https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/": "https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/index.md",
       "https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/": "https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/": "https://lasertechservice.pl/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/index.md",
@@ -9116,6 +9376,7 @@
       "https://lasertechservice.pl/ru/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/": "https://lasertechservice.pl/ru/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/index.md",
       "https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/": "https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/index.md",
       "https://lasertechservice.pl/ru/realizacje/smartpuls-ipl-svidnica/": "https://lasertechservice.pl/ru/realizacje/smartpuls-ipl-svidnica/index.md",
+      "https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/": "https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/index.md",
       "https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/": "https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/index.md",
       "https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/": "https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/zamena-modulya-pelte-estetech-poznan/": "https://lasertechservice.pl/ru/realizacje/zamena-modulya-pelte-estetech-poznan/index.md",
@@ -9160,5 +9421,5 @@
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
     }
   },
-  "generated_at": "2026-12-10T14:40:30Z"
+  "generated_at": "2026-12-10T15:11:00Z"
 }

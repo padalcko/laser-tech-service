@@ -2584,6 +2584,63 @@
           "status": "published"
         }
       }
+    },
+    {
+      "id": "realizacje:przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy",
+      "type": "case-study",
+      "x_default": "/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/aesthetic-equipment-inspection-repair-declined/",
+          "status": "published"
+        }
+      },
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:serwis-ipl",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ],
+      "card_equipment": {
+        "pl": "Urządzenie z głowicą IPL",
+        "ru": "Аппарат с IPL-манипулой",
+        "en": "Equipment with IPL handpiece"
+      }
+    },
+    {
+      "id": "blog:przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie",
+      "type": "article",
+      "x_default": "/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/",
+          "status": "published"
+        }
+      },
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:serwis-ipl",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
     }
   ]
 }

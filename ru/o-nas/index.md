@@ -156,6 +156,18 @@ Frontend Developer & SEO Engineer
 
 Каждый ремонт — отдельная техническая задача. Посмотрите реальные примеры неисправностей и выполненных работ.
 
+![Внутренние компоненты косметологического аппарата при оценке состояния](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
+
+Аппарат с IPL-манипулойВроцлавосмотр завершён — отказ от ремонта
+
+10.12.2026
+
+### [Осмотр аппарата — отказ от ремонта](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
+
+Выездной осмотр аппарата в салоне клиента во Вроцлаве, Польша. Загрязнение, изношенные манипулы и неудовлетворительное состояние: причины отказа от ремонта.
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
+
 ![Специалист Laser Tech Service во время ремонта лазерной манипулы во Вроцлаве](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
 Диодный лазерВроцлавремонт завершён
@@ -179,18 +191,6 @@ ESTETECH / ARAGON PLUSВроцлавремонт завершён
 Ремонт двух диодных лазеров во Вроцлаве за один день. Засорение фильтров, отсутствие потока воды и замена неисправной помпы.
 
 [Подробнее о ремонте](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
-
-![Диодный лазер LUMENIX PRO Very Beauty в мастерской Laser Tech Service во Вроцлаве](https://lasertechservice.pl/img/realizacje/lumenix-pro/lumenix-pro-front.webp)
-
-LUMENIX PRO Very BeautyВроцлавремонт выполнен
-
-08.12.2026
-
-### [Ремонт LUMENIX PRO во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/)
-
-Ремонт диодного лазера LUMENIX PRO Very Beauty во Вроцлаве. Замена датчика потока воды и фильтров системы охлаждения.
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/)
 
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
@@ -235,6 +235,6 @@ ul. Marszałka Józefa Piłsudskiego 74, lok. 320
 
 ## Связанные работы
 
+- [Технический осмотр косметологического аппарата — почему мы отказались от ремонта?](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
 - [Замена сгоревшего диодного модуля в манипуле лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
 - [Ремонт двух диодных лазеров ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
-- [Ремонт диодного лазера LUMENIX PRO Very Beauty во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/)

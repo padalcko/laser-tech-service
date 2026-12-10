@@ -16,6 +16,18 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![Internal aesthetic equipment components during condition assessment](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
+
+Equipment with IPL handpieceWrocławinspection completed — repair declined
+
+10.12.2026
+
+## [Equipment inspection – repair declined](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
+
+On-site aesthetic equipment inspection at a customer salon in Wrocław, Poland. Extensive wear and contamination led Laser Tech Service to decline repair.
+
+[View case study](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
+
 ![Laser Tech Service technician repairing a laser handpiece in Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
 Diode laserWrocławrepair completed
@@ -590,6 +602,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [Technical inspection of aesthetic equipment: why we declined the repair](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
 - [Replacement of a burned diode laser module in a handpiece in Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
 - [ESTETECH and ARAGON PLUS diode laser repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
 - [LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)

@@ -12,6 +12,8 @@
 
 Дата публикации: 2026-11-21
 
+О том, когда состояние аппарата требует прекращения эксплуатации или отказа от ремонта, рассказывает статья [Когда прекратить эксплуатацию лазера?](https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/).
+
 ![Манипула и экран лазера Aragon Beauty Planet во время обслуживания](https://lasertechservice.pl/img/realizacje/aragon-wroclaw/laser-aragon-beauty-planet-diagnostyka.webp)
 
 ## Зачем нужен чек-лист?
@@ -149,11 +151,12 @@ Laser Tech Service проводит техническое обслуживан�
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 - [Чистка и техническое обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)
 
+## Связанные статьи
+
+- [Технический осмотр косметологического лазера — когда необходимо прекратить эксплуатацию?](https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/)
+- [Фильтр охлаждения диодного лазера. Почему его необходимо своевременно менять?](https://lasertechservice.pl/ru/blog/filtr-ohlazhdeniya-diodnogo-lasera/)
+- [Какую воду заливать в диодный лазер? Дистиллированная, деионизированная и электропроводность](https://lasertechservice.pl/ru/blog/kakuyu-vodu-zalivat-v-diodnyy-lazer/)
+
 ## Связанные работы
 
 - [Техническое обслуживание диодного лазера Aragon во Вроцлаве. Замена фильтра и охлаждающей жидкости](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-lasera-aragon-vrotslav/)
-
-## Связанные статьи
-
-- [Фильтр охлаждения диодного лазера. Почему его необходимо своевременно менять?](https://lasertechservice.pl/ru/blog/filtr-ohlazhdeniya-diodnogo-lasera/)
-- [Какую воду заливать в диодный лазер? Дистиллированная, деионизированная и электропроводность](https://lasertechservice.pl/ru/blog/kakuyu-vodu-zalivat-v-diodnyy-lazer/)

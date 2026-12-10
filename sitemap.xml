@@ -354,11 +354,19 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/blog/przeglad-techniczny-lasera-diodowego-checklista/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/przeglad-techniczny-lasera-diodowego-checklista/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/chek-list-obsluzhivaniya-diodnogo-lasera/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/diode-laser-maintenance-checklist/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/przeglad-techniczny-lasera-diodowego-checklista/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/blog/przegrzewanie-glowicy-lasera-zbyt-dlugie-przewody/</loc>
@@ -513,6 +521,14 @@
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/konserwacja-laserow-kosmetycznych/" />
   </url>
   <url>
+    <loc>https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/" />
+  </url>
+  <url>
     <loc>https://lasertechservice.pl/en/blog/beauty-planet-3d-contour-features-service/</loc>
     <lastmod>2026-09-14</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/beauty-planet-3d-contour-mozliwosci-serwis/" />
@@ -602,7 +618,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/blog/diode-laser-maintenance-checklist/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/przeglad-techniczny-lasera-diodowego-checklista/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/chek-list-obsluzhivaniya-diodnogo-lasera/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/diode-laser-maintenance-checklist/" />
@@ -991,6 +1007,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/</loc>
@@ -1753,6 +1777,14 @@
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/" />
   </url>
   <url>
+    <loc>https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/" />
+  </url>
+  <url>
     <loc>https://lasertechservice.pl/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/</loc>
     <lastmod>2026-12-03</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/" />
@@ -1970,7 +2002,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/blog/chek-list-obsluzhivaniya-diodnogo-lasera/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/przeglad-techniczny-lasera-diodowego-checklista/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/chek-list-obsluzhivaniya-diodnogo-lasera/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/diode-laser-maintenance-checklist/" />
@@ -2343,6 +2375,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/</loc>
@@ -2759,6 +2799,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/smartpuls-ipl-svidnica/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/smartpuls-ipl-swidnica/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/</loc>

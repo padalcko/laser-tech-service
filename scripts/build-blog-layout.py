@@ -34,6 +34,11 @@ def authorship(source):
   person=BLOG_AUTHORS['_people'][key];name=person['names'][lang]
   about=next(page for page in REGISTRY['pages'] if page['id']=='about')['routes']
   author={'@type':'Person','@id':person['@id'],'name':name,'url':REGISTRY['base_url']+about[lang]['url']+'#'+person['slug']}
+  if isinstance(entry,dict) and entry.get('profile_signature'):
+   title=person['job_titles'][lang]
+   author.update({'jobTitle':title,'worksFor':{'@id':REGISTRY['base_url']+'/#organization'}})
+   signature=f'<div class="article-signature"><a class="lts-inline-link" href="{escape(author["url"])}">{escape(name)}</a><br />Laser Tech Service<br />{escape(title)}</div>'
+   return author,signature
   return author,SIGNATURE.replace('{name}',escape(name))
  home=next(p for p in REGISTRY['pages'] if p['id']=='home')['routes'][lang]['url']
  url=REGISTRY['base_url']+home
