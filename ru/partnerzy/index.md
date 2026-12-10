@@ -85,6 +85,18 @@ ul. gen. Kazimierza Pułaskiego 8G
 
 Партнёр Laser Tech Service
 
+![Логотип Raccoon SEO Studio](https://lasertechservice.pl/img/partnerzy/raccoon-seo-studio-logo.webp)
+
+## Raccoon SEO Studio
+
+## Raccoon SEO Studio
+
+Технологический партнёр Laser Tech Service, специализирующийся на разработке сайтов, техническом SEO, GEO, AEO и автоматизации бизнес-процессов с использованием искусственного интеллекта.
+
+[Веб-сайт](https://raccoon-studio.com.ua/)
+
+Технологический и цифровой партнёр
+
 ![Laser Magic – салон лазерной эпиляции в Зелёна-Гуре](https://lasertechservice.pl/img/partnerzy/laser-magic-zielona-gora-partner.webp)
 
 ## Laser Magic – Зелёна-Гура

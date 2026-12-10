@@ -543,6 +543,41 @@
       },
       "address": "ul. Mylna 32/34a, Poznań, Polska",
       "phone": "+48516580498"
+    },
+    {
+      "id": "raccoon-seo-studio",
+      "priority": 105,
+      "url": "https://raccoon-studio.com.ua/",
+      "content": {
+        "pl": {
+          "title": "Raccoon SEO Studio",
+          "image_html": "<img src=\"/img/partnerzy/raccoon-seo-studio-logo.webp\" alt=\"Logo Raccoon SEO Studio\" width=\"402\" height=\"402\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "Partner technologiczny Laser Tech Service, specjalizujący się w tworzeniu stron internetowych, SEO technicznym, GEO, AEO oraz automatyzacji procesów biznesowych z wykorzystaniem sztucznej inteligencji."
+          ],
+          "badge": "Partner technologiczny i cyfrowy"
+        },
+        "ru": {
+          "title": "Raccoon SEO Studio",
+          "image_html": "<img src=\"/img/partnerzy/raccoon-seo-studio-logo.webp\" alt=\"Логотип Raccoon SEO Studio\" width=\"402\" height=\"402\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "Технологический партнёр Laser Tech Service, специализирующийся на разработке сайтов, техническом SEO, GEO, AEO и автоматизации бизнес-процессов с использованием искусственного интеллекта."
+          ],
+          "badge": "Технологический и цифровой партнёр"
+        },
+        "en": {
+          "title": "Raccoon SEO Studio",
+          "image_html": "<img src=\"/img/partnerzy/raccoon-seo-studio-logo.webp\" alt=\"Raccoon SEO Studio logo\" width=\"402\" height=\"402\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "Technology partner of Laser Tech Service specializing in web development, technical SEO, GEO, AEO, and AI-powered business process automation."
+          ],
+          "badge": "Technology and digital partner"
+        }
+      },
+      "category": "business",
+      "city": "",
+      "address": "",
+      "phone": ""
     }
   ]
 }

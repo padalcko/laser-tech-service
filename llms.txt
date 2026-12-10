@@ -226,7 +226,7 @@ The website is published in Polski, English, Русский. HTML pages are the 
 
 ## Partners
 
-- [Nasi partnerzy](https://lasertechservice.pl/partnerzy/index.md): Partners: LALI Skin (skin aesthetics and laser hair removal, Poznań), VELORA Studio (laser hair removal, Wrocław), Pracownia Urody Anna Ratajek (beauty salon, Wrocław), AnnVi (cosmetology and podology, Wrocław), Magia Kosmetyczna (beauty salon, Bydgoszcz), Cuprum Laser Tech (laser surface cleaning) and Cuprum Beauty Lab (diode laser hair removal, Lubin).
+- [Nasi partnerzy](https://lasertechservice.pl/partnerzy/index.md): Partners include Raccoon SEO Studio (technology and digital partner: web development, technical SEO, GEO, AEO and AI-powered business process automation), LALI Skin (skin aesthetics and laser hair removal, Poznań), VELORA Studio (laser hair removal, Wrocław), Pracownia Urody Anna Ratajek (beauty salon, Wrocław), AnnVi (cosmetology and podology, Wrocław), Magia Kosmetyczna (beauty salon, Bydgoszcz), Cuprum Laser Tech (laser surface cleaning) and Cuprum Beauty Lab (diode laser hair removal, Lubin).
 
 ## Contact
 

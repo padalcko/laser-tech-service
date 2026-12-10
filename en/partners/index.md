@@ -85,6 +85,18 @@ ul. gen. Kazimierza Pułaskiego 8G
 
 Laser Tech Service partner
 
+![Raccoon SEO Studio logo](https://lasertechservice.pl/img/partnerzy/raccoon-seo-studio-logo.webp)
+
+## Raccoon SEO Studio
+
+## Raccoon SEO Studio
+
+Technology partner of Laser Tech Service specializing in web development, technical SEO, GEO, AEO, and AI-powered business process automation.
+
+[Website](https://raccoon-studio.com.ua/)
+
+Technology and digital partner
+
 ![Laser Magic – laser hair removal salon in Zielona Góra](https://lasertechservice.pl/img/partnerzy/laser-magic-zielona-gora-partner.webp)
 
 ## Laser Magic – Zielona Góra
