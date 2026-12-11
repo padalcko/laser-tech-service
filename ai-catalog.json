@@ -8,9 +8,9 @@
     "email": "service@lasertechservice.pl",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Marsz. Józefa Piłsudskiego 74 lok. 320",
+      "streetAddress": "ul. Rybacka 7",
       "addressLocality": "Wrocław",
-      "postalCode": "50-020",
+      "postalCode": "53-656",
       "addressCountry": "PL"
     },
     "location": {
@@ -12110,5 +12110,5 @@
       "https://lasertechservice.pl/warunki-gwarancji/": "https://lasertechservice.pl/warunki-gwarancji/index.md"
     }
   },
-  "generated_at": "2026-12-11T10:58:19Z"
+  "generated_at": "2026-12-11T12:38:08Z"
 }
