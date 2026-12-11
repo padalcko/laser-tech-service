@@ -10,6 +10,8 @@
 
 Дата публикации: 2026-12-07
 
+Данные реализации: {"country_code": "CZ", "service_type": "warranty", "status": "maintenance", "completion_date": "2026-12-05", "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "warranty_service", "price_pln": 0, "price_basis": "warranty_service", "parts_included": false, "travel_included": false, "brand": "ALIS TECH", "model": "LUMOS"}
+
 LUMOS · ALIS TECH · Млада-Болеслав
 
 После первых шести месяцев эксплуатации диодного лазера LUMOS, поставленного компанией LTS Market, специалисты Laser Tech Service провели плановое гарантийное обслуживание аппарата в городе Млада-Болеслав, Чехия.

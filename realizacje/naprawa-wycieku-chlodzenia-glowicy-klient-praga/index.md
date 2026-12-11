@@ -10,6 +10,8 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-11-02
 
+Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "service_city": "Wrocław"}
+
 Aparat kosmetologiczny
 
 Do Laser Tech Service trafił nowy klient z Pragi, który przywiózł do naszego serwisu laser kosmetyczny z uszkodzoną głowicą zabiegową.

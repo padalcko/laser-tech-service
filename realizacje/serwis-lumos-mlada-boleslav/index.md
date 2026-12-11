@@ -10,6 +10,8 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-12-07
 
+Dane realizacji: {"country_code": "CZ", "service_type": "warranty", "status": "maintenance", "completion_date": "2026-12-05", "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "warranty_service", "price_pln": 0, "price_basis": "warranty_service", "parts_included": false, "travel_included": false, "brand": "ALIS TECH", "model": "LUMOS"}
+
 LUMOS · ALIS TECH · Mladá Boleslav
 
 Po pierwszych sześciu miesiącach użytkowania lasera diodowego LUMOS, dostarczonego przez LTS Market, zespół Laser Tech Service przeprowadził planowy przegląd gwarancyjny urządzenia w miejscowości Mladá Boleslav w Czechach.

@@ -101,9 +101,9 @@ Kontrola przepływu, szczelności i temperatury po naprawie.
 
 ![Naprawa ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
-ESTETECH / ARAGON PLUSWrocław
+Serwis stacjonarnyNaprawa zakończona
 
-10.12.2026
+ESTETECH / ARAGON PLUS · Wrocław, Polska
 
 ### Naprawa ESTETECH i ARAGON PLUS we Wrocławiu
 
@@ -113,13 +113,29 @@ ESTETECH / ARAGON PLUSWrocław
 
 **Rezultat:** Naprawy zakończono 10.12.2026 w ciągu jednego dnia; wymieniono niesprawną pompę jednego aparatu.
 
-[Pełna realizacja →](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)
+Data realizacji
+
+10.12.2026
+
+Czas realizacji
+
+1 dzień
+
+Gwarancja
+
+6 miesięcy
+
+Szacowany koszt prac
+
+2 600 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
 ![Wymiana wentylatorów chłodzenia — Wrocław](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
-Laser kosmetologicznyWrocław
+SerwisNaprawa zakończona
 
-12.10.2026
+Laser kosmetologiczny · Wrocław, Polska
 
 ### Wrocław — wymiana wentylatorów
 
@@ -129,7 +145,23 @@ Laser kosmetologicznyWrocław
 
 **Rezultat:** Wymieniono wentylatory, usunięto kurz i sprawdzono przywrócone działanie chłodzenia.
 
-[Pełna realizacja →](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)
+Data publikacji
+
+12.10.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+6 miesięcy
+
+Szacowany koszt prac
+
+1 300 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
 ## Powiązane usługi i materiały
 

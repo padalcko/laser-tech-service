@@ -101,9 +101,9 @@ Post-repair operational assessment and discussion of ongoing maintenance.
 
 ![Module replacement after liquid ingress — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
-Diode laserPoznań
+ServiceRepair completed
 
-05.10.2026
+Diode laser · Poznań, Poland
 
 ### Flooded diode module — replacement
 
@@ -113,7 +113,23 @@ Diode laserPoznań
 
 **Result:** The module and seal were replaced, restoring the assembly's seal.
 
-[Full case study →](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)
+Publication date
+
+05.10.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+12 months
+
+Estimated service cost
+
+1 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 ## Related services and reading
 

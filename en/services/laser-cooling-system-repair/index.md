@@ -101,9 +101,9 @@ Flow, leak and temperature checks after repair.
 
 ![ESTETECH and ARAGON PLUS Repair in Wrocław](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
-ESTETECH / ARAGON PLUSWrocław
+Workshop serviceRepair completed
 
-10.12.2026
+ESTETECH / ARAGON PLUS · Wrocław, Poland
 
 ### ESTETECH and ARAGON PLUS Repair in Wrocław
 
@@ -113,13 +113,29 @@ ESTETECH / ARAGON PLUSWrocław
 
 **Result:** Both repairs were completed on 10 December 2026 within one day; one failed pump was replaced.
 
-[Full case study →](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
+Completion date
+
+10.12.2026
+
+Service duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+2 600 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 ![Cooling fan replacement — Wrocław](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
-Aesthetic laserWrocław
+ServiceRepair completed
 
-12.10.2026
+Aesthetic laser · Wrocław, Poland
 
 ### Cooling fan replacement — Wrocław
 
@@ -129,7 +145,23 @@ Aesthetic laserWrocław
 
 **Result:** The fans were replaced, dust removed and restored cooling operation checked.
 
-[Full case study →](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)
+Publication date
+
+12.10.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+1 300 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 ## Related services and reading
 

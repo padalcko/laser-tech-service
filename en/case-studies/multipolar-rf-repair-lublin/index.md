@@ -12,6 +12,8 @@ Author: Laser Tech Service
 
 Publication date: 2026-09-07
 
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 Multipolar RF
 
 On-site aesthetic equipment servicing at a beauty studio in Lublin. The customer reported very weak suction and no heating from the RF element. Diagnostics identified two independent faults: a leak in a damaged pump and a damaged contact in the RF connector.

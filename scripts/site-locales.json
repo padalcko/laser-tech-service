@@ -556,6 +556,23 @@
           "url": "/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1500,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "Beauty Planet",
+        "model": "3D Contour"
       }
     },
     {
@@ -575,6 +592,23 @@
           "url": "/en/case-studies/3000-nain-power-supply-repair/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": "3000 NAIN"
       }
     },
     {
@@ -594,6 +628,23 @@
           "url": "/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "DE",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1600,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "Alma",
+        "model": "Accent"
       }
     },
     {
@@ -613,6 +664,23 @@
           "url": "/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1500,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "Beauty Planet",
+        "model": "3D Contour"
       }
     },
     {
@@ -633,7 +701,24 @@
           "status": "published"
         }
       },
-      "card_equipment": "Lumenis LightSheer DESIRE"
+      "card_equipment": "Lumenis LightSheer DESIRE",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1600,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "Lumenis",
+        "model": "LightSheer DESIRE"
+      }
     },
     {
       "id": "realizacje:naprawa-multipolar-rf-lublin",
@@ -652,6 +737,23 @@
           "url": "/en/case-studies/multipolar-rf-repair-lublin/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1500,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null
       }
     },
     {
@@ -671,6 +773,23 @@
           "url": "/en/case-studies/nubway-nbw-vsiii-repair-wroclaw/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1500,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "NUBWAY",
+        "model": "NBW-VSIII"
       }
     },
     {
@@ -695,6 +814,23 @@
         "pl": "Aparat do masażu RSL",
         "ru": "Аппарат для массажа RSL",
         "en": "RSL massage device"
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1000,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null
       }
     },
     {
@@ -719,6 +855,23 @@
         "pl": "Laser CO₂",
         "ru": "CO₂-лазер",
         "en": "CO₂ laser"
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1500,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null
       }
     },
     {
@@ -739,7 +892,24 @@
           "status": "published"
         }
       },
-      "card_equipment": "ESTELASE POWER P-808L"
+      "card_equipment": "ESTELASE POWER P-808L",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "maintenance",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1000,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "ESTELASE",
+        "model": "POWER P-808L"
+      }
     },
     {
       "id": "realizacje:przeglad-serwis-pharaon-1470-wroclaw",
@@ -759,7 +929,24 @@
           "status": "published"
         }
       },
-      "card_equipment": "Pharaon 1470"
+      "card_equipment": "Pharaon 1470",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "maintenance",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1200,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "LSO Medical",
+        "model": "Pharaon 1470"
+      }
     },
     {
       "id": "realizacje:przeglad-techniczny-lasera-do-depilacji",
@@ -783,6 +970,23 @@
         "pl": "Laser do depilacji",
         "ru": "Лазер для эпиляции",
         "en": "Hair removal laser"
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1600,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null
       }
     },
     {
@@ -802,6 +1006,23 @@
           "url": "/en/case-studies/cavi-shape-advanced-service-wroclaw/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": "Cavi Shape Advanced"
       }
     },
     {
@@ -826,6 +1047,23 @@
         "pl": "Laser diodowy",
         "ru": "Диодный лазер",
         "en": "Diode laser"
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "maintenance",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null
       }
     },
     {
@@ -845,6 +1083,23 @@
           "url": "/en/case-studies/gme-exsys-308-service-inspection/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "GME",
+        "model": "ExSys 308"
       }
     },
     {
@@ -864,6 +1119,23 @@
           "url": "/en/case-studies/hifu-kimed-k1-w1601-service-gorlitz/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "DE",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1600,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "KIMED",
+        "model": "K1-W1601"
       }
     },
     {
@@ -888,6 +1160,23 @@
         "pl": "Laser diodowy",
         "ru": "Диодный лазер",
         "en": "Diode laser"
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null
       }
     },
     {
@@ -907,6 +1196,23 @@
           "url": "/en/case-studies/nd-yag-tattoo-removal-laser-filter-service/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 2200,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null
       }
     },
     {
@@ -931,6 +1237,23 @@
         "pl": "Laser diodowy",
         "ru": "Диодный лазер",
         "en": "Diode laser"
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 12,
+        "warranty_status": "standard",
+        "price_pln": 1200,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null
       }
     },
     {
@@ -950,6 +1273,23 @@
           "url": "/en/case-studies/estetech-peltier-module-replacement-poznan/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1600,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "ESTETECH",
+        "model": null
       }
     },
     {
@@ -974,6 +1314,23 @@
         "pl": "Laser Nd:YAG",
         "ru": "Nd:YAG-лазер",
         "en": "Nd:YAG laser"
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 2200,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null
       }
     },
     {
@@ -998,6 +1355,23 @@
         "pl": "Laser kosmetologiczny",
         "ru": "Косметологический лазер",
         "en": "Aesthetic laser"
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null
       }
     },
     {
@@ -1378,6 +1752,23 @@
         "pl": "Laser diodowy",
         "ru": "Диодный лазер",
         "en": "Diode laser"
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1200,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null
       }
     },
     {
@@ -1416,6 +1807,23 @@
           "url": "/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "Lumenis",
+        "model": "LightSheer DESIRE"
       }
     },
     {
@@ -1473,6 +1881,23 @@
           "url": "/en/case-studies/sapphire-coolant-replacement-maintenance/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "maintenance",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1200,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": "Sapphire"
       }
     },
     {
@@ -1511,6 +1936,23 @@
           "url": "/en/case-studies/diode-laser-overheating-gliwice-water-filter/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1200,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null
       }
     },
     {
@@ -1549,6 +1991,23 @@
           "url": "/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1200,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null
       }
     },
     {
@@ -1587,6 +2046,23 @@
           "url": "/en/case-studies/e808-laser-cooling-pump-repair-prague/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "CZ",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "Unique Light System",
+        "model": "E808"
       }
     },
     {
@@ -1630,6 +2106,24 @@
         "pl": "Laser kosmetologiczny",
         "ru": "Косметологический лазер",
         "en": "Aesthetic laser"
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null,
+        "service_city": "Wrocław"
       }
     },
     {
@@ -1668,6 +2162,23 @@
           "url": "/en/case-studies/nubway-nbw-vsiii-vacuum-release-valve-repair-wroclaw/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1500,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "NUBWAY",
+        "model": "NBW-VSIII"
       }
     },
     {
@@ -1707,7 +2218,24 @@
           "status": "published"
         }
       },
-      "card_equipment": "HS-A0406"
+      "card_equipment": "HS-A0406",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "maintenance",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1600,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": "HS-A0406"
+      }
     },
     {
       "id": "blog:dlaczego-serwisowac-laser-diodowy-co-6-miesiecy",
@@ -1746,7 +2274,24 @@
           "status": "published"
         }
       },
-      "card_equipment": "smartPULS IPL"
+      "card_equipment": "smartPULS IPL",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 2200,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": "smartPULS IPL"
+      }
     },
     {
       "id": "blog:smartpuls-ipl-linux-30000-impulsow",
@@ -1827,6 +2372,23 @@
         "pl": "Laser diodowy",
         "ru": "Диодный лазер",
         "en": "Diode laser"
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null
       }
     },
     {
@@ -1884,6 +2446,23 @@
           "url": "/en/case-studies/diode-laser-repair-zielona-gora/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1600,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null
       }
     },
     {
@@ -1923,7 +2502,24 @@
           "status": "published"
         }
       },
-      "card_equipment": "Aragon / Beauty Planet"
+      "card_equipment": "Aragon / Beauty Planet",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "maintenance",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1200,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "Beauty Planet",
+        "model": "Aragon"
+      }
     },
     {
       "id": "blog:filtr-chlodzenia-lasera-diodowego",
@@ -2075,6 +2671,23 @@
           "url": "/en/case-studies/primelase-hr-excellence-fan-repair-wroclaw/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": "Primelase HR Excellence"
       }
     },
     {
@@ -2095,7 +2708,24 @@
           "status": "published"
         }
       },
-      "card_equipment": "LONGER"
+      "card_equipment": "LONGER",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "maintenance",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "LONGER",
+        "model": null
+      }
     },
     {
       "id": "blog:serwis-laserow-przemyslowych-i-technicznych",
@@ -2152,6 +2782,23 @@
           "url": "/en/case-studies/diode-laser-handpiece-repair-poznan/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": 150,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1600,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null
       }
     },
     {
@@ -2211,7 +2858,24 @@
           "status": "published"
         }
       },
-      "card_equipment": "E-Light 10 · HW-IPL-B3"
+      "card_equipment": "E-Light 10 · HW-IPL-B3",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 2200,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": "E-Light 10 / HW-IPL-B3"
+      }
     },
     {
       "id": "blog:naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego",
@@ -2271,6 +2935,23 @@
           "url": "/en/case-studies/class-b-autoclave-repair-wroclaw/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1000,
+        "price_basis": "documented_price",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": "NBio B Class"
       }
     },
     {
@@ -2311,6 +2992,23 @@
           "url": "/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": "Adonyss FG2000B"
       }
     },
     {
@@ -2351,6 +3049,23 @@
           "url": "/en/case-studies/lumos-maintenance-mlada-boleslav/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "CZ",
+        "service_type": "warranty",
+        "status": "maintenance",
+        "completion_date": "2026-12-05",
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "warranty_service",
+        "price_pln": 0,
+        "price_basis": "warranty_service",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "ALIS TECH",
+        "model": "LUMOS"
       }
     },
     {
@@ -2391,6 +3106,23 @@
           "url": "/en/case-studies/diode-laser-pump-power-supply-repair-opole/",
           "status": "published"
         }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1600,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": "ML-Photo flash equipment"
       }
     },
     {
@@ -2432,7 +3164,24 @@
           "status": "published"
         }
       },
-      "card_equipment": "LUMENIX PRO Very Beauty"
+      "card_equipment": "LUMENIX PRO Very Beauty",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "completion_date": "2026-12-08",
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "Very Beauty",
+        "model": "LUMENIX PRO P-808"
+      }
     },
     {
       "id": "blog:jak-czesto-wymieniac-filtry-w-laserze-diodowym",
@@ -2513,7 +3262,24 @@
           "status": "published"
         }
       },
-      "card_equipment": "ESTETECH / ARAGON PLUS"
+      "card_equipment": "ESTETECH / ARAGON PLUS",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "completion_date": "2026-12-10",
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "documented",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 2600,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "ESTETECH / ARAGON PLUS",
+        "model": null
+      }
     },
     {
       "id": "blog:biofilm-brak-przeplywu-wody-laser-diodowy",
@@ -2563,7 +3329,24 @@
         "service:uslugi:wymiana-i-kalibracja-diod-laserowych",
         "service:uslugi:regeneracja-glowic-i-manipulatorow",
         "service:uslugi:diagnostyka-laserow-diodowych"
-      ]
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "completion_date": "2026-12-10",
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "documented",
+        "warranty_months": 12,
+        "warranty_status": "standard",
+        "price_pln": 1200,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null
+      }
     },
     {
       "id": "blog:dobor-modulu-diodowego-do-glowicy-lasera",
@@ -2614,6 +3397,23 @@
         "pl": "Urządzenie z głowicą IPL",
         "ru": "Аппарат с IPL-манипулой",
         "en": "Equipment with IPL handpiece"
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "declined",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": null,
+        "warranty_status": "not_applicable",
+        "price_pln": 600,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null
       }
     },
     {

@@ -12,6 +12,8 @@ Author: Laser Tech Service
 
 Publication date: 2026-10-01
 
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "GME", "model": "ExSys 308"}
+
 GME ExSys 308 · German Medical Engineering
 
 A GME ExSys 308 came to Laser Tech Service for an operational check. We show the device, its handpiece and the post-service test, and explain what distinguishes this specialist phototherapy platform.

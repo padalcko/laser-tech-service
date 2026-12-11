@@ -10,6 +10,8 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-
 
 Publication date: 2026-12-07
 
+Case facts: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1000, "price_basis": "documented_price", "parts_included": false, "travel_included": false, "brand": null, "model": "NBio B Class"}
+
 NBio B Class autoclave · Laser Tech Service, Wrocław, Poland
 
 A customer brought a NBio B Class autoclave to Laser Tech Service in Wrocław.

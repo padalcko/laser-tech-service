@@ -101,9 +101,9 @@ Pomiar energii impulsów i kontrola stabilności w zakresie dostępnym dla model
 
 ![Dwie usterki aparatu — Peltier i Nd:YAG](https://lasertechservice.pl/img/realizacje/peltier-nd-yag/serwis-manipuly-nd-yag.webp)
 
-Laser Nd:YAGWrocław
+SerwisNaprawa zakończona
 
-19.10.2026
+Laser Nd:YAG · Wrocław, Polska
 
 ### Wymiana Peltiera i naprawa Nd:YAG
 
@@ -113,7 +113,23 @@ Laser Nd:YAGWrocław
 
 **Rezultat:** Wymieniono uszkodzone komponenty i przeprowadzono kalibrację Nd:YAG.
 
-[Pełna realizacja →](https://lasertechservice.pl/realizacje/wymiana-peltiera-naprawa-lasera-nd-yag/)
+Data publikacji
+
+19.10.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+6 miesięcy
+
+Szacowany koszt prac
+
+2 200 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-peltiera-naprawa-lasera-nd-yag/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
 ## Powiązane usługi i materiały
 

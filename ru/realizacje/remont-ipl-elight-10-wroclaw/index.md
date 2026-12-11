@@ -10,6 +10,8 @@
 
 Дата публикации: 2026-12-02
 
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "E-Light 10 / HW-IPL-B3"}
+
 E-Light 10 · HW-IPL-B3 · IPL + RF · Wrocław
 
 В центральный сервисный центр Laser Tech Service во Вроцлаве поступил косметологический аппарат E-Light 10, модель HW-IPL-B3, использующий технологии IPL и RF.

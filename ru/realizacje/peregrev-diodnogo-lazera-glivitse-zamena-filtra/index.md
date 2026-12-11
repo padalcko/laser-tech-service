@@ -10,6 +10,8 @@
 
 Дата публикации: 2026-10-28
 
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 Диодный лазер 808 нм
 
 Срочный выезд в Гливице из-за перегрева диодного лазера. Причиной стало треснувшее крепление возле водяного фильтра, через которое вытекала охлаждающая жидкость. Мы заменили фильтр и залили новую жидкость.

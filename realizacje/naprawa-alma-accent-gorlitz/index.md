@@ -12,6 +12,8 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-09-11
 
+Dane realizacji: {"country_code": "DE", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Alma", "model": "Accent"}
+
 Alma Accent · RFD 1200 · RF
 
 Podczas realizacji serwisowej urządzenia Alma Accent w Görlitz zdiagnozowaliśmy uszkodzenie przewodu doprowadzającego wodę do głowicy RF. Przewód był uszkodzony w trzech miejscach. Został wymieniony, a obieg chłodzenia przywrócony do prawidłowego działania.

@@ -10,6 +10,8 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-12-02
 
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "E-Light 10 / HW-IPL-B3"}
+
 E-Light 10 · HW-IPL-B3 · IPL + RF · Wrocław
 
 Do centralnego serwisu Laser Tech Service we Wrocławiu trafiło urządzenie E-Light 10, model HW-IPL-B3, wykorzystujące technologie IPL oraz RF.

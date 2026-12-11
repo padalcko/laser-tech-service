@@ -12,6 +12,8 @@
 
 Дата публикации: 2026-08-27
 
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "NUBWAY", "model": "NBW-VSIII"}
+
 NUBWAY NBW-VSIII 5D
 
 Комплексная диагностика и ремонт непосредственно в реабилитационной студии во Вроцлаве. Работы включали замену шлангов вакуумной системы, ремонт элемента, создающего вакуум, ремонт RF-элемента, отвечающего за нагрев, и тщательную очистку аппарата.

@@ -101,9 +101,9 @@ Pulse energy measurement and stability checks within the capabilities available 
 
 ![Two faults in one device — Peltier and Nd:YAG](https://lasertechservice.pl/img/realizacje/peltier-nd-yag/serwis-manipuly-nd-yag.webp)
 
-Nd:YAG laserWrocław
+ServiceRepair completed
 
-19.10.2026
+Nd:YAG laser · Wrocław, Poland
 
 ### Peltier replacement and Nd:YAG repair
 
@@ -113,7 +113,23 @@ Nd:YAG laserWrocław
 
 **Result:** The damaged components were replaced and the Nd:YAG laser calibrated.
 
-[Full case study →](https://lasertechservice.pl/en/case-studies/peltier-replacement-nd-yag-laser-repair/)
+Publication date
+
+19.10.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+2 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/peltier-replacement-nd-yag-laser-repair/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 ## Related services and reading
 

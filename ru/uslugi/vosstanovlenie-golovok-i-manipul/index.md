@@ -140,9 +140,9 @@
 
 ![Замена диодного модуля — Вроцлав](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
-Диодный лазерВроцлав
+Ремонт в сервисеРемонт завершён
 
-10.12.2026
+Диодный лазер · Вроцлав, Польша
 
 ### Замена диодного модуля — Вроцлав
 
@@ -152,13 +152,29 @@
 
 **Результат:** Повреждённый диодный модуль заменён новым. Ремонт завершён 10 декабря 2026 года в течение одного дня.
 
-[Полное описание →](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
+Дата выполнения
+
+10.12.2026
+
+Время выполнения
+
+1 день
+
+Гарантия
+
+12 месяцев
+
+Расчётная стоимость работ
+
+1 200 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
 ![Замена модуля после залития — Познань](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
-Диодный лазерПознань
+СервисРемонт завершён
 
-05.10.2026
+Диодный лазер · Познань, Польша
 
 ### Замена модуля после залития — Познань
 
@@ -168,13 +184,29 @@
 
 **Результат:** Заменены модуль и уплотнение, восстановлена герметичность узла.
 
-[Полное описание →](https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
+Дата публикации
+
+05.10.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+12 месяцев
+
+Расчётная стоимость работ
+
+1 200 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
 ![Сервис манипулы диодного лазера — Познань](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
-Диодный лазерПознань
+СервисОбслуживание завершено
 
-11.09.2026
+Диодный лазер · Познань, Польша
 
 ### Манипула — очистка и герметизация
 
@@ -184,13 +216,29 @@
 
 **Результат:** Очищены внутренние элементы и оптика, восстановлена герметичность головки.
 
-[Полное описание →](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
+Дата публикации
+
+11.09.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+3 месяца
+
+Расчётная стоимость работ
+
+1 300 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
 ![Ремонт охлаждения ESTETECH — Познань](https://lasertechservice.pl/img/realizacje/estetech-peltier-poznan/estetech-rozebrana-manipula.webp)
 
-ESTETECHПознань
+СервисРемонт завершён
 
-15.10.2026
+ESTETECH · Познань, Польша
 
 ### ESTETECH — замена Пельтье
 
@@ -200,7 +248,23 @@ ESTETECHПознань
 
 **Результат:** Заменён модуль, обновлён термоинтерфейс и проверено восстановленное охлаждение.
 
-[Полное описание →](https://lasertechservice.pl/ru/realizacje/zamena-modulya-pelte-estetech-poznan/)
+Дата публикации
+
+15.10.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+6 месяцев
+
+Расчётная стоимость работ
+
+1 600 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/zamena-modulya-pelte-estetech-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
 ## Технические статьи и связанные услуги
 

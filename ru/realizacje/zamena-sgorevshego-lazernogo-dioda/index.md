@@ -10,6 +10,8 @@
 
 Дата публикации: 2026-10-26
 
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 В сервис Laser Tech Service поступила лазерная манипула, в которой сгорел лазерный диод. Из-за неисправности диода манипула перестала работать.
 
 ![Отдельный модуль лазерного диода рядом с открытой манипулой](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/wymiana-spalonej-diody-laserowej.webp)

@@ -10,6 +10,8 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-12-08
 
+Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-08", "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Very Beauty", "model": "LUMENIX PRO P-808"}
+
 Do warsztatu Laser Tech Service we Wrocławiu dostarczono laser diodowy LUMENIX PRO marki Very Beauty. Urządzenie nie uruchamiało się prawidłowo, uniemożliwiając wykonywanie zabiegów depilacji laserowej.
 
 Przeprowadzona diagnostyka wykazała uszkodzenie czujnika przepływu wody oraz niezadowalający stan filtracji układu chłodzenia.

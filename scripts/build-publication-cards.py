@@ -80,7 +80,7 @@ def case_details(files):
                 city = peer_cities.pop()
         if isinstance(city, tuple):
             city = city[('pl', 'ru', 'en').index(lang)]
-        return {'date': published, 'badges': [value for value in (model, city) if value]}
+        return {'date': published, 'badges': [value for value in (model, city) if value], 'facts': group.get('case_facts', {}), 'city': city, 'equipment': model}
     return details
 
 def insert_before(parent, sibling, node):
@@ -88,32 +88,46 @@ def insert_before(parent, sibling, node):
     parent.children.remove(node)
     parent.children.insert(parent.children.index(sibling), node)
 
-def case_card(card, heading, service, details):
-    add(card, 'lts-card--case')
-    parent = heading.parent
-    meta = next(iter(card.all('realizacja-card__meta')), None)
-    if meta is None:
-        meta = markup.element('div', 'realizacja-card__meta', parent)
-    for time in card.all(tag='time'):
-        time.parent.children.remove(time)
-    if details['badges']:
-        status = next((node for node in meta.all(tag='span') if 'data-card-status' in node.attrs), None)
-        meta.children = [''.join(f'<span>{escape(value)}</span>' for value in details['badges'])]
-        if status is not None:
-            meta.children.append(status)
-    insert_before(parent, heading, meta)
-    if published := details['date']:
-        time = markup.element('time', 'lts-card__publication-date', parent)
-        time.set('datetime', published.isoformat())
-        time.children = [published.strftime('%d.%m.%Y')]
-        insert_before(parent, heading, time)
-    if service and not card.all('lts-card__case-summary'):
-        paragraphs = [node for node in card.all(tag='p') if node.parent is parent]
-        if paragraphs:
-            summary = markup.element('div', 'lts-card__case-summary', parent)
-            insert_before(parent, paragraphs[0], summary)
-            for paragraph in paragraphs:
-                paragraph.move(summary)
+def case_card(card, heading, service, details, lang, href):
+    f = details['facts']
+    if not f:
+        return False
+    labels = {
+        'pl': ('Data realizacji','Data publikacji','Czas realizacji','Szacowany czas','Gwarancja','Koszt prac','Szacowany koszt prac','Nie dotyczy','1 dzień','2,5 godz.','Cena nie obejmuje kosztów części zamiennych ani','dojazdu serwisanta','/uslugi/cennik/#ceny'),
+        'ru': ('Дата выполнения','Дата публикации','Время выполнения','Ориентировочное время','Гарантия','Стоимость работ','Расчётная стоимость работ','Не применяется','1 день','2,5 часа','В стоимость не включены запасные части и','выезд специалиста','/ru/uslugi/cennik/#ceny'),
+        'en': ('Completion date','Publication date','Service duration','Estimated duration','Warranty','Service cost','Estimated service cost','Not applicable','1 day','2.5 hours','The price excludes spare parts and','technician travel costs','/en/pricing/#ceny')
+    }[lang]
+    types = {'pl': ('Serwis stacjonarny','Serwis mobilny','Serwis gwarancyjny','Serwis'), 'ru': ('Ремонт в сервисе','Выездной сервис','Гарантийное обслуживание','Сервис'), 'en': ('Workshop service','On-site service','Warranty service','Service')}[lang]
+    statuses = {'pl': ('Naprawa zakończona','Przegląd zakończony','Odmowa naprawy'), 'ru': ('Ремонт завершён','Обслуживание завершено','Отказ от ремонта'), 'en': ('Repair completed','Maintenance completed','Repair declined')}[lang]
+    countries = {'pl': {'PL':'Polska','CZ':'Czechy','DE':'Niemcy'}, 'ru': {'PL':'Польша','CZ':'Чехия','DE':'Германия'}, 'en': {'PL':'Poland','CZ':'Czechia','DE':'Germany'}}[lang]
+    typ = types[('workshop','onsite','warranty','service').index(f['service_type'])]
+    status = statuses[('repair','maintenance','declined').index(f['status'])]
+    months = f['warranty_months']
+    warranty = labels[7] if months is None else str(months) + {'pl':' miesiące' if months==3 else ' miesięcy','ru':' месяца' if months==3 else ' месяцев','en':' months'}[lang]
+    d = f.get('completion_date'); published = details['date']
+    iso = d or (published.isoformat() if published else '')
+    display = '.'.join(reversed(iso.split('-'))) if iso else '—'
+    date_html = f'<time datetime="{escape(iso)}">{escape(display)}</time>' if iso else display
+    duration = labels[9] if f.get('duration_minutes') == 150 else labels[8]
+    price = f"{f['price_pln']:,}".replace(',', ' ') + ' PLN*'
+    values = [(labels[0] if d else labels[1],date_html),(labels[2] if f['duration_basis']=='documented' else labels[3],escape(duration)),(labels[4],escape(warranty)),(labels[5] if f['price_basis']!='price_list_estimate' else labels[6],escape(price))]
+    icons = ['<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/>','<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>','<path d="M12 3l8 3v6c0 5-8 9-8 9s-8-4-8-9V6zM8 12l3 3 5-6"/>','<path d="M3 3h8l10 10-8 8L3 11z"/><circle cx="7.5" cy="7.5" r="1"/>']
+    facts = ''.join(f'<div><dt><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">{icon}</svg>{escape(label)}</dt><dd>{value}</dd></div>' for (label,value),icon in zip(values,icons))
+    image = next(iter(card.all(tag='img')), None)
+    media = image.render() if image else ''
+    if image:
+        media = f'<a class="realizacja-card__image" href="{escape(href,quote=True)}">{media}</a>'
+    summary = next(iter(card.all('lts-card__case-summary')),None)
+    paragraphs = summary.children if summary else card.all(tag='p')
+    description = ''.join(n.render() for n in paragraphs if isinstance(n,markup.Node) and n.tag=='p')
+    if not description:
+        description = ''.join(n.render() for n in card.all('lts-card__description'))
+    equipment = ' '.join(v for v in (f.get('brand'),f.get('model')) if v) or details.get('equipment') or {'pl':'Urządzenie kosmetologiczne','ru':'Косметологическое оборудование','en':'Aesthetic equipment'}[lang]
+    city = f.get('service_city') or details.get('city') or ''
+    identity = ' · '.join(v for v in (equipment, ', '.join(v for v in (city,countries.get(f['country_code'],'')) if v)) if v)
+    card.classes('service-case' if service else 'realizacja-card','lts-card','lts-card--case','lts-case-card')
+    card.children = [f'<figure class="lts-case-media">{media}<div class="lts-case-badges"><span>{escape(typ)}</span><span data-status="{f["status"]}">{escape(status)}</span></div></figure>',f'<div class="lts-case-identity">{escape(identity)}</div>',heading.render(),f'<div class="lts-case-description lts-card__description">{description}</div>',f'<dl class="lts-case-facts">{facts}</dl>',f'<a class="lts-card__cta realizacja-card__link" href="{escape(href,quote=True)}">{LABELS[lang][1]} <span aria-hidden="true">→</span></a>',f'<small class="lts-case-note">* {escape(labels[10])} <a href="{labels[12]}">{escape(labels[11])}</a>.</small>']
+    return True
 
 def transform(source, page_route, details_for, missing_dates):
     lang = re.search(r'<html\b[^>]*lang="([^"]+)"', source)[1]
@@ -130,7 +144,7 @@ def transform(source, page_route, details_for, missing_dates):
             for extra in list(c.all()):
                 if extra.has('realizacja-card__tags') or extra.has('realizacja-card__services'):
                     extra.parent.children.remove(extra)
-        links = c.all(tag='a'); cta = links[-1]
+        links = c.all(tag='a'); cta = next((n for n in links if n.has('lts-card__cta')), links[-1])
         add(cta, 'lts-card__cta')
         href = cta.attrs['href']
         if not blog:
@@ -140,7 +154,11 @@ def transform(source, page_route, details_for, missing_dates):
                 details = details_for(url, lang)
                 if not details['date']:
                     missing_dates.add(url)
-                case_card(c, heading, service, details)
+                if title := TITLES.get(href):
+                    target = heading.all(tag='a')[0] if heading.all(tag='a') else heading
+                    target.children = [escape(title)]
+                if case_card(c, heading, service, details, lang, href):
+                    return tree.root.render()
         title = TITLES.get(href)
         if title and (not service or len(title) < len(heading.text().strip())):
             target = heading.all(tag='a')[0] if heading.all(tag='a') else heading

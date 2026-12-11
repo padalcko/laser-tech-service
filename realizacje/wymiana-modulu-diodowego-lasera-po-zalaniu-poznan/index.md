@@ -12,6 +12,8 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-10-05
 
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 12, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 Niewielka uszczelka, duże konsekwencje: po samodzielnej wymianie uszczelnienia płyn chłodzący dostał się do modułu diodowego. Naprawa w Poznaniu wymagała wymiany jednego z najdroższych podzespołów aparatu.
 
 ![Uszkodzony moduł diodowy ze śladami cieczy i osadów](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)

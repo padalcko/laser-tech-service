@@ -12,6 +12,8 @@
 
 Дата публикации: 2026-09-04
 
+Данные реализации: {"country_code": "DE", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "KIMED", "model": "K1-W1601"}
+
 KIMED K1-W1601 · HIFU
 
 Техническое обслуживание HIFU-аппарата непосредственно у клиента в Гёрлице, Германия. Одна из манипул работала некорректно, поэтому выполнили диагностику и ремонт. Также очистили резервуар и элементы водяного контура, проверили аппарат и провели итоговый тест работоспособности.

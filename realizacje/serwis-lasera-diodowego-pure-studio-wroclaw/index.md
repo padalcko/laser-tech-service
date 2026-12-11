@@ -12,6 +12,8 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-11-10
 
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 Kolejna wizyta serwisowa Laser Tech Service u naszego stałego klienta, PURE STUDIO we Wrocławiu. Tym razem przeprowadziliśmy wymianę obudowy i przycisku sterującego głowicy lasera diodowego, czyszczenie elementów wewnętrznych i optyki, ponowne uszczelnienie manipulatora oraz kontrolę parametrów pracy modułu laserowego.
 
 ![Recepcja salonu PURE STUDIO we Wrocławiu](https://lasertechservice.pl/img/realizacje/pure-studio/pure-studio-wroclaw-serwis-lasera.webp)

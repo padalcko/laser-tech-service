@@ -12,6 +12,8 @@ Author: Oleksandr Padalko
 
 Publication date: 2026-12-10
 
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "declined", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": null, "warranty_status": "not_applicable", "price_pln": 600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 Not every service visit ends with equipment repair.
 
 During an on-site visit to an aesthetic salon, Laser Tech Service technicians inspected a device whose overall technical and hygienic condition raised serious concerns.

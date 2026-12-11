@@ -10,6 +10,8 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-10-27
 
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Sapphire"}
+
 Sapphire
 
 Specjalista Laser Tech Service przyjechał do klienta w Legnicy w celu obsługi lasera Sapphire. Podczas oględzin stwierdził niedostateczną ilość płynu chłodzącego. Usunął pozostałości starego płynu, uzupełnił układ nowym płynem, oczyścił aparat i sprawdził jego pracę po uruchomieniu.

@@ -12,6 +12,8 @@ Author: Oleksandr Padalko
 
 Publication date: 2026-11-21
 
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "Aragon"}
+
 ![Aragon Beauty Planet laser handpiece and display during servicing](https://lasertechservice.pl/img/realizacje/aragon-wroclaw/laser-aragon-beauty-planet-diagnostyka.webp)
 
 ![Removed Aragon laser cooling filter in Wrocław](https://lasertechservice.pl/img/realizacje/aragon-wroclaw/serwis-lasera-aragon-wroclaw-wymiana-filtra.webp)

@@ -12,6 +12,8 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-10-15
 
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTETECH", "model": null}
+
 ESTETECH
 
 Wyjazdowa naprawa ESTETECH w Poznaniu: wymiana modułu Peltiera, odnowienie termointerfejsu i przywrócenie chłodzenia manipuły. Zobacz przebieg prac.

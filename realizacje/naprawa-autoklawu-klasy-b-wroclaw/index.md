@@ -10,6 +10,8 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-12-07
 
+Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1000, "price_basis": "documented_price", "parts_included": false, "travel_included": false, "brand": null, "model": "NBio B Class"}
+
 Autoklaw NBio B Class · Wrocław – Laser Tech Service
 
 Do centrum serwisowego Laser Tech Service we Wrocławiu trafił autoklaw NBio B Class wykorzystywany do sterylizacji narzędzi stosowanych podczas manicure, pedicure oraz innych zabiegów kosmetycznych.

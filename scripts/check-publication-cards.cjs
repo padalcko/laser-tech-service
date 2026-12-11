@@ -21,15 +21,15 @@ function scan(d){return fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.name
     for(const c of cards){
      const t=c.querySelector('.lts-card__title'),a=c.querySelector('.lts-card__cta'),s=getComputedStyle(t),r=document.createRange();r.selectNodeContents(t);
      const boxes=[...r.getClientRects()].filter(b=>b.width>0);const lines=new Set(boxes.map(b=>Math.round(b.top)));
-     if(lines.size>3||Math.max(...boxes.map(b=>b.bottom))>rect(t).bottom+1)failures.push({type:'title',title:t.textContent.trim(),href:a.getAttribute('href'),lines:lines.size});
-     if(s.fontSize!=='20px'||Math.abs(rect(t).height-84)>1)failures.push({type:'typography',title:t.textContent.trim(),font:s.fontSize,height:rect(t).height});
+     if((!c.matches('.lts-case-card')&&lines.size>3)||Math.max(...boxes.map(b=>b.bottom))>rect(t).bottom+1)failures.push({type:'title',title:t.textContent.trim(),href:a.getAttribute('href'),lines:lines.size});
+     if(s.fontSize!=='20px'||(!c.matches('.lts-case-card')&&Math.abs(rect(t).height-84)>1))failures.push({type:'typography',title:t.textContent.trim(),font:s.fontSize,height:rect(t).height});
      if(!/[\p{L}]/u.test(a.textContent)||rect(a).height<10)failures.push({type:'cta',href:a.getAttribute('href')});
      for(const img of c.querySelectorAll('img')){img.loading='eager';try{await img.decode()}catch{failures.push({type:'image',src:img.src})}}
     }
     for(const grid of document.querySelectorAll('.blog-grid,.realizacje-grid,.about-cases,.service-cases-grid')){
      const rows=new Map();for(const c of [...grid.children].filter(c=>c.matches('.lts-card'))){const top=Math.round(rect(c).top);if(!rows.has(top))rows.set(top,[]);rows.get(top).push(c)}
      for(const row of rows.values())if(row.length>1){
-      for(const selector of [null,'.lts-card__title','.lts-card__description','.lts-card__cta','.realizacja-card__meta','.blog-card__category','img']){
+      for(const selector of [null,'.lts-card__title','.lts-card__description','.lts-card__cta','.lts-case-identity','.lts-case-facts','.lts-case-note','.realizacja-card__meta','.blog-card__category','img']){
        const els=row.map(c=>selector?c.querySelector(selector):c).filter(Boolean);if(els.length<2)continue;
        const vals=els.map(e=>selector==='.lts-card__cta'?rect(e).bottom:selector?rect(e).top:rect(e).height);
        if(Math.max(...vals)-Math.min(...vals)>2)failures.push({type:'alignment',selector,vals});

@@ -12,6 +12,8 @@ Author: Laser Tech Service
 
 Publication date: 2026-10-09
 
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1000, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 RSL repair · Warsaw
 
 An urgent visit to Warsaw concerned a damaged handpiece connection on an RSL massage device. We repaired the cable, replaced the connector and restored a working connection to the device.

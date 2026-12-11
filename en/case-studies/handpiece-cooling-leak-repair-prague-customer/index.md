@@ -10,6 +10,8 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-
 
 Publication date: 2026-11-02
 
+Case facts: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "service_city": "Wrocław"}
+
 Cosmetic device
 
 A new customer from Prague brought a cosmetic laser device to Laser Tech Service after discovering a coolant leak in the handpiece hose assembly.

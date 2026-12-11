@@ -10,6 +10,8 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-10-14
 
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Lumenis", "model": "LightSheer DESIRE"}
+
 Lumenis LightSheer DESIRE
 
 Wyciek przy podłączaniu manipuły i przegrzewanie aparatu wymagały diagnostyki u klienta. W Oleśnicy oczyściliśmy zabrudzone elementy hydrauliczne, usunęliśmy problem z uszczelnieniami, wymieniliśmy płyn i przywróciliśmy działanie chłodzenia.

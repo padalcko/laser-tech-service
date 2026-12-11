@@ -12,6 +12,8 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-08-27
 
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "NUBWAY", "model": "NBW-VSIII"}
+
 NUBWAY NBW-VSIII 5D
 
 Kompleksowa diagnostyka i naprawa urządzenia wykonana bezpośrednio w studiu rehabilitacji we Wrocławiu. Zakres prac obejmował wymianę przewodów układu podciśnienia, naprawę elementu odpowiedzialnego za wytwarzanie podciśnienia, naprawę elementu RF odpowiedzialnego za nagrzewanie oraz dokładne czyszczenie urządzenia.

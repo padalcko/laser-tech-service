@@ -12,6 +12,8 @@ Author: Vadym Donchak
 
 Publication date: 2026-12-10
 
+Case facts: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-10", "duration_minutes": null, "duration_days": 1, "duration_basis": "documented", "warranty_months": 12, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 Diode laser handpiece · Wrocław
 
 On 10 December 2026, Laser Tech Service repaired a professional diode laser hair removal handpiece at its service centre in Wrocław, Poland.

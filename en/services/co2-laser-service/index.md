@@ -130,9 +130,9 @@ This documented case concerns a control circuit fault; it is not an example of s
 
 ![CO₂ in Poznań — handpiece cable diagnostics](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/manipula-lasera-diagnostyka-multimetrem.webp)
 
-CO₂ laserPoznań
+On-site serviceRepair completed
 
-06.10.2026
+CO₂ laser · Poznań, Poland
 
 ### CO₂ in Poznań — handpiece cable diagnostics
 
@@ -142,7 +142,23 @@ CO₂ laserPoznań
 
 **Result:** The damaged cable was replaced and restored control response checked.
 
-[Full case study →](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)
+Publication date
+
+06.10.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+3 months
+
+Estimated service cost
+
+1 500 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 ## Related services and reading
 

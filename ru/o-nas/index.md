@@ -158,39 +158,87 @@ Frontend Developer & SEO Engineer
 
 ![Внутренние компоненты косметологического аппарата при оценке состояния](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 
-Аппарат с IPL-манипулойВроцлавосмотр завершён — отказ от ремонта
+Выездной сервисОтказ от ремонта
 
-10.12.2026
+Аппарат с IPL-манипулой · Вроцлав, Польша
 
 ### [Осмотр аппарата — отказ от ремонта](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
 
 Выездной осмотр аппарата в салоне клиента во Вроцлаве, Польша. Загрязнение, изношенные манипулы и неудовлетворительное состояние: причины отказа от ремонта.
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
+Дата публикации
+
+10.12.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+Не применяется
+
+Расчётная стоимость работ
+
+600 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
 ![Специалист Laser Tech Service во время ремонта лазерной манипулы во Вроцлаве](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
-Диодный лазерВроцлавремонт завершён
+Ремонт в сервисеРемонт завершён
 
-10.12.2026
+Диодный лазер · Вроцлав, Польша
 
 ### [Замена диодного модуля — Вроцлав](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
 
 Замена сгоревшего диодного модуля в манипуле лазера для эпиляции. Ремонт выполнен за один день в сервисном центре Laser Tech Service.
 
-[Подробнее о ремонте](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
+Дата выполнения
+
+10.12.2026
+
+Время выполнения
+
+1 день
+
+Гарантия
+
+12 месяцев
+
+Расчётная стоимость работ
+
+1 200 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
 ![Лазер ESTETECH с открытым корпусом в сервисе](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
-ESTETECH / ARAGON PLUSВроцлавремонт завершён
+Ремонт в сервисеРемонт завершён
 
-10.12.2026
+ESTETECH / ARAGON PLUS · Вроцлав, Польша
 
 ### [Ремонт ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
 
 Ремонт двух диодных лазеров во Вроцлаве за один день. Засорение фильтров, отсутствие потока воды и замена неисправной помпы.
 
-[Подробнее о ремонте](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
+Дата выполнения
+
+10.12.2026
+
+Время выполнения
+
+1 день
+
+Гарантия
+
+6 месяцев
+
+Расчётная стоимость работ
+
+2 600 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 

@@ -185,6 +185,8 @@ def build(pages):
         else:
             local_excerpt = excerpts[p['group_id']].get(p['lang'], {})
             record.update(catalog_case(p, meta, local_excerpt))
+            if facts := p['route_group'].get('case_facts'):
+                record['case_facts'] = facts
             if declared := p['route_group'].get('related_services'):
                 record['related_services'] = sorted(set(declared) & set(service_ids.values()))
             if record.get('service_case_id'):

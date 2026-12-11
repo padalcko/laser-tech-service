@@ -113,9 +113,9 @@ We discuss the faults found and agree the repair before proceeding.
 
 ![Diode module replacement – Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
-Diode laserWrocław
+Workshop serviceRepair completed
 
-10.12.2026
+Diode laser · Wrocław, Poland
 
 ### Diode module replacement – Wrocław
 
@@ -125,13 +125,29 @@ Diode laserWrocław
 
 **Result:** The damaged diode module was replaced with a new one. The repair was completed within one day on 10 December 2026.
 
-[Full case study →](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
+Completion date
+
+10.12.2026
+
+Service duration
+
+1 day
+
+Warranty
+
+12 months
+
+Estimated service cost
+
+1 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 ![Module replacement after liquid ingress — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
-Diode laserPoznań
+ServiceRepair completed
 
-05.10.2026
+Diode laser · Poznań, Poland
 
 ### Flooded diode module — replacement
 
@@ -141,7 +157,23 @@ Diode laserPoznań
 
 **Result:** The module and seal were replaced, restoring the assembly's seal.
 
-[Full case study →](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)
+Publication date
+
+05.10.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+12 months
+
+Estimated service cost
+
+1 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 ## Related services and reading
 

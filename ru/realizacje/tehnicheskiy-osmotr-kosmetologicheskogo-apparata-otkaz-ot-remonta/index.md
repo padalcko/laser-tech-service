@@ -12,6 +12,8 @@
 
 Дата публикации: 2026-12-10
 
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "declined", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": null, "warranty_status": "not_applicable", "price_pln": 600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 Не каждый выезд специалистов сервисного центра заканчивается ремонтом оборудования.
 
 Во время посещения косметологического салона специалисты Laser Tech Service осмотрели аппарат, общее техническое и гигиеническое состояние которого вызвало серьёзные сомнения.

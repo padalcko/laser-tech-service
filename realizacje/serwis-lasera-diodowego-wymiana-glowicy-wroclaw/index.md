@@ -12,6 +12,8 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-09-03
 
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 Laser diodowy do depilacji
 
 Kompleksowa obsługa techniczna profesjonalnego lasera diodowego do depilacji wykonana we Wrocławiu. Zakres prac obejmował wymianę przewodów w głowicy, czyszczenie urządzenia, kontrolę techniczną oraz końcowe sprawdzenie działania.

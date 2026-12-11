@@ -12,6 +12,8 @@
 
 Дата публикации: 2026-09-12
 
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1000, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTELASE", "model": "POWER P-808L"}
+
 ESTELASE POWER · P-808L · диодный лазер для эпиляции
 
 В рамках планового обслуживания выполнили продувку, заменили фильтр и воду. После обслуживания проверили работу аппарата. Фото и видео показывают отдельные этапы этой работы Laser Tech Service.

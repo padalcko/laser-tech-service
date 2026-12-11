@@ -244,6 +244,8 @@ def markdown(page, pages):
                 out+=('Author: ' if en else 'Автор: ' if ru else 'Autor: ')+author_line+'\n\n'
             if schema.get('datePublished'):
                 out+=('Publication date: ' if en else 'Дата публикации: ' if ru else 'Data publikacji: ')+schema['datePublished']+'\n\n'
+    if page['kind'] == 'case' and (facts := page['route_group'].get('case_facts')):
+        out+='\n'+{'pl':'Dane realizacji','ru':'Данные реализации','en':'Case facts'}[page['lang']]+': '+json.dumps(facts, ensure_ascii=False)+'\n\n'
     out+=clean(''.join(render(n,page,set()) for n in content_roots(page)))+'\n'
     # Explicit relationships are drawn solely from existing page links.
     labels={'case':('Related repairs' if en else 'Связанные работы' if ru else 'Powiązane realizacje'),

@@ -12,6 +12,8 @@
 
 Дата публикации: 2026-12-10
 
+Данные реализации: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-10", "duration_minutes": null, "duration_days": 1, "duration_basis": "documented", "warranty_months": 12, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 Манипула диодного лазера · Вроцлав
 
 10 декабря 2026 года в сервисном центре Laser Tech Service во Вроцлаве выполнен ремонт манипулы профессионального диодного лазера для эпиляции.

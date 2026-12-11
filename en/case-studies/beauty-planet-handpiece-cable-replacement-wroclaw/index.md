@@ -12,6 +12,8 @@ Author: Laser Tech Service
 
 Publication date: 2026-09-30
 
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "3D Contour"}
+
 Beauty Planet 3D Contour · Tiamo studio · Wrocław
 
 The Beauty Planet 3D Contour at Tiamo studio in Wrocław switched on and appeared operational, but the handpiece vacuum did not work. The cause lay inside its cable assembly.

@@ -140,9 +140,9 @@ The 3000 NAIN power supply repair and RSL massage device cable and connector rep
 
 ![3000 NAIN — power supply unit repair](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-elektroniki-3000-nain.webp)
 
-3000 NAINWrocław
+ServiceRepair completed
 
-19.09.2026
+3000 NAIN · Wrocław, Poland
 
 ### 3000 NAIN — power supply unit repair
 
@@ -152,13 +152,29 @@ The 3000 NAIN power supply repair and RSL massage device cable and connector rep
 
 **Result:** The unit's electronics were repaired, the unit refitted and the device started and checked.
 
-[Full case study →](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)
+Publication date
+
+19.09.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+1 300 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 ![RSL — cable repair and connector replacement](https://lasertechservice.pl/img/realizacje/rsl-warszawa/rsl-naprawa-zlacza-manipuly-warszawa.webp)
 
-RSL massage deviceWarsaw
+On-site serviceRepair completed
 
-09.10.2026
+RSL massage device · Warsaw, Poland
 
 ### RSL — cable and connector repair in Warsaw
 
@@ -168,7 +184,23 @@ RSL massage deviceWarsaw
 
 **Result:** The cable was repaired and the connector replaced, restoring a working connection.
 
-[Full case study →](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)
+Publication date
+
+09.10.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+1 000 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 ## Related services and technical information
 

@@ -12,6 +12,8 @@ Autor: Vadym Donchak
 
 Data publikacji: 2026-12-10
 
+Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-10", "duration_minutes": null, "duration_days": 1, "duration_basis": "documented", "warranty_months": 12, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 Głowica lasera diodowego · Wrocław
 
 10 grudnia 2026 roku w centrum serwisowym Laser Tech Service we Wrocławiu wykonano naprawę głowicy profesjonalnego lasera diodowego do depilacji.

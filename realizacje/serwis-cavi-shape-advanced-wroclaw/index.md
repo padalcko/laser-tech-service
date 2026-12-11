@@ -12,6 +12,8 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-09-07
 
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Cavi Shape Advanced"}
+
 Cavi Shape Advanced
 
 Kompleksowa diagnostyka i naprawa urządzenia Cavi Shape Advanced we Wrocławiu. Urządzenie miało kilka niezależnych problemów: nie działały trzy głowice RF, nie działało światło podczerwone, a ultradźwięki pracowały nieprawidłowo.

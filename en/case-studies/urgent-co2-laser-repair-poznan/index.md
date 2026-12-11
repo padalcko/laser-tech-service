@@ -12,6 +12,8 @@ Author: Laser Tech Service
 
 Publication date: 2026-10-06
 
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 CO₂ device · Poznań
 
 A CO₂ laser was not responding correctly to its foot pedal, preventing normal use at an aesthetic medicine studio in Poznań. During an urgent visit, we established that the pedal worked. The cause was in the handpiece wiring.

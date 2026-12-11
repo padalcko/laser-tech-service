@@ -10,6 +10,8 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/smartpul
 
 Publication date: 2026-11-06
 
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "smartPULS IPL"}
+
 Professional IPL equipment diagnostics and repair | Świdnica, Lower Silesia
 
 A client from Świdnica contacted Laser Tech Service after the IPL handpiece of a German-made smartPULS cosmetic device stopped working. The client initially suspected that the IPL lamp had burned out and needed replacement.

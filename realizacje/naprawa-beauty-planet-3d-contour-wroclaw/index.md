@@ -12,6 +12,8 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-09-14
 
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "3D Contour"}
+
 Beauty Planet 3D Contour
 
 Diagnostyka i naprawa wielofunkcyjnego urządzenia kosmetologicznego Beauty Planet 3D Contour. Problem dotyczył manipuły – nie działał system podciśnienia oraz funkcja RF.

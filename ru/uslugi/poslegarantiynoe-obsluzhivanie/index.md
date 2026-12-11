@@ -101,9 +101,9 @@
 
 ![Замена модуля после залития — Познань](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
-Диодный лазерПознань
+СервисРемонт завершён
 
-05.10.2026
+Диодный лазер · Познань, Польша
 
 ### Замена модуля после залития — Познань
 
@@ -113,7 +113,23 @@
 
 **Результат:** Заменены модуль и уплотнение, восстановлена герметичность узла.
 
-[Полное описание →](https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
+Дата публикации
+
+05.10.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+12 месяцев
+
+Расчётная стоимость работ
+
+1 200 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
 ## Связанные услуги и материалы
 

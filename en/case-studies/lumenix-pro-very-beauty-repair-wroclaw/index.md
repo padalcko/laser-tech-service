@@ -10,6 +10,8 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-
 
 Publication date: 2026-12-08
 
+Case facts: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-08", "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Very Beauty", "model": "LUMENIX PRO P-808"}
+
 A LUMENIX PRO diode laser branded Very Beauty was delivered to the Laser Tech Service workshop in Wrocław. The device failed to start correctly, preventing the client from performing laser hair removal treatments.
 
 Diagnostics revealed a faulty water flow sensor and deteriorated cooling system filtration.

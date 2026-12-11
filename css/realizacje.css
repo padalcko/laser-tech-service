@@ -257,14 +257,6 @@
    05. GRID
 ========================================================= */
 
-.realizacje-grid {
-    display: grid;
-
-    grid-template-columns:
-        repeat(3, minmax(0, 1fr));
-
-    gap: 28px;
-}
 
 
 /* =========================================================
@@ -738,10 +730,6 @@
     }
 
 
-    .realizacje-grid {
-        grid-template-columns: 1fr;
-    }
-
 
     .realizacja-card {
         max-width: 800px;
@@ -841,10 +829,6 @@
         font-size: 14px;
     }
 
-
-    .realizacje-grid {
-        gap: 20px;
-    }
 
 
     .realizacja-card {

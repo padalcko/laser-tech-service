@@ -12,6 +12,8 @@
 
 Дата публикации: 2026-10-01
 
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "GME", "model": "ExSys 308"}
+
 GME ExSys 308 · German Medical Engineering
 
 В Laser Tech Service поступил GME ExSys 308 для проверки работы. На фотографиях и видео показаны аппарат, манипула и тест после сервисных работ. Рассказываем также, для чего предназначена эта система фототерапии и как она устроена.

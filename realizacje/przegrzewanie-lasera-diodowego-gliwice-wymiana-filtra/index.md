@@ -10,6 +10,8 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-10-28
 
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 Laser diodowy 808 nm
 
 Pilny wyjazd serwisowy do Gliwic z powodu przegrzewania lasera diodowego. Przyczyną było pęknięte mocowanie przy filtrze wody, powodujące wyciek płynu chłodzącego. Wymieniliśmy filtr i uzupełniliśmy układ nowym płynem.

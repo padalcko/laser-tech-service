@@ -12,6 +12,8 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-09-04
 
+Dane realizacji: {"country_code": "DE", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "KIMED", "model": "K1-W1601"}
+
 KIMED K1-W1601 · HIFU
 
 Obsługa techniczna urządzenia HIFU wykonana bezpośrednio u klienta w Görlitz w Niemczech. Jedna z głowic urządzenia nie działała prawidłowo, dlatego wykonaliśmy diagnostykę i naprawę. W ramach realizacji przeprowadziliśmy również czyszczenie zbiornika oraz elementów układu wodnego, kontrolę urządzenia i końcowy test sprawności.

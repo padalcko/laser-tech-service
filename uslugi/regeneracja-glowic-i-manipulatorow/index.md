@@ -140,9 +140,9 @@ Weryfikujemy działanie naprawionych układów przed przekazaniem sprzętu.
 
 ![Wymiana modułu diodowego – Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
-Laser diodowyWrocław
+Serwis stacjonarnyNaprawa zakończona
 
-10.12.2026
+Laser diodowy · Wrocław, Polska
 
 ### Wymiana modułu diodowego – Wrocław
 
@@ -152,13 +152,29 @@ Laser diodowyWrocław
 
 **Rezultat:** Uszkodzony moduł diodowy wymieniono na nowy. Naprawę zakończono 10 grudnia 2026 roku w ciągu jednego dnia.
 
-[Pełna realizacja →](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)
+Data realizacji
+
+10.12.2026
+
+Czas realizacji
+
+1 dzień
+
+Gwarancja
+
+12 miesięcy
+
+Szacowany koszt prac
+
+1 200 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
 ![Wymiana modułu po zalaniu — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
-Laser diodowyPoznań
+SerwisNaprawa zakończona
 
-05.10.2026
+Laser diodowy · Poznań, Polska
 
 ### Wymiana modułu po zalaniu — Poznań
 
@@ -168,15 +184,31 @@ Laser diodowyPoznań
 
 **Rezultat:** Wymieniono moduł i uszczelkę, przywracając prawidłowe uszczelnienie.
 
-[Pełna realizacja →](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
+Data publikacji
+
+05.10.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+12 miesięcy
+
+Szacowany koszt prac
+
+1 200 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
 ![Serwis głowicy lasera diodowego — Poznań](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
-Laser diodowyPoznań
+SerwisPrzegląd zakończony
 
-11.09.2026
+Laser diodowy · Poznań, Polska
 
-### Serwis głowicy lasera diodowego — Poznań
+### Głowica lasera — czyszczenie i uszczelnienie
 
 **Objaw:** Nieszczelna głowica i zabrudzenia wewnątrz manipuły.
 
@@ -184,13 +216,29 @@ Laser diodowyPoznań
 
 **Rezultat:** Oczyszczono wnętrze i optykę oraz przywrócono szczelność głowicy.
 
-[Pełna realizacja →](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
+Data publikacji
+
+11.09.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+3 miesiące
+
+Szacowany koszt prac
+
+1 300 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
 ![Naprawa chłodzenia ESTETECH — Poznań](https://lasertechservice.pl/img/realizacje/estetech-peltier-poznan/estetech-rozebrana-manipula.webp)
 
-ESTETECHPoznań
+SerwisNaprawa zakończona
 
-15.10.2026
+ESTETECH · Poznań, Polska
 
 ### ESTETECH — wymiana modułu Peltiera
 
@@ -200,7 +248,23 @@ ESTETECHPoznań
 
 **Rezultat:** Wymieniono moduł, odnowiono termointerfejs i sprawdzono przywrócone chłodzenie.
 
-[Pełna realizacja →](https://lasertechservice.pl/realizacje/wymiana-modulu-peltiera-estetech-poznan/)
+Data publikacji
+
+15.10.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+6 miesięcy
+
+Szacowany koszt prac
+
+1 600 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-peltiera-estetech-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
 ## Wiedza techniczna i powiązane usługi
 

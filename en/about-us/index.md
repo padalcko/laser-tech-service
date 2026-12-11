@@ -158,39 +158,87 @@ Every repair presents a different technical challenge. Explore real examples of 
 
 ![Internal aesthetic equipment components during condition assessment](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 
-Equipment with IPL handpieceWrocławinspection completed — repair declined
+On-site serviceRepair declined
 
-10.12.2026
+Equipment with IPL handpiece · Wrocław, Poland
 
 ### [Equipment inspection – repair declined](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
 
 On-site aesthetic equipment inspection at a customer salon in Wrocław, Poland. Extensive wear and contamination led Laser Tech Service to decline repair.
 
-[View case study](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
+Publication date
+
+10.12.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+Not applicable
+
+Estimated service cost
+
+600 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 ![Laser Tech Service technician repairing a laser handpiece in Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
-Diode laserWrocławrepair completed
+Workshop serviceRepair completed
 
-10.12.2026
+Diode laser · Wrocław, Poland
 
 ### [Diode module replacement – Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
 
 Replacement of a burned diode module in a laser hair removal handpiece. Same-day repair at the Laser Tech Service centre in Wrocław, Poland.
 
-[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
+Completion date
+
+10.12.2026
+
+Service duration
+
+1 day
+
+Warranty
+
+12 months
+
+Estimated service cost
+
+1 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 ![ESTETECH laser with its enclosure open at the service centre](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
-ESTETECH / ARAGON PLUSWrocławrepair completed
+Workshop serviceRepair completed
 
-10.12.2026
+ESTETECH / ARAGON PLUS · Wrocław, Poland
 
 ### [ESTETECH and ARAGON PLUS Repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
 
 Same-day repair of two diode lasers in Wrocław with contaminated cooling circuits, clogged filters and one failed circulation pump.
 
-[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
+Completion date
+
+10.12.2026
+
+Service duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+2 600 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 

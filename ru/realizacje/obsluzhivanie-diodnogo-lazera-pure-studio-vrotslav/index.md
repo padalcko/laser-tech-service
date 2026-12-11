@@ -12,6 +12,8 @@
 
 Дата публикации: 2026-11-10
 
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 Очередной выезд специалистов Laser Tech Service к нашему постоянному клиенту — салону PURE STUDIO во Вроцлаве. В ходе обслуживания мы заменили корпус и управляющую кнопку манипулы диодного лазера, очистили внутренние компоненты и оптические элементы, выполнили герметизацию и проверили параметры лазерного излучения.
 
 ![Ресепшен салона PURE STUDIO во Вроцлаве](https://lasertechservice.pl/img/realizacje/pure-studio/pure-studio-wroclaw-serwis-lasera.webp)

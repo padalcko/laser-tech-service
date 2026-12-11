@@ -12,6 +12,8 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-10-06
 
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 Aparat CO₂ · Poznań
 
 Laser CO₂ nie reagował prawidłowo na pedał, a studio medycyny estetycznej w Poznaniu nie mogło normalnie korzystać z urządzenia. Podczas pilnego wyjazdu ustaliliśmy, że pedał jest sprawny. Przyczyna znajdowała się w okablowaniu manipuły.

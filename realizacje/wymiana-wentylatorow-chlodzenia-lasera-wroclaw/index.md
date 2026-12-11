@@ -10,6 +10,8 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-10-12
 
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 Aparat laserowy do zabiegów estetycznych · Wrocław
 
 Niewystarczające chłodzenie aparatu laserowego do zabiegów estetycznych wymagało interwencji u klienta we Wrocławiu. Diagnostyka wykazała niesprawne wentylatory i znaczne zabrudzenie wnętrza. Wymieniliśmy wentylatory, oczyściliśmy wewnętrzne komponenty i sprawdziliśmy pracę chłodzenia po naprawie.

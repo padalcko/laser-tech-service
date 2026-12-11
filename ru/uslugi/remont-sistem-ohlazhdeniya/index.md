@@ -101,9 +101,9 @@
 
 ![Ремонт ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
-ESTETECH / ARAGON PLUSВроцлав
+Ремонт в сервисеРемонт завершён
 
-10.12.2026
+ESTETECH / ARAGON PLUS · Вроцлав, Польша
 
 ### Ремонт ESTETECH и ARAGON PLUS во Вроцлаве
 
@@ -113,13 +113,29 @@ ESTETECH / ARAGON PLUSВроцлав
 
 **Результат:** Ремонты завершены 10.12.2026 за один день; неисправная помпа одного аппарата заменена.
 
-[Полное описание →](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
+Дата выполнения
+
+10.12.2026
+
+Время выполнения
+
+1 день
+
+Гарантия
+
+6 месяцев
+
+Расчётная стоимость работ
+
+2 600 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
 ![Замена вентиляторов охлаждения — Вроцлав](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
-Косметологический лазерВроцлав
+СервисРемонт завершён
 
-12.10.2026
+Косметологический лазер · Вроцлав, Польша
 
 ### Вроцлав — замена вентиляторов
 
@@ -129,7 +145,23 @@ ESTETECH / ARAGON PLUSВроцлав
 
 **Результат:** Заменены вентиляторы, удалена пыль, проверена восстановленная работа охлаждения.
 
-[Полное описание →](https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/)
+Дата публикации
+
+12.10.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+6 месяцев
+
+Расчётная стоимость работ
+
+1 300 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
 ## Связанные услуги и материалы
 

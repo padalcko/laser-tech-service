@@ -140,9 +140,9 @@ Naprawa zasilania 3000 NAIN oraz naprawa przewodu i złącza aparatu do masażu 
 
 ![3000 NAIN — naprawa bloku zasilania](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-elektroniki-3000-nain.webp)
 
-3000 NAINWrocław
+SerwisNaprawa zakończona
 
-19.09.2026
+3000 NAIN · Wrocław, Polska
 
 ### 3000 NAIN — naprawa bloku zasilania
 
@@ -152,15 +152,31 @@ Naprawa zasilania 3000 NAIN oraz naprawa przewodu i złącza aparatu do masażu 
 
 **Rezultat:** Naprawiono elektronikę bloku, zamontowano go ponownie, uruchomiono i sprawdzono aparat.
 
-[Pełna realizacja →](https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/)
+Data publikacji
+
+19.09.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+6 miesięcy
+
+Szacowany koszt prac
+
+1 300 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
 ![RSL — naprawa kabla i wymiana złącza](https://lasertechservice.pl/img/realizacje/rsl-warszawa/rsl-naprawa-zlacza-manipuly-warszawa.webp)
 
-Aparat do masażu RSLWarszawa
+Serwis mobilnyNaprawa zakończona
 
-09.10.2026
+Aparat do masażu RSL · Warszawa, Polska
 
-### RSL — naprawa kabla i wymiana złącza
+### RSL — przewód i złącze, naprawa w Warszawie
 
 **Objaw:** Uszkodzone połączenie manipuły z aparatem kosmetologicznym.
 
@@ -168,7 +184,23 @@ Aparat do masażu RSLWarszawa
 
 **Rezultat:** Naprawiono kabel i wymieniono konektor, przywracając sprawne połączenie.
 
-[Pełna realizacja →](https://lasertechservice.pl/realizacje/naprawa-rsl-masaz-warszawa/)
+Data publikacji
+
+09.10.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+6 miesięcy
+
+Szacowany koszt prac
+
+1 000 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-rsl-masaz-warszawa/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
 ## Powiązane usługi i wiedza techniczna
 

@@ -12,6 +12,8 @@ Author: Dmitry Zaitsev
 
 Publication date: 2026-11-30
 
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": 150, "duration_days": null, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 diode hair removal laser
 
 The owner of a beauty clinic in Poznan contacted Laser Tech Service because her diode laser handpiece was malfunctioning. The activation button responded intermittently, and the device did not operate correctly.

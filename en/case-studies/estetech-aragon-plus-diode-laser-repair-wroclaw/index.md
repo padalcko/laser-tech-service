@@ -12,6 +12,8 @@ Author: Dmitry Zaytsev
 
 Publication date: 2026-12-10
 
+Case facts: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-10", "duration_minutes": null, "duration_days": 1, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTETECH / ARAGON PLUS", "model": null}
+
 ESTETECH / ARAGON PLUS · Wrocław
 
 On 10 December 2026, two separate diode laser devices with similar internal construction were received at the Laser Tech Service centre in Wrocław: an ESTETECH-branded unit and an ARAGON PLUS laser.

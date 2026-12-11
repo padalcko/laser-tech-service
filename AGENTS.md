@@ -170,14 +170,15 @@ Do not require photographs for text-only articles, generate artificial repair ph
 - Повторювати структуру, компоненти, CSS-класи, відступи, оформлення галереї, блоку технічної інформації та стандартного CTA еталона. Зберігати власні тексти, підтверджені факти ремонту та справжні фотографії реалізації. Не створювати альтернативних макетів. Дати публікації мають відповідати чинному спільному стандарту карток.
 - Авторські підписи, рекламні блоки партнерів та окремі списки SEO-посилань додавати в реалізації лише за прямою вказівкою користувача.
 
-## Shared blog and case card standard (PL/RU/EN)
+## Blog card standard (PL/RU/EN)
 
-- Never include photos or thumbnails in blog article cards in PL, RU or EN. Blog article cards are text-only.
-- Every blog/case card, including About and service-page excerpts, uses the shared `lts-card` component in `css/publication-cards.css`. `scripts/build-publication-cards.py` discovers and normalizes all public cards during the existing build, after content generators. Do not add per-card geometry or locale-specific style fixes.
-- Keep card headings at the shared 20px / 1.4 typography with a three-line reserved block. Write concise, meaningful card-only titles in `scripts/publication-card-titles.json` when needed; do not truncate with ellipsis or hide text. Never alter article H1, body, SEO/GEO, metadata or URLs to fit a card.
-- Preserve the existing brand, original photos and complete descriptions. Shared grid/subgrid tracks align images, categories, titles and descriptions; cards have equal height per row and CTA controls align at the bottom. Service excerpt cards share the same component with their existing symptom/cause/result rows.
-- Every CTA must have visible, localized text and a valid destination; an arrow alone is invalid.
-- Implement card titles to fit within three lines without clipping, align rows and CTA controls, preserve applicable photos and prevent horizontal overflow through shared responsive components. Keep short titles separate from full article titles. These are implementation requirements; do not inspect unrelated cards or launch browser/viewport checks unless explicitly requested.
+- Blog cards are text-only; retain existing lts-card geometry, 20px/1.4 headings and three-line title reservation, complete descriptions and localized CTA. Use publication-card-titles.json for short titles.
+
+## Case study card standard (PL/RU/EN)
+
+- All case cards use lts-case-card via build-publication-cards.py and publication-cards.css; retain technical realizacja-card/service-case classes. White cards, 16:9 original images, overlay service/status badges, identity, heading, description, 2×2 facts, CTA and 12px price note. Grid 3/2/1, 24px gap; align internal tracks without truncation. Preserve service symptom/cause/result.
+- Shared case_facts in site-locales.json: documented dates first, otherwise publication date labelled as such; documented duration first, otherwise estimated one day. Warranty 3 months for work, 6 for replacement parts, 12 for new diodes/modules; declined repair not applicable. Planned consumables alone are maintenance. Prices in PLN, estimated from own tariff unless documented; exclude parts/travel and link localized pricing #ceny. Never invent model/brand or represent estimates as invoices. Synchronize AI resources; no active Offer for historical prices.
+- Keep blog and detailed Pharaon layout unchanged. No per-card styles or parallel generators. Explicit CTA class; no last-link assumption. No browser checks unless requested.
 
 ## Mobile First
 

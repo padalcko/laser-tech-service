@@ -12,6 +12,8 @@ Author: Laser Tech Service
 
 Publication date: 2026-09-30
 
+Case facts: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "LSO Medical", "model": "Pharaon 1470"}
+
 Pharaon 1470 · LSO Medical · Denica · Wrocław
 
 At the Denica medical clinic in Wrocław, we carried out comprehensive diagnostics and scheduled maintenance of a Pharaon 1470 laser. The work covered assessment of device condition, internal cleaning and documentation of the service.

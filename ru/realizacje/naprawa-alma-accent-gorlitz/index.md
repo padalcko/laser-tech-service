@@ -12,6 +12,8 @@
 
 Дата публикации: 2026-09-11
 
+Данные реализации: {"country_code": "DE", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Alma", "model": "Accent"}
+
 Alma Accent · RFD 1200 · RF
 
 Во время обслуживания Alma Accent в Гёрлице мы выявили повреждение шланга подачи воды к RF-манипуле. Шланг был повреждён в трёх местах. Его заменили и восстановили нормальную работу системы охлаждения.

@@ -130,9 +130,9 @@
 
 ![CO₂ в Познани — диагностика проводов манипулы](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/manipula-lasera-diagnostyka-multimetrem.webp)
 
-CO₂-лазерПознань
+Выездной сервисРемонт завершён
 
-06.10.2026
+CO₂-лазер · Познань, Польша
 
 ### CO₂ в Познани — ремонт проводов
 
@@ -142,7 +142,23 @@ CO₂-лазерПознань
 
 **Результат:** Повреждённый провод заменён, восстановленная реакция на управление проверена.
 
-[Полное описание →](https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/)
+Дата публикации
+
+06.10.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+3 месяца
+
+Расчётная стоимость работ
+
+1 500 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
 ## Связанные услуги и материалы
 

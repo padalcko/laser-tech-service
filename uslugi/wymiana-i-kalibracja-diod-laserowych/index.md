@@ -113,9 +113,9 @@ Omawiamy wykryte usterki i uzgadniamy naprawę przed jej wykonaniem.
 
 ![Wymiana modułu diodowego – Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
-Laser diodowyWrocław
+Serwis stacjonarnyNaprawa zakończona
 
-10.12.2026
+Laser diodowy · Wrocław, Polska
 
 ### Wymiana modułu diodowego – Wrocław
 
@@ -125,13 +125,29 @@ Laser diodowyWrocław
 
 **Rezultat:** Uszkodzony moduł diodowy wymieniono na nowy. Naprawę zakończono 10 grudnia 2026 roku w ciągu jednego dnia.
 
-[Pełna realizacja →](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)
+Data realizacji
+
+10.12.2026
+
+Czas realizacji
+
+1 dzień
+
+Gwarancja
+
+12 miesięcy
+
+Szacowany koszt prac
+
+1 200 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
 ![Wymiana modułu po zalaniu — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
-Laser diodowyPoznań
+SerwisNaprawa zakończona
 
-05.10.2026
+Laser diodowy · Poznań, Polska
 
 ### Wymiana modułu po zalaniu — Poznań
 
@@ -141,7 +157,23 @@ Laser diodowyPoznań
 
 **Rezultat:** Wymieniono moduł i uszczelkę, przywracając prawidłowe uszczelnienie.
 
-[Pełna realizacja →](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
+Data publikacji
+
+05.10.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+12 miesięcy
+
+Szacowany koszt prac
+
+1 200 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
 ## Powiązane usługi i materiały
 

@@ -101,9 +101,9 @@
 
 ![Две неисправности аппарата — Пельтье и Nd:YAG](https://lasertechservice.pl/img/realizacje/peltier-nd-yag/serwis-manipuly-nd-yag.webp)
 
-Nd:YAG-лазерВроцлав
+СервисРемонт завершён
 
-19.10.2026
+Nd:YAG-лазер · Вроцлав, Польша
 
 ### Замена Пельтье и ремонт Nd:YAG
 
@@ -113,7 +113,23 @@ Nd:YAG-лазерВроцлав
 
 **Результат:** Повреждённые компоненты заменены, выполнена калибровка Nd:YAG.
 
-[Полное описание →](https://lasertechservice.pl/ru/realizacje/zamena-pelte-remont-lazera-nd-yag/)
+Дата публикации
+
+19.10.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+6 месяцев
+
+Расчётная стоимость работ
+
+2 200 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/zamena-pelte-remont-lazera-nd-yag/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
 ## Связанные услуги и материалы
 

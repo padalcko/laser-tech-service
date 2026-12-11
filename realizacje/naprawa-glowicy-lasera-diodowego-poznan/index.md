@@ -12,6 +12,8 @@ Autor: Dmitrij Zajcew
 
 Data publikacji: 2026-11-30
 
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": 150, "duration_days": null, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 laser diodowy do depilacji
 
 Właścicielka gabinetu kosmetologicznego w Poznaniu zgłosiła problem z działaniem głowicy lasera diodowego. Przycisk aktywacji reagował nieregularnie na naciskanie, a urządzenie nie pracowało prawidłowo.

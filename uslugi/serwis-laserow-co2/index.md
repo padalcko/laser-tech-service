@@ -130,9 +130,9 @@ Udokumentowany przypadek dotyczy usterki obwodu sterowania; nie jest przykładem
 
 ![CO₂ w Poznaniu — diagnostyka przewodów manipuły](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/manipula-lasera-diagnostyka-multimetrem.webp)
 
-Laser CO₂Poznań
+Serwis mobilnyNaprawa zakończona
 
-06.10.2026
+Laser CO₂ · Poznań, Polska
 
 ### CO₂ w Poznaniu — naprawa przewodów
 
@@ -142,7 +142,23 @@ Laser CO₂Poznań
 
 **Rezultat:** Wymieniono uszkodzony przewód i sprawdzono przywróconą reakcję na sterowanie.
 
-[Pełna realizacja →](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)
+Data publikacji
+
+06.10.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+3 miesiące
+
+Szacowany koszt prac
+
+1 500 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
 ## Powiązane usługi i materiały
 

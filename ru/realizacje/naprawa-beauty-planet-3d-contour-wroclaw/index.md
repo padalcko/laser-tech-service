@@ -12,6 +12,8 @@
 
 Дата публикации: 2026-09-14
 
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "3D Contour"}
+
 Beauty Planet 3D Contour
 
 Диагностика и ремонт многофункционального косметологического аппарата Beauty Planet 3D Contour. Проблема касалась манипулы: не работали вакуумная система и функция RF.

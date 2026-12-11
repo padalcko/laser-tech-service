@@ -10,6 +10,8 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/wymiana-
 
 Publication date: 2026-10-12
 
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 Aesthetic laser device · Wrocław
 
 Inadequate cooling of an aesthetic laser required an on-site visit in Wrocław. Diagnostics identified faulty fans and substantial contamination inside the device. We replaced the fans, cleaned the internal components and checked cooling operation after repair.

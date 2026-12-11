@@ -101,9 +101,9 @@ Ocena działania po naprawie i omówienie dalszego utrzymania aparatu.
 
 ![Wymiana modułu po zalaniu — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
-Laser diodowyPoznań
+SerwisNaprawa zakończona
 
-05.10.2026
+Laser diodowy · Poznań, Polska
 
 ### Wymiana modułu po zalaniu — Poznań
 
@@ -113,7 +113,23 @@ Laser diodowyPoznań
 
 **Rezultat:** Wymieniono moduł i uszczelkę, przywracając prawidłowe uszczelnienie.
 
-[Pełna realizacja →](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
+Data publikacji
+
+05.10.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+12 miesięcy
+
+Szacowany koszt prac
+
+1 200 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
 ## Powiązane usługi i materiały
 

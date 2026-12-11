@@ -10,6 +10,8 @@
 
 Дата публикации: 2026-10-12
 
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 Лазерный аппарат для эстетических процедур · Вроцлав
 
 Недостаточное охлаждение лазерного аппарата для эстетических процедур потребовало выезда к клиенту во Вроцлаве. Диагностика выявила неисправные вентиляторы и значительное загрязнение внутри корпуса. Мы заменили вентиляторы, очистили внутренние компоненты и проверили работу охлаждения после ремонта.

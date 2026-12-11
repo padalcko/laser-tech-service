@@ -12,6 +12,8 @@
 
 Дата публикации: 2026-08-27
 
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+
 ML-ND YAG LASER A1
 
 Диагностика и комплексная техническая подготовка аппарата к дальнейшей эксплуатации. В рамках обслуживания выполнили очистку, проверку системы охлаждения и замену фильтра.

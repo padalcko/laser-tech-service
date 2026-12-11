@@ -12,6 +12,8 @@ Autor: Dmitrij Zajcew
 
 Data publikacji: 2026-12-10
 
+Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-10", "duration_minutes": null, "duration_days": 1, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTETECH / ARAGON PLUS", "model": null}
+
 ESTETECH / ARAGON PLUS · Wrocław
 
 10 grudnia 2026 roku do centrum serwisowego Laser Tech Service we Wrocławiu trafiły dwa oddzielne lasery diodowe o zbliżonej konstrukcji: ESTETECH oraz ARAGON PLUS.

@@ -37,10 +37,10 @@ SIZES = {
     'article-image': '(max-width: 1000px) calc(100vw - 40px), 960px',
     'device': '(max-width: 650px) 170px, 220px',
     'ba-images': '(max-width: 650px) calc((100vw - 48px) / 2), (max-width: 900px) calc((100vw - 73px) / 4), (max-width: 1200px) calc((100vw - 98px) / 6), 184px',
-    'realizacja-card__image': '(max-width: 650px) calc(100vw - 38px), (max-width: 848px) calc(100vw - 50px), (max-width: 900px) 798px, (max-width: 1200px) calc((100vw - 110px) / 3), 363px',
+    'realizacja-card__image': '(min-width: 1024px) 33vw, (min-width: 650px) 50vw, 100vw',
     'error-image': '(max-width: 620px) calc(100vw - 68px), (max-width: 650px) calc(100vw - 78px), (max-width: 760px) calc(100vw - 90px), (max-width: 1050px) min(848px, calc(100vw - 90px)), (max-width: 1239px) calc(56vw - 85px), 610px',
-    'service-case': '(min-width: 1200px) 280px, (min-width: 1024px) 22vw, (min-width: 650px) 45vw, 90vw',
-    'service-case-landing': '(min-width: 1200px) 233px, (min-width: 1024px) calc((100vw - 268px) / 4), (min-width: 650px) calc((100vw - 148px) / 2), calc(100vw - 88px)',
+    'service-case': '(min-width: 1024px) 33vw, (min-width: 650px) 50vw, 100vw',
+    'service-case-landing': '(min-width: 1024px) 33vw, (min-width: 650px) 50vw, 100vw',
 }
 WIDTHS = {
     'case-gallery': (320, 480, 640, 960),

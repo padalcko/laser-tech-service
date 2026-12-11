@@ -140,9 +140,9 @@ Laser Tech Service выполняет профессиональную диаг�
 
 ![3000 NAIN — ремонт блока питания](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-elektroniki-3000-nain.webp)
 
-3000 NAINВроцлав
+СервисРемонт завершён
 
-19.09.2026
+3000 NAIN · Вроцлав, Польша
 
 ### 3000 NAIN — ремонт блока питания
 
@@ -152,15 +152,31 @@ Laser Tech Service выполняет профессиональную диаг�
 
 **Результат:** Отремонтирована электроника блока, выполнены обратный монтаж, запуск и проверка аппарата.
 
-[Полное описание →](https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/)
+Дата публикации
+
+19.09.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+6 месяцев
+
+Расчётная стоимость работ
+
+1 300 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
 ![RSL — ремонт кабеля и замена разъёма](https://lasertechservice.pl/img/realizacje/rsl-warszawa/rsl-naprawa-zlacza-manipuly-warszawa.webp)
 
-Аппарат для массажа RSLВаршава
+Выездной сервисРемонт завершён
 
-09.10.2026
+Аппарат для массажа RSL · Варшава, Польша
 
-### RSL — ремонт кабеля и замена разъёма
+### RSL — ремонт кабеля и разъёма в Варшаве
 
 **Симптом:** Повреждённое соединение манипулы с косметологическим аппаратом.
 
@@ -168,7 +184,23 @@ Laser Tech Service выполняет профессиональную диаг�
 
 **Результат:** Отремонтирован кабель и заменён разъём, восстановлено исправное соединение.
 
-[Полное описание →](https://lasertechservice.pl/ru/realizacje/naprawa-rsl-masaz-warszawa/)
+Дата публикации
+
+09.10.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+6 месяцев
+
+Расчётная стоимость работ
+
+1 000 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-rsl-masaz-warszawa/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
 ## Связанные услуги и технические материалы
 

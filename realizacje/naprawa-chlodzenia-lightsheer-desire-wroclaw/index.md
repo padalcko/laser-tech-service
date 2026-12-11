@@ -10,6 +10,8 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-10-27
 
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Lumenis", "model": "LightSheer DESIRE"}
+
 Lumenis LightSheer DESIRE
 
 Klient z Wrocławia zgłosił problem z chłodzeniem Lumenis LightSheer DESIRE. Komunikat „ET BP over temperature” sygnalizował przegrzewanie. Specjaliści Laser Tech Service przyjechali do klienta, zdiagnozowali układ i przywrócili jego działanie.

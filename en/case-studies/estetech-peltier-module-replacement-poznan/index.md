@@ -12,6 +12,8 @@ Author: Laser Tech Service
 
 Publication date: 2026-10-15
 
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTETECH", "model": null}
+
 ESTETECH
 
 On-site ESTETECH repair in Poznań: Peltier module replacement, thermal interface renewal and restoration of handpiece cooling. See the work carried out.

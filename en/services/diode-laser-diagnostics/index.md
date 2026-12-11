@@ -110,9 +110,9 @@ These documented cases show why symptoms must be traced to their cause. The fan 
 
 ![ESTETECH and ARAGON PLUS Repair in Wrocław](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
-ESTETECH / ARAGON PLUSWrocław
+Workshop serviceRepair completed
 
-10.12.2026
+ESTETECH / ARAGON PLUS · Wrocław, Poland
 
 ### ESTETECH and ARAGON PLUS Repair in Wrocław
 
@@ -122,13 +122,29 @@ ESTETECH / ARAGON PLUSWrocław
 
 **Result:** Both repairs were completed on 10 December 2026 within one day; one failed pump was replaced.
 
-[Full case study →](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
+Completion date
+
+10.12.2026
+
+Service duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+2 600 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 ![Module replacement after liquid ingress — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
-Diode laserPoznań
+ServiceRepair completed
 
-05.10.2026
+Diode laser · Poznań, Poland
 
 ### Flooded diode module — replacement
 
@@ -138,13 +154,29 @@ Diode laserPoznań
 
 **Result:** The module and seal were replaced, restoring the assembly's seal.
 
-[Full case study →](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)
+Publication date
+
+05.10.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+12 months
+
+Estimated service cost
+
+1 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 ![Diode laser handpiece service — Poznań](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
-Diode laserPoznań
+ServiceMaintenance completed
 
-11.09.2026
+Diode laser · Poznań, Poland
 
 ### Diode laser handpiece service — Poznań
 
@@ -154,13 +186,29 @@ Diode laserPoznań
 
 **Result:** The interior and optics were cleaned and the handpiece was resealed.
 
-[Full case study →](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)
+Publication date
+
+11.09.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+3 months
+
+Estimated service cost
+
+1 300 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 ![Cooling fan replacement — Wrocław](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
-Aesthetic laserWrocław
+ServiceRepair completed
 
-12.10.2026
+Aesthetic laser · Wrocław, Poland
 
 ### Cooling fan replacement — Wrocław
 
@@ -170,7 +218,23 @@ Aesthetic laserWrocław
 
 **Result:** The fans were replaced, dust removed and restored cooling operation checked.
 
-[Full case study →](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)
+Publication date
+
+12.10.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+1 300 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 ## Diagnostic questions
 
