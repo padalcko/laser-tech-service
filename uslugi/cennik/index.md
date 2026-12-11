@@ -180,7 +180,7 @@ Zadzwoń, napisz przez WhatsApp albo wyślij e-mail. Podaj model urządzenia, op
 
 ## Potrzebujesz naprawy lub przeglądu urządzenia?
 
-Opisz usterkę i podaj model aparatu. Skontaktuj się z nami, aby uzyskać wstępną konsultację i omówić obsługę.
+Opisz usterkę i podaj model aparatu. Skontaktuj się z nami, aby uzyskać wstępną konsultację i omówić obsługę. [Warunki gwarancji](https://lasertechservice.pl/warunki-gwarancji/).
 
 ### Telefon
 

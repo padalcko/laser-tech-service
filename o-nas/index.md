@@ -274,7 +274,7 @@ Polska
 [+48 790 402 597](tel:+48790402597)
 [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
-Czas trwania i warunki gwarancji zależą od rodzaju naprawy oraz uzgodnionych warunków.
+Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gwarancji](https://lasertechservice.pl/warunki-gwarancji/)
 
 ## Usługi serwisowe
 

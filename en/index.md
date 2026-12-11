@@ -104,7 +104,7 @@ We specialise in **diode laser repair.** We work with aesthetic clinics, beauty 
 
 - [Post-warranty servicing](https://lasertechservice.pl/en/services/post-warranty-equipment-service/)
 
-**We service equipment from many manufacturers.** We offer on-site visits and a warranty on the work carried out.
+**We service equipment from many manufacturers.** We offer on-site visits and a warranty on the work carried out. [Warranty Terms](https://lasertechservice.pl/en/warranty-terms/).
 
 We serve clients across Poland, including Wrocław, Warsaw, Kraków, Poznań, Gdańsk, Katowice, Opole and Łódź.
 
@@ -122,7 +122,7 @@ Most repairs are completed within 1–3 working days. More complex faults may ta
 
 ### Do you provide a warranty on repairs?
 
-Yes. Every repair is covered by a warranty. The warranty is 3 months on work, 6 months on repairs involving replacement parts and 12 months on new laser diodes.
+Warranty periods are 3, 6 or 12 months depending on the repair, part source and work performed. See [Warranty Terms](https://lasertechservice.pl/en/warranty-terms/) for details.
 
 ### How do I request equipment servicing?
 

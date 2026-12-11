@@ -12,7 +12,7 @@
 
 Дата публикации: 2026-11-21
 
-Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "Aragon"}
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "Aragon", "equipment_type": "Diode laser"}
 
 ![Манипула и экран лазера Aragon Beauty Planet во время обслуживания](https://lasertechservice.pl/img/realizacje/aragon-wroclaw/laser-aragon-beauty-planet-diagnostyka.webp)
 

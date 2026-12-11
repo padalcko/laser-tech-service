@@ -104,7 +104,7 @@ Specjalizujemy się w **naprawie laserów diodowych.** Obsługujemy kliniki kosm
 
 - [Serwis pogwarancyjny](https://lasertechservice.pl/uslugi/serwis-pogwarancyjny/)
 
-**Serwisujemy urządzenia wielu producentów.** Oferujemy dojazd do klienta oraz gwarancję na wykonane usługi.
+**Serwisujemy urządzenia wielu producentów.** Oferujemy dojazd do klienta oraz gwarancję na wykonane usługi. [Warunki gwarancji](https://lasertechservice.pl/warunki-gwarancji/).
 
 Obsługujemy klientów z całej Polski, między innymi z Wrocławia, Warszawy, Krakowa, Poznania, Gdańska, Katowic, Opola i Łodzi.
 
@@ -122,7 +122,7 @@ Większość napraw wykonujemy w ciągu 1–3 dni roboczych. W przypadku bardzie
 
 ### Czy oferujecie gwarancję na naprawę?
 
-Tak. Każda naprawa objęta jest gwarancją. Czas jej trwania zależy od rodzaju urządzenia i zakresu wykonanej usługi – standardowo od 3 do 6 miesięcy.
+Okres gwarancji wynosi 3, 6 lub 12 miesięcy zależnie od rodzaju naprawy, pochodzenia części i zakresu prac. Szczegóły: [Warunki gwarancji](https://lasertechservice.pl/warunki-gwarancji/).
 
 ### Jak mogę zgłosić urządzenie do serwisu?
 

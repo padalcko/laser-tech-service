@@ -46,9 +46,11 @@ def main():
     # The shared chat uses the same published contact routes as navigation.
     contact = next(g for g in registry['pages'] if g['type'] == 'contact')
     routes = dict(locales.published(contact))
+    warranty = next(g for g in registry['pages'] if g['type'] == 'warranty-policy')
+    warranty_routes = dict(locales.published(warranty))
     client = locales.ROOT / 'js/lazar-ai.js'
     source = client.read_text()
-    block = '// BEGIN LAZAR CONTACT ROUTES\n  const contactRoutes = ' + json.dumps(routes, ensure_ascii=False) + ';\n  // END LAZAR CONTACT ROUTES'
+    block = '// BEGIN LAZAR CONTACT ROUTES\n  const contactRoutes = ' + json.dumps(routes, ensure_ascii=False) + ';\n  const warrantyPolicyRoutes = ' + json.dumps(warranty_routes, ensure_ascii=False) + ';\n  // END LAZAR CONTACT ROUTES'
     updated, count = re.subn(r'// BEGIN LAZAR CONTACT ROUTES.*?// END LAZAR CONTACT ROUTES', lambda _: block, source, flags=re.S)
     assert count == 1, 'Expected one generated Lazar contact-route block'
     if source != updated:

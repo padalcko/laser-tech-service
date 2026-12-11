@@ -110,7 +110,7 @@ Specjalizujemy się w **naprawie laserów diodowych.** Obsługujemy kliniki kosm
 
 - [Serwis pogwarancyjny](https://lasertechservice.pl/uslugi/serwis-pogwarancyjny/)
 
-**Serwisujemy urządzenia wielu producentów.** Oferujemy dojazd do klienta oraz gwarancję na wykonane usługi.
+**Serwisujemy urządzenia wielu producentów.** Oferujemy dojazd do klienta oraz gwarancję na wykonane usługi. [Warunki gwarancji](https://lasertechservice.pl/warunki-gwarancji/).
 
 Obsługujemy klientów z całej Polski, między innymi z Wrocławia, Warszawy, Krakowa, Poznania, Gdańska, Katowic, Opola i Łodzi.
 
@@ -128,7 +128,7 @@ Większość napraw wykonujemy w ciągu 1–3 dni roboczych. W przypadku bardzie
 
 ##### Czy oferujecie gwarancję na naprawę?
 
-Tak. Każda naprawa objęta jest gwarancją. Czas jej trwania zależy od rodzaju urządzenia i zakresu wykonanej usługi – standardowo od 3 do 6 miesięcy.
+Okres gwarancji wynosi 3, 6 lub 12 miesięcy zależnie od rodzaju naprawy, pochodzenia części i zakresu prac. Szczegóły: [Warunki gwarancji](https://lasertechservice.pl/warunki-gwarancji/).
 
 ##### Jak mogę zgłosić urządzenie do serwisu?
 
@@ -329,7 +329,7 @@ We specialise in **diode laser repair.** We work with aesthetic clinics, beauty 
 
 - [Post-warranty servicing](https://lasertechservice.pl/en/services/post-warranty-equipment-service/)
 
-**We service equipment from many manufacturers.** We offer on-site visits and a warranty on the work carried out.
+**We service equipment from many manufacturers.** We offer on-site visits and a warranty on the work carried out. [Warranty Terms](https://lasertechservice.pl/en/warranty-terms/).
 
 We serve clients across Poland, including Wrocław, Warsaw, Kraków, Poznań, Gdańsk, Katowice, Opole and Łódź.
 
@@ -347,7 +347,7 @@ Most repairs are completed within 1–3 working days. More complex faults may ta
 
 ##### Do you provide a warranty on repairs?
 
-Yes. Every repair is covered by a warranty. The warranty is 3 months on work, 6 months on repairs involving replacement parts and 12 months on new laser diodes.
+Warranty periods are 3, 6 or 12 months depending on the repair, part source and work performed. See [Warranty Terms](https://lasertechservice.pl/en/warranty-terms/) for details.
 
 ##### How do I request equipment servicing?
 
@@ -718,7 +718,7 @@ Poland
 [+48 790 402 597](tel:+48790402597)
 [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
-Warranty duration and conditions depend on the type of repair and the agreed terms.
+Warranty terms depend on the work and parts involved. [Warranty Terms](https://lasertechservice.pl/en/warranty-terms/)
 
 #### Service offerings
 
@@ -1013,7 +1013,7 @@ Polska
 [+48 790 402 597](tel:+48790402597)
 [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
-Czas trwania i warunki gwarancji zależą od rodzaju naprawy oraz uzgodnionych warunków.
+Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gwarancji](https://lasertechservice.pl/warunki-gwarancji/)
 
 #### Usługi serwisowe
 
@@ -1138,7 +1138,7 @@ Laser Tech Service
 
 - [Послегарантийный сервис](https://lasertechservice.pl/ru/uslugi/poslegarantiynoe-obsluzhivanie/)
 
-**Обслуживаем оборудование разных производителей.** Возможен выезд к клиенту. На выполненные работы предоставляется гарантия.
+**Обслуживаем оборудование разных производителей.** Возможен выезд к клиенту. На выполненные работы предоставляется гарантия. [Условия гарантии](https://lasertechservice.pl/ru/warunki-gwarancji/).
 
 Работаем с клиентами по всей Польше: Вроцлав, Варшава, Краков, Познань, Гданьск, Катовице, Ополе, Лодзь и другие города.
 
@@ -1156,7 +1156,7 @@ Laser Tech Service
 
 ##### Предоставляете ли вы гарантию на ремонт?
 
-Да. На выполненные работы предоставляется гарантия. Её срок зависит от типа устройства и объёма ремонта — обычно от 3 до 6 месяцев.
+Срок гарантии составляет 3, 6 или 12 месяцев в зависимости от вида ремонта, источника деталей и объёма работ. Подробности: [Условия гарантии](https://lasertechservice.pl/ru/warunki-gwarancji/).
 
 ##### Как передать устройство в сервис?
 
@@ -1527,7 +1527,7 @@ Polska
 [+48 790 402 597](tel:+48790402597)
 [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
-Срок и условия гарантии зависят от вида ремонта и согласованных условий.
+Подробные условия гарантии зависят от объёма работ и деталей. [Условия гарантии](https://lasertechservice.pl/ru/warunki-gwarancji/)
 
 #### Услуги сервиса
 
@@ -1730,7 +1730,7 @@ Call us, contact us on WhatsApp or send an email. Include the equipment model, d
 
 #### Does your equipment need repair or inspection?
 
-Describe the fault and tell us the equipment model. Contact us for an initial consultation and to discuss servicing.
+Describe the fault and tell us the equipment model. Contact us for an initial consultation and to discuss servicing. [Warranty Terms](https://lasertechservice.pl/en/warranty-terms/).
 
 ##### Phone
 
@@ -5529,7 +5529,7 @@ lok. 320
 
 #### Нужен ремонт или техническое обслуживание оборудования?
 
-Опишите неисправность и укажите модель аппарата. Свяжитесь с нами для предварительной консультации и обсуждения обслуживания.
+Опишите неисправность и укажите модель аппарата. Свяжитесь с нами для предварительной консультации и обсуждения обслуживания. [Условия гарантии](https://lasertechservice.pl/ru/warunki-gwarancji/).
 
 ##### Телефон
 
@@ -9176,7 +9176,7 @@ Zadzwoń, napisz przez WhatsApp albo wyślij e-mail. Podaj model urządzenia, op
 
 #### Potrzebujesz naprawy lub przeglądu urządzenia?
 
-Opisz usterkę i podaj model aparatu. Skontaktuj się z nami, aby uzyskać wstępną konsultację i omówić obsługę.
+Opisz usterkę i podaj model aparatu. Skontaktuj się z nami, aby uzyskać wstępną konsultację i omówić obsługę. [Warunki gwarancji](https://lasertechservice.pl/warunki-gwarancji/).
 
 ##### Telefon
 
@@ -13229,7 +13229,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-09-19
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "3000 NAIN"}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "3000 NAIN", "equipment_type": "Laser equipment"}
 
 3000 NAIN
 
@@ -13358,7 +13358,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/serwis-l
 
 Publication date: 2026-11-05
 
-Case facts: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "HS-A0406"}
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "HS-A0406", "equipment_type": "Diode laser"}
 
 ![Diode laser with a screen, handpiece and hose on a trolley](https://lasertechservice.pl/img/realizacje/diode-808-warsaw/laser-diodowy-808nm-serwis-warszawa.webp)
 
@@ -13514,7 +13514,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/serwis-l
 
 Publication date: 2026-12-07
 
-Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Adonyss FG2000B"}
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Adonyss", "model": "Adonyss FG2000B", "equipment_type": "Diode laser"}
 
 Adonyss FG2000B · Diode laser · Bielsko-Biała
 
@@ -13628,7 +13628,7 @@ Author: Oleksandr Padalko
 
 Publication date: 2026-12-10
 
-Case facts: {"country_code": "PL", "service_type": "onsite", "status": "declined", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": null, "warranty_status": "not_applicable", "price_pln": 600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "declined", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": null, "warranty_status": "not_applicable", "price_pln": 600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "IPL / E-Light equipment"}
 
 Not every service visit ends with equipment repair.
 
@@ -13782,7 +13782,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-09-11
 
-Case facts: {"country_code": "DE", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Alma", "model": "Accent"}
+Case facts: {"country_code": "DE", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Alma", "model": "Accent", "equipment_type": "RF aesthetic system"}
 
 Alma Accent · RFD 1200 · RF
 
@@ -13922,7 +13922,7 @@ Author: Oleksandr Padalko
 
 Publication date: 2026-11-21
 
-Case facts: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "Aragon"}
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "Aragon", "equipment_type": "Diode laser"}
 
 ![Aragon Beauty Planet laser handpiece and display during servicing](https://lasertechservice.pl/img/realizacje/aragon-wroclaw/laser-aragon-beauty-planet-diagnostyka.webp)
 
@@ -14023,7 +14023,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-09-30
 
-Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "3D Contour"}
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "3D Contour", "equipment_type": "RF / vacuum aesthetic system"}
 
 Beauty Planet 3D Contour · Tiamo studio · Wrocław
 
@@ -14107,7 +14107,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-09-14
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "3D Contour"}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "3D Contour", "equipment_type": "RF / vacuum aesthetic system"}
 
 Beauty Planet 3D Contour
 
@@ -14251,7 +14251,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/wymiana-
 
 Publication date: 2026-10-26
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 A laser handpiece with a burned-out laser diode was brought to Laser Tech Service for repair. The damaged diode had caused the handpiece to stop working.
 
@@ -14320,7 +14320,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-09-07
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Cavi Shape Advanced"}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Cavi Shape Advanced", "equipment_type": "Multifunction body-contouring equipment"}
 
 Cavi Shape Advanced
 
@@ -14501,7 +14501,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-
 
 Publication date: 2026-12-07
 
-Case facts: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1000, "price_basis": "documented_price", "parts_included": false, "travel_included": false, "brand": null, "model": "NBio B Class"}
+Case facts: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1000, "price_basis": "documented_price", "parts_included": false, "travel_included": false, "brand": "NBio", "model": "NBio B Class", "equipment_type": "Class B autoclave"}
 
 NBio B Class autoclave · Laser Tech Service, Wrocław, Poland
 
@@ -14652,7 +14652,7 @@ Author: Vadym Donchak
 
 Publication date: 2026-12-10
 
-Case facts: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-10", "duration_minutes": null, "duration_days": 1, "duration_basis": "documented", "warranty_months": 12, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-10", "duration_minutes": null, "duration_days": 1, "duration_basis": "documented", "warranty_months": 12, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 Diode laser handpiece · Wrocław
 
@@ -14804,7 +14804,7 @@ Author: Dmitry Zaitsev
 
 Publication date: 2026-11-30
 
-Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": 150, "duration_days": null, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": 150, "duration_days": null, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 diode hair removal laser
 
@@ -14942,7 +14942,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-09-03
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 Diode laser for hair removal
 
@@ -15148,7 +15148,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-09-11
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 Diode laser for hair removal
 
@@ -15312,7 +15312,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/przegrze
 
 Publication date: 2026-10-28
 
-Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 808 nm diode laser
 
@@ -15390,7 +15390,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-
 
 Publication date: 2026-12-07
 
-Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "ML-Photo flash equipment"}
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "ML-Photo flash equipment", "equipment_type": "Diode laser"}
 
 ML 755/808/1064 nm diode laser
 
@@ -15523,7 +15523,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-
 
 Publication date: 2026-11-20
 
-Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 A diode hair removal laser at a beauty salon in Zielona Góra stopped operating because of a cooling system monitoring fault. During an on-site inspection, Laser Tech Service technicians identified a defective water flow sensor.
 
@@ -15643,7 +15643,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-11-10
 
-Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 Laser Tech Service recently completed another on-site service visit for our long-standing client, PURE STUDIO in Wrocław. The work included replacing the laser handpiece housing and control button, cleaning internal components and optical surfaces, resealing the handpiece, servicing the diode module and verifying laser output parameters.
 
@@ -15764,7 +15764,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-
 
 Publication date: 2026-11-02
 
-Case facts: {"country_code": "CZ", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Unique Light System", "model": "E808"}
+Case facts: {"country_code": "CZ", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Unique Light System", "model": "E808", "equipment_type": "IPL / E-Light equipment"}
 
 Unique Light System E808
 
@@ -15862,7 +15862,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-
 
 Publication date: 2026-12-02
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "E-Light 10 / HW-IPL-B3"}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "E-Light 10 / HW-IPL-B3", "equipment_type": "IPL / E-Light equipment"}
 
 E-Light 10 · HW-IPL-B3 · IPL + RF · Wrocław
 
@@ -15948,7 +15948,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-09-12
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1000, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTELASE", "model": "POWER P-808L"}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1000, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTELASE", "model": "POWER P-808L", "equipment_type": "Diode laser"}
 
 ESTELASE POWER · P-808L · diode laser for hair removal
 
@@ -16068,7 +16068,7 @@ Author: Dmitry Zaytsev
 
 Publication date: 2026-12-10
 
-Case facts: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-10", "duration_minutes": null, "duration_days": 1, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTETECH / ARAGON PLUS", "model": null}
+Case facts: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-10", "duration_minutes": null, "duration_days": 1, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTETECH / ARAGON PLUS", "model": null, "equipment_type": "Diode laser"}
 
 ESTETECH / ARAGON PLUS · Wrocław
 
@@ -16272,7 +16272,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-10-15
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTETECH", "model": null}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTETECH", "model": null, "equipment_type": "Aesthetic equipment"}
 
 ESTETECH
 
@@ -16373,7 +16373,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-10-05
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 12, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 12, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 A small seal with major consequences: after the owner replaced a seal, coolant entered the diode module. The repair in Poznań required replacement of one of the device’s most expensive components.
 
@@ -16445,7 +16445,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-10-01
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "GME", "model": "ExSys 308"}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "GME", "model": "ExSys 308", "equipment_type": "308 nm laser equipment"}
 
 GME ExSys 308 · German Medical Engineering
 
@@ -16547,7 +16547,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-10-09
 
-Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Hair-removal laser"}
 
 hair removal laser
 
@@ -16615,7 +16615,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-
 
 Publication date: 2026-11-02
 
-Case facts: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "service_city": "Wrocław"}
+Case facts: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "service_city": "Wrocław", "equipment_type": "Aesthetic laser equipment"}
 
 Cosmetic device
 
@@ -16716,7 +16716,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-09-04
 
-Case facts: {"country_code": "DE", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "KIMED", "model": "K1-W1601"}
+Case facts: {"country_code": "DE", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "KIMED", "model": "K1-W1601", "equipment_type": "HIFU equipment"}
 
 KIMED K1-W1601 · HIFU
 
@@ -16901,7 +16901,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/wymiana-
 
 Publication date: 2026-10-12
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Laser equipment"}
 
 Aesthetic laser device · Wrocław
 
@@ -16997,7 +16997,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-
 
 Publication date: 2026-10-27
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Lumenis", "model": "LightSheer DESIRE"}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Lumenis", "model": "LightSheer DESIRE", "equipment_type": "Diode laser"}
 
 Lumenis LightSheer DESIRE
 
@@ -17095,7 +17095,7 @@ Author: Oleksandr Padalko
 
 Publication date: 2026-11-25
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "LONGER", "model": null}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "LONGER", "model": null, "equipment_type": "Laser plotter"}
 
 ![LONGER CNC laser engraver during calibration at Laser Tech Service](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-engraver-calibration.webp)
 
@@ -17183,7 +17183,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-
 
 Publication date: 2026-10-14
 
-Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Lumenis", "model": "LightSheer DESIRE"}
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Lumenis", "model": "LightSheer DESIRE", "equipment_type": "Diode laser"}
 
 Lumenis LightSheer DESIRE
 
@@ -17304,7 +17304,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-
 
 Publication date: 2026-12-08
 
-Case facts: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-08", "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Very Beauty", "model": "LUMENIX PRO P-808"}
+Case facts: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-08", "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Very Beauty", "model": "LUMENIX PRO P-808", "equipment_type": "Diode laser"}
 
 A LUMENIX PRO diode laser branded Very Beauty was delivered to the Laser Tech Service workshop in Wrocław. The device failed to start correctly, preventing the client from performing laser hair removal treatments.
 
@@ -17396,7 +17396,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/serwis-l
 
 Publication date: 2026-12-07
 
-Case facts: {"country_code": "CZ", "service_type": "warranty", "status": "maintenance", "completion_date": "2026-12-05", "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "warranty_service", "price_pln": 0, "price_basis": "warranty_service", "parts_included": false, "travel_included": false, "brand": "ALIS TECH", "model": "LUMOS"}
+Case facts: {"country_code": "CZ", "service_type": "warranty", "status": "maintenance", "completion_date": "2026-12-05", "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "warranty_service", "price_pln": 0, "price_basis": "warranty_service", "parts_included": false, "travel_included": false, "brand": "ALIS TECH", "model": "LUMOS", "equipment_type": "Diode laser"}
 
 LUMOS · ALIS TECH · Mladá Boleslav
 
@@ -17472,7 +17472,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-09-07
 
-Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "RF / vacuum aesthetic system"}
 
 Multipolar RF
 
@@ -17620,7 +17620,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-08-27
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Nd:YAG laser"}
 
 ML-ND YAG LASER A1
 
@@ -17772,7 +17772,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-08-27
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "NUBWAY", "model": "NBW-VSIII"}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "NUBWAY", "model": "NBW-VSIII", "equipment_type": "RF / vacuum aesthetic system"}
 
 NUBWAY NBW-VSIII 5D
 
@@ -17950,7 +17950,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/nubway-n
 
 Publication date: 2026-11-03
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "NUBWAY", "model": "NBW-VSIII"}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "NUBWAY", "model": "NBW-VSIII", "equipment_type": "RF / vacuum aesthetic system"}
 
 ![NUBWAY NBW-VSIII with Body Space branding and a technician during the service visit](https://lasertechservice.pl/img/realizacje/nubway-vacuum-valve/nubway-nbw-vsiii-urzadzenie-body-space.webp)
 
@@ -18057,7 +18057,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/przegrze
 
 Publication date: 2026-10-29
 
-Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Laser equipment"}
 
 Laser hair removal device
 
@@ -18135,7 +18135,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/wymiana-
 
 Publication date: 2026-10-19
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Nd:YAG laser"}
 
 Two independent faults in one device: Peltier module replacement, Nd:YAG handpiece repair and calibration. Work carried out by Laser Tech Service.
 
@@ -18272,7 +18272,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-09-30
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "LSO Medical", "model": "Pharaon 1470"}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "LSO Medical", "model": "Pharaon 1470", "equipment_type": "1470 nm medical laser"}
 
 Pharaon 1470 · LSO Medical · Denica · Wrocław
 
@@ -18362,7 +18362,7 @@ Author: Oleksandr Padalko
 
 Publication date: 2026-11-25
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Primelase HR Excellence"}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Primelase HR Excellence", "equipment_type": "Diode laser"}
 
 2026-11-25
 
@@ -18501,7 +18501,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-10-09
 
-Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1000, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1000, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "RSL massage equipment"}
 
 RSL repair · Warsaw
 
@@ -18575,7 +18575,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/serwis-l
 
 Publication date: 2026-10-27
 
-Case facts: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Sapphire"}
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Sapphire", "equipment_type": "Laser equipment"}
 
 Sapphire
 
@@ -18675,7 +18675,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/smartpul
 
 Publication date: 2026-11-06
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "smartPULS IPL"}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "smartPULS IPL", "equipment_type": "IPL / E-Light equipment"}
 
 Professional IPL equipment diagnostics and repair | Świdnica, Lower Silesia
 
@@ -18769,7 +18769,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-10-06
 
-Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "CO₂ laser"}
 
 CO₂ device · Poznań
 
@@ -18866,7 +18866,7 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-09-30
 
-Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "3D Contour"}
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "3D Contour", "equipment_type": "RF / vacuum aesthetic system"}
 
 Beauty Planet 3D Contour · studio Tiamo · Wrocław
 
@@ -18950,7 +18950,7 @@ Autor: Oleksandr Padalko
 
 Data publikacji: 2026-11-25
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "LONGER", "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "LONGER", "model": null, "equipment_type": "Laser plotter"}
 
 ![Ploter laserowy CNC LONGER podczas kalibracji w Laser Tech Service](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-engraver-calibration.webp)
 
@@ -19040,7 +19040,7 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-09-19
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "3000 NAIN"}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "3000 NAIN", "equipment_type": "Laser equipment"}
 
 3000 NAIN
 
@@ -19171,7 +19171,7 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-09-11
 
-Dane realizacji: {"country_code": "DE", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Alma", "model": "Accent"}
+Dane realizacji: {"country_code": "DE", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Alma", "model": "Accent", "equipment_type": "RF aesthetic system"}
 
 Alma Accent · RFD 1200 · RF
 
@@ -19309,7 +19309,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-12-07
 
-Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1000, "price_basis": "documented_price", "parts_included": false, "travel_included": false, "brand": null, "model": "NBio B Class"}
+Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1000, "price_basis": "documented_price", "parts_included": false, "travel_included": false, "brand": "NBio", "model": "NBio B Class", "equipment_type": "Class B autoclave"}
 
 Autoklaw NBio B Class · Wrocław – Laser Tech Service
 
@@ -19454,7 +19454,7 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-09-14
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "3D Contour"}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "3D Contour", "equipment_type": "RF / vacuum aesthetic system"}
 
 Beauty Planet 3D Contour
 
@@ -19598,7 +19598,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-10-27
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Lumenis", "model": "LightSheer DESIRE"}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Lumenis", "model": "LightSheer DESIRE", "equipment_type": "Diode laser"}
 
 Lumenis LightSheer DESIRE
 
@@ -19696,7 +19696,7 @@ Autor: Dmitrij Zajcew
 
 Data publikacji: 2026-11-30
 
-Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": 150, "duration_days": null, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": 150, "duration_days": null, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 laser diodowy do depilacji
 
@@ -19832,7 +19832,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-12-02
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "E-Light 10 / HW-IPL-B3"}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "E-Light 10 / HW-IPL-B3", "equipment_type": "IPL / E-Light equipment"}
 
 E-Light 10 · HW-IPL-B3 · IPL + RF · Wrocław
 
@@ -19916,7 +19916,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-11-20
 
-Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 Laser diodowy w salonie kosmetologicznym w Zielonej Górze przestał pracować. Problem dotyczył układu chłodzenia, jednak jego przyczyną nie była potwierdzona awaria pompy ani samego modułu laserowego. Podczas diagnostyki technicy Laser Tech Service wykryli uszkodzony czujnik przepływu wody.
 
@@ -20032,7 +20032,7 @@ Autor: Dmitrij Zajcew
 
 Data publikacji: 2026-12-10
 
-Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-10", "duration_minutes": null, "duration_days": 1, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTETECH / ARAGON PLUS", "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-10", "duration_minutes": null, "duration_days": 1, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTETECH / ARAGON PLUS", "model": null, "equipment_type": "Diode laser"}
 
 ESTETECH / ARAGON PLUS · Wrocław
 
@@ -20230,7 +20230,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-10-14
 
-Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Lumenis", "model": "LightSheer DESIRE"}
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Lumenis", "model": "LightSheer DESIRE", "equipment_type": "Diode laser"}
 
 Lumenis LightSheer DESIRE
 
@@ -20351,7 +20351,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-12-08
 
-Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-08", "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Very Beauty", "model": "LUMENIX PRO P-808"}
+Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-08", "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Very Beauty", "model": "LUMENIX PRO P-808", "equipment_type": "Diode laser"}
 
 Do warsztatu Laser Tech Service we Wrocławiu dostarczono laser diodowy LUMENIX PRO marki Very Beauty. Urządzenie nie uruchamiało się prawidłowo, uniemożliwiając wykonywanie zabiegów depilacji laserowej.
 
@@ -20445,7 +20445,7 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-09-07
 
-Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "RF / vacuum aesthetic system"}
 
 Multipolar RF
 
@@ -20593,7 +20593,7 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-08-27
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "NUBWAY", "model": "NBW-VSIII"}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "NUBWAY", "model": "NBW-VSIII", "equipment_type": "RF / vacuum aesthetic system"}
 
 NUBWAY NBW-VSIII 5D
 
@@ -20771,7 +20771,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-11-02
 
-Dane realizacji: {"country_code": "CZ", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Unique Light System", "model": "E808"}
+Dane realizacji: {"country_code": "CZ", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Unique Light System", "model": "E808", "equipment_type": "IPL / E-Light equipment"}
 
 Unique Light System E808
 
@@ -20869,7 +20869,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-12-07
 
-Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "ML-Photo flash equipment"}
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "ML-Photo flash equipment", "equipment_type": "Diode laser"}
 
 Laser diodowy ML 755/808/1064 nm
 
@@ -21006,7 +21006,7 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-10-09
 
-Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1000, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1000, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "RSL massage equipment"}
 
 Naprawa RSL · Warszawa
 
@@ -21082,7 +21082,7 @@ Autor: Oleksandr Padalko
 
 Data publikacji: 2026-11-25
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Primelase HR Excellence"}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Primelase HR Excellence", "equipment_type": "Diode laser"}
 
 2026-11-25
 
@@ -21219,7 +21219,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-11-02
 
-Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "service_city": "Wrocław"}
+Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "service_city": "Wrocław", "equipment_type": "Aesthetic laser equipment"}
 
 Aparat kosmetologiczny
 
@@ -21318,7 +21318,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-11-03
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "NUBWAY", "model": "NBW-VSIII"}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "NUBWAY", "model": "NBW-VSIII", "equipment_type": "RF / vacuum aesthetic system"}
 
 ![NUBWAY NBW-VSIII z oznaczeniem Body Space i technik podczas wizyty serwisowej](https://lasertechservice.pl/img/realizacje/nubway-vacuum-valve/nubway-nbw-vsiii-urzadzenie-body-space.webp)
 
@@ -21425,7 +21425,7 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-10-06
 
-Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "CO₂ laser"}
 
 Aparat CO₂ · Poznań
 
@@ -21522,7 +21522,7 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-09-12
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1000, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTELASE", "model": "POWER P-808L"}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1000, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTELASE", "model": "POWER P-808L", "equipment_type": "Diode laser"}
 
 ESTELASE POWER · P-808L · laser diodowy do depilacji
 
@@ -21642,7 +21642,7 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-09-30
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "LSO Medical", "model": "Pharaon 1470"}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "LSO Medical", "model": "Pharaon 1470", "equipment_type": "1470 nm medical laser"}
 
 Pharaon 1470 · LSO Medical · Denica · Wrocław
 
@@ -21732,7 +21732,7 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-10-09
 
-Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Hair-removal laser"}
 
 laser do depilacji
 
@@ -21802,7 +21802,7 @@ Autor: Oleksandr Padalko
 
 Data publikacji: 2026-12-10
 
-Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "declined", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": null, "warranty_status": "not_applicable", "price_pln": 600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "declined", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": null, "warranty_status": "not_applicable", "price_pln": 600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "IPL / E-Light equipment"}
 
 Nie każda wizyta serwisowa kończy się naprawą urządzenia.
 
@@ -21964,7 +21964,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-10-29
 
-Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Laser equipment"}
 
 Laser do depilacji
 
@@ -22042,7 +22042,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-10-28
 
-Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 Laser diodowy 808 nm
 
@@ -22122,7 +22122,7 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-09-07
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Cavi Shape Advanced"}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Cavi Shape Advanced", "equipment_type": "Multifunction body-contouring equipment"}
 
 Cavi Shape Advanced
 
@@ -22305,7 +22305,7 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-09-11
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 Laser diodowy do depilacji
 
@@ -22471,7 +22471,7 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-10-01
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "GME", "model": "ExSys 308"}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "GME", "model": "ExSys 308", "equipment_type": "308 nm laser equipment"}
 
 GME ExSys 308 · German Medical Engineering
 
@@ -22573,7 +22573,7 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-09-04
 
-Dane realizacji: {"country_code": "DE", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "KIMED", "model": "K1-W1601"}
+Dane realizacji: {"country_code": "DE", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "KIMED", "model": "K1-W1601", "equipment_type": "HIFU equipment"}
 
 KIMED K1-W1601 · HIFU
 
@@ -22758,7 +22758,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-12-07
 
-Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Adonyss FG2000B"}
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Adonyss", "model": "Adonyss FG2000B", "equipment_type": "Diode laser"}
 
 Adonyss FG2000B · Laser diodowy · Bielsko-Biała
 
@@ -22872,7 +22872,7 @@ Autor: Oleksandr Padalko
 
 Data publikacji: 2026-11-21
 
-Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "Aragon"}
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "Aragon", "equipment_type": "Diode laser"}
 
 ![Głowica i ekran lasera Aragon Beauty Planet podczas serwisu](https://lasertechservice.pl/img/realizacje/aragon-wroclaw/laser-aragon-beauty-planet-diagnostyka.webp)
 
@@ -22983,7 +22983,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-11-05
 
-Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "HS-A0406"}
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "HS-A0406", "equipment_type": "Diode laser"}
 
 ![Laser diodowy z ekranem, głowicą i przewodem na wózku](https://lasertechservice.pl/img/realizacje/diode-808-warsaw/laser-diodowy-808nm-serwis-warszawa.webp)
 
@@ -23137,7 +23137,7 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-11-10
 
-Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 Kolejna wizyta serwisowa Laser Tech Service u naszego stałego klienta, PURE STUDIO we Wrocławiu. Tym razem przeprowadziliśmy wymianę obudowy i przycisku sterującego głowicy lasera diodowego, czyszczenie elementów wewnętrznych i optyki, ponowne uszczelnienie manipulatora oraz kontrolę parametrów pracy modułu laserowego.
 
@@ -23252,7 +23252,7 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-09-03
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 Laser diodowy do depilacji
 
@@ -23458,7 +23458,7 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-08-27
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Nd:YAG laser"}
 
 ML-ND YAG LASER A1
 
@@ -23608,7 +23608,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-10-27
 
-Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Sapphire"}
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Sapphire", "equipment_type": "Laser equipment"}
 
 Sapphire
 
@@ -23708,7 +23708,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-12-07
 
-Dane realizacji: {"country_code": "CZ", "service_type": "warranty", "status": "maintenance", "completion_date": "2026-12-05", "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "warranty_service", "price_pln": 0, "price_basis": "warranty_service", "parts_included": false, "travel_included": false, "brand": "ALIS TECH", "model": "LUMOS"}
+Dane realizacji: {"country_code": "CZ", "service_type": "warranty", "status": "maintenance", "completion_date": "2026-12-05", "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "warranty_service", "price_pln": 0, "price_basis": "warranty_service", "parts_included": false, "travel_included": false, "brand": "ALIS TECH", "model": "LUMOS", "equipment_type": "Diode laser"}
 
 LUMOS · ALIS TECH · Mladá Boleslav
 
@@ -23782,7 +23782,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-11-06
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "smartPULS IPL"}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "smartPULS IPL", "equipment_type": "IPL / E-Light equipment"}
 
 Serwis urządzenia kosmetologicznego smartPULS | Świdnica, Dolny Śląsk
 
@@ -23876,7 +23876,7 @@ Autor: Vadym Donchak
 
 Data publikacji: 2026-12-10
 
-Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-10", "duration_minutes": null, "duration_days": 1, "duration_basis": "documented", "warranty_months": 12, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-10", "duration_minutes": null, "duration_days": 1, "duration_basis": "documented", "warranty_months": 12, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 Głowica lasera diodowego · Wrocław
 
@@ -24032,7 +24032,7 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-10-05
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 12, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 12, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 Niewielka uszczelka, duże konsekwencje: po samodzielnej wymianie uszczelnienia płyn chłodzący dostał się do modułu diodowego. Naprawa w Poznaniu wymagała wymiany jednego z najdroższych podzespołów aparatu.
 
@@ -24104,7 +24104,7 @@ Autor: Laser Tech Service
 
 Data publikacji: 2026-10-15
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTETECH", "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTETECH", "model": null, "equipment_type": "Aesthetic equipment"}
 
 ESTETECH
 
@@ -24203,7 +24203,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-10-19
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Nd:YAG laser"}
 
 Dwie niezależne usterki jednego aparatu: wymiana modułu Peltiera, naprawa głowicy Nd:YAG i kalibracja. Przebieg prac Laser Tech Service.
 
@@ -24338,7 +24338,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-10-26
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 Do serwisu Laser Tech Service trafiła głowica laserowa z uszkodzoną diodą. Dioda uległa spaleniu, przez co głowica przestała działać.
 
@@ -24405,7 +24405,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacj
 
 Data publikacji: 2026-10-12
 
-Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Laser equipment"}
 
 Aparat laserowy do zabiegów estetycznych · Wrocław
 
@@ -24503,7 +24503,7 @@ Zakres diagnostyki, napraw chłodzenia i konserwacji opisujemy na stronie [serwi
 
 Дата публикации: 2026-09-30
 
-Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "3D Contour"}
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "3D Contour", "equipment_type": "RF / vacuum aesthetic system"}
 
 Beauty Planet 3D Contour · studio Tiamo · Wrocław
 
@@ -24587,7 +24587,7 @@ Beauty Planet 3D Contour в studio Tiamo во Вроцлаве включалс�
 
 Дата публикации: 2026-11-25
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "LONGER", "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "LONGER", "model": null, "equipment_type": "Laser plotter"}
 
 ![Лазерный гравер CNC LONGER во время калибровки в Laser Tech Service](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-engraver-calibration.webp)
 
@@ -24677,7 +24677,7 @@ Laser Tech Service занимается не только ремонтом ко�
 
 Дата публикации: 2026-09-19
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "3000 NAIN"}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "3000 NAIN", "equipment_type": "Laser equipment"}
 
 3000 NAIN
 
@@ -24808,7 +24808,7 @@ Laser Tech Service занимается не только ремонтом ко�
 
 Дата публикации: 2026-09-11
 
-Данные реализации: {"country_code": "DE", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Alma", "model": "Accent"}
+Данные реализации: {"country_code": "DE", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Alma", "model": "Accent", "equipment_type": "RF aesthetic system"}
 
 Alma Accent · RFD 1200 · RF
 
@@ -24948,7 +24948,7 @@ Laser Tech Service выполняет диагностику и [обслужи�
 
 Дата публикации: 2026-09-14
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "3D Contour"}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "3D Contour", "equipment_type": "RF / vacuum aesthetic system"}
 
 Beauty Planet 3D Contour
 
@@ -25094,7 +25094,7 @@ Laser Tech Service выполняет диагностику и ремонт п�
 
 Дата публикации: 2026-09-07
 
-Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "RF / vacuum aesthetic system"}
 
 Multipolar RF
 
@@ -25242,7 +25242,7 @@ Laser Tech Service выполняет диагностику и ремонт п�
 
 Дата публикации: 2026-08-27
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "NUBWAY", "model": "NBW-VSIII"}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "NUBWAY", "model": "NBW-VSIII", "equipment_type": "RF / vacuum aesthetic system"}
 
 NUBWAY NBW-VSIII 5D
 
@@ -25422,7 +25422,7 @@ Laser Tech Service выполняет диагностику и ремонт п�
 
 Дата публикации: 2026-10-09
 
-Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1000, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1000, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "RSL massage equipment"}
 
 Ремонт RSL · Варшава
 
@@ -25496,7 +25496,7 @@ Laser Tech Service выполнил **срочный выезд к клиент�
 
 Дата публикации: 2026-11-03
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "NUBWAY", "model": "NBW-VSIII"}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "NUBWAY", "model": "NBW-VSIII", "equipment_type": "RF / vacuum aesthetic system"}
 
 ![NUBWAY NBW-VSIII с маркировкой Body Space и мастер во время сервисного выезда](https://lasertechservice.pl/img/realizacje/nubway-vacuum-valve/nubway-nbw-vsiii-urzadzenie-body-space.webp)
 
@@ -25601,7 +25601,7 @@ service@lasertechservice.pl
 
 Дата публикации: 2026-11-05
 
-Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "HS-A0406"}
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "HS-A0406", "equipment_type": "Diode laser"}
 
 ![Диодный лазер с экраном, манипулой и шлангом на тележке](https://lasertechservice.pl/img/realizacje/diode-808-warsaw/laser-diodowy-808nm-serwis-warszawa.webp)
 
@@ -25759,7 +25759,7 @@ Laser Tech Service — профессиональное обслуживание
 
 Дата публикации: 2026-11-10
 
-Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 Очередной выезд специалистов Laser Tech Service к нашему постоянному клиенту — салону PURE STUDIO во Вроцлаве. В ходе обслуживания мы заменили корпус и управляющую кнопку манипулы диодного лазера, очистили внутренние компоненты и оптические элементы, выполнили герметизацию и проверили параметры лазерного излучения.
 
@@ -25878,7 +25878,7 @@ Laser Tech Service выполняет диагностику, ремонт и т
 
 Дата публикации: 2026-11-21
 
-Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "Aragon"}
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Beauty Planet", "model": "Aragon", "equipment_type": "Diode laser"}
 
 ![Манипула и экран лазера Aragon Beauty Planet во время обслуживания](https://lasertechservice.pl/img/realizacje/aragon-wroclaw/laser-aragon-beauty-planet-diagnostyka.webp)
 
@@ -25981,7 +25981,7 @@ Laser Tech Service выполняет диагностику, профилакт
 
 Дата публикации: 2026-10-28
 
-Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 Диодный лазер 808 нм
 
@@ -26059,7 +26059,7 @@ Laser Tech Service выполняет обслуживание и ремонт �
 
 Дата публикации: 2026-10-29
 
-Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Laser equipment"}
 
 Лазер для эпиляции
 
@@ -26139,7 +26139,7 @@ Laser Tech Service выполняет диагностику, обслужива
 
 Дата публикации: 2026-10-06
 
-Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "CO₂ laser"}
 
 CO₂-аппарат · Познань
 
@@ -26236,7 +26236,7 @@ Laser Tech Service выполняет [сервис и диагностика CO
 
 Дата публикации: 2026-09-12
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1000, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTELASE", "model": "POWER P-808L"}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1000, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTELASE", "model": "POWER P-808L", "equipment_type": "Diode laser"}
 
 ESTELASE POWER · P-808L · диодный лазер для эпиляции
 
@@ -26356,7 +26356,7 @@ Laser Tech Service выполняет технические осмотры, п�
 
 Дата публикации: 2026-09-30
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "LSO Medical", "model": "Pharaon 1470"}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "LSO Medical", "model": "Pharaon 1470", "equipment_type": "1470 nm medical laser"}
 
 Pharaon 1470 · LSO Medical · Denica · Wrocław
 
@@ -26446,7 +26446,7 @@ Pharaon 1470 · LSO Medical · Denica · Wrocław
 
 Дата публикации: 2026-10-09
 
-Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Hair-removal laser"}
 
 лазер для эпиляции
 
@@ -26514,7 +26514,7 @@ Pharaon 1470 · LSO Medical · Denica · Wrocław
 
 Дата публикации: 2026-12-07
 
-Данные реализации: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1000, "price_basis": "documented_price", "parts_included": false, "travel_included": false, "brand": null, "model": "NBio B Class"}
+Данные реализации: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1000, "price_basis": "documented_price", "parts_included": false, "travel_included": false, "brand": "NBio", "model": "NBio B Class", "equipment_type": "Class B autoclave"}
 
 Автоклав NBio B Class · Вроцлав — Laser Tech Service
 
@@ -26661,7 +26661,7 @@ Pharaon 1470 · LSO Medical · Denica · Wrocław
 
 Дата публикации: 2026-11-20
 
-Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 В салоне лазерной косметологии в Зелёна-Гуре перестал работать диодный лазер. Аппарат не переходил в рабочий режим из-за проблемы с контролем системы охлаждения. Во время диагностики специалисты Laser Tech Service обнаружили неисправный датчик потока воды.
 
@@ -26783,7 +26783,7 @@ Pharaon 1470 · LSO Medical · Denica · Wrocław
 
 Дата публикации: 2026-12-10
 
-Данные реализации: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-10", "duration_minutes": null, "duration_days": 1, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTETECH / ARAGON PLUS", "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-10", "duration_minutes": null, "duration_days": 1, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTETECH / ARAGON PLUS", "model": null, "equipment_type": "Diode laser"}
 
 ESTETECH / ARAGON PLUS · Вроцлав
 
@@ -26985,7 +26985,7 @@ Laser Tech Service выполняет профессиональную [диаг
 
 Дата публикации: 2026-12-02
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "E-Light 10 / HW-IPL-B3"}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "E-Light 10 / HW-IPL-B3", "equipment_type": "IPL / E-Light equipment"}
 
 E-Light 10 · HW-IPL-B3 · IPL + RF · Wrocław
 
@@ -27069,7 +27069,7 @@ E-Light 10 · HW-IPL-B3 · IPL + RF · Wrocław
 
 Дата публикации: 2026-12-07
 
-Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Adonyss FG2000B"}
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Adonyss", "model": "Adonyss FG2000B", "equipment_type": "Diode laser"}
 
 Adonyss FG2000B · Диодный лазер · Бельско-Бяла
 
@@ -27181,7 +27181,7 @@ Adonyss FG2000B · Диодный лазер · Бельско-Бяла
 
 Дата публикации: 2026-10-14
 
-Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Lumenis", "model": "LightSheer DESIRE"}
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Lumenis", "model": "LightSheer DESIRE", "equipment_type": "Diode laser"}
 
 Lumenis LightSheer DESIRE
 
@@ -27302,7 +27302,7 @@ Lumenis LightSheer DESIRE
 
 Дата публикации: 2026-12-08
 
-Данные реализации: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-08", "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Very Beauty", "model": "LUMENIX PRO P-808"}
+Данные реализации: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-08", "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Very Beauty", "model": "LUMENIX PRO P-808", "equipment_type": "Diode laser"}
 
 В мастерскую Laser Tech Service во Вроцлаве поступил диодный лазер LUMENIX PRO бренда Very Beauty. Аппарат не запускался, из-за чего клиент не мог проводить процедуры лазерной эпиляции.
 
@@ -27396,7 +27396,7 @@ Lumenis LightSheer DESIRE
 
 Дата публикации: 2026-11-30
 
-Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": 150, "duration_days": null, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": 150, "duration_days": null, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 диодный лазер для эпиляции
 
@@ -27532,7 +27532,7 @@ Laser Tech Service выполняет диагностику, ремонт и в
 
 Дата публикации: 2026-10-27
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Lumenis", "model": "LightSheer DESIRE"}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Lumenis", "model": "LightSheer DESIRE", "equipment_type": "Diode laser"}
 
 Lumenis LightSheer DESIRE
 
@@ -27628,7 +27628,7 @@ Lumenis LightSheer DESIRE имеет компактную внутреннюю �
 
 Дата публикации: 2026-12-07
 
-Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "ML-Photo flash equipment"}
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "ML-Photo flash equipment", "equipment_type": "Diode laser"}
 
 Диодный лазер ML 755/808/1064 нм
 
@@ -27761,7 +27761,7 @@ LEDVANCE DR P 200W
 
 Дата публикации: 2026-11-02
 
-Данные реализации: {"country_code": "CZ", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Unique Light System", "model": "E808"}
+Данные реализации: {"country_code": "CZ", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "Unique Light System", "model": "E808", "equipment_type": "IPL / E-Light equipment"}
 
 Unique Light System E808
 
@@ -27859,7 +27859,7 @@ Unique Light System E808
 
 Дата публикации: 2026-11-02
 
-Данные реализации: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "service_city": "Wrocław"}
+Данные реализации: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "service_city": "Wrocław", "equipment_type": "Aesthetic laser equipment"}
 
 Косметологический аппарат
 
@@ -27960,7 +27960,7 @@ Unique Light System E808
 
 Дата публикации: 2026-11-25
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Primelase HR Excellence"}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Primelase HR Excellence", "equipment_type": "Diode laser"}
 
 2026-11-25
 
@@ -28097,7 +28097,7 @@ service@lasertechservice.pl
 
 Дата публикации: 2026-10-27
 
-Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Sapphire"}
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Sapphire", "equipment_type": "Laser equipment"}
 
 Sapphire
 
@@ -28199,7 +28199,7 @@ Sapphire
 
 Дата публикации: 2026-09-07
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Cavi Shape Advanced"}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Cavi Shape Advanced", "equipment_type": "Multifunction body-contouring equipment"}
 
 Cavi Shape Advanced
 
@@ -28382,7 +28382,7 @@ Laser Tech Service выполняет диагностику и ремонт п�
 
 Дата публикации: 2026-09-11
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 Диодный лазер для эпиляции
 
@@ -28548,7 +28548,7 @@ Laser Tech Service выполняет диагностику, ремонт и п
 
 Дата публикации: 2026-10-01
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "GME", "model": "ExSys 308"}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "GME", "model": "ExSys 308", "equipment_type": "308 nm laser equipment"}
 
 GME ExSys 308 · German Medical Engineering
 
@@ -28650,7 +28650,7 @@ GME ExSys 308 · German Medical Engineering
 
 Дата публикации: 2026-09-04
 
-Данные реализации: {"country_code": "DE", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "KIMED", "model": "K1-W1601"}
+Данные реализации: {"country_code": "DE", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "KIMED", "model": "K1-W1601", "equipment_type": "HIFU equipment"}
 
 KIMED K1-W1601 · HIFU
 
@@ -28837,7 +28837,7 @@ Laser Tech Service выполняет диагностику, ремонт и т
 
 Дата публикации: 2026-09-03
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 Диодный лазер для эпиляции
 
@@ -29043,7 +29043,7 @@ Laser Tech Service выполняет диагностику, ремонт и т
 
 Дата публикации: 2026-08-27
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Nd:YAG laser"}
 
 ML-ND YAG LASER A1
 
@@ -29193,7 +29193,7 @@ Laser Tech Service выполняет диагностику, профилакт
 
 Дата публикации: 2026-12-07
 
-Данные реализации: {"country_code": "CZ", "service_type": "warranty", "status": "maintenance", "completion_date": "2026-12-05", "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "warranty_service", "price_pln": 0, "price_basis": "warranty_service", "parts_included": false, "travel_included": false, "brand": "ALIS TECH", "model": "LUMOS"}
+Данные реализации: {"country_code": "CZ", "service_type": "warranty", "status": "maintenance", "completion_date": "2026-12-05", "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "warranty_service", "price_pln": 0, "price_basis": "warranty_service", "parts_included": false, "travel_included": false, "brand": "ALIS TECH", "model": "LUMOS", "equipment_type": "Diode laser"}
 
 LUMOS · ALIS TECH · Млада-Болеслав
 
@@ -29267,7 +29267,7 @@ LUMOS · ALIS TECH · Млада-Болеслав
 
 Дата публикации: 2026-11-06
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "smartPULS IPL"}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "smartPULS IPL", "equipment_type": "IPL / E-Light equipment"}
 
 Ремонт косметологического оборудования smartPULS | Свидница, Нижняя Силезия
 
@@ -29361,7 +29361,7 @@ Laser Tech Service обслуживает косметологические а�
 
 Дата публикации: 2026-12-10
 
-Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "declined", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": null, "warranty_status": "not_applicable", "price_pln": 600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "declined", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": null, "warranty_status": "not_applicable", "price_pln": 600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "IPL / E-Light equipment"}
 
 Не каждый выезд специалистов сервисного центра заканчивается ремонтом оборудования.
 
@@ -29515,7 +29515,7 @@ Laser Tech Service выполняет профессиональную диаг�
 
 Дата публикации: 2026-10-05
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 12, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 12, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 Небольшая прокладка стала причиной серьёзной поломки: после самостоятельной замены уплотнения охлаждающая жидкость попала в диодный модуль. При ремонте в Познани пришлось заменить один из самых дорогих узлов аппарата.
 
@@ -29587,7 +29587,7 @@ Laser Tech Service выполняет профессиональную диаг�
 
 Дата публикации: 2026-12-10
 
-Данные реализации: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-10", "duration_minutes": null, "duration_days": 1, "duration_basis": "documented", "warranty_months": 12, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-10", "duration_minutes": null, "duration_days": 1, "duration_basis": "documented", "warranty_months": 12, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 Манипула диодного лазера · Вроцлав
 
@@ -29741,7 +29741,7 @@ Laser Tech Service выполняет профессиональную диаг�
 
 Дата публикации: 2026-10-15
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTETECH", "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTETECH", "model": null, "equipment_type": "Aesthetic equipment"}
 
 ESTETECH
 
@@ -29840,7 +29840,7 @@ ESTETECH
 
 Дата публикации: 2026-10-19
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Nd:YAG laser"}
 
 Две независимые неисправности одного аппарата: замена элемента Пельтье, ремонт манипулы ND:YAG и калибровка. Работы Laser Tech Service.
 
@@ -29975,7 +29975,7 @@ ESTETECH
 
 Дата публикации: 2026-10-26
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 В сервис Laser Tech Service поступила лазерная манипула, в которой сгорел лазерный диод. Из-за неисправности диода манипула перестала работать.
 
@@ -30042,7 +30042,7 @@ ESTETECH
 
 Дата публикации: 2026-10-12
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Laser equipment"}
 
 Лазерный аппарат для эстетических процедур · Вроцлав
 
@@ -68933,6 +68933,530 @@ Wrocław
 - [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 
+## Warranty Policy
+
+### Warranty Terms and Warranty Service Policy
+
+HTML source: [Warranty Terms and Warranty Service Policy](https://lasertechservice.pl/en/warranty-terms/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/warunki-gwarancji/), [Русский](https://lasertechservice.pl/ru/warunki-gwarancji/)
+
+> Laser Tech Service warranty terms: 3 months on repairs, 6 months on customer-supplied parts installation and 12 months on new parts and complete repairs.
+
+Laser Tech Service sp. z o.o. provides diagnostic, servicing and repair work for laser, aesthetic and other specialist equipment. Warranty scope and duration depend on the service, the source and condition of parts, and how they are installed.
+
+#### At a glance
+
+##### 3 months
+
+Warranty on work without installing new parts.
+
+##### 6 months
+
+Warranty on work installing a new part supplied by the customer.
+
+##### 12 months
+
+Warranty on new parts bought from LTS and on work and parts supplied and installed by LTS.
+
+##### Individual warranty terms
+
+Terms for used parts are agreed individually.
+
+#### 1. General provisions
+
+This document sets out the general rules for the voluntary warranty provided by Laser Tech Service sp. z o.o. for servicing, repairs and supplied spare parts. The warranty covers a defined scope of work or parts under the terms agreed with the customer. It applies to work at the service centre and at the equipment location. Scope is assessed with regard to the service performed, records, equipment condition and operating conditions.
+
+#### 2. Guarantor details
+
+**Guarantor:** Laser Tech Service sp. z o.o.
+
+##### Registered office
+
+ul. Marsz. Józefa Piłsudskiego 74 lok. 320
+50-020 Wrocław
+Poland
+
+##### Service centre
+
+ul. Rybacka 7
+53-656 Wrocław
+Poland
+
+[View on Google Maps](https://www.google.com/maps/search/?api=1&query=Rybacka+7+53-656+Wroclaw)
+
+**Company registration details:** NIP: 8971959502 · KRS: 0001193879 · REGON: 542701591
+
+[Telephone: +48 790 402 597](tel:+48790402597)[WhatsApp](https://wa.me/48790402597)[Email: service@lasertechservice.pl](mailto:service@lasertechservice.pl)
+
+#### 3. Warranty on servicing work — 3 months
+
+Warranty on servicing and repair work that does not involve installing new spare parts is 3 months. It covers the proper performance of the work within the service carried out, including component repairs, refurbishment, electrical and electronic fault repair, connections and wiring, adjustment and calibration. It does not automatically cover other equipment components.
+
+#### 4. Installation of new customer-supplied parts — 6 months
+
+Where the customer supplies a new part and Laser Tech Service installs it and performs related servicing, the warranty on that work is 6 months. Examples include diode modules, pumps, power supplies, electronic modules and other components. The LTS warranty covers its own installation and service work, not defects, quality or durability of the customer’s part; any manufacturer or seller warranty remains separate. These terms do not limit liability under applicable law.
+
+#### 5. New parts purchased from Laser Tech Service — 12 months
+
+New spare parts purchased directly from Laser Tech Service carry a 12-month warranty, including where the customer installs the part or asks another provider to do so. Self-installation does not automatically void the warranty on the part. The parts warranty does not cover the quality of installation by the customer or a third party, or damage caused by incorrect installation, connection, incompatible parameters or use outside the intended purpose where that caused the damage.
+
+#### 6. Complete repair with new parts supplied — 12 months
+
+Where Laser Tech Service supplies new parts and installs them as part of the repair, the warranty is 12 months on the covered work and supplied parts. This may include diode modules, pumps and cooling components, power supplies, electronic modules, sensors, fans, vacuum-system components and other new components. The scope corresponds to the repair performed and parts supplied.
+
+#### 7. Warranty on used spare parts
+
+Warranty terms for used parts are agreed individually. Relevant factors include the part’s condition and wear, equipment condition, the original cause of failure, future operating conditions and the work performed. The period and scope should be agreed before the service or sale. Individual terms do not restrict rights under mandatory law.
+
+#### 8. Warranty periods at a glance
+
+Service typeWork warrantyParts warrantyRepair without part replacement**3 months**Not applicableInstallation of a new customer-supplied part**6 months**Does not cover customer partNew part bought from LTS without LTS installationNot applicable**12 months**New part supplied and installed by LTS**12 months****12 months**Used spare partsIndividual termsIndividual terms
+
+#### 9. Scope of warranty cover
+
+The warranty covers issues relating to the work or parts within the warranty granted. A warranty on a repaired component does not automatically cover the entire device. A further fault does not, by itself, establish a warranty claim. Assessment may require determining the cause and its connection with earlier work or a supplied part, taking account of the equipment’s actual condition and the earlier repair scope.
+
+#### 10. Records and warranty confirmation
+
+The work performed, parts used and agreed terms may be confirmed by an invoice, order confirmation, service report, customer correspondence or other agreed records. Customers are advised to keep relevant records throughout the warranty period. The absence of one particular document is not automatically grounds to refuse to accept a claim if the service or purchase can be confirmed another way.
+
+#### 11. Proper use of equipment
+
+Equipment should be used for its intended purpose, in accordance with technical documentation and advice from a Laser Tech Service specialist. Follow operating parameters, maintenance guidance and service intervals; pay attention to power supply, cooling, fluids, filters, technical conditions and error messages. Advice should reflect the equipment’s design. If concerning symptoms arise, we recommend stopping use and contacting the service team.
+
+#### 12. Circumstances that may affect warranty cover
+
+Cover may be excluded for damage connected with a breach of the warranty terms, including unauthorised interference; dismantling, repair or replacement without agreement; seal damage connected with interference or the reported fault; changes to operating parameters; use contrary to the intended purpose or technical advice; incorrect installation by the customer or a third party; continued use that contributed to damage; or failure to follow maintenance advice where it affected the fault. Each claim receives an individual technical assessment. Any refusal should take account of the breach, warranty scope and its connection with the reported issue. Correct self-installation of a new part bought from LTS does not automatically void the part warranty.
+
+#### 13. Making a warranty claim
+
+If an issue may be covered by warranty, contact Laser Tech Service. To help assess it, provide the equipment name and model, serial number if available, repair or purchase date, details of the earlier service, observed symptoms, error codes, and any available photos or recordings. We recommend agreeing next steps before attempting a repair. Missing photos or recordings are not automatically grounds to refuse to accept a claim.
+
+#### 14. Assessment of warranty claims
+
+After receiving a claim, Laser Tech Service reviews the information and determines the next steps. Depending on the issue, diagnostics of the equipment or a component may be needed to establish the nature and cause of the issue, its connection with earlier work or a supplied part, and the scope of responsibility. Confirmed warranty obligations are fulfilled within the warranty granted and applicable law. The process and any handover of equipment or parts are agreed with the customer, subject to legal and technical requirements.
+
+#### 15. Individual warranty terms
+
+In justified cases, Laser Tech Service and the customer may agree individual warranty terms, including for unusual equipment, used parts, non-standard repair scopes or special technical conditions. The agreement should specify the scope and period and comply with applicable law.
+
+#### 16. Final provisions
+
+Laser Tech Service exercises due care in diagnostics, servicing and repairs and in selecting supplied parts. This document sets out the company’s voluntary warranty terms. The warranty does not exclude, limit or suspend customer rights under mandatory law, including applicable rules on a seller’s liability for goods not conforming to the contract or statutory warranty rights. This document does not automatically amend terms agreed before the current policy was introduced. Contact Laser Tech Service where an individual technical assessment or clarification is needed.
+
+#### Frequently asked questions
+
+##### How long does a warranty on equipment repairs last?
+
+3, 6 or 12 months, depending on the repair, part source and work performed.
+
+##### What is the warranty on a repair without part replacement?
+
+3 months on the work performed.
+
+##### Will I have a warranty if I supply a new part?
+
+Yes. The Laser Tech Service installation work carries a 6-month warranty.
+
+##### Does the warranty cover a part supplied by the customer?
+
+The LTS warranty covers its installation work, not the customer-supplied part itself.
+
+##### What is the warranty on a new part bought from LTS?
+
+12 months.
+
+##### Does self-installation void the warranty on a purchased part?
+
+Not automatically. The part retains its 12-month warranty, which does not cover damage caused by incorrect installation.
+
+##### When does the warranty cover both parts and work for 12 months?
+
+When LTS supplies and installs new parts: 12 months for both categories.
+
+##### Are used spare parts covered by a warranty?
+
+Terms are agreed individually, taking account of the part, equipment and cause of failure.
+
+##### Does the warranty cover the whole device?
+
+Not automatically. It covers the repair scope and parts under the agreed terms.
+
+##### Can breaking a seal affect the warranty?
+
+It may exclude cover to the relevant extent if connected with interference or the reported fault.
+
+##### Do changes to operating parameters affect the warranty?
+
+They may be grounds for refusal if operation contrary to advice contributed to the reported fault.
+
+##### How do I make a warranty claim?
+
+Contact us by phone, WhatsApp or email with the equipment details, previous repair information and symptoms.
+
+#### Need help with a warranty claim?
+
+Contact our service centre. We can help determine the next steps and the possible scope of warranty service.
+
+[Call the service team](tel:+48790402597)[Message us on WhatsApp](https://wa.me/48790402597)[Send an email](mailto:service@lasertechservice.pl)[View on Google Maps](https://www.google.com/maps/search/?api=1&query=Rybacka+7+53-656+Wroclaw)
+
+#### Service offerings
+
+- [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
+- [Service pricing](https://lasertechservice.pl/en/pricing/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+
+### Условия гарантии и порядок гарантийного обслуживания
+
+Источник HTML: [Условия гарантии и порядок гарантийного обслуживания](https://lasertechservice.pl/ru/warunki-gwarancji/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/warunki-gwarancji/), [English](https://lasertechservice.pl/en/warranty-terms/)
+
+> Гарантия Laser Tech Service: 3 месяца на ремонт, 6 месяцев на установку деталей клиента, 12 месяцев на новые запчасти и комплексный ремонт.
+
+Laser Tech Service sp. z o.o. выполняет диагностику, обслуживание и ремонт лазерного, косметологического и другого специализированного оборудования. Срок и объём гарантии зависят от услуги, происхождения и состояния детали, а также способа её установки.
+
+#### Кратко
+
+##### 3 месяца
+
+Гарантия на работы без установки новых деталей.
+
+##### 6 месяцев
+
+Гарантия на работы по установке новой детали клиента.
+
+##### 12 месяцев
+
+Гарантия на новые детали LTS, а также на работы и детали, поставленные и установленные LTS.
+
+##### Индивидуальные условия
+
+Условия для бывших в употреблении деталей согласуются отдельно.
+
+#### 1. Общие положения
+
+Этот документ устанавливает общие правила добровольной гарантии Laser Tech Service sp. z o.o. на сервисные и ремонтные работы и поставленные запасные части. Гарантия относится к определённому объёму выполненных работ или поставленных деталей согласно согласованным с клиентом условиям. Правила применяются к услугам в сервисном центре и по месту эксплуатации оборудования. Объём ответственности оценивается с учётом вида услуги, документации, технического состояния оборудования и условий эксплуатации.
+
+#### 2. Данные гаранта
+
+**Гарант:** Laser Tech Service sp. z o.o.
+
+##### Юридический адрес
+
+ul. Marsz. Józefa Piłsudskiego 74 lok. 320
+50-020 Wrocław
+Polska
+
+##### Сервисный центр
+
+ul. Rybacka 7
+53-656 Wrocław
+Polska
+
+[Посмотреть на карте](https://www.google.com/maps/search/?api=1&query=Rybacka+7+53-656+Wroclaw)
+
+**Регистрационные данные:** NIP: 8971959502 · KRS: 0001193879 · REGON: 542701591
+
+[Телефон: +48 790 402 597](tel:+48790402597)[WhatsApp](https://wa.me/48790402597)[Электронная почта: service@lasertechservice.pl](mailto:service@lasertechservice.pl)
+
+#### 3. Гарантия на выполненные сервисные работы — 3 месяца
+
+Гарантия на выполненные сервисные и ремонтные работы без установки новых запасных частей составляет 3 месяца. Она охватывает качество работ в рамках оказанной услуги, включая ремонт узлов, восстановление элементов, устранение электрических и электронных неисправностей, ремонт соединений и проводов, регулировку и калибровку. Она автоматически не распространяется на остальные части оборудования.
+
+#### 4. Установка новых деталей, предоставленных клиентом — 6 месяцев
+
+Если клиент предоставляет новую деталь, а Laser Tech Service выполняет её установку и связанные сервисные работы, гарантия на эти работы составляет 6 месяцев. Это, в частности, диодные модули, насосы, блоки питания, электронные модули и другие узлы. Гарантия LTS покрывает качество собственных работ, но не производственные дефекты, качество или срок службы детали клиента; гарантия её производителя или продавца является отдельной. Это положение не ограничивает ответственность по применимому законодательству.
+
+#### 5. Новые детали, купленные в Laser Tech Service — 12 месяцев
+
+Новые запасные части, приобретённые непосредственно в Laser Tech Service, имеют гарантию 12 месяцев, в том числе если клиент устанавливает их самостоятельно или поручает установку другой организации. Самостоятельная установка сама по себе не приводит к автоматической утрате гарантии на деталь. Гарантия на деталь не покрывает качество установки, выполненной клиентом или третьим лицом, а также повреждения из-за неправильной установки, подключения, несоответствующих параметров или использования не по назначению, если это повлияло на повреждение.
+
+#### 6. Комплексный ремонт с поставкой новых деталей — 12 месяцев
+
+Если Laser Tech Service поставляет новые детали и выполняет их установку и ремонтные работы, гарантия на охваченные работы и поставленные детали составляет 12 месяцев. Это может относиться к диодным модулям, насосам и компонентам охлаждения, блокам питания, электронным модулям, датчикам, вентиляторам, компонентам вакуумных систем и другим новым узлам. Объём гарантии соответствует ремонту и поставленным деталям.
+
+#### 7. Гарантия на бывшие в употреблении запасные части
+
+Условия гарантии на бывшие в употреблении детали согласовываются индивидуально. Учитываются состояние и износ детали, состояние оборудования, первоначальная причина неисправности, условия дальнейшей эксплуатации и объём работ. Срок и объём следует согласовать до оказания услуги или продажи. Индивидуальные условия не ограничивают права, предусмотренные обязательными нормами закона.
+
+#### 8. Сводная таблица гарантийных сроков
+
+Вид услугиГарантия на работыГарантия на деталиРемонт без замены детали**3 месяца**Не применяетсяУстановка новой детали клиента**6 месяцев**Не распространяется на деталь клиентаПокупка новой детали LTS без установки силами LTSНе применяется**12 месяцев**Поставка и установка новой детали LTS**12 месяцев****12 месяцев**Бывшие в употреблении деталиИндивидуальные условияИндивидуальные условия
+
+#### 9. Объём гарантийной защиты
+
+Гарантия охватывает неисправности выполненных работ или поставленных деталей в пределах предоставленной гарантии. Гарантия на ремонт конкретного узла автоматически не распространяется на всё оборудование. Новая неисправность сама по себе не означает гарантийный случай. Для оценки может потребоваться установить причину и её связь с прежней услугой или деталью; учитываются фактическое состояние оборудования и объём предыдущего ремонта.
+
+#### 10. Документы и подтверждение гарантии
+
+Объём работ, использованные детали и согласованные условия могут подтверждаться счётом, подтверждением заказа, сервисным протоколом, перепиской с клиентом или другими согласованными документами. Рекомендуется сохранять документацию в течение гарантийного периода. Отсутствие одного документа не является автоматическим основанием отказать в принятии обращения, если услугу или покупку можно подтвердить иначе.
+
+#### 11. Правила надлежащей эксплуатации оборудования
+
+Оборудование следует использовать по назначению, согласно технической документации и рекомендациям специалиста. Соблюдайте рабочие параметры, правила обслуживания и сроки регламентных работ; проверяйте электропитание, охлаждение, жидкости, фильтры, технические условия и сообщения об ошибках. Рекомендации зависят от конструкции оборудования. При настораживающих симптомах рекомендуется прекратить эксплуатацию и связаться с сервисом.
+
+#### 12. Обстоятельства, которые могут повлечь утрату гарантии
+
+Защита может не распространяться на повреждения, связанные с нарушением условий: несанкционированное вмешательство; демонтаж, ремонт или замена без согласования; повреждение пломбы, связанное с вмешательством или неисправностью; изменение параметров; эксплуатация не по назначению или вопреки рекомендациям; неправильная установка клиентом или третьим лицом; продолжение эксплуатации, повлиявшее на повреждение; либо несоблюдение обслуживания, повлиявшее на неисправность. Каждое обращение проходит индивидуальную техническую оценку. При отказе учитываются характер нарушения, объём гарантии и связь с неисправностью. Правильная самостоятельная установка новой детали, купленной в LTS, не приводит к автоматической утрате гарантии на неё.
+
+#### 13. Обращение по гарантии
+
+При неисправности, которая может подпадать под гарантию, свяжитесь с Laser Tech Service. По возможности сообщите название и модель оборудования, серийный номер, если он имеется, дату ремонта или покупки, сведения о прежней услуге, описание симптомов, коды ошибок и приложите доступные фото или видео. Перед самостоятельным ремонтом рекомендуется согласовать дальнейшие действия. Отсутствие фото или видео не является автоматическим основанием отказать в принятии обращения.
+
+#### 14. Рассмотрение гарантийных обращений
+
+После получения обращения Laser Tech Service оценивает предоставленную информацию и определяет дальнейшие действия. В зависимости от ситуации может потребоваться диагностика оборудования или узла, чтобы установить характер и причину неисправности, её связь с предыдущим ремонтом или поставленной деталью и объём ответственности. Подтверждённые обязательства выполняются в соответствии с предоставленной гарантией и применимым законодательством. Порядок действий и передача оборудования или детали согласуются с клиентом с учётом закона и технических возможностей.
+
+#### 15. Индивидуальные условия гарантии
+
+В обоснованных случаях стороны могут согласовать индивидуальные условия, в частности для нестандартного оборудования, бывших в употреблении деталей, ремонта особого объёма или особых технических условий. Соглашение должно определять объём защиты и срок гарантии и соответствовать применимому законодательству.
+
+#### 16. Заключительные положения
+
+Laser Tech Service проявляет должную осмотрительность при диагностике, обслуживании и ремонте, а также при подборе поставляемых деталей. Этот документ устанавливает условия добровольной гарантии компании. Гарантия не исключает, не ограничивает и не приостанавливает права клиента по обязательным нормам закона, включая правила об ответственности продавца за несоответствие товара договору или rękojmia, если они применимы. Документ автоматически не изменяет условия, согласованные до введения текущей политики. По вопросам, требующим индивидуальной технической оценки, обратитесь в Laser Tech Service.
+
+#### Частые вопросы
+
+##### Как долго действует гарантия на ремонт оборудования?
+
+3, 6 или 12 месяцев в зависимости от вида ремонта, источника деталей и объёма работ.
+
+##### Какова гарантия на ремонт без замены деталей?
+
+3 месяца на выполненные работы.
+
+##### Будет ли гарантия, если я предоставлю свою новую деталь?
+
+Да. Гарантия на работы по установке Laser Tech Service составляет 6 месяцев.
+
+##### Распространяется ли гарантия на деталь клиента?
+
+Гарантия LTS охватывает выполненные монтажные работы, но не является гарантией на деталь клиента.
+
+##### Какова гарантия на новую деталь, купленную в LTS?
+
+12 месяцев.
+
+##### Приведёт ли самостоятельная установка к утрате гарантии?
+
+Не автоматически. На деталь действует гарантия 12 месяцев, но она не покрывает повреждения из-за неправильной установки.
+
+##### Когда гарантия охватывает и детали, и работы на 12 месяцев?
+
+Если LTS поставляет новые детали и устанавливает их: 12 месяцев на обе категории.
+
+##### Действует ли гарантия на бывшие в употреблении детали?
+
+Условия согласуются индивидуально с учётом детали, оборудования и причины неисправности.
+
+##### Распространяется ли гарантия на всё оборудование?
+
+Не автоматически. Она охватывает ремонт и детали в пределах согласованных условий.
+
+##### Может ли повреждение пломбы повлечь утрату гарантии?
+
+Оно может исключить защиту в соответствующем объёме, если связано с вмешательством или неисправностью.
+
+##### Влияет ли изменение рабочих параметров на гарантию?
+
+Это может стать основанием для отказа, если эксплуатация вопреки рекомендациям повлияла на неисправность.
+
+##### Как подать гарантийное обращение?
+
+Свяжитесь по телефону, WhatsApp или электронной почте и сообщите данные оборудования, прежнего ремонта и симптомы.
+
+#### Нужна помощь по гарантии?
+
+Свяжитесь с нашим сервисным центром. Мы поможем определить дальнейшие действия и возможный объём гарантийного обслуживания.
+
+[Позвонить в сервис](tel:+48790402597)[Написать в WhatsApp](https://wa.me/48790402597)[Отправить электронное письмо](mailto:service@lasertechservice.pl)[Посмотреть на карте](https://www.google.com/maps/search/?api=1&query=Rybacka+7+53-656+Wroclaw)
+
+#### Услуги сервиса
+
+- [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+
+### Warunki gwarancji i zasady obsługi gwarancyjnej
+
+Źródło HTML: [Warunki gwarancji i zasady obsługi gwarancyjnej](https://lasertechservice.pl/warunki-gwarancji/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/warunki-gwarancji/), [English](https://lasertechservice.pl/en/warranty-terms/)
+
+> Warunki gwarancji Laser Tech Service: 3 miesiące na naprawy, 6 miesięcy na montaż części klienta i 12 miesięcy na nowe części oraz kompleksowe naprawy.
+
+Laser Tech Service sp. z o.o. świadczy usługi diagnostyczne, serwisowe i naprawcze urządzeń laserowych, kosmetologicznych oraz innych urządzeń specjalistycznych. Zakres i okres gwarancji zależą od rodzaju usługi, pochodzenia i stanu części oraz sposobu montażu.
+
+#### W skrócie
+
+##### 3 miesiące
+
+Gwarancja na wykonane prace bez montażu nowych części.
+
+##### 6 miesięcy
+
+Gwarancja na prace przy montażu nowej części dostarczonej przez klienta.
+
+##### 12 miesięcy
+
+Gwarancja na nowe części kupione w LTS oraz prace i części dostarczone i zamontowane przez LTS.
+
+##### Warunki indywidualne
+
+Warunki dla części używanych ustalane indywidualnie.
+
+#### 1. Postanowienia ogólne
+
+Niniejszy dokument określa ogólne zasady dobrowolnej gwarancji Laser Tech Service sp. z o.o. na usługi serwisowe, naprawcze i dostarczone części zamienne. Gwarancja dotyczy określonego zakresu wykonanych prac lub części, zgodnie z warunkami uzgodnionymi z klientem. Dotyczy usług realizowanych w centrum serwisowym oraz u klienta. Zakres ocenia się z uwzględnieniem rodzaju usługi, dokumentacji, stanu urządzenia i warunków eksploatacji.
+
+#### 2. Dane gwaranta
+
+**Gwarant:** Laser Tech Service sp. z o.o.
+
+##### Adres rejestrowy
+
+ul. Marsz. Józefa Piłsudskiego 74 lok. 320
+50-020 Wrocław
+Polska
+
+##### Centrum serwisowe
+
+ul. Rybacka 7
+53-656 Wrocław
+Polska
+
+[Zobacz na mapie](https://www.google.com/maps/search/?api=1&query=Rybacka+7+53-656+Wroclaw)
+
+**Dane rejestrowe:** NIP: 8971959502 · KRS: 0001193879 · REGON: 542701591
+
+[Telefon: +48 790 402 597](tel:+48790402597)[WhatsApp](https://wa.me/48790402597)[E-mail: service@lasertechservice.pl](mailto:service@lasertechservice.pl)
+
+#### 3. Gwarancja na wykonane prace serwisowe — 3 miesiące
+
+Gwarancja na wykonane prace serwisowe i naprawcze bez montażu nowych części zamiennych wynosi 3 miesiące. Obejmuje prawidłowość czynności w zakresie zrealizowanej usługi, w tym naprawę podzespołów, regenerację, usuwanie usterek elektrycznych i elektronicznych, naprawę połączeń i przewodów, regulację i kalibrację. Nie obejmuje automatycznie pozostałych elementów urządzenia.
+
+#### 4. Montaż nowych części dostarczonych przez klienta — 6 miesięcy
+
+Jeżeli klient dostarcza nową część, a Laser Tech Service wykonuje jej montaż i związane prace, gwarancja na te prace wynosi 6 miesięcy. Dotyczy to między innymi modułów diodowych, pomp, zasilaczy, modułów elektronicznych i innych podzespołów. Gwarancja LTS obejmuje prawidłowość własnych prac, a nie wady, jakość ani trwałość części klienta; ewentualna gwarancja producenta lub sprzedawcy jest odrębna. Postanowienia nie ograniczają odpowiedzialności wynikającej z obowiązującego prawa.
+
+#### 5. Nowe części zakupione w Laser Tech Service — 12 miesięcy
+
+Nowe części zakupione bezpośrednio w Laser Tech Service objęte są 12-miesięczną gwarancją, także gdy klient montuje je samodzielnie lub zleca montaż innemu podmiotowi. Samodzielny montaż nie powoduje automatycznej utraty gwarancji na część. Gwarancja na część nie obejmuje jakości montażu wykonanego przez klienta lub osobę trzecią ani uszkodzeń spowodowanych nieprawidłowym montażem, podłączeniem, niezgodnymi parametrami lub użytkowaniem niezgodnym z przeznaczeniem, jeżeli miało to wpływ na uszkodzenie.
+
+#### 6. Kompleksowa naprawa z dostawą nowych części — 12 miesięcy
+
+Jeśli Laser Tech Service dostarcza nowe części i wykonuje ich montaż oraz prace naprawcze, gwarancja wynosi 12 miesięcy na objęte nią prace i dostarczone części. Może dotyczyć modułów diodowych, pomp i elementów chłodzenia, zasilaczy, modułów elektronicznych, czujników, wentylatorów, elementów podciśnienia i innych nowych podzespołów. Zakres odpowiada wykonanej naprawie i dostarczonym częściom.
+
+#### 7. Używane części zamienne
+
+Warunki gwarancji na używane części są uzgadniane indywidualnie. Uwzględnia się stan i zużycie części, stan urządzenia, pierwotną przyczynę awarii, warunki dalszej eksploatacji i zakres prac. Okres i zakres należy uzgodnić przed usługą lub sprzedażą. Indywidualne warunki nie ograniczają praw wynikających z bezwzględnie obowiązujących przepisów.
+
+#### 8. Zestawienie okresów gwarancji
+
+Rodzaj usługiGwarancja na praceGwarancja na częściNaprawa bez wymiany części**3 miesiące**Nie dotyczyMontaż nowej części dostarczonej przez klienta**6 miesięcy**Nie obejmuje części klientaZakup nowej części w LTS bez montażu przez LTSNie dotyczy**12 miesięcy**Dostawa i montaż nowej części przez LTS**12 miesięcy****12 miesięcy**Używane części zamienneWarunki indywidualneWarunki indywidualne
+
+#### 9. Zakres ochrony gwarancyjnej
+
+Gwarancja obejmuje nieprawidłowości dotyczące prac lub części w zakresie udzielonej gwarancji. Gwarancja na naprawę podzespołu nie obejmuje automatycznie całego urządzenia. Kolejna usterka sama w sobie nie przesądza o przypadku gwarancyjnym. Ocena może wymagać ustalenia przyczyny i jej związku z wcześniejszą usługą lub częścią; uwzględnia rzeczywisty stan urządzenia i zakres naprawy.
+
+#### 10. Dokumentacja i potwierdzenie gwarancji
+
+Zakres prac, użyte części i uzgodnione warunki mogą być potwierdzone fakturą, potwierdzeniem zamówienia, protokołem serwisowym, korespondencją lub innymi uzgodnionymi dokumentami. Zalecamy zachować dokumentację przez okres gwarancji. Brak jednego dokumentu nie stanowi automatycznie podstawy odmowy przyjęcia zgłoszenia, jeżeli usługę lub zakup można potwierdzić inaczej.
+
+#### 11. Zasady prawidłowej eksploatacji urządzeń
+
+Urządzenie należy użytkować zgodnie z przeznaczeniem, dokumentacją techniczną i zaleceniami specjalisty. Należy przestrzegać parametrów pracy, zasad konserwacji i terminów obsługi, w tym kontrolować zasilanie, chłodzenie, płyny, filtry, warunki techniczne oraz komunikaty błędów. Zalecenia zależą od konstrukcji urządzenia. Przy niepokojących objawach zaleca się przerwać użytkowanie i skontaktować z serwisem.
+
+#### 12. Okoliczności mogące skutkować utratą gwarancji
+
+Ochrona może być wyłączona w zakresie uszkodzeń związanych z naruszeniem warunków, w szczególności nieautoryzowaną ingerencją; demontażem, naprawą lub wymianą bez uzgodnienia; naruszeniem plomby związanym z ingerencją lub usterką; zmianą parametrów; użytkowaniem niezgodnym z przeznaczeniem lub zaleceniami; nieprawidłowym montażem przez klienta lub osoby trzecie; dalszą eksploatacją, która przyczyniła się do uszkodzenia; albo pominięciem zaleconej konserwacji mającym wpływ na usterkę. Każde zgłoszenie podlega indywidualnej ocenie technicznej, a odmowa uwzględnia charakter naruszenia, zakres ochrony i związek z usterką. Prawidłowy samodzielny montaż nowej części kupionej w LTS nie powoduje automatycznej utraty gwarancji na część.
+
+#### 13. Zgłoszenie gwarancyjne
+
+W przypadku nieprawidłowości mogącej podlegać gwarancji skontaktuj się z Laser Tech Service. Warto przekazać nazwę i model urządzenia, numer seryjny jeśli jest dostępny, datę naprawy lub zakupu, informacje o wcześniejszej usłudze, opis objawów, kody błędów oraz dostępne zdjęcia lub nagrania. Przed samodzielną naprawą zalecamy uzgodnić dalsze postępowanie. Brak zdjęć lub nagrań nie jest automatyczną podstawą odmowy przyjęcia zgłoszenia.
+
+#### 14. Rozpatrywanie zgłoszeń gwarancyjnych
+
+Po otrzymaniu zgłoszenia Laser Tech Service ocenia informacje i ustala dalsze postępowanie. W zależności od sprawy może być potrzebna diagnostyka urządzenia lub podzespołu, aby ustalić charakter i przyczynę nieprawidłowości, jej związek z wcześniejszą naprawą lub częścią oraz zakres odpowiedzialności. Potwierdzone zobowiązania realizujemy w zakresie udzielonej gwarancji i obowiązującego prawa. Sposób postępowania oraz przekazanie sprzętu lub części uzgadniane są z klientem z uwzględnieniem przepisów i możliwości technicznych.
+
+#### 15. Indywidualne warunki gwarancji
+
+W uzasadnionych przypadkach strony mogą uzgodnić indywidualne warunki, w szczególności dla nietypowych urządzeń, części używanych, napraw o niestandardowym zakresie lub szczególnych warunków technicznych. Ustalenia powinny określać zakres ochrony i okres gwarancji oraz pozostawać zgodne z obowiązującym prawem.
+
+#### 16. Postanowienia końcowe
+
+Laser Tech Service dokłada należytej staranności przy usługach diagnostycznych, serwisowych i naprawczych oraz doborze części. Dokument określa zasady dobrowolnej gwarancji spółki. Gwarancja nie wyłącza, nie ogranicza ani nie zawiesza uprawnień klienta wynikających z bezwzględnie obowiązujących przepisów, w tym przepisów o odpowiedzialności sprzedawcy za brak zgodności towaru z umową lub rękojmi, jeżeli mają zastosowanie. Dokument nie zmienia automatycznie warunków uzgodnionych przed wprowadzeniem aktualnej polityki. W indywidualnych sprawach skontaktuj się z Laser Tech Service.
+
+#### Najczęstsze pytania
+
+##### Jak długo obowiązuje gwarancja na naprawę urządzenia?
+
+Okres wynosi 3, 6 lub 12 miesięcy zależnie od rodzaju naprawy, pochodzenia części i zakresu prac.
+
+##### Ile wynosi gwarancja na naprawę bez wymiany części?
+
+3 miesiące na wykonane prace.
+
+##### Czy otrzymam gwarancję, jeśli dostarczę własną nową część?
+
+Tak. Gwarancja na prace montażowe Laser Tech Service wynosi 6 miesięcy.
+
+##### Czy gwarancja obejmuje część dostarczoną przez klienta?
+
+Gwarancja LTS obejmuje własne prace montażowe, nie jest gwarancją na część klienta.
+
+##### Ile wynosi gwarancja na nową część zakupioną w LTS?
+
+12 miesięcy.
+
+##### Czy samodzielny montaż zakupionej części powoduje utratę gwarancji?
+
+Nie automatycznie. Część zachowuje 12-miesięczną gwarancję; nie obejmuje ona uszkodzeń spowodowanych nieprawidłowym montażem.
+
+##### Kiedy gwarancja obejmuje części i prace przez 12 miesięcy?
+
+Gdy LTS dostarcza nowe części i wykonuje ich montaż: 12 miesięcy na oba zakresy.
+
+##### Czy używane części są objęte gwarancją?
+
+Warunki ustalane są indywidualnie z uwzględnieniem części, urządzenia i przyczyny awarii.
+
+##### Czy gwarancja obejmuje całe urządzenie?
+
+Nie automatycznie. Obejmuje zakres naprawy i części objęte warunkami.
+
+##### Czy zerwanie plomby może spowodować utratę gwarancji?
+
+Może wyłączyć ochronę w odpowiednim zakresie, jeśli wiąże się z ingerencją lub zgłoszoną usterką.
+
+##### Czy zmiana parametrów wpływa na gwarancję?
+
+Może stanowić podstawę odmowy, jeśli niezgodna eksploatacja przyczyniła się do zgłoszonej usterki.
+
+##### Jak zgłosić naprawę gwarancyjną?
+
+Skontaktuj się telefonicznie, przez WhatsApp lub e-mail, podając dane urządzenia, wcześniejszej naprawy i objawy.
+
+#### Potrzebujesz pomocy w ramach gwarancji?
+
+Skontaktuj się z naszym centrum serwisowym. Pomożemy ustalić dalsze postępowanie i możliwy zakres obsługi gwarancyjnej.
+
+[Zadzwoń do serwisu](tel:+48790402597)[Napisz przez WhatsApp](https://wa.me/48790402597)[Wyślij e-mail](mailto:service@lasertechservice.pl)[Zobacz na mapie](https://www.google.com/maps/search/?api=1&query=Rybacka+7+53-656+Wroclaw)
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
+- [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+
 ## Contact
 
 ### Contact
@@ -68986,7 +69510,7 @@ Once you approve the scope of work, we carry out the repair and test the equipme
 4. 04.
 ##### Collection and warranty
 
-After the repair, the equipment is returned to you with details of the work carried out.
+After the repair, the equipment is returned to you with details of the work carried out. [Warranty Terms](https://lasertechservice.pl/en/warranty-terms/).
 
 [Call now](tel:+48790402597) [WhatsApp](https://wa.me/48790402597)
 
@@ -69047,7 +69571,7 @@ Po zaakceptowaniu zakresu prac przystępujemy do naprawy i wykonujemy testy urz�
 4. 04.
 ##### Odbiór i gwarancja
 
-Po zakończeniu naprawy urządzenie jest przekazywane klientowi wraz z informacją o wykonanych pracach.
+Po zakończeniu naprawy urządzenie jest przekazywane klientowi wraz z informacją o wykonanych pracach. [Warunki gwarancji](https://lasertechservice.pl/warunki-gwarancji/).
 
 [Zadzwoń teraz](tel:+48790402597) [WhatsApp](https://wa.me/48790402597)
 
@@ -69108,7 +69632,7 @@ Polska
 4. 04.
 ##### Получение и гарантия
 
-После завершения ремонта оборудование передаётся клиенту вместе с информацией о выполненных работах и условиях гарантии.
+После завершения ремонта оборудование передаётся клиенту вместе с информацией о выполненных работах и условиях гарантии. [Условия гарантии](https://lasertechservice.pl/ru/warunki-gwarancji/).
 
 [Позвонить сейчас](tel:+48790402597) [WhatsApp](https://wa.me/48790402597)
 
@@ -69297,3 +69821,4 @@ Polska
 - [Polski: Serwis pogwarancyjny urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/serwis-pogwarancyjny/) — [Русский](https://lasertechservice.pl/ru/uslugi/poslegarantiynoe-obsluzhivanie/) — [English](https://lasertechservice.pl/en/services/post-warranty-equipment-service/)
 - [Polski: Serwis urządzeń do krioterapii i kriolipolizy](https://lasertechservice.pl/uslugi/serwis-urzadzen-do-krioterapii/) — [Русский](https://lasertechservice.pl/ru/uslugi/servis-oborudovaniya-dlya-krioterapii/) — [English](https://lasertechservice.pl/en/services/cryotherapy-cryolipolysis-equipment-service/)
 - [Polski: Wymiana i kalibracja diod laserowych](https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/) — [Русский](https://lasertechservice.pl/ru/uslugi/zamena-i-kalibrovka-lazernyh-diodov/) — [English](https://lasertechservice.pl/en/services/laser-diode-replacement-calibration/)
+- [Polski: Warunki gwarancji i zasady obsługi gwarancyjnej](https://lasertechservice.pl/warunki-gwarancji/) — [Русский](https://lasertechservice.pl/ru/warunki-gwarancji/) — [English](https://lasertechservice.pl/en/warranty-terms/)

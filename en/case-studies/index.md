@@ -188,7 +188,7 @@ Service cost
 
 On-site serviceRepair completed
 
-Adonyss FG2000B · Bielsko-Biała, Poland
+Adonyss Adonyss FG2000B · Bielsko-Biała, Poland
 
 ### [Adonyss FG2000B in Bielsko-Biała](https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/)
 
@@ -216,7 +216,7 @@ Estimated service cost
 
 Workshop serviceRepair completed
 
-NBio B Class · Wrocław, Poland
+NBio NBio B Class · Wrocław, Poland
 
 ### [NBio B Class Autoclave Repair](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)
 
@@ -356,11 +356,11 @@ Estimated service cost
 
 ### How much does cosmetic laser repair cost?
 
-Cost depends on the fault and scope of work. Case studies show documented or estimated labor costs.
+Cost depends on the fault and scope of work. Case studies show documented or estimated labour costs.
 
 ### Are parts and travel included?
 
-No. Listed labor costs exclude spare parts and technician travel.
+No. Listed labour costs exclude spare parts and technician travel.
 
 ### How long does repair take?
 
@@ -368,11 +368,13 @@ The standard estimated duration is one day. Actual duration depends on the fault
 
 ### What warranty is provided?
 
-3 months on work, 6 months on repairs involving replacement parts and 12 months on new laser diodes.
+Terms depend on the work, part source and installation.
 
 ### Do you offer on-site service?
 
 Yes. We operate a workshop in Wrocław and provide on-site service across Poland. We have also completed work in Czechia and Germany.
+
+[Warranty Terms](https://lasertechservice.pl/en/warranty-terms/)
 
 ## We repair equipment rather than replace it unnecessarily
 

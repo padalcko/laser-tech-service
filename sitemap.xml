@@ -1306,6 +1306,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/2/</loc>
+    <lastmod>2026-12-10</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/2/" />
@@ -1313,6 +1314,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/3/</loc>
+    <lastmod>2026-12-10</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/3/" />
@@ -1320,6 +1322,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/4/</loc>
+    <lastmod>2026-12-10</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/4/" />
@@ -1550,6 +1553,13 @@
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/uslugi/naprawa-ekranow-dotykowych/" />
   </url>
   <url>
+    <loc>https://lasertechservice.pl/en/warranty-terms/</loc>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/warunki-gwarancji/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/warunki-gwarancji/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/warranty-terms/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/warunki-gwarancji/" />
+  </url>
+  <url>
     <loc>https://lasertechservice.pl/kody-bledow/</loc>
     <lastmod>2026-12-07</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/kody-bledow/" />
@@ -1767,6 +1777,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/2/</loc>
+    <lastmod>2026-12-10</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/2/" />
@@ -1774,6 +1785,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/3/</loc>
+    <lastmod>2026-12-10</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/3/" />
@@ -1781,6 +1793,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/4/</loc>
+    <lastmod>2026-12-10</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/4/" />
@@ -2620,6 +2633,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/2/</loc>
+    <lastmod>2026-12-10</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/2/" />
@@ -2627,6 +2641,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/3/</loc>
+    <lastmod>2026-12-10</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/3/" />
@@ -2634,6 +2649,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/4/</loc>
+    <lastmod>2026-12-10</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/4/" />
@@ -3064,6 +3080,13 @@
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/" />
   </url>
   <url>
+    <loc>https://lasertechservice.pl/ru/warunki-gwarancji/</loc>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/warunki-gwarancji/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/warunki-gwarancji/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/warranty-terms/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/warunki-gwarancji/" />
+  </url>
+  <url>
     <loc>https://lasertechservice.pl/uslugi/</loc>
     <lastmod>2026-12-07</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/uslugi/" />
@@ -3206,5 +3229,12 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/uslugi/zamena-i-kalibrovka-lazernyh-diodov/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/services/laser-diode-replacement-calibration/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/warunki-gwarancji/</loc>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/warunki-gwarancji/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/warunki-gwarancji/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/warranty-terms/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/warunki-gwarancji/" />
   </url>
 </urlset>

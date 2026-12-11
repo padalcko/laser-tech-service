@@ -12,7 +12,7 @@ Autor: Oleksandr Padalko
 
 Data publikacji: 2026-12-10
 
-Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "declined", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": null, "warranty_status": "not_applicable", "price_pln": 600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "declined", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": null, "warranty_status": "not_applicable", "price_pln": 600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "IPL / E-Light equipment"}
 
 Nie każda wizyta serwisowa kończy się naprawą urządzenia.
 

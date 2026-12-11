@@ -232,6 +232,12 @@ The website is published in Polski, English, Русский. HTML pages are the 
 
 - [Kontakt](https://lasertechservice.pl/kontakt/index.md): Service centre: ul. Rybacka 7, 53-656 Wrocław, Poland. Registered office: ul. Marsz. Józefa Piłsudskiego 74 lok. 320, 50-020 Wrocław, Poland. +48 790 402 597; service@lasertechservice.pl.
 
+## Warranty Terms
+
+- [Warranty Terms and Warranty Service Policy](https://lasertechservice.pl/en/warranty-terms/): Laser Tech Service warranty terms: 3 months on repairs, 6 months on customer-supplied parts installation and 12 months on new parts and complete repairs. [Markdown](https://lasertechservice.pl/en/warranty-terms/index.md)
+- [Условия гарантии и порядок гарантийного обслуживания](https://lasertechservice.pl/ru/warunki-gwarancji/): Гарантия Laser Tech Service: 3 месяца на ремонт, 6 месяцев на установку деталей клиента, 12 месяцев на новые запчасти и комплексный ремонт. [Markdown](https://lasertechservice.pl/ru/warunki-gwarancji/index.md)
+- [Warunki gwarancji i zasady obsługi gwarancyjnej](https://lasertechservice.pl/warunki-gwarancji/): Warunki gwarancji Laser Tech Service: 3 miesiące na naprawy, 6 miesięcy na montaż części klienta i 12 miesięcy na nowe części oraz kompleksowe naprawy. [Markdown](https://lasertechservice.pl/warunki-gwarancji/index.md)
+
 ## Languages
 
 - [Naprawa laserów diodowych do depilacji – profesjonalny serwis w Polsce](https://lasertechservice.pl/): Polish website.
@@ -367,3 +373,4 @@ The website is published in Polski, English, Русский. HTML pages are the 
 - [Contact](https://lasertechservice.pl/en/contact/index.md): Contact Laser Tech Service in Wrocław for laser and aesthetic equipment repairs. Call, email, use WhatsApp or send a service request.
 - [Our partners](https://lasertechservice.pl/en/partners/index.md): Meet Laser Tech Service partners — salons, aesthetic clinics and specialists whose work and equipment we know and recommend to our customers.
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/index.md): Explore 15 laser and aesthetic equipment services, from diode laser diagnostics and handpiece repair to cooling systems, IPL and Nd:YAG. Indicative prices in EUR.
+- [Warranty Terms and Warranty Service Policy](https://lasertechservice.pl/en/warranty-terms/index.md): Laser Tech Service warranty terms: 3 months on repairs, 6 months on customer-supplied parts installation and 12 months on new parts and complete repairs.

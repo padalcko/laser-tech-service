@@ -12,7 +12,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-09-12
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1000, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTELASE", "model": "POWER P-808L"}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1000, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTELASE", "model": "POWER P-808L", "equipment_type": "Diode laser"}
 
 ESTELASE POWER · P-808L · diode laser for hair removal
 

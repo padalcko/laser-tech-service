@@ -10,7 +10,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/nubway-n
 
 Publication date: 2026-11-03
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "NUBWAY", "model": "NBW-VSIII"}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1500, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "NUBWAY", "model": "NBW-VSIII", "equipment_type": "RF / vacuum aesthetic system"}
 
 ![NUBWAY NBW-VSIII with Body Space branding and a technician during the service visit](https://lasertechservice.pl/img/realizacje/nubway-vacuum-valve/nubway-nbw-vsiii-urzadzenie-body-space.webp)
 

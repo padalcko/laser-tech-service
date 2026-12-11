@@ -34,6 +34,7 @@
   // Generated from site-locales.json by build-language-switcher.py.
   // BEGIN LAZAR CONTACT ROUTES
   const contactRoutes = {"pl": "/kontakt/", "ru": "/ru/kontakt/", "en": "/en/contact/"};
+  const warrantyPolicyRoutes = {"pl": "/warunki-gwarancji/", "ru": "/ru/warunki-gwarancji/", "en": "/en/warranty-terms/"};
   // END LAZAR CONTACT ROUTES
   const routeLanguage = location.pathname.startsWith('/en/') ? 'en' : location.pathname.startsWith('/ru/') ? 'ru' : 'pl';
   // EN sending is enabled alongside PL/RU; retain the route-language consistency check.
@@ -266,7 +267,7 @@
       const response = await fetch(config.endpoint, {
         method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: controller.signal,
         credentials: 'omit', referrerPolicy: 'no-referrer',
-        body: JSON.stringify({ message, language, page_url: location.origin + location.pathname, session_id: getSessionId() }),
+        body: JSON.stringify({ message, language, page_url: location.origin + location.pathname, warranty_policy_url: location.origin + warrantyPolicyRoutes[language], session_id: getSessionId() }),
       });
       if (!response.ok) throw { category: 'server_error' };
       let data;

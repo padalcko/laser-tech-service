@@ -4472,3 +4472,5 @@ button.btn {
     .footer__main { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-bottom: 24px; }
     .footer__bottom { flex-direction: column; align-items: flex-start; gap: 7px; }
 }
+.footer__copyright .footer__policy-link{color:var(--gold);text-decoration:none}
+.footer__copyright .footer__policy-link:hover,.footer__copyright .footer__policy-link:focus-visible{text-decoration:underline;text-underline-offset:3px}

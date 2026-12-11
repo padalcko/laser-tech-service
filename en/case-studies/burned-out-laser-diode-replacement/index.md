@@ -10,7 +10,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/wymiana-
 
 Publication date: 2026-10-26
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 A laser handpiece with a burned-out laser diode was brought to Laser Tech Service for repair. The damaged diode had caused the handpiece to stop working.
 

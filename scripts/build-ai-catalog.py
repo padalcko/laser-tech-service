@@ -239,12 +239,24 @@ def build(pages):
             'service_city': collection['contentLocation']['name'], 'independent_service': independent,
             'faq': [{'question': entry['name'], 'answer': entry['acceptedAnswer']['text']} for entry in faq['mainEntity']],
         })
+    warranty_source = json.loads((ROOT / 'content/warranty-policy.json').read_text())
+    warranty_pages = {p['lang']: p for p in pages if p['page_type'] == 'warranty-policy'}
+    warranty_policy = {
+        'id': 'warranty-policy', 'type': 'information', 'warranty_policy_url': warranty_source['warranty_policy_url'],
+        'warranty_scope': warranty_source['warranty_scope'], 'warranty_exclusions': warranty_source['warranty_exclusions'],
+        'claim_contact': warranty_source['claim_contact'],
+        'provider': {'name': warranty_source['provider']['name'], '@id': warranty_source['provider']['organization_id']},
+        'service_centre': {'@id': warranty_source['provider']['service_centre_id'], 'address': warranty_source['provider']['service_centre'], 'maps_url': warranty_source['provider']['maps']},
+        'rules': warranty_source['rules'], 'policy_notes': warranty_source['policy_notes'],
+        'localizations': {lang: {'canonical_url': p['canonical'], 'markdown_url': p['md'], 'title': p['title'], 'description': p['meta'].get('description', '')} for lang, p in warranty_pages.items()},
+        'related_services': sorted({sid for sid in service_ids.values()}),
+    }
     resources = {'sitemap': BASE + '/sitemap.xml', 'llms': BASE + '/llms.txt', 'llms_full': BASE + '/llms-full.txt',
                  'markdown': {p['canonical']: p['md'] for p in pages}}
     return {'schema_version': '1.0', 'catalog_type': 'business_content_catalog', 'business': business, 'languages': [lang for lang in homepage['languages'] if any(p['lang'] == lang for p in pages)],
             'services': sorted(services, key=lambda x:x['id']), 'articles': sorted(articles, key=lambda x:x['id']),
             'case_studies': sorted(cases, key=lambda x:x['id']), 'error_codes': error_codes,
-            'supported_brands': supported_brands, 'resources': resources}
+            'supported_brands': supported_brands, 'warranty_policy': warranty_policy, 'resources': resources}
 
 
 def validate(catalog, pages):

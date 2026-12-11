@@ -12,7 +12,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-10-05
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 12, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 12, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 A small seal with major consequences: after the owner replaced a seal, coolant entered the diode module. The repair in Poznań required replacement of one of the device’s most expensive components.
 

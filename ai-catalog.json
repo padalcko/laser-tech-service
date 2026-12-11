@@ -4781,7 +4781,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "3000 NAIN"
+        "model": "3000 NAIN",
+        "equipment_type": "Laser equipment"
       }
     },
     {
@@ -4825,7 +4826,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "HS-A0406"
+        "model": "HS-A0406",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -4867,8 +4869,9 @@
         "price_basis": "price_list_estimate",
         "parts_included": false,
         "travel_included": false,
-        "brand": null,
-        "model": "Adonyss FG2000B"
+        "brand": "Adonyss",
+        "model": "Adonyss FG2000B",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -4924,7 +4927,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "IPL / E-Light equipment"
       },
       "related_services": [
         "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
@@ -4980,7 +4984,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Alma",
-        "model": "Accent"
+        "model": "Accent",
+        "equipment_type": "RF aesthetic system"
       }
     },
     {
@@ -5017,7 +5022,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Beauty Planet",
-        "model": "Aragon"
+        "model": "Aragon",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -5061,7 +5067,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Beauty Planet",
-        "model": "3D Contour"
+        "model": "3D Contour",
+        "equipment_type": "RF / vacuum aesthetic system"
       }
     },
     {
@@ -5106,7 +5113,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Beauty Planet",
-        "model": "3D Contour"
+        "model": "3D Contour",
+        "equipment_type": "RF / vacuum aesthetic system"
       }
     },
     {
@@ -5144,7 +5152,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -5192,7 +5201,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "Cavi Shape Advanced"
+        "model": "Cavi Shape Advanced",
+        "equipment_type": "Multifunction body-contouring equipment"
       }
     },
     {
@@ -5268,8 +5278,9 @@
         "price_basis": "documented_price",
         "parts_included": false,
         "travel_included": false,
-        "brand": null,
-        "model": "NBio B Class"
+        "brand": "NBio",
+        "model": "NBio B Class",
+        "equipment_type": "Class B autoclave"
       }
     },
     {
@@ -5323,7 +5334,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       },
       "related_services": [
         "service:uslugi:diagnostyka-laserow-diodowych",
@@ -5380,7 +5392,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -5424,7 +5437,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -5469,7 +5483,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -5511,7 +5526,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -5565,7 +5581,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "ML-Photo flash equipment"
+        "model": "ML-Photo flash equipment",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -5607,7 +5624,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -5648,7 +5666,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -5691,7 +5710,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Unique Light System",
-        "model": "E808"
+        "model": "E808",
+        "equipment_type": "IPL / E-Light equipment"
       }
     },
     {
@@ -5731,7 +5751,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "E-Light 10 / HW-IPL-B3"
+        "model": "E-Light 10 / HW-IPL-B3",
+        "equipment_type": "IPL / E-Light equipment"
       }
     },
     {
@@ -5770,7 +5791,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "ESTELASE",
-        "model": "POWER P-808L"
+        "model": "POWER P-808L",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -5837,7 +5859,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "ESTETECH / ARAGON PLUS",
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       },
       "cover": "https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp",
       "related_articles": [
@@ -5888,7 +5911,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "ESTETECH",
-        "model": null
+        "model": null,
+        "equipment_type": "Aesthetic equipment"
       }
     },
     {
@@ -5927,7 +5951,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -5968,7 +5993,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "GME",
-        "model": "ExSys 308"
+        "model": "ExSys 308",
+        "equipment_type": "308 nm laser equipment"
       }
     },
     {
@@ -6006,7 +6032,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Hair-removal laser"
       }
     },
     {
@@ -6048,7 +6075,8 @@
         "travel_included": false,
         "brand": null,
         "model": null,
-        "service_city": "Wrocław"
+        "service_city": "Wrocław",
+        "equipment_type": "Aesthetic laser equipment"
       }
     },
     {
@@ -6100,7 +6128,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "KIMED",
-        "model": "K1-W1601"
+        "model": "K1-W1601",
+        "equipment_type": "HIFU equipment"
       }
     },
     {
@@ -6138,7 +6167,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Laser equipment"
       }
     },
     {
@@ -6190,7 +6220,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Lumenis",
-        "model": "LightSheer DESIRE"
+        "model": "LightSheer DESIRE",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -6228,7 +6259,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "LONGER",
-        "model": null
+        "model": null,
+        "equipment_type": "Laser plotter"
       }
     },
     {
@@ -6275,7 +6307,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Lumenis",
-        "model": "LightSheer DESIRE"
+        "model": "LightSheer DESIRE",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -6327,7 +6360,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Very Beauty",
-        "model": "LUMENIX PRO P-808"
+        "model": "LUMENIX PRO P-808",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -6380,7 +6414,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "ALIS TECH",
-        "model": "LUMOS"
+        "model": "LUMOS",
+        "equipment_type": "Diode laser"
       },
       "cover": "https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp",
       "related_articles": [
@@ -6425,7 +6460,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "RF / vacuum aesthetic system"
       }
     },
     {
@@ -6466,7 +6502,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Nd:YAG laser"
       }
     },
     {
@@ -6508,7 +6545,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "NUBWAY",
-        "model": "NBW-VSIII"
+        "model": "NBW-VSIII",
+        "equipment_type": "RF / vacuum aesthetic system"
       }
     },
     {
@@ -6549,7 +6587,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "NUBWAY",
-        "model": "NBW-VSIII"
+        "model": "NBW-VSIII",
+        "equipment_type": "RF / vacuum aesthetic system"
       }
     },
     {
@@ -6590,7 +6629,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Laser equipment"
       }
     },
     {
@@ -6639,7 +6679,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Nd:YAG laser"
       }
     },
     {
@@ -6680,7 +6721,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "LSO Medical",
-        "model": "Pharaon 1470"
+        "model": "Pharaon 1470",
+        "equipment_type": "1470 nm medical laser"
       }
     },
     {
@@ -6721,7 +6763,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "Primelase HR Excellence"
+        "model": "Primelase HR Excellence",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -6763,7 +6806,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "RSL massage equipment"
       }
     },
     {
@@ -6809,7 +6853,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "Sapphire"
+        "model": "Sapphire",
+        "equipment_type": "Laser equipment"
       }
     },
     {
@@ -6850,7 +6895,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "smartPULS IPL"
+        "model": "smartPULS IPL",
+        "equipment_type": "IPL / E-Light equipment"
       }
     },
     {
@@ -6888,7 +6934,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "CO₂ laser"
       }
     },
     {
@@ -6929,7 +6976,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Beauty Planet",
-        "model": "3D Contour"
+        "model": "3D Contour",
+        "equipment_type": "RF / vacuum aesthetic system"
       }
     },
     {
@@ -6967,7 +7015,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "LONGER",
-        "model": null
+        "model": null,
+        "equipment_type": "Laser plotter"
       }
     },
     {
@@ -7008,7 +7057,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "3000 NAIN"
+        "model": "3000 NAIN",
+        "equipment_type": "Laser equipment"
       }
     },
     {
@@ -7055,7 +7105,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Alma",
-        "model": "Accent"
+        "model": "Accent",
+        "equipment_type": "RF aesthetic system"
       }
     },
     {
@@ -7131,8 +7182,9 @@
         "price_basis": "documented_price",
         "parts_included": false,
         "travel_included": false,
-        "brand": null,
-        "model": "NBio B Class"
+        "brand": "NBio",
+        "model": "NBio B Class",
+        "equipment_type": "Class B autoclave"
       }
     },
     {
@@ -7174,7 +7226,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Beauty Planet",
-        "model": "3D Contour"
+        "model": "3D Contour",
+        "equipment_type": "RF / vacuum aesthetic system"
       }
     },
     {
@@ -7226,7 +7279,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Lumenis",
-        "model": "LightSheer DESIRE"
+        "model": "LightSheer DESIRE",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -7267,7 +7321,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -7307,7 +7362,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "E-Light 10 / HW-IPL-B3"
+        "model": "E-Light 10 / HW-IPL-B3",
+        "equipment_type": "IPL / E-Light equipment"
       }
     },
     {
@@ -7351,7 +7407,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -7419,7 +7476,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "ESTETECH / ARAGON PLUS",
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       },
       "cover": "https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp",
       "related_articles": [
@@ -7470,7 +7528,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Lumenis",
-        "model": "LightSheer DESIRE"
+        "model": "LightSheer DESIRE",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -7522,7 +7581,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Very Beauty",
-        "model": "LUMENIX PRO P-808"
+        "model": "LUMENIX PRO P-808",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -7567,7 +7627,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "RF / vacuum aesthetic system"
       }
     },
     {
@@ -7609,7 +7670,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "NUBWAY",
-        "model": "NBW-VSIII"
+        "model": "NBW-VSIII",
+        "equipment_type": "RF / vacuum aesthetic system"
       }
     },
     {
@@ -7652,7 +7714,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Unique Light System",
-        "model": "E808"
+        "model": "E808",
+        "equipment_type": "IPL / E-Light equipment"
       }
     },
     {
@@ -7707,7 +7770,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "ML-Photo flash equipment"
+        "model": "ML-Photo flash equipment",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -7749,7 +7813,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "RSL massage equipment"
       }
     },
     {
@@ -7790,7 +7855,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "Primelase HR Excellence"
+        "model": "Primelase HR Excellence",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -7833,7 +7899,8 @@
         "travel_included": false,
         "brand": null,
         "model": null,
-        "service_city": "Wrocław"
+        "service_city": "Wrocław",
+        "equipment_type": "Aesthetic laser equipment"
       }
     },
     {
@@ -7874,7 +7941,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "NUBWAY",
-        "model": "NBW-VSIII"
+        "model": "NBW-VSIII",
+        "equipment_type": "RF / vacuum aesthetic system"
       }
     },
     {
@@ -7912,7 +7980,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "CO₂ laser"
       }
     },
     {
@@ -7951,7 +8020,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "ESTELASE",
-        "model": "POWER P-808L"
+        "model": "POWER P-808L",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -7991,7 +8061,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "LSO Medical",
-        "model": "Pharaon 1470"
+        "model": "Pharaon 1470",
+        "equipment_type": "1470 nm medical laser"
       }
     },
     {
@@ -8029,7 +8100,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Hair-removal laser"
       }
     },
     {
@@ -8085,7 +8157,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "IPL / E-Light equipment"
       },
       "related_services": [
         "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
@@ -8136,7 +8209,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Laser equipment"
       }
     },
     {
@@ -8178,7 +8252,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -8220,7 +8295,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "Cavi Shape Advanced"
+        "model": "Cavi Shape Advanced",
+        "equipment_type": "Multifunction body-contouring equipment"
       }
     },
     {
@@ -8261,7 +8337,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -8302,7 +8379,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "GME",
-        "model": "ExSys 308"
+        "model": "ExSys 308",
+        "equipment_type": "308 nm laser equipment"
       }
     },
     {
@@ -8355,7 +8433,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "KIMED",
-        "model": "K1-W1601"
+        "model": "K1-W1601",
+        "equipment_type": "HIFU equipment"
       }
     },
     {
@@ -8397,8 +8476,9 @@
         "price_basis": "price_list_estimate",
         "parts_included": false,
         "travel_included": false,
-        "brand": null,
-        "model": "Adonyss FG2000B"
+        "brand": "Adonyss",
+        "model": "Adonyss FG2000B",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -8439,7 +8519,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Beauty Planet",
-        "model": "Aragon"
+        "model": "Aragon",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -8480,7 +8561,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "HS-A0406"
+        "model": "HS-A0406",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -8521,7 +8603,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -8565,7 +8648,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -8606,7 +8690,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Nd:YAG laser"
       }
     },
     {
@@ -8654,7 +8739,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "Sapphire"
+        "model": "Sapphire",
+        "equipment_type": "Laser equipment"
       }
     },
     {
@@ -8707,7 +8793,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "ALIS TECH",
-        "model": "LUMOS"
+        "model": "LUMOS",
+        "equipment_type": "Diode laser"
       },
       "cover": "https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp",
       "related_articles": [
@@ -8752,7 +8839,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "smartPULS IPL"
+        "model": "smartPULS IPL",
+        "equipment_type": "IPL / E-Light equipment"
       }
     },
     {
@@ -8806,7 +8894,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       },
       "related_services": [
         "service:uslugi:diagnostyka-laserow-diodowych",
@@ -8853,7 +8942,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -8900,7 +8990,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "ESTETECH",
-        "model": null
+        "model": null,
+        "equipment_type": "Aesthetic equipment"
       }
     },
     {
@@ -8949,7 +9040,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Nd:YAG laser"
       }
     },
     {
@@ -8987,7 +9079,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -9025,7 +9118,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Laser equipment"
       }
     },
     {
@@ -9067,7 +9161,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Beauty Planet",
-        "model": "3D Contour"
+        "model": "3D Contour",
+        "equipment_type": "RF / vacuum aesthetic system"
       }
     },
     {
@@ -9105,7 +9200,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "LONGER",
-        "model": null
+        "model": null,
+        "equipment_type": "Laser plotter"
       }
     },
     {
@@ -9146,7 +9242,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "3000 NAIN"
+        "model": "3000 NAIN",
+        "equipment_type": "Laser equipment"
       }
     },
     {
@@ -9195,7 +9292,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Alma",
-        "model": "Accent"
+        "model": "Accent",
+        "equipment_type": "RF aesthetic system"
       }
     },
     {
@@ -9237,7 +9335,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Beauty Planet",
-        "model": "3D Contour"
+        "model": "3D Contour",
+        "equipment_type": "RF / vacuum aesthetic system"
       }
     },
     {
@@ -9282,7 +9381,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "RF / vacuum aesthetic system"
       }
     },
     {
@@ -9324,7 +9424,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "NUBWAY",
-        "model": "NBW-VSIII"
+        "model": "NBW-VSIII",
+        "equipment_type": "RF / vacuum aesthetic system"
       }
     },
     {
@@ -9366,7 +9467,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "RSL massage equipment"
       }
     },
     {
@@ -9407,7 +9509,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "NUBWAY",
-        "model": "NBW-VSIII"
+        "model": "NBW-VSIII",
+        "equipment_type": "RF / vacuum aesthetic system"
       }
     },
     {
@@ -9448,7 +9551,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "HS-A0406"
+        "model": "HS-A0406",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -9489,7 +9593,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -9527,7 +9632,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Beauty Planet",
-        "model": "Aragon"
+        "model": "Aragon",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -9569,7 +9675,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -9613,7 +9720,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Laser equipment"
       }
     },
     {
@@ -9654,7 +9762,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "CO₂ laser"
       }
     },
     {
@@ -9693,7 +9802,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "ESTELASE",
-        "model": "POWER P-808L"
+        "model": "POWER P-808L",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -9732,7 +9842,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "LSO Medical",
-        "model": "Pharaon 1470"
+        "model": "Pharaon 1470",
+        "equipment_type": "1470 nm medical laser"
       }
     },
     {
@@ -9770,7 +9881,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Hair-removal laser"
       }
     },
     {
@@ -9846,8 +9958,9 @@
         "price_basis": "documented_price",
         "parts_included": false,
         "travel_included": false,
-        "brand": null,
-        "model": "NBio B Class"
+        "brand": "NBio",
+        "model": "NBio B Class",
+        "equipment_type": "Class B autoclave"
       }
     },
     {
@@ -9891,7 +10004,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -9959,7 +10073,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "ESTETECH / ARAGON PLUS",
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       },
       "cover": "https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp",
       "related_articles": [
@@ -10003,7 +10118,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "E-Light 10 / HW-IPL-B3"
+        "model": "E-Light 10 / HW-IPL-B3",
+        "equipment_type": "IPL / E-Light equipment"
       }
     },
     {
@@ -10045,8 +10161,9 @@
         "price_basis": "price_list_estimate",
         "parts_included": false,
         "travel_included": false,
-        "brand": null,
-        "model": "Adonyss FG2000B"
+        "brand": "Adonyss",
+        "model": "Adonyss FG2000B",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -10093,7 +10210,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Lumenis",
-        "model": "LightSheer DESIRE"
+        "model": "LightSheer DESIRE",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -10145,7 +10263,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Very Beauty",
-        "model": "LUMENIX PRO P-808"
+        "model": "LUMENIX PRO P-808",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -10194,7 +10313,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -10246,7 +10366,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Lumenis",
-        "model": "LightSheer DESIRE"
+        "model": "LightSheer DESIRE",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -10300,7 +10421,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "ML-Photo flash equipment"
+        "model": "ML-Photo flash equipment",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -10353,7 +10475,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "Unique Light System",
-        "model": "E808"
+        "model": "E808",
+        "equipment_type": "IPL / E-Light equipment"
       }
     },
     {
@@ -10396,7 +10519,8 @@
         "travel_included": false,
         "brand": null,
         "model": null,
-        "service_city": "Wrocław"
+        "service_city": "Wrocław",
+        "equipment_type": "Aesthetic laser equipment"
       }
     },
     {
@@ -10437,7 +10561,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "Primelase HR Excellence"
+        "model": "Primelase HR Excellence",
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -10480,7 +10605,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "Sapphire"
+        "model": "Sapphire",
+        "equipment_type": "Laser equipment"
       }
     },
     {
@@ -10522,7 +10648,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "Cavi Shape Advanced"
+        "model": "Cavi Shape Advanced",
+        "equipment_type": "Multifunction body-contouring equipment"
       }
     },
     {
@@ -10563,7 +10690,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -10604,7 +10732,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "GME",
-        "model": "ExSys 308"
+        "model": "ExSys 308",
+        "equipment_type": "308 nm laser equipment"
       }
     },
     {
@@ -10657,7 +10786,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "KIMED",
-        "model": "K1-W1601"
+        "model": "K1-W1601",
+        "equipment_type": "HIFU equipment"
       }
     },
     {
@@ -10701,7 +10831,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -10742,7 +10873,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Nd:YAG laser"
       }
     },
     {
@@ -10795,7 +10927,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "ALIS TECH",
-        "model": "LUMOS"
+        "model": "LUMOS",
+        "equipment_type": "Diode laser"
       },
       "cover": "https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp",
       "related_articles": [
@@ -10840,7 +10973,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": "smartPULS IPL"
+        "model": "smartPULS IPL",
+        "equipment_type": "IPL / E-Light equipment"
       }
     },
     {
@@ -10896,7 +11030,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "IPL / E-Light equipment"
       },
       "related_services": [
         "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
@@ -10944,7 +11079,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -10998,7 +11134,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       },
       "related_services": [
         "service:uslugi:diagnostyka-laserow-diodowych",
@@ -11054,7 +11191,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": "ESTETECH",
-        "model": null
+        "model": null,
+        "equipment_type": "Aesthetic equipment"
       }
     },
     {
@@ -11103,7 +11241,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Nd:YAG laser"
       }
     },
     {
@@ -11141,7 +11280,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -11181,7 +11321,8 @@
         "parts_included": false,
         "travel_included": false,
         "brand": null,
-        "model": null
+        "model": null,
+        "equipment_type": "Laser equipment"
       }
     }
   ],
@@ -11435,6 +11576,128 @@
       ]
     }
   ],
+  "warranty_policy": {
+    "id": "warranty-policy",
+    "type": "information",
+    "warranty_policy_url": "https://lasertechservice.pl/warunki-gwarancji/",
+    "warranty_scope": "Warranty is assessed separately for work and supplied parts, within the scope of the service and the terms granted.",
+    "warranty_exclusions": [
+      "Damage connected with unauthorised interference or incorrect installation may be outside the relevant warranty scope; each claim requires an individual technical assessment."
+    ],
+    "claim_contact": {
+      "phone": "+48 790 402 597",
+      "email": "service@lasertechservice.pl",
+      "whatsapp": "https://wa.me/48790402597"
+    },
+    "provider": {
+      "name": "Laser Tech Service sp. z o.o.",
+      "@id": "https://lasertechservice.pl/#organization"
+    },
+    "service_centre": {
+      "@id": "https://lasertechservice.pl/#service-centre",
+      "address": "ul. Rybacka 7, 53-656 Wrocław, Polska",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Rybacka+7+53-656+Wroclaw"
+    },
+    "rules": [
+      {
+        "id": "repair_without_new_parts",
+        "service_type": "Repair without new parts",
+        "part_condition": "not supplied",
+        "part_source": null,
+        "installation_provider": "Laser Tech Service",
+        "labor_warranty_months": 3,
+        "parts_warranty_months": null,
+        "individual_terms": false
+      },
+      {
+        "id": "customer_supplied_new_part",
+        "service_type": "Installation of a customer-supplied new part",
+        "part_condition": "new",
+        "part_source": "customer",
+        "installation_provider": "Laser Tech Service",
+        "labor_warranty_months": 6,
+        "parts_warranty_months": null,
+        "individual_terms": false
+      },
+      {
+        "id": "lts_supplied_new_part_without_lts_installation",
+        "service_type": "New part supplied by Laser Tech Service without its installation",
+        "part_condition": "new",
+        "part_source": "Laser Tech Service",
+        "installation_provider": "customer or another provider",
+        "labor_warranty_months": null,
+        "parts_warranty_months": 12,
+        "individual_terms": false
+      },
+      {
+        "id": "lts_supplied_and_installed_new_part",
+        "service_type": "New part supplied and installed by Laser Tech Service",
+        "part_condition": "new",
+        "part_source": "Laser Tech Service",
+        "installation_provider": "Laser Tech Service",
+        "labor_warranty_months": 12,
+        "parts_warranty_months": 12,
+        "individual_terms": false
+      },
+      {
+        "id": "used_part",
+        "service_type": "Used spare part",
+        "part_condition": "used",
+        "part_source": null,
+        "installation_provider": null,
+        "labor_warranty_months": null,
+        "parts_warranty_months": null,
+        "individual_terms": true
+      }
+    ],
+    "policy_notes": {
+      "null_means": "No standard warranty period is specified for that category; this does not automatically remove customer rights.",
+      "historical_terms_change": false,
+      "effective_date": null,
+      "warranty_start": null,
+      "claim_review_deadline": null,
+      "warranty_repair_deadline": null,
+      "fees": null
+    },
+    "localizations": {
+      "en": {
+        "canonical_url": "https://lasertechservice.pl/en/warranty-terms/",
+        "markdown_url": "https://lasertechservice.pl/en/warranty-terms/index.md",
+        "title": "Warranty Terms and Warranty Service Policy",
+        "description": "Laser Tech Service warranty terms: 3 months on repairs, 6 months on customer-supplied parts installation and 12 months on new parts and complete repairs."
+      },
+      "ru": {
+        "canonical_url": "https://lasertechservice.pl/ru/warunki-gwarancji/",
+        "markdown_url": "https://lasertechservice.pl/ru/warunki-gwarancji/index.md",
+        "title": "Условия гарантии и порядок гарантийного обслуживания",
+        "description": "Гарантия Laser Tech Service: 3 месяца на ремонт, 6 месяцев на установку деталей клиента, 12 месяцев на новые запчасти и комплексный ремонт."
+      },
+      "pl": {
+        "canonical_url": "https://lasertechservice.pl/warunki-gwarancji/",
+        "markdown_url": "https://lasertechservice.pl/warunki-gwarancji/index.md",
+        "title": "Warunki gwarancji i zasady obsługi gwarancyjnej",
+        "description": "Warunki gwarancji Laser Tech Service: 3 miesiące na naprawy, 6 miesięcy na montaż części klienta i 12 miesięcy na nowe części oraz kompleksowe naprawy."
+      }
+    },
+    "related_services": [
+      "service:uslugi:diagnostyka-laserow-diodowych",
+      "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+      "service:uslugi:naprawa-ekranow-dotykowych",
+      "service:uslugi:naprawa-ukladow-chlodzenia",
+      "service:uslugi:naprawa-urzadzen-lpg",
+      "service:uslugi:naprawa-urzadzen-rf",
+      "service:uslugi:naprawa-zasilaczy-i-elektroniki",
+      "service:uslugi:regeneracja-glowic-i-manipulatorow",
+      "service:uslugi:serwis-dla-sieci-salonow",
+      "service:uslugi:serwis-ipl",
+      "service:uslugi:serwis-laserow-co2",
+      "service:uslugi:serwis-laserow-nd-yag",
+      "service:uslugi:serwis-laserow-pikosekundowych",
+      "service:uslugi:serwis-pogwarancyjny",
+      "service:uslugi:serwis-urzadzen-do-krioterapii",
+      "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+    ]
+  },
   "resources": {
     "sitemap": "https://lasertechservice.pl/sitemap.xml",
     "llms": "https://lasertechservice.pl/llms.txt",
@@ -11634,6 +11897,7 @@
       "https://lasertechservice.pl/en/services/rf-equipment-repair/": "https://lasertechservice.pl/en/services/rf-equipment-repair/index.md",
       "https://lasertechservice.pl/en/services/service-for-salon-chains/": "https://lasertechservice.pl/en/services/service-for-salon-chains/index.md",
       "https://lasertechservice.pl/en/services/touchscreen-control-panel-repair/": "https://lasertechservice.pl/en/services/touchscreen-control-panel-repair/index.md",
+      "https://lasertechservice.pl/en/warranty-terms/": "https://lasertechservice.pl/en/warranty-terms/index.md",
       "https://lasertechservice.pl/kody-bledow/": "https://lasertechservice.pl/kody-bledow/index.md",
       "https://lasertechservice.pl/kontakt/": "https://lasertechservice.pl/kontakt/index.md",
       "https://lasertechservice.pl/marki/": "https://lasertechservice.pl/marki/index.md",
@@ -11824,6 +12088,7 @@
       "https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/": "https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/index.md",
       "https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/": "https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/index.md",
       "https://lasertechservice.pl/ru/uslugi/zamena-i-kalibrovka-lazernyh-diodov/": "https://lasertechservice.pl/ru/uslugi/zamena-i-kalibrovka-lazernyh-diodov/index.md",
+      "https://lasertechservice.pl/ru/warunki-gwarancji/": "https://lasertechservice.pl/ru/warunki-gwarancji/index.md",
       "https://lasertechservice.pl/uslugi/": "https://lasertechservice.pl/uslugi/index.md",
       "https://lasertechservice.pl/uslugi/cennik/": "https://lasertechservice.pl/uslugi/cennik/index.md",
       "https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/": "https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/index.md",
@@ -11841,8 +12106,9 @@
       "https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/": "https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/index.md",
       "https://lasertechservice.pl/uslugi/serwis-pogwarancyjny/": "https://lasertechservice.pl/uslugi/serwis-pogwarancyjny/index.md",
       "https://lasertechservice.pl/uslugi/serwis-urzadzen-do-krioterapii/": "https://lasertechservice.pl/uslugi/serwis-urzadzen-do-krioterapii/index.md",
-      "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
+      "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md",
+      "https://lasertechservice.pl/warunki-gwarancji/": "https://lasertechservice.pl/warunki-gwarancji/index.md"
     }
   },
-  "generated_at": "2026-12-11T09:39:57Z"
+  "generated_at": "2026-12-11T10:58:19Z"
 }

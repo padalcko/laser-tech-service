@@ -12,7 +12,7 @@
 
 Дата публикации: 2026-10-05
 
-Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 12, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "service", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 12, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 Небольшая прокладка стала причиной серьёзной поломки: после самостоятельной замены уплотнения охлаждающая жидкость попала в диодный модуль. При ремонте в Познани пришлось заменить один из самых дорогих узлов аппарата.
 

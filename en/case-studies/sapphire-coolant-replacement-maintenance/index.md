@@ -10,7 +10,7 @@ Other language version: [Polski](https://lasertechservice.pl/realizacje/serwis-l
 
 Publication date: 2026-10-27
 
-Case facts: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Sapphire"}
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1200, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": "Sapphire", "equipment_type": "Laser equipment"}
 
 Sapphire
 

@@ -12,7 +12,7 @@ Autor: Dmitrij Zajcew
 
 Data publikacji: 2026-12-10
 
-Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-10", "duration_minutes": null, "duration_days": 1, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTETECH / ARAGON PLUS", "model": null}
+Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-10", "duration_minutes": null, "duration_days": 1, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "standard", "price_pln": 2600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "ESTETECH / ARAGON PLUS", "model": null, "equipment_type": "Diode laser"}
 
 ESTETECH / ARAGON PLUS · Wrocław
 

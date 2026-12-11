@@ -6,7 +6,7 @@ from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 TYPES = {'home', 'services', 'service-detail', 'pricing', 'blog', 'article',
-         'case-studies', 'case-study', 'contact', 'partners', 'about', 'error-codes', 'brands'}
+         'case-studies', 'case-study', 'contact', 'partners', 'about', 'error-codes', 'brands', 'warranty-policy'}
 
 
 def load(path=None):
@@ -142,7 +142,7 @@ def refresh_sitemap():
     path = ROOT / 'sitemap.xml'
     old = ET.parse(path)
     previous = {e.findtext(f'{{{ns}}}loc'): e.findtext(f'{{{ns}}}lastmod') for e in old.getroot()}
-    dates, pages = {}, {}
+    dates, pages, catalog_case_urls, case_publication_dates = {}, {}, {}, {}
     registered = index(load())
 
     def valid(value):
@@ -188,23 +188,46 @@ def refresh_sitemap():
         if page.noindex or page.canonicals != [url]:
             continue
         pages[url] = page
+        route_group = registered.get(url.removeprefix(BASE), ({},))[0]
+        is_case_catalog = route_group.get('type') == 'case-studies'
+        is_case_page = route_group.get('type') == 'case-study'
         structured = []
+        published_dates = []
+        listed_cases = []
         def collect(value):
             if isinstance(value, dict):
                 # Ignore dates on related entities and reviews.
                 if value.get('@type') in ('WebPage', 'AboutPage', 'Article', 'BlogPosting', 'CollectionPage'):
-                    structured.extend(filter(None, (valid(value.get('dateModified')), valid(value.get('datePublished')))))
+                    modified, published = valid(value.get('dateModified')), valid(value.get('datePublished'))
+                    structured.extend(filter(None, (modified, published)))
+                    if is_case_page and published:
+                        published_dates.append(published)
+                if is_case_catalog and value.get('@type') == 'ItemList':
+                    listed_cases.extend(item['url'] for item in value.get('itemListElement', [])
+                                        if isinstance(item, dict) and item.get('url'))
                 for child in value.values(): collect(child)
             elif isinstance(value, list):
                 for child in value: collect(child)
         for raw in re.findall(r'<script\b[^>]*type=[\"\']application/ld\+json[\"\'][^>]*>(.*?)</script>', source, re.S):
             collect(json.loads(raw))
         dates[url] = max(structured) if structured else valid(previous.get(url)) or git_date(rel, source)
+        if is_case_page and published_dates:
+            case_publication_dates[url] = max(published_dates)
+        if is_case_catalog:
+            catalog_case_urls[url] = listed_cases
     # Catalog changes include additions/updates to their canonical descendants.
     for url in pages:
         children = [day for child, day in dates.items() if child != url and child.startswith(url) and day]
         if children and registered.get(url.removeprefix(BASE), ({},))[0].get('type') in ('services', 'blog', 'case-studies', 'brands'):
             dates[url] = max(children + ([dates[url]] if dates[url] else []))
+    # Each static case catalog page describes its ItemList and also changes
+    # when a newly published case shifts cards between pagination pages.
+    latest_case_publication = max(case_publication_dates.values(), default=None)
+    for url, listed in catalog_case_urls.items():
+        item_dates = [dates[item] for item in listed if item in dates and dates[item]]
+        catalog_dates = item_dates + ([latest_case_publication] if latest_case_publication else [])
+        if catalog_dates:
+            dates[url] = max(catalog_dates + ([dates[url]] if dates[url] else []))
     tree = ET.Element(f'{{{ns}}}urlset')
     for url, page in sorted(pages.items()):
         entry = ET.SubElement(tree, f'{{{ns}}}url')

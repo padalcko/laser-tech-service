@@ -180,7 +180,7 @@ Call us, contact us on WhatsApp or send an email. Include the equipment model, d
 
 ## Does your equipment need repair or inspection?
 
-Describe the fault and tell us the equipment model. Contact us for an initial consultation and to discuss servicing.
+Describe the fault and tell us the equipment model. Contact us for an initial consultation and to discuss servicing. [Warranty Terms](https://lasertechservice.pl/en/warranty-terms/).
 
 ### Phone
 

@@ -49,7 +49,7 @@ Once you approve the scope of work, we carry out the repair and test the equipme
 4. 04.
 ### Collection and warranty
 
-After the repair, the equipment is returned to you with details of the work carried out.
+After the repair, the equipment is returned to you with details of the work carried out. [Warranty Terms](https://lasertechservice.pl/en/warranty-terms/).
 
 [Call now](tel:+48790402597) [WhatsApp](https://wa.me/48790402597)
 

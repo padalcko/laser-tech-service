@@ -274,7 +274,7 @@ Polska
 [+48 790 402 597](tel:+48790402597)
 [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
-Срок и условия гарантии зависят от вида ремонта и согласованных условий.
+Подробные условия гарантии зависят от объёма работ и деталей. [Условия гарантии](https://lasertechservice.pl/ru/warunki-gwarancji/)
 
 ## Услуги сервиса
 

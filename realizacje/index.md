@@ -188,7 +188,7 @@ Koszt prac
 
 Serwis mobilnyNaprawa zakończona
 
-Adonyss FG2000B · Bielsko-Biała, Polska
+Adonyss Adonyss FG2000B · Bielsko-Biała, Polska
 
 ### [Adonyss FG2000B – Bielsko-Biała](https://lasertechservice.pl/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/)
 
@@ -216,7 +216,7 @@ Szacowany koszt prac
 
 Serwis stacjonarnyNaprawa zakończona
 
-NBio B Class · Wrocław, Polska
+NBio NBio B Class · Wrocław, Polska
 
 ### [Naprawa NBio B Class we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/)
 
@@ -368,11 +368,13 @@ Standardowy szacunkowy czas realizacji to jeden dzień. Rzeczywisty czas zależy
 
 ### Jaką gwarancję otrzymam?
 
-3 miesiące na prace, 6 miesięcy przy wymianie części i 12 miesięcy na nowe diody laserowe.
+Warunki zależą od zakresu prac, pochodzenia części i sposobu montażu.
 
 ### Czy oferujecie serwis z dojazdem?
 
 Tak. Serwisujemy urządzenia w warsztacie we Wrocławiu oraz z dojazdem na terenie Polski. Realizowaliśmy także zlecenia w Czechach i Niemczech.
+
+[Warunki gwarancji](https://lasertechservice.pl/warunki-gwarancji/)
 
 ## Naprawiamy urządzenia, zamiast wymieniać je bez potrzeby
 

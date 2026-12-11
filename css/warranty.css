@@ -1,0 +1,79 @@
+/* Page-scoped layout only. Typography and cards come from main.css/cennik.css. */
+.warranty-page{overflow-wrap:anywhere;background:var(--white);color:var(--text)}
+.warranty-page>.warranty-summary,.warranty-page>.warranty-section{background:var(--white)}
+.warranty-page .warranty-cards{grid-template-columns:minmax(0,1fr);align-items:stretch}
+.warranty-page .warranty-card{display:flex;height:100%;flex-direction:column;align-items:flex-start}
+.warranty-page .warranty-card h3{margin-top:0;font-weight:700}
+.warranty-page .warranty-toc ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;row-gap:8px;margin:0;padding-left:24px}
+.warranty-page .warranty-toc li{padding-left:2px;break-inside:avoid}
+.warranty-page .warranty-toc li a{color:var(--text);text-decoration:underline;text-decoration-color:var(--gold-dark);text-underline-offset:3px}
+.warranty-page .warranty-toc li span{color:var(--gold-dark);font-weight:700;font-variant-numeric:tabular-nums}
+.warranty-page .warranty-addresses{grid-template-columns:minmax(0,1fr);margin:18px 0}
+.warranty-page .warranty-addresses address{margin-bottom:14px;font-style:normal;line-height:1.6}
+.warranty-page .warranty-addresses .contact-card__map-link{color:var(--gold-dark)}
+.warranty-page .warranty-contact-links{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:16px}
+.warranty-page .warranty-contact-links .contact-card__social-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--gold-dark);text-decoration:none}
+.warranty-page .warranty-contact-links .contact-card__social-link:hover,.warranty-page .warranty-contact-links .contact-card__social-link:focus-visible{text-decoration:underline;text-underline-offset:3px}
+.warranty-page .warranty-mail-icon{fill:none;stroke:var(--gold-dark);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.warranty-page .warranty-registration{margin:18px 0}
+.warranty-page .warranty-table-wrap{max-width:100%;margin:24px 0;overscroll-behavior-inline:contain}
+.warranty-page .warranty-table-wrap table{min-width:620px}
+.warranty-page .warranty-table-wrap th{background:var(--section-soft);color:var(--text)}
+.warranty-page .warranty-table-wrap td{color:var(--text)}
+.warranty-page .warranty-term{color:var(--gold-dark);font-weight:700}
+.warranty-page .warranty-section[id]{scroll-margin-top:110px}
+.warranty-page .warranty-section :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.warranty-contact{background:var(--black-soft,#171717);color:#fff;padding:48px 0}
+.warranty-contact h2{color:#fff}
+.warranty-contact p{max-width:850px;color:#f2f2f2;line-height:1.7}
+.warranty-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+@media(min-width:768px){.warranty-page .warranty-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.warranty-page .warranty-addresses{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1200px){.warranty-page .warranty-cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:640px){.warranty-page .warranty-toc ol{grid-template-columns:minmax(0,1fr)}.warranty-page .warranty-contact-links{display:grid;gap:8px}.warranty-actions{display:grid}.warranty-actions .btn{width:100%}}
+
+/* Legal document: independent of marketing section spacing and display headings. */
+.warranty-page > :is(.warranty-summary,.warranty-toc-section,.warranty-section){padding:0 20px;margin:0;background:#fff;color:#1c1c1d}
+.warranty-page > .warranty-summary{padding-top:40px;padding-bottom:32px}
+.warranty-page > .warranty-toc-section{padding-bottom:32px}
+.warranty-page > .warranty-section{padding-bottom:32px}
+.warranty-page > .warranty-section:last-of-type{padding-bottom:40px}
+.warranty-page > :is(.warranty-section,.warranty-toc-section) > .container{width:100%;max-width:960px;margin-inline:auto;padding:0}
+.warranty-page > .warranty-summary > .container{width:100%;max-width:1200px;margin-inline:auto;padding:0}
+.warranty-page .warranty-heading{margin:0 0 16px;text-align:left}
+.warranty-page .warranty-heading h2{font-size:22px;font-weight:600;line-height:1.3;letter-spacing:normal;text-align:left;margin:0;max-width:none;color:#1c1c1d}
+.warranty-page .warranty-section p{font-size:16px;line-height:1.65;color:#1c1c1d;margin:0 0 12px;max-width:none}
+.warranty-page .warranty-section p:last-child{margin-bottom:0}
+.warranty-page .warranty-toc{background:#f7f6f2;border:1px solid #e4e0d5;border-radius:14px;padding:20px}
+.warranty-page .warranty-toc ol{list-style:none;padding:0;gap:8px 24px}
+.warranty-page .warranty-toc li{padding:0}
+.warranty-page .warranty-toc li a{display:flex;align-items:baseline;gap:10px;font-size:15px;line-height:1.5;padding:6px 0;text-decoration:none}
+.warranty-page .warranty-toc li a:hover{text-decoration:underline}
+.warranty-page .warranty-toc li span {
+    color: #80672d;
+    flex: 0 0 32px;
+    min-width: 32px;
+    white-space: nowrap;
+    overflow-wrap: normal;
+    word-break: normal;
+    font-variant-numeric: tabular-nums;
+}
+.warranty-page .warranty-card{padding:20px;gap:12px;justify-content:flex-start}
+.warranty-page .warranty-card .contact-card__icon{margin:0}
+.warranty-page .warranty-card h3{font-size:20px;line-height:1.3;margin:0;min-height:0;color:#1c1c1d}
+.warranty-page .warranty-card p{font-size:16px;line-height:1.55;margin:0;color:#454548}
+.warranty-page .warranty-addresses .contact-card{padding:20px}
+.warranty-page .warranty-addresses h3{font-size:18px;margin:0 0 12px}
+.warranty-page .warranty-addresses address{font-size:16px}
+.warranty-page .warranty-addresses .contact-card__map-link,.warranty-page .warranty-contact-links .contact-card__social-link{color:#80672d}
+.warranty-page .contact-card__map-icon,.warranty-page .contact-card__external-icon{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;width:18px;height:18px}
+.warranty-page .warranty-table-wrap{overflow-x:auto;margin:0;border:1px solid #e4e0d5;border-radius:14px}
+.warranty-page .warranty-table-wrap :is(th,td){font-size:15px;line-height:1.5;padding:12px 14px;text-align:left;vertical-align:top}
+.warranty-page .container__faq{max-width:none;background:#fff;color:#1c1c1d;border:1px solid #dcd4bb;box-shadow:none;padding:4px 16px;border-radius:14px}
+.warranty-page .faq__item{border-bottom:1px solid #e4e0d5}
+.warranty-page .faq__item:last-child{border-bottom:0}
+.warranty-page .faq__item h3,.warranty-page .faq__question{color:#1c1c1d;font-size:16px;line-height:1.5;font-weight:600}
+.warranty-page .faq__question{padding:14px 0;min-height:44px}
+.warranty-page .faq__arrow{color:#80672d}
+.warranty-page .faq__answer{color:#454548;padding-right:0}
+.warranty-page .faq__item.active .faq__answer{max-height:none;padding-bottom:16px}
+@media(min-width:768px){.warranty-page .warranty-heading h2{font-size:26px}.warranty-page .warranty-card h3{min-height:2.6em}.warranty-page .container__faq{padding-inline:24px}}

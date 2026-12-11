@@ -12,7 +12,7 @@ Author: Oleksandr Padalko
 
 Publication date: 2026-11-25
 
-Case facts: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "LONGER", "model": null}
+Case facts: {"country_code": "PL", "service_type": "service", "status": "maintenance", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": "LONGER", "model": null, "equipment_type": "Laser plotter"}
 
 ![LONGER CNC laser engraver during calibration at Laser Tech Service](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-engraver-calibration.webp)
 

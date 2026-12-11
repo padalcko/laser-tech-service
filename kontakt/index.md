@@ -49,7 +49,7 @@ Po zaakceptowaniu zakresu prac przystępujemy do naprawy i wykonujemy testy urz�
 4. 04.
 ### Odbiór i gwarancja
 
-Po zakończeniu naprawy urządzenie jest przekazywane klientowi wraz z informacją o wykonanych pracach.
+Po zakończeniu naprawy urządzenie jest przekazywane klientowi wraz z informacją o wykonanych pracach. [Warunki gwarancji](https://lasertechservice.pl/warunki-gwarancji/).
 
 [Zadzwoń teraz](tel:+48790402597) [WhatsApp](https://wa.me/48790402597)
 

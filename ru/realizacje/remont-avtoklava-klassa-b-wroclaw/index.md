@@ -10,7 +10,7 @@
 
 Дата публикации: 2026-12-07
 
-Данные реализации: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1000, "price_basis": "documented_price", "parts_included": false, "travel_included": false, "brand": null, "model": "NBio B Class"}
+Данные реализации: {"country_code": "PL", "service_type": "workshop", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 3, "warranty_status": "standard", "price_pln": 1000, "price_basis": "documented_price", "parts_included": false, "travel_included": false, "brand": "NBio", "model": "NBio B Class", "equipment_type": "Class B autoclave"}
 
 Автоклав NBio B Class · Вроцлав — Laser Tech Service
 

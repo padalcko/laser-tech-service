@@ -12,7 +12,7 @@ Author: Laser Tech Service
 
 Publication date: 2026-11-10
 
-Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": null, "duration_days": 1, "duration_basis": "standard_estimate", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1300, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 Laser Tech Service recently completed another on-site service visit for our long-standing client, PURE STUDIO in Wrocław. The work included replacing the laser handpiece housing and control button, cleaning internal components and optical surfaces, resealing the handpiece, servicing the diode module and verifying laser output parameters.
 

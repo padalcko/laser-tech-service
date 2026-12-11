@@ -89,8 +89,9 @@ def render_main(lang):
     country='Poland' if lang=='en' else 'Polska'
     service_address=link(maps,'ul. Rybacka 7')+'<br />53-656 Wrocław<br />'+country
     body+='<address>Laser Tech Service<br /><strong>'+service_labels[lang]+'</strong><br />'+service_address+'<br /><strong>'+office_labels[lang]+'</strong><br />ul. Marsz. Józefa Piłsudskiego 74 lok. 320<br />50-020 Wrocław<br />'+country+'<br />'+link('tel:+48790402597','+48 790 402 597')+'<br />'+link('mailto:service@lasertechservice.pl','service@lasertechservice.pl')+'</address>'
-    warranty={'pl':'Czas trwania i warunki gwarancji zależą od rodzaju naprawy oraz uzgodnionych warunków.','ru':'Срок и условия гарантии зависят от вида ремонта и согласованных условий.','en':'Warranty duration and conditions depend on the type of repair and the agreed terms.'}
-    body+=paras([warranty[lang]])
+    warranty={'pl':'Szczegółowe warunki gwarancji zależą od zakresu prac i części.','ru':'Подробные условия гарантии зависят от объёма работ и деталей.','en':'Warranty terms depend on the work and parts involved.'}
+    warranty_label={'pl':'Warunki gwarancji','ru':'Условия гарантии','en':'Warranty Terms'}
+    body+=f'<p>{e(warranty[lang])} {link(route("warranty-policy",lang),warranty_label[lang])}</p>'
   out.append(f'<section class="about-section'+(' about-hero' if i==0 else '')+f'" id="{ids[i]}" aria-labelledby="about-{ids[i]}-title"><div class="container">'+body.replace('<h1>','<h1 id="about-hero-title">',1).replace('<h2>',f'<h2 id="about-{ids[i]}-title">',1)+'</div></section>')
  return '<main class="about-page">\n'+'\n'.join(out)+'\n</main>',titles[0]
 def build(check=False):

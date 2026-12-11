@@ -12,7 +12,7 @@
 
 Дата публикации: 2026-11-30
 
-Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": 150, "duration_days": null, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null}
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "completion_date": null, "duration_minutes": 150, "duration_days": null, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "standard", "price_pln": 1600, "price_basis": "price_list_estimate", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "Diode laser"}
 
 диодный лазер для эпиляции
 

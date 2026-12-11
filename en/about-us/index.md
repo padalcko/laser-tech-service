@@ -274,7 +274,7 @@ Poland
 [+48 790 402 597](tel:+48790402597)
 [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
-Warranty duration and conditions depend on the type of repair and the agreed terms.
+Warranty terms depend on the work and parts involved. [Warranty Terms](https://lasertechservice.pl/en/warranty-terms/)
 
 ## Service offerings
 
