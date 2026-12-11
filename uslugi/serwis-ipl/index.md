@@ -168,7 +168,7 @@ Podaj model IPL, opis objawów i kody błędów oraz historię serwisu, jeśli j
 
 ## Zgłoś urządzenie IPL
 
-Dojazd specjalisty płatny osobno. Części i dodatkowe prace wyceniamy indywidualnie. [+48 790 402 597](tel:+48790402597) · [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+Dojazd specjalisty płatny osobno. Części i dodatkowe prace wyceniamy indywidualnie. [+48 790 402 597](tel:+48790402597) · [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ## Usługi serwisowe
 

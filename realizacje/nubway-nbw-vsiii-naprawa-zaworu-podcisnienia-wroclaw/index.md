@@ -47,7 +47,7 @@ Laser Tech Service realizuje serwis urządzeń kosmetycznych i rehabilitacyjnych
 
 Laser Tech Service — Wrocław
 Tel. +48 790 402 597
-contact@lasertechservice.pl
+service@lasertechservice.pl
 
 ## Zdjęcia z naprawy
 

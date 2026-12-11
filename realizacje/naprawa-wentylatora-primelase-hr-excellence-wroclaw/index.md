@@ -104,7 +104,7 @@ Serwis we Wrocławiu oraz obsługa klientów na terenie Polski.
 
 Kontakt: +48 790 402 597
 
-contact@lasertechservice.pl
+service@lasertechservice.pl
 
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 

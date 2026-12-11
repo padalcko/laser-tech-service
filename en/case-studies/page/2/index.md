@@ -1,0 +1,388 @@
+# Our case studies – Page 2
+
+HTML source: [Our case studies – Page 2](https://lasertechservice.pl/en/case-studies/page/2/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/realizacje/page/2/), [Русский](https://lasertechservice.pl/ru/realizacje/page/2/)
+
+> Laser and aesthetic equipment case studies: repairs, inspections, handpiece and filter replacements. Photographs and videos of completed work. Page 2.
+
+Examples of laser and aesthetic equipment repairs, inspections and refurbishment.
+
+Actual service work: the job scope, completed repairs and photographic and video documentation.
+
+## Recent case studies
+
+Every device needs individual diagnostics. Explore selected examples of our service work below.
+
+![Aragon Beauty Planet laser handpiece and display during servicing](https://lasertechservice.pl/img/realizacje/aragon-wroclaw/laser-aragon-beauty-planet-diagnostyka.webp)
+
+On-site serviceMaintenance completed
+
+Beauty Planet Aragon · Wrocław, Poland
+
+### [Aragon — cooling maintenance in Wrocław](https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/)
+
+Aragon Beauty Planet diode laser maintenance in Wrocław. Cooling filter replacement, coolant renewal and cooling system inspection.
+
+Publication date
+
+21.11.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+3 months
+
+Estimated service cost
+
+1 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
+![Front of the diode laser during servicing in Zielona Góra](https://lasertechservice.pl/img/realizacje/zielona-gora-czujnik-przeplywu/laser-diodowy-naprawa-zielona-gora.webp)
+
+On-site serviceRepair completed
+
+Diode laser · Zielona Góra, Poland
+
+### [Zielona Góra — laser flow sensor replacement](https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/)
+
+On-site diode laser repair in Zielona Góra. Water flow sensor replacement, cooling system maintenance and laser handpiece cleaning.
+
+Publication date
+
+20.11.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+1 600 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
+![Reception at PURE STUDIO in Wrocław](https://lasertechservice.pl/img/realizacje/pure-studio/pure-studio-wroclaw-serwis-lasera.webp)
+
+On-site serviceRepair completed
+
+Diode laser · Wrocław, Poland
+
+### [PURE STUDIO — handpiece housing and power check](https://lasertechservice.pl/en/case-studies/diode-laser-service-pure-studio-wroclaw/)
+
+Diode laser handpiece housing replacement, optical cleaning, sealing and laser power verification at PURE STUDIO Wrocław.
+
+Publication date
+
+10.11.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+1 300 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-service-pure-studio-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
+![smartPULS handpiece held in a hand, with its optical window visible](https://lasertechservice.pl/img/realizacje/smartpuls-swidnica/smartpuls-ipl-handpiece-lamp-repair-swidnica.webp)
+
+ServiceRepair completed
+
+smartPULS IPL · Świdnica, Poland
+
+### [smartPULS IPL Handpiece Repair in Świdnica](https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/)
+
+A client from Świdnica contacted Laser Tech Service after the IPL handpiece of a German-made smartPULS cosmetic device stopped working. The client initially suspected that the IPL lamp had burned out and needed replacement.
+
+Publication date
+
+06.11.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+3 months
+
+Estimated service cost
+
+2 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
+![Diode laser with a screen, handpiece and hose on a trolley](https://lasertechservice.pl/img/realizacje/diode-808-warsaw/laser-diodowy-808nm-serwis-warszawa.webp)
+
+On-site serviceMaintenance completed
+
+HS-A0406 · Warsaw, Poland
+
+### [808 nm laser — maintenance in Warsaw](https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/)
+
+Complete 808 nm diode laser maintenance in Warsaw. Coolant replacement, internal cleaning, diode power verification and handpiece sealing.
+
+Publication date
+
+05.11.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+3 months
+
+Estimated service cost
+
+1 600 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
+![NUBWAY NBW-VSIII with Body Space branding and a technician during the service visit](https://lasertechservice.pl/img/realizacje/nubway-vacuum-valve/nubway-nbw-vsiii-urzadzenie-body-space.webp)
+
+ServiceRepair completed
+
+NUBWAY NBW-VSIII · Wrocław, Poland
+
+### [NUBWAY NBW-VSIII Vacuum Release Valve Repair in Wrocław](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-vacuum-release-valve-repair-wroclaw/)
+
+Vacuum release valve repair on NUBWAY NBW-VSIII in Wrocław. Restored handpiece suction without valve replacement.
+
+Publication date
+
+03.11.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+3 months
+
+Estimated service cost
+
+1 500 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-vacuum-release-valve-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
+![Device with display and emergency stop button](https://lasertechservice.pl/img/realizacje/praga-wyciek-chlodzenia/laser-kosmetyczny-panel-sterowania.webp)
+
+Workshop serviceRepair completed
+
+Aesthetic laser · Wrocław, Poland
+
+### [Laser Handpiece Cooling Leak Repair — Customer from Prague](https://lasertechservice.pl/en/case-studies/handpiece-cooling-leak-repair-prague-customer/)
+
+A new customer from Prague brought a cosmetic laser device to Laser Tech Service after discovering a coolant leak in the handpiece hose assembly.
+
+Publication date
+
+02.11.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+1 300 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/handpiece-cooling-leak-repair-prague-customer/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
+![Technician beside the Unique Light System E808 in Prague](https://lasertechservice.pl/img/realizacje/praga-e808-pompa/serwis-unique-light-system-e808-praga.webp)
+
+On-site serviceRepair completed
+
+Unique Light System E808 · Prague, Czechia
+
+### [Unique Light System E808 — pump repair in Prague](https://lasertechservice.pl/en/case-studies/e808-laser-cooling-pump-repair-prague/)
+
+A new customer in Prague reported no cooling and a “Water flow error” message despite coolant being present. We repaired the pump motor and restored circulation without purchasing a new assembly.
+
+Publication date
+
+02.11.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+1 300 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/e808-laser-cooling-pump-repair-prague/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
+![Technician working on the wiring of an open laser handpiece](https://lasertechservice.pl/img/realizacje/lubin-przewody-diody/serwis-lasera-lubin-naprawa-manipuly.webp)
+
+On-site serviceRepair completed
+
+Laser hair removal device · Lubin, Poland
+
+### [Lubin — overheated handpiece wiring repair](https://lasertechservice.pl/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/)
+
+Laser Tech Service received a service request from Lubin, Poland, concerning an overheating laser hair removal handpiece.
+
+Publication date
+
+29.10.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+1 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
+![Emergency diode laser 808 nm service in Gliwice](https://lasertechservice.pl/img/realizacje/gliwice-filtr-wody/serwis-lasera-diodowego-gliwice-808nm.webp)
+
+On-site serviceRepair completed
+
+808 nm diode laser · Gliwice, Poland
+
+### [Gliwice — overheating and water filter replacement](https://lasertechservice.pl/en/case-studies/diode-laser-overheating-gliwice-water-filter/)
+
+An urgent on-site visit to Gliwice for an overheating diode laser. A cracked fitting near the water filter was leaking coolant. We replaced the filter and refilled the system with fresh coolant.
+
+Publication date
+
+28.10.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+1 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-overheating-gliwice-water-filter/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
+![Sapphire laser before service work](https://lasertechservice.pl/img/realizacje/sapphire-serwis/sapphire-serwis-lasera.webp)
+
+On-site serviceMaintenance completed
+
+Sapphire · Legnica, Poland
+
+### [Sapphire — coolant change and maintenance](https://lasertechservice.pl/en/case-studies/sapphire-coolant-replacement-maintenance/)
+
+Sapphire maintenance in Legnica: old coolant remnants removed, circuit refilled, equipment cleaned, started and checked for operation.
+
+Publication date
+
+27.10.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+3 months
+
+Estimated service cost
+
+1 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/sapphire-coolant-replacement-maintenance/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
+![Lumenis LightSheer DESIRE screen showing ET BP over temperature](https://lasertechservice.pl/img/realizacje/lightsheer-desire-wroclaw/lumenis-lightsheer-desire-cooling-error.webp)
+
+ServiceRepair completed
+
+Lumenis LightSheer DESIRE · Wrocław, Poland
+
+### [LightSheer DESIRE — cooling tubing repair](https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/)
+
+Lumenis LightSheer DESIRE service in Wrocław: ET BP over temperature, contaminated tubing and coolant replacement, and restored circulation.
+
+Publication date
+
+27.10.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+1 300 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
+## We repair equipment rather than replace it unnecessarily
+
+Every repair begins with technical diagnostics to identify the cause precisely and establish the necessary work.
+
+We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aesthetics and the beauty sector.
+
+**Wrocław** our own service centre
+
+**Throughout Poland** client support
+
+**Up to 12 months**3 months on work, 6 with replacement parts, 12 on new laser diodes
+
+**Many brands** of laser equipment
+
+## Service offerings
+
+- [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
+- [Service pricing](https://lasertechservice.pl/en/pricing/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+
+## Related repairs
+
+- [Aragon Diode Laser Maintenance in Wrocław — Cooling Filter and Water Replacement](https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/)
+- [Diode Laser Repair in Zielona Góra. Water Flow Sensor Replacement](https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/)
+- [Diode Laser Servicing at PURE STUDIO Wrocław – Handpiece Housing Replacement and Power Verification](https://lasertechservice.pl/en/case-studies/diode-laser-service-pure-studio-wroclaw/)
+- [smartPULS IPL Handpiece Repair in Świdnica](https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/)
+- [Complete 808 nm Diode Laser Maintenance in Warsaw – Cooling System Service and Handpiece Sealing](https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/)
+- [NUBWAY NBW-VSIII Vacuum Release Valve Repair in Wrocław](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-vacuum-release-valve-repair-wroclaw/)
+- [Laser Handpiece Cooling Leak Repair — Customer from Prague](https://lasertechservice.pl/en/case-studies/handpiece-cooling-leak-repair-prague-customer/)
+- [Laser Cooling Pump Repair — Unique Light System E808 in Prague](https://lasertechservice.pl/en/case-studies/e808-laser-cooling-pump-repair-prague/)
+- [Overheating Laser Handpiece Repair in Lubin — Diode Wiring Correction](https://lasertechservice.pl/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/)
+- [Diode laser overheating in Gliwice — emergency water filter replacement](https://lasertechservice.pl/en/case-studies/diode-laser-overheating-gliwice-water-filter/)
+- [Sapphire Laser Service — Coolant Replacement and Equipment Maintenance](https://lasertechservice.pl/en/case-studies/sapphire-coolant-replacement-maintenance/)
+- [Lumenis LightSheer DESIRE Cooling System Repair – Tubing Replacement and Coolant Circulation Restoration](https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/)

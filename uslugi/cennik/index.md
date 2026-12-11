@@ -192,7 +192,7 @@ Opisz usterkę i podaj model aparatu. Skontaktuj się z nami, aby uzyskać wstę
 
 ### E-mail
 
-[contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+[service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ### Serwis
 

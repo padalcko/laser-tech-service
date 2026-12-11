@@ -142,7 +142,7 @@ Jeżeli urządzenie straciło skuteczność, pracuje niestabilnie lub wymaga kon
 
 Telefon / WhatsApp: [+48 790 402 597](tel:+48790402597)
 
-E-mail: [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+E-mail: [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 [lasertechservice.pl](https://lasertechservice.pl/)
 

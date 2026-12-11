@@ -3441,6 +3441,63 @@
         "service:uslugi:regeneracja-glowic-i-manipulatorow",
         "service:uslugi:naprawa-ukladow-chlodzenia"
       ]
+    },
+    {
+      "id": "case-catalog-page-2",
+      "type": "case-studies",
+      "x_default": "/realizacje/page/2/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/page/2/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/page/2/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/page/2/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "case-catalog-page-3",
+      "type": "case-studies",
+      "x_default": "/realizacje/page/3/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/page/3/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/page/3/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/page/3/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "case-catalog-page-4",
+      "type": "case-studies",
+      "x_default": "/realizacje/page/4/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/page/4/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/page/4/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/page/4/",
+          "status": "published"
+        }
+      }
     }
   ]
 }

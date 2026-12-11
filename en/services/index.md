@@ -122,7 +122,7 @@ Call us or contact us on WhatsApp. Tell us the model, describe the fault and sen
 
 ### Email
 
-[contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+[service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ### Service centre
 

@@ -8,6 +8,7 @@ import site_locales as locales
 
 B2B_LABELS = {'pl': 'Dla sieci i salonów', 'ru': 'Для сетей и салонов', 'en': 'For Chains & Salons'}
 FOOTER_LINK = re.compile(r'\n[ \t]*<li data-footer-brands>.*?</li>', re.S)
+FOOTER = re.compile(r'<footer class="footer">.*?</footer>', re.S)
 
 
 def main():
@@ -27,6 +28,12 @@ def main():
                for g in groups.values() for lang, r in g['routes'].items()
                if r['status'] == 'published'}
     targets[locales.ROOT / '404.html'] = ('pl', '/404.html')
+    footer_templates = {}
+    for lang, url in {'pl': '/', 'ru': '/ru/', 'en': '/en/'}.items():
+        home = (locales.ROOT / url.lstrip('/') / 'index.html').read_text()
+        match = FOOTER.search(home)
+        assert match, f'Missing {lang} footer template: {home}'
+        footer_templates[lang] = match[0]
     stale = []
     for path, (lang, route) in targets.items():
         source = path.read_text()
@@ -48,6 +55,9 @@ def main():
 
         # Restore the approved footer without altering its other markup or styles.
         updated = FOOTER_LINK.sub('', updated)
+        footer = FOOTER.search(updated)
+        assert footer, f'Missing footer: {path}'
+        updated = updated[:footer.start()] + footer_templates[lang] + updated[footer.end():]
 
         if route == '/404.html':
             match = re.search(r'(<script id="error-locales" type="application/json">)(.*?)(</script>)', updated, re.S)

@@ -134,7 +134,7 @@ Contact Laser Tech Service for professional technical diagnostics.
 
 Phone / WhatsApp: +48 790 402 597
 
-Email: contact@lasertechservice.pl
+Email: service@lasertechservice.pl
 
 lasertechservice.pl
 

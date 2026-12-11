@@ -210,7 +210,7 @@ Diagnostics are free when you commission repair or servicing from Laser Tech Ser
 
 ## Arrange CO₂ laser servicing
 
-Travel is charged separately. Calibration is listed at EUR 440 and is not automatically included in repair from EUR 330. [+48 790 402 597](tel:+48790402597) · [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+Travel is charged separately. Calibration is listed at EUR 440 and is not automatically included in repair from EUR 330. [+48 790 402 597](tel:+48790402597) · [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ## Service offerings
 

@@ -264,7 +264,7 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 
 ## Заказать диагностику
 
-Выезд специалиста оплачивается отдельно — в том числе при заказе ремонта. [+48 790 402 597](tel:+48790402597) · [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+Выезд специалиста оплачивается отдельно — в том числе при заказе ремонта. [+48 790 402 597](tel:+48790402597) · [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ## Услуги сервиса
 

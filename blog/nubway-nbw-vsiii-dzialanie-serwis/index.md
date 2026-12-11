@@ -162,7 +162,7 @@ Jeżeli Twój NUBWAY NBW-VSIII słabo zasysa, traci podciśnienie lub pracuje ni
 
 Laser Tech Service — Wrocław
 Telefon / WhatsApp: +48 790 402 597
-E-mail: contact@lasertechservice.pl
+E-mail: service@lasertechservice.pl
 
 ![Zbliżenie obsługi panelu dotykowego NUBWAY NBW-VSIII](https://lasertechservice.pl/img/realizacje/nubway-vacuum-valve/nubway-nbw-vsiii-ekran-dotykowy.webp)
 

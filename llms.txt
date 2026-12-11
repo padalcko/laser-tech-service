@@ -230,7 +230,7 @@ The website is published in Polski, English, Русский. HTML pages are the 
 
 ## Contact
 
-- [Kontakt](https://lasertechservice.pl/kontakt/index.md): Marsz. Józefa Piłsudskiego 74 lok. 320, 50-020 Wrocław, Poland; +48 790 402 597; contact@lasertechservice.pl.
+- [Kontakt](https://lasertechservice.pl/kontakt/index.md): Service centre: ul. Rybacka 7, 53-656 Wrocław, Poland. Registered office: ul. Marsz. Józefa Piłsudskiego 74 lok. 320, 50-020 Wrocław, Poland. +48 790 402 597; service@lasertechservice.pl.
 
 ## Languages
 
@@ -354,6 +354,9 @@ The website is published in Polski, English, Русский. HTML pages are the 
 - [NUBWAY NBW-VSIII repair — RF and vacuum system servicing](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-repair-wroclaw/index.md): NUBWAY NBW-VSIII 5D repair in Wrocław. Vacuum hose replacement, RF component and vacuum system repair, and device cleaning.
 - [NUBWAY NBW-VSIII Vacuum Release Valve Repair in Wrocław](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-vacuum-release-valve-repair-wroclaw/index.md): Vacuum release valve repair on NUBWAY NBW-VSIII in Wrocław. Restored handpiece suction without valve replacement.
 - [Overheating Laser Handpiece Repair in Lubin — Diode Wiring Correction](https://lasertechservice.pl/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/index.md): Laser handpiece repair in Lubin, Poland. Technicians shortened excessive wiring and reconnected the laser diode to resolve overheating.
+- [Our case studies – Page 2](https://lasertechservice.pl/en/case-studies/page/2/index.md): Laser and aesthetic equipment case studies: repairs, inspections, handpiece and filter replacements. Photographs and videos of completed work. Page 2.
+- [Our case studies – Page 3](https://lasertechservice.pl/en/case-studies/page/3/index.md): Laser and aesthetic equipment case studies: repairs, inspections, handpiece and filter replacements. Photographs and videos of completed work. Page 3.
+- [Our case studies – Page 4](https://lasertechservice.pl/en/case-studies/page/4/index.md): Laser and aesthetic equipment case studies: repairs, inspections, handpiece and filter replacements. Photographs and videos of completed work. Page 4.
 - [One device, two faults — Peltier module replacement and Nd:YAG laser repair](https://lasertechservice.pl/en/case-studies/peltier-replacement-nd-yag-laser-repair/index.md): Two independent faults in one device: Peltier module replacement, Nd:YAG handpiece repair and calibration. Work carried out by Laser Tech Service.
 - [Pharaon 1470 maintenance and servicing — Wrocław](https://lasertechservice.pl/en/case-studies/pharaon-1470-maintenance-wroclaw/index.md): Pharaon 1470 at Denica in Wrocław: diagnostics, internal cleaning, scheduled maintenance and an entry in the device's service documentation.
 - [Primelase HR Excellence Cooling Fan Bearing Replacement in Wrocław](https://lasertechservice.pl/en/case-studies/primelase-hr-excellence-fan-repair-wroclaw/index.md): Cooling fan bearing replacement, radiator cleaning and comprehensive maintenance of a Primelase HR Excellence diode laser in Wrocław.

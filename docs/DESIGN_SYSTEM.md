@@ -1,5 +1,9 @@
 # Дизайн-система Laser Tech Service
 
+## Контактний блок footer
+
+Глобальний footer — компактна чотириколонкова система: бренд і опис із соцмережами; контакти; сервісний центр; реквізити компанії з юридичною адресою. Сервісний центр і юридична адреса мають бути в окремих колонках, обидві з повною адресою та поштовим індексом. PL/RU/EN використовують однакову структуру; локалізуйте заголовки та країну. Під адресою сервісного центру показуйте окреме постійно видиме золоте посилання Google Maps з SVG-іконкою карти, яке відкривається в новій вкладці. Використовуйте чотири наявні круглі SVG-іконки соцмереж, чинні посилання контактів, офіційну пошту `service@lasertechservice.pl` і реквізити без змін. Збережіть чорний фон, фірмове золото, читабельний контраст, логотип, авторське посилання та нижній copyright-рядок. Desktop: чотири `minmax(0, ...)` колонки в одному ряду; tablet: 2 × 2; mobile: одна колонка в порядку бренд, контакти, сервісний центр, реквізити. Не задавайте фіксовану висоту. Джерелом локалізованих шаблонів є footer головних сторінок; `scripts/build-service-menu.py` поширює їх на решту сайту. Не редагуйте скопійовані footer вручну.
+
 Перед роботою відкрийте CSS і HTML найближчого затвердженого компонента. Цей документ фіксує чинні правила, а конкретні значення й адаптивні варіанти визначають файли стилів. Для PL, RU та EN використовуйте спільну розмітку і CSS та перевіряйте, що довгі переклади переносяться в межах контейнера.
 
 ## Кольори, типографіка й геометрія
@@ -102,3 +106,6 @@ Breakpoints належать компонентам. Шаблон блогу в 
 ## Каталог брендів
 
 Компонент `.brands-grid` використовує дві колонки на телефонах, три від 650 px і чотири від 1000 px. Картка `.brand-card` має світлу панель для пропорційного SVG і темний підпис із видимою назвою. Картка стає посиланням за наявності опублікованої локалізованої сторінки бренду. Блок `.brands-support` використовує спільну кнопку `.btn` і переходить від вертикальної до горизонтальної розкладки від 1000 px.
+
+### Case catalog navigation
+Use 12 cards per static page (3/2/1 responsive grid), numbered crawlable pagination, 44px minimum navigation/filter controls, current-page state, and equipment/city filters across the entire catalog. Generate localized filter choices during production build from the full case registry, using stable equipment category IDs; sort unique cities alphabetically and omit empty categories. New cases automatically join pagination and filters. Keep existing card design. Use H3 for card titles. First page includes five localized FAQ entries; later pages retain navigation without duplicating FAQ. Warranty messaging: 3 months on work, 6 months with replacement parts, 12 months on new laser diodes.

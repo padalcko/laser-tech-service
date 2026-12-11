@@ -129,9 +129,12 @@ def build(pages):
     lookup = {p['canonical']: p for p in pages}
     homepage = lookup[BASE + '/']
     org = schema(homepage, {'LocalBusiness'})
-    business = {k: org[k] for k in ('name', 'url', 'telephone', 'email', 'address', 'areaServed', 'sameAs', 'description') if k in org}
+    business = {k: org[k] for k in ('name', 'url', 'telephone', 'email', 'address', 'location', 'areaServed', 'sameAs', 'description') if k in org}
     business['source_url'] = homepage['canonical']
     business['main_city'] = org.get('address', {}).get('addressLocality')
+    centre = schema(homepage, {'Place'})
+    if centre:
+        business['service_centre'] = {'name': centre.get('name'), 'address': centre.get('address'), 'maps_url': 'https://www.google.com/maps/search/?api=1&query=ul.+Rybacka+7%2C+Wroc%C5%82aw%2C+Polska'}
     service_pages = {p['canonical']: p for p in pages if p['kind'] == 'service' and schema(p, {'Service'}) and any(n.has('service-landing') for n in p['tags'])}
     services, service_ids, seen = [], {}, set()
     for url, p in sorted(service_pages.items()):

@@ -120,7 +120,7 @@ LASER TECH SERVICE
 
 ### E-mail
 
-[contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+[service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ### Сервис
 

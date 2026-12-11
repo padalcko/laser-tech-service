@@ -104,7 +104,7 @@ Laser Tech Service выполняет ремонт диодных лазеров
 
 +48 790 402 597
 
-contact@lasertechservice.pl
+service@lasertechservice.pl
 
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 

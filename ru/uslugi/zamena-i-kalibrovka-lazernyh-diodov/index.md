@@ -225,7 +225,7 @@
 
 ## Заказать сервис
 
-Выезд специалиста оплачивается отдельно. [+48 790 402 597](tel:+48790402597) · [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+Выезд специалиста оплачивается отдельно. [+48 790 402 597](tel:+48790402597) · [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ## Услуги сервиса
 

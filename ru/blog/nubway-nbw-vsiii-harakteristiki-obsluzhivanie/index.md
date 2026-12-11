@@ -176,7 +176,7 @@ Laser Tech Service выполняет диагностику, техническ
 
 Laser Tech Service — Wrocław
 Телефон / WhatsApp: +48 790 402 597
-E-mail: contact@lasertechservice.pl
+E-mail: service@lasertechservice.pl
 
 ![Крупный план работы с сенсорной панелью NUBWAY NBW-VSIII](https://lasertechservice.pl/img/realizacje/nubway-vacuum-valve/nubway-nbw-vsiii-ekran-dotykowy.webp)
 

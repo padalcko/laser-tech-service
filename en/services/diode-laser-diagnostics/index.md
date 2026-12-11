@@ -264,7 +264,7 @@ No. You decide after reviewing the findings and proposal. Without a repair order
 
 ## Book diagnostics
 
-Engineer travel is charged separately, including when you commission a repair. [+48 790 402 597](tel:+48790402597) · [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+Engineer travel is charged separately, including when you commission a repair. [+48 790 402 597](tel:+48790402597) · [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ## Service offerings
 

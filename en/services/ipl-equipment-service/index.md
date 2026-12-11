@@ -168,7 +168,7 @@ Provide the IPL model, symptoms, error codes and service history if known. Timin
 
 ## Arrange IPL servicing
 
-Engineer travel is charged separately. Parts and additional work are quoted individually. [+48 790 402 597](tel:+48790402597) · [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+Engineer travel is charged separately. Parts and additional work are quoted individually. [+48 790 402 597](tel:+48790402597) · [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ## Service offerings
 

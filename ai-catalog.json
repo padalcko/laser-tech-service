@@ -5,13 +5,16 @@
     "name": "Laser Tech Service",
     "url": "https://lasertechservice.pl/",
     "telephone": "+48 790 402 597",
-    "email": "contact@lasertechservice.pl",
+    "email": "service@lasertechservice.pl",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Marsz. Józefa Piłsudskiego 74 lok. 320",
       "addressLocality": "Wrocław",
       "postalCode": "50-020",
       "addressCountry": "PL"
+    },
+    "location": {
+      "@id": "https://lasertechservice.pl/#service-centre"
     },
     "areaServed": {
       "@type": "Country",
@@ -24,7 +27,18 @@
     ],
     "description": "Profesjonalny serwis i naprawa laserów kosmetycznych oraz urządzeń kosmetologicznych. Wymiana diod, regeneracja głowic, naprawa elektroniki i układów chłodzenia. Wrocław i cała Polska.",
     "source_url": "https://lasertechservice.pl/",
-    "main_city": "Wrocław"
+    "main_city": "Wrocław",
+    "service_centre": {
+      "name": "Centrum serwisowe Laser Tech Service",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ul. Rybacka 7",
+        "addressLocality": "Wrocław",
+        "addressCountry": "PL",
+        "postalCode": "53-656"
+      },
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=ul.+Rybacka+7%2C+Wroc%C5%82aw%2C+Polska"
+    }
   },
   "languages": [
     "pl",
@@ -11589,6 +11603,9 @@
       "https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-vacuum-release-valve-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-vacuum-release-valve-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/": "https://lasertechservice.pl/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/index.md",
+      "https://lasertechservice.pl/en/case-studies/page/2/": "https://lasertechservice.pl/en/case-studies/page/2/index.md",
+      "https://lasertechservice.pl/en/case-studies/page/3/": "https://lasertechservice.pl/en/case-studies/page/3/index.md",
+      "https://lasertechservice.pl/en/case-studies/page/4/": "https://lasertechservice.pl/en/case-studies/page/4/index.md",
       "https://lasertechservice.pl/en/case-studies/peltier-replacement-nd-yag-laser-repair/": "https://lasertechservice.pl/en/case-studies/peltier-replacement-nd-yag-laser-repair/index.md",
       "https://lasertechservice.pl/en/case-studies/pharaon-1470-maintenance-wroclaw/": "https://lasertechservice.pl/en/case-studies/pharaon-1470-maintenance-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/primelase-hr-excellence-fan-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/primelase-hr-excellence-fan-repair-wroclaw/index.md",
@@ -11644,6 +11661,9 @@
       "https://lasertechservice.pl/realizacje/naprawa-wentylatora-primelase-hr-excellence-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-wentylatora-primelase-hr-excellence-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-wycieku-chlodzenia-glowicy-klient-praga/": "https://lasertechservice.pl/realizacje/naprawa-wycieku-chlodzenia-glowicy-klient-praga/index.md",
       "https://lasertechservice.pl/realizacje/nubway-nbw-vsiii-naprawa-zaworu-podcisnienia-wroclaw/": "https://lasertechservice.pl/realizacje/nubway-nbw-vsiii-naprawa-zaworu-podcisnienia-wroclaw/index.md",
+      "https://lasertechservice.pl/realizacje/page/2/": "https://lasertechservice.pl/realizacje/page/2/index.md",
+      "https://lasertechservice.pl/realizacje/page/3/": "https://lasertechservice.pl/realizacje/page/3/index.md",
+      "https://lasertechservice.pl/realizacje/page/4/": "https://lasertechservice.pl/realizacje/page/4/index.md",
       "https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/": "https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/index.md",
       "https://lasertechservice.pl/realizacje/przeglad-estelase-power-p808l/": "https://lasertechservice.pl/realizacje/przeglad-estelase-power-p808l/index.md",
       "https://lasertechservice.pl/realizacje/przeglad-serwis-pharaon-1470-wroclaw/": "https://lasertechservice.pl/realizacje/przeglad-serwis-pharaon-1470-wroclaw/index.md",
@@ -11748,6 +11768,9 @@
       "https://lasertechservice.pl/ru/realizacje/obsluzhivanie-diodnogo-lazera-808nm-varshava/": "https://lasertechservice.pl/ru/realizacje/obsluzhivanie-diodnogo-lazera-808nm-varshava/index.md",
       "https://lasertechservice.pl/ru/realizacje/obsluzhivanie-diodnogo-lazera-pure-studio-vrotslav/": "https://lasertechservice.pl/ru/realizacje/obsluzhivanie-diodnogo-lazera-pure-studio-vrotslav/index.md",
       "https://lasertechservice.pl/ru/realizacje/obsluzhivanie-lasera-aragon-vrotslav/": "https://lasertechservice.pl/ru/realizacje/obsluzhivanie-lasera-aragon-vrotslav/index.md",
+      "https://lasertechservice.pl/ru/realizacje/page/2/": "https://lasertechservice.pl/ru/realizacje/page/2/index.md",
+      "https://lasertechservice.pl/ru/realizacje/page/3/": "https://lasertechservice.pl/ru/realizacje/page/3/index.md",
+      "https://lasertechservice.pl/ru/realizacje/page/4/": "https://lasertechservice.pl/ru/realizacje/page/4/index.md",
       "https://lasertechservice.pl/ru/realizacje/peregrev-diodnogo-lazera-glivitse-zamena-filtra/": "https://lasertechservice.pl/ru/realizacje/peregrev-diodnogo-lazera-glivitse-zamena-filtra/index.md",
       "https://lasertechservice.pl/ru/realizacje/peregrev-lazernoy-manipuly-lyubin-remont-provodov/": "https://lasertechservice.pl/ru/realizacje/peregrev-lazernoy-manipuly-lyubin-remont-provodov/index.md",
       "https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/": "https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/index.md",
@@ -11821,5 +11844,5 @@
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md"
     }
   },
-  "generated_at": "2026-12-11T08:39:00Z"
+  "generated_at": "2026-12-11T09:39:57Z"
 }

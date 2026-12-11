@@ -83,7 +83,12 @@ def render_main(lang):
     body+=paras([b[1]])
     labels=field(b,'Buttons').splitlines()
     body+='<div class="about-actions">'+link('tel:+48790402597',labels[0],'btn btn-primary')+link('https://wa.me/48790402597',labels[1],'btn btn-outline')+link(route('realizacje',lang),labels[2],'btn btn-outline')+'</div>'
-    body+='<address>Laser Tech Service<br />ul. Marszałka Józefa Piłsudskiego 74, lok. 320<br />50-020 Wrocław, Polska<br />'+link('tel:+48790402597','+48 790 402 597')+'<br />'+link('mailto:contact@lasertechservice.pl','contact@lasertechservice.pl')+'</address>'
+    service_labels={'pl':'Centrum serwisowe','ru':'Сервисный центр','en':'Service centre'}
+    office_labels={'pl':'Adres rejestrowy','ru':'Юридический адрес','en':'Registered office'}
+    maps='https://www.google.com/maps/search/?api=1&query=ul.+Rybacka+7%2C+Wroc%C5%82aw%2C+Polska'
+    country='Poland' if lang=='en' else 'Polska'
+    service_address=link(maps,'ul. Rybacka 7')+'<br />53-656 Wrocław<br />'+country
+    body+='<address>Laser Tech Service<br /><strong>'+service_labels[lang]+'</strong><br />'+service_address+'<br /><strong>'+office_labels[lang]+'</strong><br />ul. Marsz. Józefa Piłsudskiego 74 lok. 320<br />50-020 Wrocław<br />'+country+'<br />'+link('tel:+48790402597','+48 790 402 597')+'<br />'+link('mailto:service@lasertechservice.pl','service@lasertechservice.pl')+'</address>'
     warranty={'pl':'Czas trwania i warunki gwarancji zależą od rodzaju naprawy oraz uzgodnionych warunków.','ru':'Срок и условия гарантии зависят от вида ремонта и согласованных условий.','en':'Warranty duration and conditions depend on the type of repair and the agreed terms.'}
     body+=paras([warranty[lang]])
   out.append(f'<section class="about-section'+(' about-hero' if i==0 else '')+f'" id="{ids[i]}" aria-labelledby="about-{ids[i]}-title"><div class="container">'+body.replace('<h1>','<h1 id="about-hero-title">',1).replace('<h2>',f'<h2 id="about-{ids[i]}-title">',1)+'</div></section>')
@@ -104,7 +109,7 @@ def build(check=False):
   head+=f'\n<link rel="canonical" href="{canonical}" />\n'+''.join(f'<link rel="alternate" hreflang="{l}" href="{base+r}" />\n' for l,r in {**ROUTES,'x-default':ROUTES['pl']}.items())
   head=re.sub(r'<meta property="og:locale:alternate"[^>]*>','',head)
   head+=''.join(f'<meta property="og:locale:alternate" content="{v}" />\n' for l,v in {'pl':'pl_PL','ru':'ru_RU','en':'en_GB'}.items() if l!=lang)
-  schemas=[{'@context':'https://schema.org','@type':'AboutPage','@id':canonical+'#webpage','name':h1,'description':desc,'url':canonical,'inLanguage':lang,'isPartOf':{'@id':base+'/#website'},'about':{'@id':base+'/#organization'},'breadcrumb':{'@id':canonical+'#breadcrumb'}}, {'@context':'https://schema.org','@type':'BreadcrumbList','@id':canonical+'#breadcrumb','itemListElement':[{'@type':'ListItem','position':1,'name':LABELS[lang][1],'item':base+route('home',lang)},{'@type':'ListItem','position':2,'name':LABELS[lang][0],'item':canonical}]}]
+  schemas=[{'@context':'https://schema.org','@type':'AboutPage','@id':canonical+'#webpage','name':h1,'description':desc,'url':canonical,'inLanguage':lang,'isPartOf':{'@id':base+'/#website'},'about':{'@id':base+'/#organization'},'mentions':{'@id':base+'/#service-centre'},'breadcrumb':{'@id':canonical+'#breadcrumb'}}, {'@context':'https://schema.org','@type':'Place','@id':base+'/#service-centre','name':{'pl':'Centrum serwisowe Laser Tech Service','ru':'Сервисный центр Laser Tech Service','en':'Laser Tech Service service centre'}[lang],'address':{'@type':'PostalAddress','streetAddress':'ul. Rybacka 7','postalCode':'53-656','addressLocality':'Wrocław','addressCountry':'PL'},'hasMap':'https://www.google.com/maps/search/?api=1&query=ul.+Rybacka+7%2C+Wroc%C5%82aw%2C+Polska'}, {'@context':'https://schema.org','@type':'BreadcrumbList','@id':canonical+'#breadcrumb','itemListElement':[{'@type':'ListItem','position':1,'name':LABELS[lang][1],'item':base+route('home',lang)},{'@type':'ListItem','position':2,'name':LABELS[lang][0],'item':canonical}]}]
   person=PEOPLE['oleksandr']
   schemas.append({'@context':'https://schema.org','@type':'Person','@id':person['@id'],'name':person['names'][lang],'url':canonical+'#'+person['slug']})
   head=re.sub(r'<script type="application/ld\+json">.*?</script>','',head,flags=re.S)

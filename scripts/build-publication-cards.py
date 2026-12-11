@@ -20,6 +20,23 @@ TITLES = json.loads((ROOT / 'scripts/publication-card-titles.json').read_text())
 CARD = re.compile(r'<article\b[^>]*class="[^"]*\b(?:blog-card|realizacja-card|service-case)\b[^\"]*"[^>]*>.*?</article>', re.S)
 CSS = '<link rel="stylesheet" href="/css/publication-cards.css" />'
 LABELS = {'pl': ('Przeczytaj artykuł', 'Zobacz realizację'), 'ru': ('Читать статью', 'Смотреть реализацию'), 'en': ('Read article', 'View case study')}
+CATEGORY_RULES = (
+    ('co2_laser', r'\bco\s*[₂2]\b|co\s*2\s*laser|лазер\s*co\s*2'),
+    ('picosecond_laser', r'picosecond|pikosekund|пикосекунд'),
+    ('nd_yag_laser', r'nd\s*:?\s*yag|ndyag|неодимов'),
+    ('ipl_elight', r'\bipl\b|e\s*[-–]?\s*light|ipl-манипул'),
+    ('rf_vacuum', r'\brf\b|radiofrequency|radio frequency|vacuum|вакуум'),
+    ('hifu', r'\bhifu\b|high intensity focused ultrasound'),
+    ('autoclave', r'autoclave|autoklaw|автоклав'),
+    ('diode_laser', r'diode|diod|диод'),
+)
+
+def equipment_category(*values):
+    text = ' '.join(str(value) for value in values if value).casefold().replace('co₂','co2')
+    for category, pattern in CATEGORY_RULES:
+        if re.search(pattern, text, re.I):
+            return category
+    return 'other_equipment'
 
 def add(node, cls):
     if not node.has(cls):
@@ -73,6 +90,8 @@ def case_details(files):
         if isinstance(badge, dict):
             badge = badge.get(lang)
         model = (badge or localized.get('model') or localized.get('equipment_type') or subject)
+        equipment_type = localized.get('equipment_type')
+        category = equipment_category(equipment_type, localized.get('model'), localized.get('title'), model)
         city = localized.get('city') or own.get('city')
         if not city:
             peer_cities = {read_case(peer).get('city') for peer in peers.values()} - {None}
@@ -80,7 +99,7 @@ def case_details(files):
                 city = peer_cities.pop()
         if isinstance(city, tuple):
             city = city[('pl', 'ru', 'en').index(lang)]
-        return {'date': published, 'badges': [value for value in (model, city) if value], 'facts': group.get('case_facts', {}), 'city': city, 'equipment': model}
+        return {'date': published, 'badges': [value for value in (model, city) if value], 'facts': group.get('case_facts', {}), 'city': city, 'equipment': model, 'equipment_type': equipment_type, 'equipment_category': category}
     return details
 
 def insert_before(parent, sibling, node):
@@ -125,6 +144,10 @@ def case_card(card, heading, service, details, lang, href):
     equipment = ' '.join(v for v in (f.get('brand'),f.get('model')) if v) or details.get('equipment') or {'pl':'Urządzenie kosmetologiczne','ru':'Косметологическое оборудование','en':'Aesthetic equipment'}[lang]
     city = f.get('service_city') or details.get('city') or ''
     identity = ' · '.join(v for v in (equipment, ', '.join(v for v in (city,countries.get(f['country_code'],'')) if v)) if v)
+    heading.tag = 'h3'; heading.dirty = True; heading.end = '</h3>'
+    card.set('data-equipment', str(details.get('equipment_type') or details.get('equipment') or ''))
+    card.set('data-equipment-category', details.get('equipment_category') or equipment_category(details.get('equipment_type'), equipment, heading.text()))
+    card.set('data-city', str(city))
     card.classes('service-case' if service else 'realizacja-card','lts-card','lts-card--case','lts-case-card')
     card.children = [f'<figure class="lts-case-media">{media}<div class="lts-case-badges"><span>{escape(typ)}</span><span data-status="{f["status"]}">{escape(status)}</span></div></figure>',f'<div class="lts-case-identity">{escape(identity)}</div>',heading.render(),f'<div class="lts-case-description lts-card__description">{description}</div>',f'<dl class="lts-case-facts">{facts}</dl>',f'<a class="lts-card__cta realizacja-card__link" href="{escape(href,quote=True)}">{LABELS[lang][1]} <span aria-hidden="true">→</span></a>',f'<small class="lts-case-note">* {escape(labels[10])} <a href="{labels[12]}">{escape(labels[11])}</a>.</small>']
     return True

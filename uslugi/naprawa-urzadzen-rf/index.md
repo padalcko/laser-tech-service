@@ -163,7 +163,7 @@ Model urządzenia, opis objawów, wyświetlany błąd i miejscowość. Pomocne s
 
 ## Zamów serwis
 
-Dojazd specjalisty płatny osobno. [+48 790 402 597](tel:+48790402597) · [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+Dojazd specjalisty płatny osobno. [+48 790 402 597](tel:+48790402597) · [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ## Usługi serwisowe
 

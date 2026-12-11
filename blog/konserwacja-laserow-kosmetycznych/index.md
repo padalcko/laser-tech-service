@@ -280,7 +280,7 @@ Nie czekaj, aż urządzenie całkowicie przestanie działać. Zaplanuj przegląd
 
 Telefon: [+48 790 402 597](tel:+48790402597)
 WhatsApp: [https://wa.me/48790402597](https://wa.me/48790402597)
-E-mail: [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+E-mail: [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ## Najczęściej zadawane pytania
 

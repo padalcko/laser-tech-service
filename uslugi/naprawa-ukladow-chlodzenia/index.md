@@ -203,7 +203,7 @@ To cena początkowa serwisu chłodzenia. Końcowy zakres pracy i koszt części 
 
 ## Zamów serwis
 
-Diagnostyka jest bezpłatna przy zleceniu naprawy lub obsługi przez specjalistów Laser Tech Service. Dojazd specjalisty i koszty transportu są płatne osobno. [+48 790 402 597](tel:+48790402597) · [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+Diagnostyka jest bezpłatna przy zleceniu naprawy lub obsługi przez specjalistów Laser Tech Service. Dojazd specjalisty i koszty transportu są płatne osobno. [+48 790 402 597](tel:+48790402597) · [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ## Usługi serwisowe
 

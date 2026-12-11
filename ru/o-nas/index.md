@@ -263,10 +263,16 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 [Позвонить](tel:+48790402597)[Написать в WhatsApp](https://wa.me/48790402597)[Посмотреть наши работы](https://lasertechservice.pl/ru/realizacje/)
 
 Laser Tech Service
-ul. Marszałka Józefa Piłsudskiego 74, lok. 320
-50-020 Wrocław, Polska
+**Сервисный центр**
+[ul. Rybacka 7](https://www.google.com/maps/search/?api=1&query=ul.+Rybacka+7%2C+Wroc%C5%82aw%2C+Polska)
+53-656 Wrocław
+Polska
+**Юридический адрес**
+ul. Marsz. Józefa Piłsudskiego 74 lok. 320
+50-020 Wrocław
+Polska
 [+48 790 402 597](tel:+48790402597)
-[contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+[service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 Срок и условия гарантии зависят от вида ремонта и согласованных условий.
 

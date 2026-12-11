@@ -179,10 +179,15 @@ Laser Tech Service
 
 Польша
 
-### Адрес
+### Сервисный центр
 
-Marsz. Józefa Piłsudskiego 74
-lok. 320
+[ul. Rybacka 7 53-656 Wrocław Polska](https://www.google.com/maps/search/?api=1&query=ul.+Rybacka+7%2C+Wroc%C5%82aw%2C+Polska)
+
+### Юридический адрес
+
+ul. Marsz. Józefa Piłsudskiego 74 lok. 320
+50-020 Wrocław
+Polska
 
 ### Телефон / WhatsApp
 
@@ -190,7 +195,7 @@ lok. 320
 
 ### E-mail
 
-[contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)  Отвечаем в ближайшее возможное время
+[service@lasertechservice.pl](mailto:service@lasertechservice.pl)  Отвечаем в ближайшее возможное время
 
 ## Услуги сервиса
 

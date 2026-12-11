@@ -120,7 +120,7 @@ Zadzwoń lub napisz przez WhatsApp. Podaj model urządzenia, opisz usterkę i w 
 
 ### E-mail
 
-[contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+[service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ### Serwis
 

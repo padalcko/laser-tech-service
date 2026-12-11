@@ -264,7 +264,7 @@ Nie. Decyzję podejmujesz po poznaniu wyników i propozycji. Bez zlecenia napraw
 
 ## Zamów diagnostykę
 
-Dojazd specjalisty płatny osobno — również przy zleceniu naprawy. [+48 790 402 597](tel:+48790402597) · [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+Dojazd specjalisty płatny osobno — również przy zleceniu naprawy. [+48 790 402 597](tel:+48790402597) · [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ## Usługi serwisowe
 

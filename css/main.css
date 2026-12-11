@@ -2791,6 +2791,50 @@ button.btn {
     font-weight: 500;
 }
 
+/* Compact visible map and social links inside the existing contact cards. */
+.contact-card__map-link,
+.contact-card__social-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--gold);
+}
+
+.contact-card__map-link {
+    margin-top: 6px;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.contact-card__map-icon,
+.contact-card__external-icon {
+    width: 16px;
+    height: 16px;
+    flex: 0 0 16px;
+}
+
+.contact-card__external-icon {
+    width: 13px;
+    height: 13px;
+    flex-basis: 13px;
+}
+
+.contact-card__social-link {
+    display: flex;
+    width: fit-content;
+    margin-top: 5px;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.contact-card__social-icon {
+    display: block;
+    width: 20px;
+    height: 20px;
+    flex: 0 0 20px;
+    object-fit: contain;
+}
+
 
 /* =========================================================
    22. MAP
@@ -4372,4 +4416,59 @@ button.btn {
 .cky-btn-revisit-wrapper,
 .cky-btn-revisit {
     display: none !important;
+}
+
+/* Footer v2: four compact, localized information columns. */
+.footer { padding: 40px 0 24px; }
+.footer__main {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.25fr);
+    gap: 32px;
+    padding-bottom: 24px;
+}
+.footer__company { max-width: none; min-width: 0; }
+.footer__description {
+    max-width: 440px;
+    margin-bottom: 16px;
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 14px;
+    line-height: 1.55;
+}
+.footer__heading { margin-bottom: 12px; font-size: 14px; letter-spacing: 1.3px; }
+.footer__contact-list { gap: 14px; }
+.footer__label { color: rgba(255, 255, 255, 0.62); font-size: 11px; }
+.footer__contact-list a { color: rgba(255, 255, 255, 0.82); font-size: 14px; }
+.footer__contact-list a[href^="tel:"] { color: var(--white); }
+.footer__company-data address,
+.footer__service-centre address {
+    margin: 0 0 12px;
+    color: rgba(255, 255, 255, 0.76);
+    font-size: 14px;
+    line-height: 1.55;
+}
+.footer__map-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: -4px;
+    color: var(--gold);
+    font-size: 13px;
+    line-height: 1.5;
+}
+.footer__map-link svg { width: 17px; height: 17px; flex: 0 0 17px; }
+.footer__map-link:hover { color: var(--gold-light); }
+.footer__legal-data { gap: 5px; }
+.footer__legal-data div { display: grid; grid-template-columns: minmax(42px, 0.4fr) minmax(0, 1fr); gap: 8px; }
+.footer__legal-data dt { min-width: 0; color: rgba(255, 255, 255, 0.66); font-size: 12px; }
+.footer__legal-data dd { color: rgba(255, 255, 255, 0.76); font-size: 13px; }
+.footer__bottom { gap: 24px; }
+.footer__copyright,
+.footer__creator { color: rgba(255, 255, 255, 0.64); font-size: 12px; }
+.footer__creator a { color: rgba(203, 178, 106, 0.82); }
+@media (max-width: 900px) {
+    .footer__main { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+}
+@media (max-width: 760px) {
+    .footer { padding-top: 40px; }
+    .footer__main { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-bottom: 24px; }
+    .footer__bottom { flex-direction: column; align-items: flex-start; gap: 7px; }
 }

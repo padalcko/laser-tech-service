@@ -254,7 +254,7 @@ Timing depends on the damage, device design, component availability and post-rep
 
 ## Report an electronics fault
 
-Engineer travel and transport costs are charged separately, including when you commission a repair. [+48 790 402 597](tel:+48790402597) · [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+Engineer travel and transport costs are charged separately, including when you commission a repair. [+48 790 402 597](tel:+48790402597) · [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ## Service offerings
 

@@ -122,7 +122,7 @@ Most repairs are completed within 1–3 working days. More complex faults may ta
 
 ### Do you provide a warranty on repairs?
 
-Yes. Every repair is covered by a warranty. Its duration depends on the equipment and the work carried out, typically 3–6 months.
+Yes. Every repair is covered by a warranty. The warranty is 3 months on work, 6 months on repairs involving replacement parts and 12 months on new laser diodes.
 
 ### How do I request equipment servicing?
 
@@ -179,10 +179,15 @@ Contact us by phone, WhatsApp or email. We serve clients in Wrocław and across 
 
 Poland
 
-### Address
+### Service centre
 
-Marsz. Józefa Piłsudskiego 74
-Unit 320
+[ul. Rybacka 7 53-656 Wrocław Poland](https://www.google.com/maps/search/?api=1&query=ul.+Rybacka+7%2C+Wroc%C5%82aw%2C+Polska)
+
+### Registered office
+
+ul. Marsz. Józefa Piłsudskiego 74 lok. 320
+50-020 Wrocław
+Poland
 
 ### Phone / WhatsApp
 
@@ -190,7 +195,7 @@ Unit 320
 
 ### Email
 
-[contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)  We reply as soon as possible
+[service@lasertechservice.pl](mailto:service@lasertechservice.pl)  We reply as soon as possible
 
 ## Service offerings
 

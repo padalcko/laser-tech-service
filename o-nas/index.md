@@ -263,10 +263,16 @@ Opisz nam problem ze swoim urządzeniem. Pomożemy ustalić kolejne kroki diagno
 [Zadzwoń do nas](tel:+48790402597)[Napisz na WhatsApp](https://wa.me/48790402597)[Zobacz nasze realizacje](https://lasertechservice.pl/realizacje/)
 
 Laser Tech Service
-ul. Marszałka Józefa Piłsudskiego 74, lok. 320
-50-020 Wrocław, Polska
+**Centrum serwisowe**
+[ul. Rybacka 7](https://www.google.com/maps/search/?api=1&query=ul.+Rybacka+7%2C+Wroc%C5%82aw%2C+Polska)
+53-656 Wrocław
+Polska
+**Adres rejestrowy**
+ul. Marsz. Józefa Piłsudskiego 74 lok. 320
+50-020 Wrocław
+Polska
 [+48 790 402 597](tel:+48790402597)
-[contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+[service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 Czas trwania i warunki gwarancji zależą od rodzaju naprawy oraz uzgodnionych warunków.
 

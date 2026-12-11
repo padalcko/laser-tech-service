@@ -210,7 +210,7 @@ Diagnostyka jest bezpłatna przy zleceniu naprawy lub obsługi w Laser Tech Serv
 
 ## Zgłoś laser CO₂ do serwisu
 
-Dojazd płatny osobno. Kalibracja według cennika: 1 600 zł — nie jest automatycznie wliczona w naprawę od 1 200 zł. [+48 790 402 597](tel:+48790402597) · [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+Dojazd płatny osobno. Kalibracja według cennika: 1 600 zł — nie jest automatycznie wliczona w naprawę od 1 200 zł. [+48 790 402 597](tel:+48790402597) · [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ## Usługi serwisowe
 

@@ -139,7 +139,7 @@ It is not the price of a new source or comprehensive calibration. Parts and agre
 
 ## Book a service
 
-Diagnostics are free when you commission repair or maintenance from Laser Tech Service. Engineer travel and transport costs are charged separately. [+48 790 402 597](tel:+48790402597) · [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+Diagnostics are free when you commission repair or maintenance from Laser Tech Service. Engineer travel and transport costs are charged separately. [+48 790 402 597](tel:+48790402597) · [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ## Service offerings
 

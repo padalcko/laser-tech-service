@@ -182,7 +182,7 @@ We will diagnose the fault and assess whether the existing components can be rep
 
 Laser Tech Service — Wrocław
 Phone / WhatsApp: +48 790 402 597
-Email: contact@lasertechservice.pl
+Email: service@lasertechservice.pl
 
 ![Close-up of the NUBWAY NBW-VSIII touchscreen being operated](https://lasertechservice.pl/img/realizacje/nubway-vacuum-valve/nubway-nbw-vsiii-ekran-dotykowy.webp)
 

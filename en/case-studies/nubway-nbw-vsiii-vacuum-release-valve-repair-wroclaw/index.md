@@ -49,7 +49,7 @@ Laser Tech Service provides diagnostics, maintenance and repair of laser, aesthe
 
 Laser Tech Service — Wrocław
 Phone: +48 790 402 597
-contact@lasertechservice.pl
+service@lasertechservice.pl
 
 ## Repair photographs
 

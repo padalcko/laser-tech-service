@@ -192,7 +192,7 @@ Describe the fault and tell us the equipment model. Contact us for an initial co
 
 ### Email
 
-[contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+[service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ### Service centre
 

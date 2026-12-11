@@ -104,7 +104,7 @@ Service facilities in Wrocław, with customer support throughout Poland.
 
 +48 790 402 597
 
-contact@lasertechservice.pl
+service@lasertechservice.pl
 
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 

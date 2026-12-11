@@ -10,24 +10,25 @@ Other language version: [Polski](https://lasertechservice.pl/kontakt/), [Рус�
 
 Contact us by phone, WhatsApp or email. We serve clients in Wrocław and across Poland.
 
-## Location
+## Service centre
 
+[ul. Rybacka 7 53-656 Wrocław Poland](https://www.google.com/maps/search/?api=1&query=ul.+Rybacka+7%2C+Wroc%C5%82aw%2C+Polska)
+
+[View on Google Maps](https://www.google.com/maps/search/?api=1&query=Rybacka+7+53-656+Wroclaw)
+
+## Registered office
+
+ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 50-020 Wrocław
-
 Poland
 
-## Address
+## Phone & social media
 
-Marsz. Józefa Piłsudskiego 74
-Unit 320
-
-## Phone / WhatsApp
-
-[+48 790 402 597](tel:+48790402597) [Message us on WhatsApp](https://wa.me/48790402597)
+[+48 790 402 597](tel:+48790402597) [WhatsApp](https://wa.me/48790402597) [Instagram](https://www.instagram.com/lasertech.service/) [Facebook](https://www.facebook.com/profile.php?id=61580851687389) [Telegram](https://t.me/lasertechservice)
 
 ## Email
 
-[contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)  We reply as soon as possible
+[service@lasertechservice.pl](mailto:service@lasertechservice.pl) We reply as soon as possible
 
 ## What happens next?
 

@@ -2045,3 +2045,12 @@
 [data-case-layout="pharaon"] .case-hero__image a:focus-visible {
     outline: 3px solid var(--gold); outline-offset: -4px;
 }
+
+/* Case catalog pagination and progressive filters */
+.case-filters:not([hidden]){display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:0 0 24px}
+.case-filters label{display:grid;gap:6px;flex:1 1 200px;min-width:0}
+.case-filters select,.case-filters button,.case-pagination a,.case-pagination button{font:inherit;color:#1c1c1d;background:#fff;border:1px solid #a88d48;border-radius:8px;padding:10px 12px;min-height:44px}
+.case-filters select{width:100%}.case-filters p{flex-basis:100%;margin:0}.case-filters p:empty{display:none}
+.case-pagination:not([hidden]){display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:32px 0}
+.case-pagination a,.case-pagination button{min-width:44px;text-align:center;text-decoration:none;cursor:pointer}.case-pagination a[aria-current=page],.case-pagination button[aria-current=page]{background:#cbb26a;font-weight:700}
+.case-catalog-faq{margin:40px auto}.case-catalog-faq details{border-bottom:1px solid #ddd;padding:12px 0}.case-catalog-faq summary{cursor:pointer}.case-catalog-faq summary h3{display:inline;font-size:1rem}.case-catalog-faq p{margin:12px 0}

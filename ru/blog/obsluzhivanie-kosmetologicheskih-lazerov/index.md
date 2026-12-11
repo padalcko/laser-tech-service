@@ -280,7 +280,7 @@ Laser Tech Service специализируется на диагностике,
 
 Телефон: [+48 790 402 597](tel:+48790402597)
 WhatsApp: [https://wa.me/48790402597](https://wa.me/48790402597)
-Email: [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+Email: [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ## Часто задаваемые вопросы
 

@@ -163,7 +163,7 @@ Provide the model, location, symptoms and error messages. Specify which applicat
 
 ## Book a service
 
-Engineer travel is charged separately. [+48 790 402 597](tel:+48790402597) · [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+Engineer travel is charged separately. [+48 790 402 597](tel:+48790402597) · [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ## Service offerings
 

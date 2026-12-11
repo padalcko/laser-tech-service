@@ -254,7 +254,7 @@ Termin zależy od rodzaju uszkodzenia, konstrukcji urządzenia, dostępności ko
 
 ## Zgłoś usterkę elektroniki
 
-Dojazd specjalisty i koszty transportu płatne osobno — również przy zleceniu naprawy. [+48 790 402 597](tel:+48790402597) · [contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)
+Dojazd specjalisty i koszty transportu płatne osobno — również przy zleceniu naprawy. [+48 790 402 597](tel:+48790402597) · [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
 ## Usługi serwisowe
 

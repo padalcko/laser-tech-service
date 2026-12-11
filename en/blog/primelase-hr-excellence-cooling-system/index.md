@@ -144,7 +144,7 @@ Laser Tech Service provides diagnostics, repairs and maintenance of laser and ae
 
 +48 790 402 597
 
-contact@lasertechservice.pl
+service@lasertechservice.pl
 
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 

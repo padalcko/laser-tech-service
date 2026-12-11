@@ -154,7 +154,7 @@ Laser Tech Service wykonuje diagnostykę, naprawy oraz konserwację urządzeń l
 
 Kontakt: +48 790 402 597
 
-contact@lasertechservice.pl
+service@lasertechservice.pl
 
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 

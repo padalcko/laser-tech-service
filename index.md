@@ -179,10 +179,15 @@ Skontaktuj się z nami telefonicznie, przez WhatsApp lub e-mail. Obsługujemy kl
 
 Polska
 
-### Adres
+### Centrum serwisowe
 
-Marsz. Józefa Piłsudskiego 74
-lok. 320
+[ul. Rybacka 7 53-656 Wrocław Polska](https://www.google.com/maps/search/?api=1&query=ul.+Rybacka+7%2C+Wroc%C5%82aw%2C+Polska)
+
+### Adres rejestrowy
+
+ul. Marsz. Józefa Piłsudskiego 74 lok. 320
+50-020 Wrocław
+Polska
 
 ### Telefon / WhatsApp
 
@@ -190,7 +195,7 @@ lok. 320
 
 ### E-mail
 
-[contact@lasertechservice.pl](mailto:contact@lasertechservice.pl)  Odpowiadamy możliwie najszybciej
+[service@lasertechservice.pl](mailto:service@lasertechservice.pl)  Odpowiadamy możliwie najszybciej
 
 ## Usługi serwisowe
 

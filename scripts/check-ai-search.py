@@ -72,7 +72,7 @@ for path,tree in allhtml.items():
                 # An Organization reference with the canonical @id need not repeat url.
                 if v.get('@id')!=ai.ORG or (('url' in v or t=='LocalBusiness') and v.get('url')!=B+'/'):problem('schema_problems',[str(path),'entity identity'])
             if t=='LocalBusiness':
-                if v.get('telephone')!='+48 790 402 597' or v.get('email')!='contact@lasertechservice.pl':problem('nap_conflicts',str(path))
+                if v.get('telephone')!='+48 790 402 597' or v.get('email')!='service@lasertechservice.pl':problem('nap_conflicts',str(path))
             if t=='VideoObject' and v.get('embedUrl'):
                 embeds=[n.attrs.get('src') for n in tree.all('iframe')]
                 if v['embedUrl'] not in embeds:problem('video_mismatch',[str(path),v['embedUrl']])
