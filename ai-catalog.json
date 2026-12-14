@@ -11727,8 +11727,8 @@
       "description": "Find cosmetic laser and beauty equipment error codes, possible causes, troubleshooting guidance and technical references from Laser Tech Service.",
       "markdown_url": "https://lasertechservice.pl/en/error-codes/index.md",
       "datePublished": "2026-12-03",
-      "dateModified": "2026-12-07",
-      "entry_count": 108
+      "dateModified": "2026-12-14",
+      "entry_count": 463
     },
     {
       "id": "error-codes:kody-bledow",
@@ -11738,8 +11738,8 @@
       "description": "Sprawdź kody błędów laserów diodowych, IPL, CO2, Nd:YAG i urządzeń RF. Przyczyny usterek, diagnostyka i dokumentacja techniczna Laser Tech Service.",
       "markdown_url": "https://lasertechservice.pl/kody-bledow/index.md",
       "datePublished": "2026-12-03",
-      "dateModified": "2026-12-07",
-      "entry_count": 108
+      "dateModified": "2026-12-14",
+      "entry_count": 463
     },
     {
       "id": "error-codes:ru:kody-oshibok",
@@ -11749,8 +11749,8 @@
       "description": "Расшифровка кодов ошибок диодных лазеров, IPL, CO2, Nd:YAG и RF. Причины неисправностей, диагностика и техническая база Laser Tech Service.",
       "markdown_url": "https://lasertechservice.pl/ru/kody-oshibok/index.md",
       "datePublished": "2026-12-03",
-      "dateModified": "2026-12-07",
-      "entry_count": 108
+      "dateModified": "2026-12-14",
+      "entry_count": 463
     }
   ],
   "supported_brands": [
@@ -12505,5 +12505,5 @@
       "https://lasertechservice.pl/warunki-gwarancji/": "https://lasertechservice.pl/warunki-gwarancji/index.md"
     }
   },
-  "generated_at": "2026-12-14T11:02:35Z"
+  "generated_at": "2026-12-14T11:53:18Z"
 }

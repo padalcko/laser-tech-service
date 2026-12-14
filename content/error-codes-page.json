@@ -124,7 +124,10 @@
     "rf-ultrasound": "RF / ultradźwięki",
     "details": "Szczegóły diagnostyki",
     "steam-generation": "Wytwarzanie pary",
-    "autoclave": "Autoklaw"
+    "autoclave": "Autoklaw",
+    "alexandrite-nd-yag": "Laser aleksandrytowy / Nd:YAG",
+    "picosecond": "Laser pikosekundowy",
+    "co2": "Laser CO₂"
   },
   "ru": {
     "title": "Коды ошибок косметологических лазеров и аппаратов | LTS",
@@ -251,7 +254,10 @@
     "rf-ultrasound": "RF / ультразвук",
     "details": "Подробнее о диагностике",
     "steam-generation": "Парообразование",
-    "autoclave": "Автоклав"
+    "autoclave": "Автоклав",
+    "alexandrite-nd-yag": "Александритовый / Nd:YAG лазер",
+    "picosecond": "Пикосекундный лазер",
+    "co2": "CO₂-лазер"
   },
   "en": {
     "title": "Cosmetic Laser and Beauty Equipment Error Codes | LTS",
@@ -378,6 +384,9 @@
     "rf-ultrasound": "RF / ultrasound",
     "details": "Diagnostic details",
     "steam-generation": "Steam generation",
-    "autoclave": "Autoclave"
+    "autoclave": "Autoclave",
+    "alexandrite-nd-yag": "Alexandrite / Nd:YAG laser",
+    "picosecond": "Picosecond laser",
+    "co2": "CO₂ laser"
   }
 }
