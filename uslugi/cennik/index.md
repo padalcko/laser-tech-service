@@ -206,6 +206,8 @@ Marsz. Józefa Piłsudskiego 74
 lok. 320
 50-020 Wrocław
 
+[Sprawdź, ile kosztuje naprawa głowicy lasera i kiedy regeneracja jest opłacalna.](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -222,3 +224,7 @@ lok. 320
 - [Serwis i naprawa urządzeń LPG do endermologii](https://lasertechservice.pl/uslugi/naprawa-urzadzen-lpg/)
 - [Serwis i naprawa urządzeń RF](https://lasertechservice.pl/uslugi/naprawa-urzadzen-rf/)
 - [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
+
+## Powiązane artykuły
+
+- [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)

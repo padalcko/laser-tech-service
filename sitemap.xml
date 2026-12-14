@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/blog/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/" />
@@ -167,6 +167,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/hifu-chto-eto-kak-rabotaet-primenenie-servis/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/hifu-technology-applications-service/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/hifu-co-to-jest-jak-dziala-zastosowanie-serwis/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/blog/jak-czesto-serwisowac-laser-do-depilacji/</loc>
@@ -498,7 +506,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/blog/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/" />
@@ -759,6 +767,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/peregrev-lazernoy-manipuly-dlinnye-provoda/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/laser-handpiece-overheating-long-wires/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/przegrzewanie-glowicy-lasera-zbyt-dlugie-przewody/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/blog/laser-power-measurement-laserpoint/</loc>
@@ -2018,7 +2034,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/blog/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/" />
@@ -2415,6 +2431,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/sistema-ohlazhdeniya-primelase-hr-excellence/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/primelase-hr-excellence-cooling-system/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/system-chlodzenia-primelase-hr-excellence/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/blog/smartpuls-ipl-linux-30000-vspyshek/</loc>

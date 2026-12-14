@@ -1497,6 +1497,146 @@
       ]
     },
     {
+      "id": "article:blog:ile-kosztuje-naprawa-glowicy-lasera",
+      "title": "Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/",
+      "description": "Ile kosztuje naprawa głowicy lasera? Ceny od 800 zł, 15 realizacji serwisowych, gwarancja oraz porównanie regeneracji z zakupem nowej głowicy.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "short_answer": "Naprawa i regeneracja głowicy laserowej w Laser Tech Service kosztuje od 800 zł. Ostateczna cena zależy od rodzaju urządzenia, charakteru uszkodzenia, stanu technicznego manipuły oraz kosztu potrzebnych części.",
+      "related_cases": [
+        "https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/",
+        "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/",
+        "https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-pure-studio-wroclaw/",
+        "https://lasertechservice.pl/realizacje/naprawa-wycieku-chlodzenia-glowicy-klient-praga/",
+        "https://lasertechservice.pl/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/",
+        "https://lasertechservice.pl/realizacje/wymiana-modulu-peltiera-estetech-poznan/",
+        "https://lasertechservice.pl/realizacje/wymiana-peltiera-naprawa-lasera-nd-yag/",
+        "https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/",
+        "https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/",
+        "https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/",
+        "https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/",
+        "https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/",
+        "https://lasertechservice.pl/realizacje/wymiana-spalonej-diody-laserowej/",
+        "https://lasertechservice.pl/realizacje/smartpuls-ipl-swidnica/",
+        "https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/",
+        "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/",
+        "https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-808nm-warszawa/",
+        "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/",
+        "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/",
+        "https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/"
+      ],
+      "topics": [
+        "laser handpiece repair",
+        "laser handpiece refurbishment",
+        "repair costs"
+      ],
+      "faq": [
+        {
+          "question": "Ile kosztuje regeneracja głowicy lasera diodowego?",
+          "answer": "Ceny zaczynają się od 800 zł. Ostateczny koszt zależy od rodzaju usterki oraz potrzebnych części."
+        },
+        {
+          "question": "Ile kosztuje wymiana modułu diodowego?",
+          "answer": "Robocizna kosztuje 1 200 zł. Nowy moduł diodowy wyceniamy indywidualnie."
+        },
+        {
+          "question": "Czy każdą głowicę można regenerować?",
+          "answer": "Nie. Możliwość bezpiecznej naprawy zależy od konstrukcji, stanu technicznego oraz dostępności części."
+        },
+        {
+          "question": "Czy regeneracja zawsze jest tańsza od zakupu nowej głowicy?",
+          "answer": "Nie. W przypadku rozległych uszkodzeń cena części i robocizny może przewyższyć cenę kompletnej nowej głowicy."
+        },
+        {
+          "question": "Czy można zamówić nową głowicę w Laser Tech Service?",
+          "answer": "Tak. Po ustaleniu modelu i wymagań technicznych możemy przygotować ofertę kompatybilnej głowicy, jeśli jest dostępna."
+        },
+        {
+          "question": "Czy przy spadku mocy zawsze należy wymienić diody?",
+          "answer": "Nie. Najpierw należy przeprowadzić diagnostykę oraz sprawdzić przyczyny spadku parametrów pracy."
+        },
+        {
+          "question": "Czy diagnostyka jest bezpłatna?",
+          "answer": "Tak, przy zleceniu naprawy lub regeneracji. Dojazd i transport rozliczane są osobno."
+        },
+        {
+          "question": "Czy można naprawić głowicę po zalaniu?",
+          "answer": "W wielu przypadkach tak. Zakres uszkodzeń należy jednak ustalić podczas diagnostyki."
+        },
+        {
+          "question": "Czy można przesłać samą głowicę do serwisu?",
+          "answer": "Wymaga to wcześniejszego uzgodnienia. Niektóre modele można sprawdzić i naprawić wyłącznie razem z aparatem."
+        },
+        {
+          "question": "Czy Laser Tech Service działa na terenie całej Polski?",
+          "answer": "Tak. Realizujemy serwis mobilny na terenie Polski oraz naprawy w naszym centrum serwisowym we Wrocławiu."
+        }
+      ],
+      "pricing": {
+        "currency": "PLN",
+        "items": [
+          {
+            "service": "Diagnostyka lasera diodowego bez zlecenia naprawy",
+            "price": "od 600 zł"
+          },
+          {
+            "service": "Diagnostyka przy zleceniu naprawy lub regeneracji",
+            "price": "0 zł"
+          },
+          {
+            "service": "Regeneracja głowicy laserowej",
+            "price": "od 800 zł"
+          },
+          {
+            "service": "Robocizna przy wymianie modułu diodowego",
+            "price": "1 200 zł"
+          },
+          {
+            "service": "Nowy moduł diodowy",
+            "price": "Wycena indywidualna"
+          },
+          {
+            "service": "Regeneracja manipuły Nd:YAG, IPL lub BBL",
+            "price": "2 200 zł"
+          },
+          {
+            "service": "Wymiana kompletnej manipuły Nd:YAG, IPL lub BBL",
+            "price": "3 200 zł"
+          },
+          {
+            "service": "Dojazd serwisanta",
+            "price": "1,40 zł/km"
+          }
+        ]
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:serwis-ipl",
+        "service:uslugi:serwis-laserow-co2",
+        "service:uslugi:serwis-laserow-nd-yag",
+        "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ]
+    },
+    {
       "id": "article:blog:jak-czesto-serwisowac-laser-do-depilacji",
       "title": "Jak często należy serwisować laser do depilacji? Praktyczny poradnik dla właścicieli salonów",
       "language": "pl",
@@ -3030,6 +3170,146 @@
       ]
     },
     {
+      "id": "article:en:blog:laser-handpiece-repair-cost",
+      "title": "How Much Does Laser Handpiece Repair Cost? Repair or Replacement?",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/",
+      "description": "Laser handpiece repair from PLN 800. Explore 15 real service cases, repair costs, warranty terms and when buying a new handpiece makes more sense.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "short_answer": "Laser handpiece repair and refurbishment at Laser Tech Service starts from PLN 800.",
+      "related_cases": [
+        "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/",
+        "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/",
+        "https://lasertechservice.pl/en/case-studies/diode-laser-service-pure-studio-wroclaw/",
+        "https://lasertechservice.pl/en/case-studies/handpiece-cooling-leak-repair-prague-customer/",
+        "https://lasertechservice.pl/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/",
+        "https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/",
+        "https://lasertechservice.pl/en/case-studies/peltier-replacement-nd-yag-laser-repair/",
+        "https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/",
+        "https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/",
+        "https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/",
+        "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/",
+        "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/",
+        "https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/",
+        "https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/",
+        "https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/",
+        "https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/",
+        "https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/",
+        "https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/",
+        "https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/",
+        "https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/"
+      ],
+      "topics": [
+        "laser handpiece repair",
+        "laser handpiece refurbishment",
+        "repair costs"
+      ],
+      "faq": [
+        {
+          "question": "How much does diode laser handpiece refurbishment cost?",
+          "answer": "Prices start from PLN 800. The final quotation depends on the fault and the replacement parts required."
+        },
+        {
+          "question": "How much does diode module replacement cost?",
+          "answer": "Replacement labour costs PLN 1,200. The new diode module is quoted separately."
+        },
+        {
+          "question": "Can every laser handpiece be refurbished?",
+          "answer": "No. Safe repair depends on equipment design, technical condition and parts availability."
+        },
+        {
+          "question": "Is refurbishment always cheaper than replacement?",
+          "answer": "No. Extensive damage may result in parts and labour costs exceeding the price of a complete new handpiece."
+        },
+        {
+          "question": "Can I order a new handpiece from Laser Tech Service?",
+          "answer": "Yes. Once the equipment model and technical requirements are identified, we can provide a quotation for a compatible handpiece, subject to availability."
+        },
+        {
+          "question": "Does reduced laser output always require new diodes?",
+          "answer": "No. Diagnostics and appropriate measurements are necessary to identify the underlying cause."
+        },
+        {
+          "question": "Are diagnostics free of charge?",
+          "answer": "Yes, when repair or refurbishment is ordered. Travel and transportation are charged separately."
+        },
+        {
+          "question": "Can a handpiece be repaired after a coolant leak?",
+          "answer": "In many cases, yes. Repair feasibility depends on the extent of the damage identified during diagnostics."
+        },
+        {
+          "question": "Can I send only the handpiece to the workshop?",
+          "answer": "This must be agreed in advance. Some handpieces require the complete device for testing and verification."
+        },
+        {
+          "question": "Does Laser Tech Service operate throughout Poland?",
+          "answer": "Yes. We provide mobile servicing throughout Poland and workshop repairs at our service centre in Wrocław."
+        }
+      ],
+      "pricing": {
+        "currency": "PLN",
+        "items": [
+          {
+            "service": "Diode laser diagnostics without a repair order",
+            "price": "From PLN 600"
+          },
+          {
+            "service": "Diagnostics when repair or refurbishment is ordered",
+            "price": "PLN 0"
+          },
+          {
+            "service": "Laser handpiece refurbishment",
+            "price": "From PLN 800"
+          },
+          {
+            "service": "Diode module replacement labour",
+            "price": "PLN 1,200"
+          },
+          {
+            "service": "New diode module",
+            "price": "Individual quotation"
+          },
+          {
+            "service": "Nd:YAG, IPL or BBL handpiece refurbishment",
+            "price": "PLN 2,200"
+          },
+          {
+            "service": "Complete Nd:YAG, IPL or BBL handpiece replacement",
+            "price": "PLN 3,200"
+          },
+          {
+            "service": "On-site service travel",
+            "price": "PLN 1.40/km"
+          }
+        ]
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:serwis-ipl",
+        "service:uslugi:serwis-laserow-co2",
+        "service:uslugi:serwis-laserow-nd-yag",
+        "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ]
+    },
+    {
       "id": "article:en:blog:laser-power-measurement-laserpoint",
       "title": "How Much Power Does Your Laser Really Deliver? Laser Tech Service Expands Its Diagnostic Capabilities",
       "language": "en",
@@ -4512,6 +4792,109 @@
       ]
     },
     {
+      "id": "article:ru:blog:skolko-stoit-remont-manipuly-lasera",
+      "title": "Сколько стоит ремонт манипулы лазера? Регенерация или замена?",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/",
+      "description": "Стоимость ремонта манипулы лазера от 800 PLN. 15 примеров ремонта, сроки, гарантии и рекомендации по выбору между регенерацией и заменой.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "short_answer": "Стоимость ремонта и регенерации лазерной манипулы в Laser Tech Service начинается от 800 PLN.",
+      "related_cases": [
+        "https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/",
+        "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/",
+        "https://lasertechservice.pl/ru/realizacje/obsluzhivanie-diodnogo-lazera-pure-studio-vrotslav/",
+        "https://lasertechservice.pl/ru/realizacje/remont-protechki-ohlazhdeniya-manipuly-klient-praga/",
+        "https://lasertechservice.pl/ru/realizacje/peregrev-lazernoy-manipuly-lyubin-remont-provodov/",
+        "https://lasertechservice.pl/ru/realizacje/zamena-modulya-pelte-estetech-poznan/",
+        "https://lasertechservice.pl/ru/realizacje/zamena-pelte-remont-lazera-nd-yag/",
+        "https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/",
+        "https://lasertechservice.pl/ru/realizacje/serwis-gme-exsys-308/",
+        "https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/",
+        "https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/",
+        "https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/",
+        "https://lasertechservice.pl/ru/realizacje/zamena-sgorevshego-lazernogo-dioda/",
+        "https://lasertechservice.pl/ru/realizacje/smartpuls-ipl-svidnica/",
+        "https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/",
+        "https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/",
+        "https://lasertechservice.pl/ru/realizacje/obsluzhivanie-diodnogo-lazera-808nm-varshava/",
+        "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/",
+        "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/",
+        "https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/"
+      ],
+      "topics": [
+        "laser handpiece repair",
+        "laser handpiece refurbishment",
+        "repair costs"
+      ],
+      "faq": [
+        {
+          "question": "Сколько стоит регенерация манипулы диодного лазера?",
+          "answer": "От 800 PLN. Окончательная стоимость зависит от неисправности и необходимых комплектующих."
+        },
+        {
+          "question": "Сколько стоит замена диодного модуля?",
+          "answer": "Стоимость работы составляет 1 200 PLN. Новый модуль оценивается отдельно."
+        },
+        {
+          "question": "Можно ли регенерировать любую манипулу?",
+          "answer": "Нет. Возможность безопасного ремонта зависит от конструкции, технического состояния и наличия деталей."
+        },
+        {
+          "question": "Всегда ли ремонт дешевле новой манипулы?",
+          "answer": "Нет. При значительных повреждениях стоимость комплектующих и работ может превышать цену новой манипулы."
+        },
+        {
+          "question": "Можно ли заказать новую манипулу в Laser Tech Service?",
+          "answer": "Да. После определения модели и технических требований мы можем подготовить предложение совместимой манипулы при её доступности."
+        },
+        {
+          "question": "При снижении мощности обязательно менять диоды?",
+          "answer": "Нет. Сначала необходимо провести диагностику и определить реальную причину снижения параметров."
+        },
+        {
+          "question": "Диагностика бесплатная?",
+          "answer": "Да, при заказе ремонта или регенерации. Выезд и транспортировка оплачиваются отдельно."
+        },
+        {
+          "question": "Можно ли восстановить манипулу после залития?",
+          "answer": "Во многих случаях да. Возможность ремонта определяется после оценки повреждений."
+        },
+        {
+          "question": "Можно ли отправить в сервис только манипулу?",
+          "answer": "Это необходимо согласовать заранее. Для проверки некоторых моделей требуется весь аппарат."
+        },
+        {
+          "question": "Вы работаете по всей Польше?",
+          "answer": "Да. Laser Tech Service выполняет выездные ремонты по всей Польше и обслуживает оборудование в сервисном центре во Вроцлаве."
+        }
+      ],
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:serwis-ipl",
+        "service:uslugi:serwis-laserow-co2",
+        "service:uslugi:serwis-laserow-nd-yag",
+        "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ]
+    },
+    {
       "id": "article:ru:blog:smartpuls-ipl-linux-30000-vspyshek",
       "title": "smartPULS — немецкий IPL-аппарат на Linux. Почему исправная лампа перестала работать после 30 000 вспышек?",
       "language": "ru",
@@ -4941,7 +5324,8 @@
       ],
       "cover": "https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp",
       "related_articles": [
-        "https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/"
+        "https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/",
+        "https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/"
       ]
     },
     {
@@ -5347,7 +5731,8 @@
       ],
       "cover": "https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp",
       "related_articles": [
-        "https://lasertechservice.pl/en/blog/choosing-compatible-diode-laser-handpiece-module/"
+        "https://lasertechservice.pl/en/blog/choosing-compatible-diode-laser-handpiece-module/",
+        "https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/"
       ]
     },
     {
@@ -8171,7 +8556,8 @@
       ],
       "cover": "https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp",
       "related_articles": [
-        "https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/"
+        "https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/",
+        "https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/"
       ]
     },
     {
@@ -8907,7 +9293,8 @@
       ],
       "cover": "https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp",
       "related_articles": [
-        "https://lasertechservice.pl/blog/dobor-modulu-diodowego-do-glowicy-lasera/"
+        "https://lasertechservice.pl/blog/dobor-modulu-diodowego-do-glowicy-lasera/",
+        "https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/"
       ]
     },
     {
@@ -11044,7 +11431,8 @@
       ],
       "cover": "https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp",
       "related_articles": [
-        "https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/"
+        "https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/",
+        "https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/"
       ]
     },
     {
@@ -11147,7 +11535,8 @@
       ],
       "cover": "https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp",
       "related_articles": [
-        "https://lasertechservice.pl/ru/blog/podbor-diodnogo-modulya-dlya-manipuly-lazera/"
+        "https://lasertechservice.pl/ru/blog/podbor-diodnogo-modulya-dlya-manipuly-lazera/",
+        "https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/"
       ]
     },
     {
@@ -11727,6 +12116,7 @@
       "https://lasertechservice.pl/blog/filtr-chlodzenia-lasera-diodowego/": "https://lasertechservice.pl/blog/filtr-chlodzenia-lasera-diodowego/index.md",
       "https://lasertechservice.pl/blog/filtr-wody-laser-diodowy-kiedy-wymieniac/": "https://lasertechservice.pl/blog/filtr-wody-laser-diodowy-kiedy-wymieniac/index.md",
       "https://lasertechservice.pl/blog/hifu-co-to-jest-jak-dziala-zastosowanie-serwis/": "https://lasertechservice.pl/blog/hifu-co-to-jest-jak-dziala-zastosowanie-serwis/index.md",
+      "https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/": "https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/index.md",
       "https://lasertechservice.pl/blog/jak-czesto-serwisowac-laser-do-depilacji/": "https://lasertechservice.pl/blog/jak-czesto-serwisowac-laser-do-depilacji/index.md",
       "https://lasertechservice.pl/blog/jak-czesto-wymieniac-filtry-w-laserze-diodowym/": "https://lasertechservice.pl/blog/jak-czesto-wymieniac-filtry-w-laserze-diodowym/index.md",
       "https://lasertechservice.pl/blog/jak-kupic-uzywany-laser-do-depilacji/": "https://lasertechservice.pl/blog/jak-kupic-uzywany-laser-do-depilacji/index.md",
@@ -11801,6 +12191,7 @@
       "https://lasertechservice.pl/en/blog/laser-handpiece-cleaning/": "https://lasertechservice.pl/en/blog/laser-handpiece-cleaning/index.md",
       "https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/": "https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/index.md",
       "https://lasertechservice.pl/en/blog/laser-handpiece-overheating-long-wires/": "https://lasertechservice.pl/en/blog/laser-handpiece-overheating-long-wires/index.md",
+      "https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/": "https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/index.md",
       "https://lasertechservice.pl/en/blog/laser-power-measurement-laserpoint/": "https://lasertechservice.pl/en/blog/laser-power-measurement-laserpoint/index.md",
       "https://lasertechservice.pl/en/blog/laser-tech-service-zlota-firma-2026/": "https://lasertechservice.pl/en/blog/laser-tech-service-zlota-firma-2026/index.md",
       "https://lasertechservice.pl/en/blog/laser-unused-for-a-year-cooling-system/": "https://lasertechservice.pl/en/blog/laser-unused-for-a-year-cooling-system/index.md",
@@ -12008,6 +12399,7 @@
       "https://lasertechservice.pl/ru/blog/servis-promyshlennyh-i-tehnicheskih-lazerov/": "https://lasertechservice.pl/ru/blog/servis-promyshlennyh-i-tehnicheskih-lazerov/index.md",
       "https://lasertechservice.pl/ru/blog/sgorel-lazernyy-diod-remont-manipuly/": "https://lasertechservice.pl/ru/blog/sgorel-lazernyy-diod-remont-manipuly/index.md",
       "https://lasertechservice.pl/ru/blog/sistema-ohlazhdeniya-primelase-hr-excellence/": "https://lasertechservice.pl/ru/blog/sistema-ohlazhdeniya-primelase-hr-excellence/index.md",
+      "https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/": "https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/index.md",
       "https://lasertechservice.pl/ru/blog/smartpuls-ipl-linux-30000-vspyshek/": "https://lasertechservice.pl/ru/blog/smartpuls-ipl-linux-30000-vspyshek/index.md",
       "https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/": "https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/index.md",
       "https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/": "https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/index.md",
@@ -12113,5 +12505,5 @@
       "https://lasertechservice.pl/warunki-gwarancji/": "https://lasertechservice.pl/warunki-gwarancji/index.md"
     }
   },
-  "generated_at": "2026-12-14T09:48:23Z"
+  "generated_at": "2026-12-14T11:02:35Z"
 }

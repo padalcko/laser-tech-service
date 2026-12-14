@@ -3509,6 +3509,37 @@
       }
     },
     {
+      "id": "blog:laser-handpiece-repair-cost",
+      "type": "article",
+      "x_default": "/blog/ile-kosztuje-naprawa-glowicy-lasera/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/ile-kosztuje-naprawa-glowicy-lasera/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/skolko-stoit-remont-manipuly-lasera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/laser-handpiece-repair-cost/",
+          "status": "published"
+        }
+      },
+      "related_services": [
+        "uslugi:regeneracja-glowic-i-manipulatorow",
+        "uslugi:diagnostyka-laserow-diodowych",
+        "uslugi:wymiana-i-kalibracja-diod-laserowych",
+        "uslugi:naprawa-ukladow-chlodzenia",
+        "uslugi:serwis-laserow-nd-yag",
+        "uslugi:serwis-ipl",
+        "uslugi:serwis-laserow-co2",
+        "uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "uslugi:cennik"
+      ]
+    },
+    {
       "id": "case-catalog-page-2",
       "type": "case-studies",
       "x_default": "/realizacje/page/2/",

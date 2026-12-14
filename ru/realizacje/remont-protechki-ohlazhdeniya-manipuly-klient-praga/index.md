@@ -80,6 +80,8 @@
 
 **Место работ:** Прага, Чехия. Ремонт выполнен в Праге, Чехия.
 
+[Сколько стоит ремонт манипулы лазера — регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -96,3 +98,4 @@
 ## Связанные статьи
 
 - [Почему стареют и протекают трубки охлаждения внутри лазерной манипулы?](https://lasertechservice.pl/ru/blog/pochemu-protekayut-trubki-ohlazhdeniya-manipuly/)
+- [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)

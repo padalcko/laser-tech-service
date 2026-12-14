@@ -108,6 +108,8 @@ If your laser requires servicing, handpiece repair or output power verification,
 
 **Result:** The handpiece housing was replaced, and the final inspection confirmed proper equipment operation.
 
+[Laser handpiece repair costs – refurbishment or replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -120,3 +122,4 @@ If your laser requires servicing, handpiece repair or output power verification,
 ## Related articles
 
 - [Why We Value Beauty Studios That Take Laser Maintenance Seriously: PURE STUDIO in Wrocław](https://lasertechservice.pl/en/blog/why-regular-laser-maintenance-matters-pure-studio/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)

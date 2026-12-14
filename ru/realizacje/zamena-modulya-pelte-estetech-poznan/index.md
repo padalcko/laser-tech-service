@@ -83,6 +83,8 @@ ESTETECH
 
 ![Открытые соединения проводов у разобранного узла охлаждения ESTETECH](https://lasertechservice.pl/img/realizacje/estetech-peltier-poznan/estetech-polaczenia-elektryczne.webp)
 
+[Сколько стоит ремонт манипулы лазера — регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -94,6 +96,7 @@ ESTETECH
 
 - [Модуль Пельтье в лазерной манипуле: как работает охлаждение и почему оно выходит из строя](https://lasertechservice.pl/ru/blog/modul-pelte-ohlazhdenie-manipuly-lazera/)
 - [Вода в лазере для эпиляции: почему её необходимо менять и вовремя проводить обслуживание?](https://lasertechservice.pl/ru/blog/zamena-vody-v-lazere-dlya-epilyacii/)
+- [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
 
 ## Связанные работы
 

@@ -190,11 +190,17 @@ Laser Tech Service выполняет диагностику, ремонт и т
 
 **Результат:** Ремонт проводки манипулы завершён.
 
+[Сколько стоит ремонт манипулы лазера — регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
 - [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+
+## Связанные статьи
+
+- [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
 
 ## Видео
 

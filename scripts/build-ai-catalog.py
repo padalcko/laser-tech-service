@@ -179,6 +179,24 @@ def build(pages):
             if isinstance(record['topics'], str):
                 record['topics'] = [record['topics']]
             record['topics'] = [terminology(value) for value in record['topics']]
+            if p['group_id'] == 'blog:laser-handpiece-repair-cost':
+                faq = schema(p, {'FAQPage'})
+                record['faq'] = [{'question': entry['name'], 'answer': entry['acceptedAnswer']['text']}
+                                 for entry in faq.get('mainEntity', [])]
+                pricing = []
+                for table in (node for node in p['tags'] if node.tag == 'table' and 'data-ai-pricing' in node.attrs):
+                    rows = [node for node in table.all() if node.tag == 'tr']
+                    if not rows:
+                        continue
+                    headers = [node.text() for node in rows[0].all() if node.tag in ('th', 'td')]
+                    if len(headers) < 2 or not any(re.search(r'price|cena|цена', h, re.I) for h in headers):
+                        continue
+                    for row in rows[1:]:
+                        cells = [node.text() for node in row.all() if node.tag in ('th', 'td')]
+                        if len(cells) >= 2:
+                            pricing.append({'service': terminology(cells[0]), 'price': terminology(cells[1])})
+                if pricing:
+                    record['pricing'] = {'currency': 'PLN', 'items': pricing}
         for key in ('datePublished', 'dateModified'):
             if meta.get(key):
                 record[key] = meta[key]
@@ -204,9 +222,13 @@ def build(pages):
             cases.append(record)
     sync_cities(case_groups)
     related = article_services(article_groups, services, service_ids)
+    valid_service_ids = {service['id'] for service in services}
     for group, translations in article_groups.items():
+        declared = {f'service:{stable_id}' for page, _, _ in translations
+                    for stable_id in page['route_group'].get('related_services', [])}
+        merged = sorted(set(related[group]) | (declared & valid_service_ids))
         for _, _, record in translations:
-            record['related_services'] = related[group]
+            record['related_services'] = merged
     error_codes = []
     for p in pages:
         if p['page_type'] != 'error-codes':

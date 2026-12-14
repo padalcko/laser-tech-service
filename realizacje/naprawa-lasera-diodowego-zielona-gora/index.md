@@ -98,6 +98,8 @@ Kontakt: [+48 790 402 597](tel:+48790402597)
 
 **Usterka:** Urządzenie nie pozwalało rozpocząć normalnej pracy z powodu uszkodzonego czujnika przepływu wody.
 
+[Ile kosztuje naprawa głowicy lasera – regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -111,3 +113,4 @@ Kontakt: [+48 790 402 597](tel:+48790402597)
 ## Powiązane artykuły
 
 - [Laser nie działa? Czasami winny jest mały czujnik, a nie drogi moduł laserowy](https://lasertechservice.pl/blog/laser-nie-dziala-czujnik-przeplywu-wody/)
+- [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)

@@ -64,6 +64,8 @@ Laser Tech Service provides professional laser servicing, maintenance and repair
 
 **Result:** The handpiece stopped overheating, and normal equipment operation was restored.
 
+[Laser handpiece repair costs – refurbishment or replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -75,3 +77,4 @@ Laser Tech Service provides professional laser servicing, maintenance and repair
 ## Related articles
 
 - [Can Excessively Long Wires Cause a Laser Handpiece to Overheat?](https://lasertechservice.pl/en/blog/laser-handpiece-overheating-long-wires/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)

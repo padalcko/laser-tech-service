@@ -105,6 +105,8 @@ Zakres [diagnostyki, napraw i przeglądów laserów kosmetycznych](https://laser
 
 **Rezultat:** Usunięto niesprawność układu chłodzenia.
 
+[Ile kosztuje naprawa głowicy lasera – regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -114,6 +116,7 @@ Zakres [diagnostyki, napraw i przeglądów laserów kosmetycznych](https://laser
 ## Powiązane artykuły
 
 - [Lumenis LightSheer DESIRE po 10 latach – dlaczego laser za 200 000 zł nadal może pracować niezawodnie?](https://lasertechservice.pl/blog/lightsheer-desire-chlodzenie-niezawodnosc/)
+- [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
 
 ## Powiązane realizacje
 

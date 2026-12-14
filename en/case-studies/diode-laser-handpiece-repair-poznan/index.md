@@ -122,6 +122,8 @@ Read more about the financial impact of equipment downtime in our article: [How 
 
 **Fault:** The trigger button signal wire was damaged, and the diode module power cable was broken.
 
+[Laser handpiece repair costs – refurbishment or replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -135,3 +137,4 @@ Read more about the financial impact of equipment downtime in our article: [How 
 - [How Much Does Cosmetic Laser Downtime Cost? When Is On-Site Repair More Cost-Effective?](https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/)
 - [How Much Power Does Your Laser Really Deliver? Laser Tech Service Expands Its Diagnostic Capabilities](https://lasertechservice.pl/en/blog/laser-power-measurement-laserpoint/)
 - [Scheduled diode laser maintenance – why does it matter and what does it cover?](https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)

@@ -86,6 +86,8 @@ GME ExSys 308 · German Medical Engineering
 
 **Результат:** Ремонт проводки манипулы завершён. Клиент остался доволен выполненными работами.
 
+[Сколько стоит ремонт манипулы лазера — регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -95,6 +97,7 @@ GME ExSys 308 · German Medical Engineering
 ## Связанные статьи
 
 - [Почему стоит пользоваться профессиональным сервисом косметологического оборудования?](https://lasertechservice.pl/ru/blog/pochemu-stoit-polzovatsya-professionalnym-servisom/)
+- [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
 
 ## Видео
 

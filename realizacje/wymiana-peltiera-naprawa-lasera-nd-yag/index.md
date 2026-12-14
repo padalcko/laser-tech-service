@@ -120,6 +120,8 @@ Wymiana niesprawnej części bez usunięcia przyczyny jej uszkodzenia stwarza ry
 
 **Miejsce realizacji:** Wrocław. Naprawę urządzenia wykonano we Wrocławiu.
 
+[Ile kosztuje naprawa głowicy lasera – regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -132,3 +134,4 @@ Wymiana niesprawnej części bez usunięcia przyczyny jej uszkodzenia stwarza ry
 
 - [Jeden aparat, dwie awarie: jak nieprawidłowe podłączenie głowic prowadzi do przegrzewania i dlaczego laser Nd:YAG wymaga kalibracji](https://lasertechservice.pl/blog/podlaczenie-glowic-przegrzewanie-kalibracja-nd-yag/)
 - [Planowy przegląd lasera diodowego – dlaczego jest ważny i co obejmuje?](https://lasertechservice.pl/blog/planowy-przeglad-lasera-diodowego-dlaczego-to-wazne/)
+- [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)

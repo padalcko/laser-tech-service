@@ -83,6 +83,8 @@ Wybierz zdjęcie, aby zobaczyć szczegóły.
 
 ![Odsłonięte połączenia przewodów przy rozebranym zespole chłodzenia ESTETECH](https://lasertechservice.pl/img/realizacje/estetech-peltier-poznan/estetech-polaczenia-elektryczne.webp)
 
+[Ile kosztuje naprawa głowicy lasera – regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -94,6 +96,7 @@ Wybierz zdjęcie, aby zobaczyć szczegóły.
 
 - [Moduł Peltiera w głowicy lasera – jak działa chłodzenie i dlaczego przestaje działać?](https://lasertechservice.pl/blog/modul-peltiera-chlodzenie-glowicy-lasera/)
 - [Woda w laserze do depilacji – dlaczego jej wymiana i regularny serwis są tak ważne?](https://lasertechservice.pl/blog/wymiana-wody-w-laserze-do-depilacji/)
+- [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
 
 ## Powiązane realizacje
 

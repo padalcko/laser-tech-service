@@ -84,6 +84,8 @@ CO₂-аппарат перестал нормально реагировать 
 
 Laser Tech Service выполняет [сервис и диагностика CO₂-лазеров](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/) в Познани и по всей Польше. [Свяжитесь с сервисом](https://lasertechservice.pl/ru/kontakt/) и расскажите, как проявляется неисправность.
 
+[Сколько стоит ремонт манипулы лазера — регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -94,3 +96,4 @@ Laser Tech Service выполняет [сервис и диагностика CO
 ## Связанные статьи
 
 - [CO₂-лазер не реагирует на педаль: симптом — ещё не диагноз](https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/)
+- [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)

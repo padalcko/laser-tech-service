@@ -150,6 +150,8 @@ Serwis znajduje się we Wrocławiu, a zlecenia i wyjazdy serwisowe realizujemy d
 
 [Zobacz zakres usług Laser Tech Service →](https://lasertechservice.pl/uslugi/)
 
+[Ile kosztuje naprawa głowicy lasera – regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
 [Diagnostyka laserów diodowych →](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 
 ## Usługi serwisowe
@@ -163,3 +165,4 @@ Serwis znajduje się we Wrocławiu, a zlecenia i wyjazdy serwisowe realizujemy d
 ## Powiązane artykuły
 
 - [Serwis głowicy lasera diodowego – dlaczego szczelność i czysta optyka są tak ważne?](https://lasertechservice.pl/blog/serwis-glowicy-lasera-diodowego-szczelnosc-optyka/)
+- [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)

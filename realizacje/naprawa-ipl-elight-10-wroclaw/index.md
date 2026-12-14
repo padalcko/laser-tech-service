@@ -72,6 +72,8 @@ Więcej informacji na temat opłacalności napraw starszych urządzeń przedstaw
 
 **Wykonane prace:** Przeprowadzono diagnostykę elektroniki, naprawę płyty głównej oraz manipuły IPL.
 
+[Ile kosztuje naprawa głowicy lasera – regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -81,3 +83,4 @@ Więcej informacji na temat opłacalności napraw starszych urządzeń przedstaw
 ## Powiązane artykuły
 
 - [Naprawiać stare urządzenie kosmetyczne czy kupić nowe?](https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/)
+- [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)

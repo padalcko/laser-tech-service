@@ -138,6 +138,8 @@ Laser Tech Service technician repairing a laser handpiece in Wrocław
 
 Assembly work on a laser handpiece diode module
 
+[Laser handpiece repair costs – refurbishment or replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -149,3 +151,4 @@ Assembly work on a laser handpiece diode module
 ## Related articles
 
 - [Choosing a diode laser handpiece module: compatibility and post-replacement assessment](https://lasertechservice.pl/en/blog/choosing-compatible-diode-laser-handpiece-module/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)

@@ -120,6 +120,8 @@ Replacing a faulty part without addressing the cause of its failure creates a ri
 
 **Service location:** Wrocław. The equipment was repaired in Wrocław, Poland.
 
+[Laser handpiece repair costs – refurbishment or replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -132,3 +134,4 @@ Replacing a faulty part without addressing the cause of its failure creates a ri
 
 - [One device, two faults: how incorrect handpiece connections cause overheating and why an Nd:YAG laser needs calibration](https://lasertechservice.pl/en/blog/handpiece-connections-overheating-nd-yag-calibration/)
 - [Scheduled diode laser maintenance – why does it matter and what does it cover?](https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)

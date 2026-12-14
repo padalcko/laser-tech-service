@@ -105,6 +105,8 @@ Scope [of aesthetic laser diagnostics, repair and maintenance](https://lasertech
 
 **Result:** The cooling system fault was resolved.
 
+[Laser handpiece repair costs – refurbishment or replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -114,6 +116,7 @@ Scope [of aesthetic laser diagnostics, repair and maintenance](https://lasertech
 ## Related articles
 
 - [Lumenis LightSheer DESIRE after 10 years – why can a PLN 200,000 laser still operate reliably?](https://lasertechservice.pl/en/blog/lightsheer-desire-cooling-reliability/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
 
 ## Related repairs
 

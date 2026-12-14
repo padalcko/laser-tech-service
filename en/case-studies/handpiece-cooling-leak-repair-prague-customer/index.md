@@ -80,6 +80,8 @@ Laser Tech Service provides a six-month warranty on the completed repair work.
 
 **Service location:** Prague, Czech Republic. The repair was carried out in Prague, Czech Republic.
 
+[Laser handpiece repair costs – refurbishment or replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -96,3 +98,4 @@ Laser Tech Service provides a six-month warranty on the completed repair work.
 ## Related articles
 
 - [Why Do Cooling Tubes Inside Laser Handpieces Deteriorate and Leak?](https://lasertechservice.pl/en/blog/why-handpiece-cooling-tubes-leak/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)

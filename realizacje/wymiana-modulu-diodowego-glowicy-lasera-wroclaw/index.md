@@ -142,6 +142,8 @@ Technik Laser Tech Service podczas naprawy głowicy laserowej we Wrocławiu
 
 Prace montażowe przy module diodowym głowicy laserowej
 
+[Ile kosztuje naprawa głowicy lasera – regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -153,3 +155,4 @@ Prace montażowe przy module diodowym głowicy laserowej
 ## Powiązane artykuły
 
 - [Jak dobrać moduł diodowy do głowicy lasera? Kompatybilność i kontrola po wymianie](https://lasertechservice.pl/blog/dobor-modulu-diodowego-do-glowicy-lasera/)
+- [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)

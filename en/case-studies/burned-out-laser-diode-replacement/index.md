@@ -52,6 +52,8 @@ Following the diode replacement, the laser handpiece was operational again.
 
 **Work performed:** The handpiece was disassembled, the failed diode removed, and a working replacement installed.
 
+[Laser handpiece repair costs – refurbishment or replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -64,3 +66,4 @@ Following the diode replacement, the laser handpiece was operational again.
 ## Related articles
 
 - [Burned-Out Laser Diode: Do You Need to Replace the Entire Handpiece?](https://lasertechservice.pl/en/blog/burned-out-laser-diode-handpiece-repair/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)

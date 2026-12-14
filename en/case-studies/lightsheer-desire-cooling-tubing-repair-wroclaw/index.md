@@ -83,6 +83,8 @@ Laser servicing, refurbishment and repairs are selected according to the actual 
 
 **Result:** Coolant circulation and equipment operation were restored.
 
+[Laser handpiece repair costs – refurbishment or replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -93,3 +95,4 @@ Laser servicing, refurbishment and repairs are selected according to the actual 
 ## Related articles
 
 - [Laser Unused for a Year? How Long Downtime Can Lead to Expensive Cooling System Repairs](https://lasertechservice.pl/en/blog/laser-unused-for-a-year-cooling-system/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)

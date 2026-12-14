@@ -83,6 +83,8 @@ Select a photograph to view the details.
 
 ![Exposed wire connections beside the dismantled ESTETECH cooling assembly](https://lasertechservice.pl/img/realizacje/estetech-peltier-poznan/estetech-polaczenia-elektryczne.webp)
 
+[Laser handpiece repair costs – refurbishment or replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -94,6 +96,7 @@ Select a photograph to view the details.
 
 - [The Peltier module in a laser handpiece – how does cooling work and why does it fail?](https://lasertechservice.pl/en/blog/peltier-module-laser-handpiece-cooling/)
 - [Water in a hair removal laser – why are replacement and regular servicing so important?](https://lasertechservice.pl/en/blog/hair-removal-laser-cooling-water-maintenance/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
 
 ## Related repairs
 

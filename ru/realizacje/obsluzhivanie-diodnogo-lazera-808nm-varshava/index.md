@@ -140,6 +140,8 @@ Laser Tech Service — профессиональное обслуживание
 
 **Результат:** Плановое техническое обслуживание завершено. Заменён теплоноситель, выполнены очистка, проверка мощности диода и герметизация манипулы.
 
+[Сколько стоит ремонт манипулы лазера — регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -153,3 +155,4 @@ Laser Tech Service — профессиональное обслуживание
 ## Связанные статьи
 
 - [Почему диодный лазер нужно регулярно обслуживать? Пример одного из наших самых дисциплинированных клиентов](https://lasertechservice.pl/ru/blog/zachem-obsluzhivat-diodnyj-lazer-kazhdye-6-mesyatsev/)
+- [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)

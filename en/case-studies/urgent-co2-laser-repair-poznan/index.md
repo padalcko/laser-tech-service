@@ -84,6 +84,8 @@ The visible symptom did not directly identify the faulty component. In our artic
 
 Laser Tech Service provides [CO₂ laser service and diagnostics](https://lasertechservice.pl/en/services/co2-laser-service/) in Poznań and throughout Poland. To discuss your device problem, [contact our service team](https://lasertechservice.pl/en/contact/) and describe the symptoms.
 
+[Laser handpiece repair costs – refurbishment or replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -94,3 +96,4 @@ Laser Tech Service provides [CO₂ laser service and diagnostics](https://lasert
 ## Related articles
 
 - [CO₂ laser not responding to the foot pedal? A symptom is not yet a diagnosis](https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)

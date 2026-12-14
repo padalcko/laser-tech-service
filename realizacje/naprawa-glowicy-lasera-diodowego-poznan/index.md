@@ -122,6 +122,8 @@ Więcej informacji o kosztach przestoju urządzenia i opłacalności serwisu z d
 
 **Usterka:** Uszkodzony był przewód sygnałowy przycisku aktywacji, a przewód zasilający moduł diodowy był przerwany.
 
+[Ile kosztuje naprawa głowicy lasera – regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -135,3 +137,4 @@ Więcej informacji o kosztach przestoju urządzenia i opłacalności serwisu z d
 - [Ile kosztuje przestój lasera kosmetycznego? Kiedy serwis z dojazdem jest bardziej opłacalny?](https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/)
 - [Ile mocy naprawdę ma Twój laser? Laser Tech Service rozszerza możliwości diagnostyczne](https://lasertechservice.pl/blog/pomiar-mocy-lasera-laserpoint/)
 - [Planowy przegląd lasera diodowego – dlaczego jest ważny i co obejmuje?](https://lasertechservice.pl/blog/planowy-przeglad-lasera-diodowego-dlaczego-to-wazne/)
+- [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)

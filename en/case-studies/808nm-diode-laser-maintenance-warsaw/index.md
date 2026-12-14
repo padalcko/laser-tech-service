@@ -140,6 +140,8 @@ Applying sealant to a joint in the laser handpiece housing
 
 **Result:** Scheduled maintenance was completed, including coolant replacement, cleaning, diode power verification and handpiece sealing.
 
+[Laser handpiece repair costs – refurbishment or replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -153,3 +155,4 @@ Applying sealant to a joint in the laser handpiece housing
 ## Related articles
 
 - [Why Regular Diode Laser Maintenance Matters: A Customer Who Services Their Equipment Every Six Months](https://lasertechservice.pl/en/blog/why-diode-laser-maintenance-every-six-months-matters/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)

@@ -150,6 +150,8 @@ Our service centre is in Wrocław, and we handle requests and on-site visits thr
 
 [Explore Laser Tech Service services →](https://lasertechservice.pl/en/services/)
 
+[Laser handpiece repair costs – refurbishment or replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 [Diode laser diagnostics →](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 
 ## Service offerings
@@ -163,3 +165,4 @@ Our service centre is in Wrocław, and we handle requests and on-site visits thr
 ## Related articles
 
 - [Diode laser handpiece servicing – why are effective seals and clean optics so important?](https://lasertechservice.pl/en/blog/diode-laser-handpiece-seals-optics/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)

@@ -76,6 +76,8 @@ Skontaktuj się z Laser Tech Service.
 
 **Rezultat:** Przywrócono sprawność urządzenia.
 
+[Ile kosztuje naprawa głowicy lasera – regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -89,3 +91,4 @@ Skontaktuj się z Laser Tech Service.
 ## Powiązane artykuły
 
 - [smartPULS – niemiecki IPL z systemem Linux. Dlaczego sprawna lampa przestała działać po 30 000 impulsów?](https://lasertechservice.pl/blog/smartpuls-ipl-linux-30000-impulsow/)
+- [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)

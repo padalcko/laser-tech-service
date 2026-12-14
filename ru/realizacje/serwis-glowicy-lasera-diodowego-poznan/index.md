@@ -150,6 +150,8 @@ Laser Tech Service выполняет диагностику, ремонт и п
 
 [Посмотреть услуги Laser Tech Service →](https://lasertechservice.pl/ru/uslugi/)
 
+[Сколько стоит ремонт манипулы лазера — регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
 [Диагностика диодных лазеров →](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 
 ## Услуги сервиса
@@ -163,3 +165,4 @@ Laser Tech Service выполняет диагностику, ремонт и п
 ## Связанные статьи
 
 - [Сервис головки диодного лазера — почему герметичность и чистая оптика так важны?](https://lasertechservice.pl/ru/blog/obsluzhivanie-manipuly-lazera-germetichnost-optika/)
+- [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)

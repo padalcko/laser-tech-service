@@ -104,6 +104,8 @@
 
 **Неисправность:** Из-за неисправности датчика потока воды аппарат не позволял начать работу.
 
+[Сколько стоит ремонт манипулы лазера — регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -117,3 +119,4 @@
 ## Связанные статьи
 
 - [Лазер не запускается? Иногда виноват маленький датчик, а не дорогой лазерный модуль](https://lasertechservice.pl/ru/blog/lazer-ne-zapuskaetsya-datchik-potoka-vody/)
+- [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)

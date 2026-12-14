@@ -10,6 +10,12 @@ Other language version: [Polski](https://lasertechservice.pl/blog/), [Русск
 
 Practical knowledge about servicing, diagnostics, repairs and operation of laser and aesthetic equipment.
 
+Diode modules and handpieces14.12.2026
+
+## [Laser Handpiece Repair: Cost and Value](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
+Laser handpiece repair from PLN 800: compare refurbishment and replacement, 15 published cases, costs, timing and warranty.
+
 Technical inspection10.12.2026
 
 ## [When to stop using an aesthetic laser](https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/)
@@ -366,6 +372,7 @@ Warranty, work documentation, service history, prompt on-site visits and respons
 
 ## Related articles
 
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
 - [Aesthetic laser technical inspection: when should equipment be taken out of operation?](https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/)
 - [Choosing a diode laser handpiece module: compatibility and post-replacement assessment](https://lasertechservice.pl/en/blog/choosing-compatible-diode-laser-handpiece-module/)
 - [Why does a diode laser lose water flow? Biofilm, contaminated filters and pump failure](https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/)

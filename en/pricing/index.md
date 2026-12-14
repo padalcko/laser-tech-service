@@ -204,6 +204,8 @@ Marsz. Józefa Piłsudskiego 74
 Unit 320
 50-020 Wrocław
 
+[See laser handpiece repair costs and when refurbishment makes financial sense.](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -218,3 +220,7 @@ Unit 320
 - [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)
 - [LPG endermology equipment servicing and repair](https://lasertechservice.pl/en/services/lpg-endermology-equipment-repair/)
 - [RF equipment servicing and repair](https://lasertechservice.pl/en/services/rf-equipment-repair/)
+
+## Related articles
+
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)

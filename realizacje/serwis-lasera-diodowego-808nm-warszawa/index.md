@@ -136,6 +136,8 @@ Nakładanie uszczelniacza na połączenie obudowy głowicy laserowej
 
 **Rezultat:** Zakończono planową obsługę techniczną, obejmującą wymianę chłodziwa, czyszczenie, kontrolę mocy diody i uszczelnienie głowicy.
 
+[Ile kosztuje naprawa głowicy lasera – regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -149,3 +151,4 @@ Nakładanie uszczelniacza na połączenie obudowy głowicy laserowej
 ## Powiązane artykuły
 
 - [Dlaczego laser diodowy warto serwisować co 6 miesięcy? Przykład klienta z Warszawy](https://lasertechservice.pl/blog/dlaczego-serwisowac-laser-diodowy-co-6-miesiecy/)
+- [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)

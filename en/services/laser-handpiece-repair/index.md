@@ -314,6 +314,8 @@ Diagnostic findings, the extent of damage, compatible parts availability and req
 
 ## Arrange handpiece servicing
 
+[See laser handpiece repair costs and when refurbishment makes financial sense.](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -334,3 +336,4 @@ Diagnostic findings, the extent of damage, compatible parts availability and req
 - [The Peltier module in a laser handpiece – how does cooling work and why does it fail?](https://lasertechservice.pl/en/blog/peltier-module-laser-handpiece-cooling/)
 - [Why do diode modules fail in hair removal lasers? Causes, symptoms and consequences](https://lasertechservice.pl/en/blog/why-laser-diode-modules-fail/)
 - [Diode laser handpiece servicing – why are effective seals and clean optics so important?](https://lasertechservice.pl/en/blog/diode-laser-handpiece-seals-optics/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)

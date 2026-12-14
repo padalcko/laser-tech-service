@@ -56,6 +56,8 @@ In this particular case, the damage followed the owner’s intervention and the 
 
 [Why should you avoid replacing laser seals yourself?](https://lasertechservice.pl/en/blog/risks-of-replacing-laser-seals-yourself/)
 
+[Laser handpiece repair costs – refurbishment or replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 [Diode laser diagnostics →](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 
 ## Service offerings
@@ -69,3 +71,4 @@ In this particular case, the damage followed the owner’s intervention and the 
 ## Related articles
 
 - [Why should you avoid replacing laser seals yourself?](https://lasertechservice.pl/en/blog/risks-of-replacing-laser-seals-yourself/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)

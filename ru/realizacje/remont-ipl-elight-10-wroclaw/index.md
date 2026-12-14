@@ -72,6 +72,8 @@ E-Light 10 · HW-IPL-B3 · IPL + RF · Wrocław
 
 **Выполненные работы:** Проведена диагностика электроники, выполнен ремонт основной платы и IPL-манипулы.
 
+[Сколько стоит ремонт манипулы лазера — регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -81,3 +83,4 @@ E-Light 10 · HW-IPL-B3 · IPL + RF · Wrocław
 ## Связанные статьи
 
 - [Ремонтировать старый косметологический аппарат или купить новый?](https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/)
+- [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)

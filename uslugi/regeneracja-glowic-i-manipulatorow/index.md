@@ -314,6 +314,8 @@ Od wyniku diagnostyki, zakresu uszkodzeń, dostępności kompatybilnych części
 
 ## Zgłoś głowicę do serwisu
 
+[Sprawdź, ile kosztuje naprawa głowicy lasera i kiedy regeneracja jest opłacalna.](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -334,3 +336,4 @@ Od wyniku diagnostyki, zakresu uszkodzeń, dostępności kompatybilnych części
 - [Moduł Peltiera w głowicy lasera – jak działa chłodzenie i dlaczego przestaje działać?](https://lasertechservice.pl/blog/modul-peltiera-chlodzenie-glowicy-lasera/)
 - [Dlaczego palą się moduły diodowe w laserach do depilacji? Przyczyny, objawy i konsekwencje](https://lasertechservice.pl/blog/dlaczego-pala-sie-moduly-diodowe-w-laserach/)
 - [Serwis głowicy lasera diodowego – dlaczego szczelność i czysta optyka są tak ważne?](https://lasertechservice.pl/blog/serwis-glowicy-lasera-diodowego-szczelnosc-optyka/)
+- [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)

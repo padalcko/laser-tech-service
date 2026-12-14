@@ -204,6 +204,8 @@ Marsz. Józefa Piłsudskiego 74
 lok. 320
 50-020 Wrocław
 
+[Узнайте, сколько стоит ремонт лазерной манипулы и когда регенерация оправдана.](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -218,3 +220,7 @@ lok. 320
 - [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/)
 - [Ремонт оборудования LPG и аппаратов для эндермологии](https://lasertechservice.pl/ru/uslugi/remont-oborudovaniya-lpg/)
 - [Ремонт и сервис RF-оборудования](https://lasertechservice.pl/ru/uslugi/remont-oborudovaniya-rf/)
+
+## Связанные статьи
+
+- [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)

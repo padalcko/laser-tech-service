@@ -52,6 +52,8 @@ Po wymianie diody głowica odzyskała sprawność i ponownie działa.
 
 **Wykonane prace:** Rozebrano głowicę, zdemontowano uszkodzoną diodę i zamontowano sprawny zamiennik.
 
+[Ile kosztuje naprawa głowicy lasera – regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -64,3 +66,4 @@ Po wymianie diody głowica odzyskała sprawność i ponownie działa.
 ## Powiązane artykuły
 
 - [Spalona dioda laserowa — czy trzeba wymieniać całą głowicę?](https://lasertechservice.pl/blog/spalona-dioda-laserowa-naprawa-glowicy/)
+- [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)

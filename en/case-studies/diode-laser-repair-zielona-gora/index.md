@@ -102,6 +102,8 @@ Phone: [+48 790 402 597](tel:+48790402597)
 
 **Fault:** The device would not enter normal operation because the water flow sensor was faulty.
 
+[Laser handpiece repair costs – refurbishment or replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -115,3 +117,4 @@ Phone: [+48 790 402 597](tel:+48790402597)
 ## Related articles
 
 - [Diode Laser Not Starting? Sometimes a Small Sensor Is the Problem, Not the Laser Module](https://lasertechservice.pl/en/blog/diode-laser-not-starting-water-flow-sensor/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)

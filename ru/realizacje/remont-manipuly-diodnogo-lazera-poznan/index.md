@@ -122,6 +122,8 @@ Laser Tech Service выполняет диагностику, ремонт и в
 
 **Неисправность:** Сигнальный провод кнопки запуска был повреждён, а кабель питания диодного модуля оборван.
 
+[Сколько стоит ремонт манипулы лазера — регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -135,3 +137,4 @@ Laser Tech Service выполняет диагностику, ремонт и в
 - [Сколько стоит простой косметологического лазера? Когда выездной ремонт выгоднее?](https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/)
 - [Сколько мощности на самом деле выдаёт ваш лазер? Laser Tech Service расширяет возможности диагностики](https://lasertechservice.pl/ru/blog/izmerenie-moshchnosti-lazera-laserpoint/)
 - [Плановое обслуживание диодного лазера — почему это важно и что оно включает?](https://lasertechservice.pl/ru/blog/planovoe-obsluzhivanie-diodnogo-lazera-pochemu-eto-vazhno/)
+- [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)

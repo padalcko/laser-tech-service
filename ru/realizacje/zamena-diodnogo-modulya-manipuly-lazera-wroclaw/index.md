@@ -140,6 +140,8 @@ Laser Tech Service выполняет профессиональную диаг�
 
 Монтажные работы с диодным модулем лазерной манипулы
 
+[Сколько стоит ремонт манипулы лазера — регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -151,3 +153,4 @@ Laser Tech Service выполняет профессиональную диаг�
 ## Связанные статьи
 
 - [Как подобрать диодный модуль для манипулы лазера? Совместимость и контроль после замены](https://lasertechservice.pl/ru/blog/podbor-diodnogo-modulya-dlya-manipuly-lazera/)
+- [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)

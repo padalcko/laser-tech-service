@@ -104,6 +104,8 @@ Laser Tech Service выполняет диагностику, ремонт и т
 
 **Результат:** Корпус манипулы заменён. Итоговая проверка подтвердила корректную работу оборудования.
 
+[Сколько стоит ремонт манипулы лазера — регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -116,3 +118,4 @@ Laser Tech Service выполняет диагностику, ремонт и т
 ## Связанные статьи
 
 - [Почему мы ценим салоны, которые заботятся о своих лазерах? PURE STUDIO во Вроцлаве](https://lasertechservice.pl/ru/blog/pochemu-vazhno-obsluzhivat-lazer-pure-studio/)
+- [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)

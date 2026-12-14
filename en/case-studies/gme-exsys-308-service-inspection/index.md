@@ -86,6 +86,8 @@ To discuss checking a specific device, [contact Laser Tech Service](https://lase
 
 **Result:** The handpiece wiring repair was completed. The customer was satisfied with the service.
 
+[Laser handpiece repair costs – refurbishment or replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -95,6 +97,7 @@ To discuss checking a specific device, [contact Laser Tech Service](https://lase
 ## Related articles
 
 - [Why use professional aesthetic equipment servicing?](https://lasertechservice.pl/en/blog/professional-aesthetic-equipment-service/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
 
 ## Video
 

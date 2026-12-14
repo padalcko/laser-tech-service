@@ -140,6 +140,8 @@ Assessment criteria are discussed in [When to stop using an aesthetic laser](htt
 
 ![Condition of the second treatment handpiece during inspection](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/10-stan-drugiej-glowicy.webp)
 
+[Laser handpiece repair costs – refurbishment or replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -151,3 +153,4 @@ Assessment criteria are discussed in [When to stop using an aesthetic laser](htt
 ## Related articles
 
 - [Aesthetic laser technical inspection: when should equipment be taken out of operation?](https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)

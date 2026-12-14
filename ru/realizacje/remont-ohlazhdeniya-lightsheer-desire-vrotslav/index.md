@@ -83,6 +83,8 @@ Lumenis LightSheer DESIRE имеет компактную внутреннюю �
 
 **Результат:** Восстановлены циркуляция теплоносителя и работоспособность аппарата.
 
+[Сколько стоит ремонт манипулы лазера — регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -93,3 +95,4 @@ Lumenis LightSheer DESIRE имеет компактную внутреннюю �
 ## Связанные статьи
 
 - [Лазер простаивал целый год? Почему длительный простой может привести к дорогому ремонту системы охлаждения](https://lasertechservice.pl/ru/blog/lazer-posle-goda-prostoya-sistema-ohlazhdeniya/)
+- [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)

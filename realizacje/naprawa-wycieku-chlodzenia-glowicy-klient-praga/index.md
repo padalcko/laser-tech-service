@@ -80,6 +80,8 @@ Na wykonane prace udzielamy 6 miesięcy gwarancji.
 
 **Miejsce realizacji:** Praha, Czechy. Naprawę wykonano w Pradze, w Czechach.
 
+[Ile kosztuje naprawa głowicy lasera – regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -96,3 +98,4 @@ Na wykonane prace udzielamy 6 miesięcy gwarancji.
 ## Powiązane artykuły
 
 - [Dlaczego przewody chłodzenia w głowicy lasera pękają i zaczynają przeciekać?](https://lasertechservice.pl/blog/dlaczego-przewody-chlodzenia-glowicy-przeciekaja/)
+- [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)

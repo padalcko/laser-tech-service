@@ -76,6 +76,8 @@ Contact Laser Tech Service for professional diagnostics.
 
 **Result:** Equipment operation was restored.
 
+[Laser handpiece repair costs – refurbishment or replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -89,3 +91,4 @@ Contact Laser Tech Service for professional diagnostics.
 ## Related articles
 
 - [smartPULS: A German IPL Device Running Linux. Why Did an Intact Lamp Stop Working After 30,000 Pulses?](https://lasertechservice.pl/en/blog/smartpuls-ipl-linux-30000-pulses/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)

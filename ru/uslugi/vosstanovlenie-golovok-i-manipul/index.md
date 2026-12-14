@@ -314,6 +314,8 @@ ESTETECH · Познань, Польша
 
 ## Обратиться для ремонта манипулы
 
+[Узнайте, сколько стоит ремонт лазерной манипулы и когда регенерация оправдана.](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -334,3 +336,4 @@ ESTETECH · Познань, Польша
 - [Модуль Пельтье в лазерной манипуле: как работает охлаждение и почему оно выходит из строя](https://lasertechservice.pl/ru/blog/modul-pelte-ohlazhdenie-manipuly-lazera/)
 - [Почему сгорают диодные модули в лазерах для эпиляции: причины, симптомы и последствия](https://lasertechservice.pl/ru/blog/pochemu-sgorayut-diodnye-moduli-v-lazerah/)
 - [Сервис головки диодного лазера — почему герметичность и чистая оптика так важны?](https://lasertechservice.pl/ru/blog/obsluzhivanie-manipuly-lazera-germetichnost-optika/)
+- [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)

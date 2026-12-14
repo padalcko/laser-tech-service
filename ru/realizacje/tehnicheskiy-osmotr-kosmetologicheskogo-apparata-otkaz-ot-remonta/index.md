@@ -140,6 +140,8 @@ Laser Tech Service выполняет профессиональную диаг�
 
 ![Состояние второй рабочей манипулы во время осмотра](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/10-stan-drugiej-glowicy.webp)
 
+[Сколько стоит ремонт манипулы лазера — регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -151,3 +153,4 @@ Laser Tech Service выполняет профессиональную диаг�
 ## Связанные статьи
 
 - [Технический осмотр косметологического лазера — когда необходимо прекратить эксплуатацию?](https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/)
+- [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)

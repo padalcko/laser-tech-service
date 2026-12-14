@@ -100,6 +100,8 @@ Jeżeli Twoje urządzenie wymaga przeglądu, naprawy głowicy lub pomiaru parame
 
 **Rezultat:** Obudowę manipuły wymieniono, a końcowa kontrola potwierdziła prawidłowe działanie urządzenia.
 
+[Ile kosztuje naprawa głowicy lasera – regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -112,3 +114,4 @@ Jeżeli Twoje urządzenie wymaga przeglądu, naprawy głowicy lub pomiaru parame
 ## Powiązane artykuły
 
 - [Dlaczego cenimy salony, które dbają o swoje lasery? PURE STUDIO we Wrocławiu jako przykład odpowiedzialnego podejścia](https://lasertechservice.pl/blog/dlaczego-regularny-serwis-lasera-jest-wazny-pure-studio/)
+- [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)

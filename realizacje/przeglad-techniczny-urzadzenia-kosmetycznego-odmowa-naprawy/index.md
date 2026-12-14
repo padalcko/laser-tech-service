@@ -150,6 +150,8 @@ Kryteria oceny opisujemy w artykule [Kiedy wycofać laser z eksploatacji?](https
 
 ![Stan drugiej głowicy zabiegowej podczas oględzin](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/10-stan-drugiej-glowicy.webp)
 
+[Ile kosztuje naprawa głowicy lasera – regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -161,3 +163,4 @@ Kryteria oceny opisujemy w artykule [Kiedy wycofać laser z eksploatacji?](https
 ## Powiązane artykuły
 
 - [Przegląd techniczny lasera kosmetycznego – kiedy należy wycofać urządzenie z eksploatacji?](https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/)
+- [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)

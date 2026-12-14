@@ -72,6 +72,8 @@ Read our related blog article to learn more about the economics of repairing old
 
 **Work performed:** Electronic diagnostics, mainboard repair and IPL handpiece repair were carried out.
 
+[Laser handpiece repair costs – refurbishment or replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -81,3 +83,4 @@ Read our related blog article to learn more about the economics of repairing old
 ## Related articles
 
 - [Should You Repair Older Aesthetic Equipment or Buy a New Device?](https://lasertechservice.pl/en/blog/repair-old-aesthetic-equipment-or-buy-new/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)

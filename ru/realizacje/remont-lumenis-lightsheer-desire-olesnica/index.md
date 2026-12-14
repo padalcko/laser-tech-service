@@ -105,6 +105,8 @@ Lumenis LightSheer DESIRE
 
 **Результат:** Неисправность системы охлаждения устранена.
 
+[Сколько стоит ремонт манипулы лазера — регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -114,6 +116,7 @@ Lumenis LightSheer DESIRE
 ## Связанные статьи
 
 - [Lumenis LightSheer DESIRE спустя 10 лет: почему лазер за 200 000 zł может продолжать работать?](https://lasertechservice.pl/ru/blog/lightsheer-desire-ohlazhdenie-nadezhnost/)
+- [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
 
 ## Связанные работы
 

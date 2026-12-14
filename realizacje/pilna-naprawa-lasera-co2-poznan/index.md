@@ -84,6 +84,8 @@ Widoczny objaw nie wskazywał bezpośrednio uszkodzonej części. W artykule [la
 
 Laser Tech Service wykonuje [serwis i diagnostyka laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/) w Poznaniu i całej Polsce. Aby omówić problem z aparatem, [skontaktuj się z serwisem](https://lasertechservice.pl/kontakt/) i opisz objawy.
 
+[Ile kosztuje naprawa głowicy lasera – regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -94,3 +96,4 @@ Laser Tech Service wykonuje [serwis i diagnostyka laserów CO₂](https://lasert
 ## Powiązane artykuły
 
 - [Laser CO₂ nie reaguje na pedał? Objaw to jeszcze nie diagnoza](https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/)
+- [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
