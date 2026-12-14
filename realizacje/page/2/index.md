@@ -16,6 +16,34 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Serwis lasera Primelase we Wrocławiu](https://lasertechservice.pl/img/realizacje/primelase-hr-excellence/primelase-laser-service-wroclaw.webp)
+
+SerwisNaprawa zakończona
+
+Primelase HR Excellence · Wrocław, Polska
+
+### [Primelase HR Excellence — naprawa wentylatora](https://lasertechservice.pl/realizacje/naprawa-wentylatora-primelase-hr-excellence-wroclaw/)
+
+Wymiana łożyska wentylatora lasera Primelase HR Excellence, czyszczenie chłodnicy i kompleksowy przegląd techniczny we Wrocławiu.
+
+Data publikacji
+
+25.11.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+6 miesięcy
+
+Szacowany koszt prac
+
+1 300 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-wentylatora-primelase-hr-excellence-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Głowica i ekran lasera Aragon Beauty Planet podczas serwisu](https://lasertechservice.pl/img/realizacje/aragon-wroclaw/laser-aragon-beauty-planet-diagnostyka.webp)
 
 Serwis mobilnyPrzegląd zakończony
@@ -324,34 +352,6 @@ Szacowany koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-lasera-sapphire-wymiana-plynu/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
-![Ekran Lumenis LightSheer DESIRE z ostrzeżeniem ET BP over temperature](https://lasertechservice.pl/img/realizacje/lightsheer-desire-wroclaw/lumenis-lightsheer-desire-cooling-error.webp)
-
-SerwisNaprawa zakończona
-
-Lumenis LightSheer DESIRE · Wrocław, Polska
-
-### [LightSheer DESIRE — naprawa przewodów chłodzenia](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/)
-
-Serwis Lumenis LightSheer DESIRE we Wrocławiu: ET BP over temperature, wymiana zabrudzonych przewodów i płynu oraz przywrócenie cyrkulacji.
-
-Data publikacji
-
-27.10.2026
-
-Szacowany czas
-
-1 dzień
-
-Gwarancja
-
-6 miesięcy
-
-Szacowany koszt prac
-
-1 300 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
 ## Naprawiamy urządzenia, zamiast wymieniać je bez potrzeby
 
 Każdą naprawę rozpoczynamy od diagnostyki technicznej. Pozwala nam to dokładnie określić przyczynę problemu oraz zakres niezbędnych prac.
@@ -374,6 +374,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Naprawa wentylatora Primelase HR Excellence i wymiana łożyska we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-wentylatora-primelase-hr-excellence-wroclaw/)
 - [Serwis lasera diodowego Aragon we Wrocławiu. Wymiana filtra i konserwacja układu chłodzenia](https://lasertechservice.pl/realizacje/serwis-lasera-aragon-wroclaw/)
 - [Naprawa lasera diodowego w Zielonej Górze. Wymiana czujnika przepływu wody](https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/)
 - [Serwis lasera diodowego w PURE STUDIO Wrocław – wymiana obudowy głowicy i kontrola mocy](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-pure-studio-wroclaw/)
@@ -385,4 +386,3 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 - [Przegrzewanie głowicy lasera w Lubinie — naprawa przewodów diody laserowej](https://lasertechservice.pl/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/)
 - [Przegrzewanie lasera diodowego w Gliwicach — pilna wymiana filtra wody](https://lasertechservice.pl/realizacje/przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra/)
 - [Serwis lasera Sapphire – wymiana płynu chłodzącego i konserwacja urządzenia](https://lasertechservice.pl/realizacje/serwis-lasera-sapphire-wymiana-plynu/)
-- [Naprawa układu chłodzenia Lumenis LightSheer DESIRE – wymiana przewodów i przywrócenie cyrkulacji](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/)

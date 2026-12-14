@@ -8,58 +8,20 @@
   },
   "pages": [
     {
-      "id": "brands",
-      "type": "brands",
-      "x_default": "/marki/",
+      "id": "about",
+      "type": "about",
+      "x_default": "/o-nas/",
       "routes": {
         "pl": {
-          "url": "/marki/",
+          "url": "/o-nas/",
           "status": "published"
         },
         "ru": {
-          "url": "/ru/marki/",
+          "url": "/ru/o-nas/",
           "status": "published"
         },
         "en": {
-          "url": "/en/brands/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "error-codes",
-      "type": "error-codes",
-      "x_default": "/kody-bledow/",
-      "routes": {
-        "pl": {
-          "url": "/kody-bledow/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/kody-oshibok/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/error-codes/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "home",
-      "type": "home",
-      "x_default": "/",
-      "routes": {
-        "pl": {
-          "url": "/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/",
+          "url": "/en/about-us/",
           "status": "published"
         }
       }
@@ -141,6 +103,64 @@
       }
     },
     {
+      "id": "blog:biofilm-brak-przeplywu-wody-laser-diodowy",
+      "type": "article",
+      "x_default": "/blog/biofilm-brak-przeplywu-wody-laser-diodowy/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/biofilm-brak-przeplywu-wody-laser-diodowy/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:chlodzenie-lasera-a-skutecznosc-depilacji",
+      "type": "article",
+      "x_default": "/blog/chlodzenie-lasera-a-skutecznosc-depilacji/",
+      "routes": {
+        "pl": {
+          "url": "/blog/chlodzenie-lasera-a-skutecznosc-depilacji/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/ohlazhdenie-lazera-i-effektivnost-epilyatsii/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/laser-cooling-system-and-hair-removal-performance/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:czyszczenie-glowicy-lasera",
+      "type": "article",
+      "x_default": "/blog/czyszczenie-glowicy-lasera/",
+      "routes": {
+        "pl": {
+          "url": "/blog/czyszczenie-glowicy-lasera/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/chistka-manipuly-lazera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/laser-handpiece-cleaning/",
+          "status": "published"
+        }
+      }
+    },
+    {
       "id": "blog:czyszczenie-ukladu-chlodzenia-lasera-wentylatory-przegrzanie",
       "type": "article",
       "x_default": "/blog/czyszczenie-ukladu-chlodzenia-lasera-wentylatory-przegrzanie/",
@@ -155,6 +175,26 @@
         },
         "en": {
           "url": "/en/blog/laser-cooling-system-cleaning-overheating/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:dlaczego-laser-pikosekundowy-traci-moc",
+      "type": "article",
+      "x_default": "/blog/dlaczego-laser-pikosekundowy-traci-moc/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/dlaczego-laser-pikosekundowy-traci-moc/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/pochemu-pikosekundnyy-lazer-teryaet-moshchnost/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/why-picosecond-laser-loses-power/",
           "status": "published"
         }
       }
@@ -217,6 +257,63 @@
       }
     },
     {
+      "id": "blog:dlaczego-przewody-chlodzenia-glowicy-przeciekaja",
+      "type": "article",
+      "x_default": "/blog/dlaczego-przewody-chlodzenia-glowicy-przeciekaja/",
+      "routes": {
+        "pl": {
+          "url": "/blog/dlaczego-przewody-chlodzenia-glowicy-przeciekaja/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/pochemu-protekayut-trubki-ohlazhdeniya-manipuly/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/why-handpiece-cooling-tubes-leak/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:dlaczego-regularny-serwis-lasera-jest-wazny-pure-studio",
+      "type": "article",
+      "x_default": "/blog/dlaczego-regularny-serwis-lasera-jest-wazny-pure-studio/",
+      "routes": {
+        "pl": {
+          "url": "/blog/dlaczego-regularny-serwis-lasera-jest-wazny-pure-studio/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/pochemu-vazhno-obsluzhivat-lazer-pure-studio/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/why-regular-laser-maintenance-matters-pure-studio/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:dlaczego-serwisowac-laser-diodowy-co-6-miesiecy",
+      "type": "article",
+      "x_default": "/blog/dlaczego-serwisowac-laser-diodowy-co-6-miesiecy/",
+      "routes": {
+        "pl": {
+          "url": "/blog/dlaczego-serwisowac-laser-diodowy-co-6-miesiecy/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/zachem-obsluzhivat-diodnyj-lazer-kazhdye-6-mesyatsev/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/why-diode-laser-maintenance-every-six-months-matters/",
+          "status": "published"
+        }
+      }
+    },
+    {
       "id": "blog:dlaczego-warto-korzystac-z-profesjonalnego-serwisu",
       "type": "article",
       "x_default": "/blog/dlaczego-warto-korzystac-z-profesjonalnego-serwisu/",
@@ -231,6 +328,64 @@
         },
         "en": {
           "url": "/en/blog/professional-aesthetic-equipment-service/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:dobor-modulu-diodowego-do-glowicy-lasera",
+      "type": "article",
+      "x_default": "/blog/dobor-modulu-diodowego-do-glowicy-lasera/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/dobor-modulu-diodowego-do-glowicy-lasera/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/podbor-diodnogo-modulya-dlya-manipuly-lazera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/choosing-compatible-diode-laser-handpiece-module/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:filtr-chlodzenia-lasera-diodowego",
+      "type": "article",
+      "x_default": "/blog/filtr-chlodzenia-lasera-diodowego/",
+      "routes": {
+        "pl": {
+          "url": "/blog/filtr-chlodzenia-lasera-diodowego/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/filtr-ohlazhdeniya-diodnogo-lasera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/diode-laser-cooling-filter-maintenance/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:filtr-wody-laser-diodowy-kiedy-wymieniac",
+      "type": "article",
+      "x_default": "/blog/filtr-wody-laser-diodowy-kiedy-wymieniac/",
+      "routes": {
+        "pl": {
+          "url": "/blog/filtr-wody-laser-diodowy-kiedy-wymieniac/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/kogda-menyat-vodyanoy-filtr-diodnogo-lazera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/diode-laser-water-filter-replacement/",
           "status": "published"
         }
       }
@@ -255,6 +410,45 @@
       }
     },
     {
+      "id": "blog:jak-czesto-serwisowac-laser-do-depilacji",
+      "type": "article",
+      "x_default": "/blog/jak-czesto-serwisowac-laser-do-depilacji/",
+      "routes": {
+        "pl": {
+          "url": "/blog/jak-czesto-serwisowac-laser-do-depilacji/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/kak-chasto-obsluzhivat-lazer/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/laser-hair-removal-maintenance-schedule/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:jak-czesto-wymieniac-filtry-w-laserze-diodowym",
+      "type": "article",
+      "x_default": "/blog/jak-czesto-wymieniac-filtry-w-laserze-diodowym/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/jak-czesto-wymieniac-filtry-w-laserze-diodowym/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/kak-chasto-menyat-filtry-diodnogo-lazera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/how-often-to-replace-diode-laser-filters/",
+          "status": "published"
+        }
+      }
+    },
+    {
       "id": "blog:jak-kupic-uzywany-laser-do-depilacji",
       "type": "article",
       "x_default": "/blog/jak-kupic-uzywany-laser-do-depilacji/",
@@ -269,6 +463,82 @@
         },
         "en": {
           "url": "/en/blog/how-to-buy-a-used-hair-removal-laser/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:jaka-woda-do-lasera-diodowego",
+      "type": "article",
+      "x_default": "/blog/jaka-woda-do-lasera-diodowego/",
+      "routes": {
+        "pl": {
+          "url": "/blog/jaka-woda-do-lasera-diodowego/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/kakuyu-vodu-zalivat-v-diodnyy-lazer/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/diode-laser-cooling-water-guide/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:konserwacja-laserow-kosmetycznych",
+      "type": "article",
+      "x_default": "/blog/konserwacja-laserow-kosmetycznych/",
+      "routes": {
+        "pl": {
+          "url": "/blog/konserwacja-laserow-kosmetycznych/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/obsluzhivanie-kosmetologicheskih-lazerov/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/aesthetic-laser-maintenance/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:kontrola-uzywanego-lasera-przed-zakupem",
+      "type": "article",
+      "x_default": "/blog/kontrola-uzywanego-lasera-przed-zakupem/",
+      "routes": {
+        "pl": {
+          "url": "/blog/kontrola-uzywanego-lasera-przed-zakupem/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/proverka-bu-lazera-pered-pokupkoy/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/used-aesthetic-laser-pre-purchase-inspection/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:koszt-przestoju-lasera-serwis-z-dojazdem",
+      "type": "article",
+      "x_default": "/blog/koszt-przestoju-lasera-serwis-z-dojazdem/",
+      "routes": {
+        "pl": {
+          "url": "/blog/koszt-przestoju-lasera-serwis-z-dojazdem/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/cosmetic-laser-downtime-cost-on-site-repair/",
           "status": "published"
         }
       }
@@ -293,6 +563,102 @@
       }
     },
     {
+      "id": "blog:laser-diodowy-przestaje-emitowac-impulsy",
+      "type": "article",
+      "x_default": "/blog/laser-diodowy-przestaje-emitowac-impulsy/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/laser-diodowy-przestaje-emitowac-impulsy/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/diode-laser-stops-emitting-pulses/",
+          "status": "published"
+        }
+      },
+      "related_services": [
+        "uslugi:diagnostyka-laserow-diodowych",
+        "uslugi:naprawa-ukladow-chlodzenia",
+        "uslugi:naprawa-zasilaczy-i-elektroniki",
+        "uslugi:regeneracja-glowic-i-manipulatorow",
+        "uslugi:cennik"
+      ]
+    },
+    {
+      "id": "blog:laser-handpiece-repair-cost",
+      "type": "article",
+      "x_default": "/blog/ile-kosztuje-naprawa-glowicy-lasera/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/ile-kosztuje-naprawa-glowicy-lasera/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/skolko-stoit-remont-manipuly-lasera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/laser-handpiece-repair-cost/",
+          "status": "published"
+        }
+      },
+      "related_services": [
+        "uslugi:regeneracja-glowic-i-manipulatorow",
+        "uslugi:diagnostyka-laserow-diodowych",
+        "uslugi:wymiana-i-kalibracja-diod-laserowych",
+        "uslugi:naprawa-ukladow-chlodzenia",
+        "uslugi:serwis-laserow-nd-yag",
+        "uslugi:serwis-ipl",
+        "uslugi:serwis-laserow-co2",
+        "uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "uslugi:cennik"
+      ]
+    },
+    {
+      "id": "blog:laser-nie-dziala-czujnik-przeplywu-wody",
+      "type": "article",
+      "x_default": "/blog/laser-nie-dziala-czujnik-przeplywu-wody/",
+      "routes": {
+        "pl": {
+          "url": "/blog/laser-nie-dziala-czujnik-przeplywu-wody/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/lazer-ne-zapuskaetsya-datchik-potoka-vody/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/diode-laser-not-starting-water-flow-sensor/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:laser-po-roku-przestoju-uklad-chlodzenia",
+      "type": "article",
+      "x_default": "/blog/laser-po-roku-przestoju-uklad-chlodzenia/",
+      "routes": {
+        "pl": {
+          "url": "/blog/laser-po-roku-przestoju-uklad-chlodzenia/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/lazer-posle-goda-prostoya-sistema-ohlazhdeniya/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/laser-unused-for-a-year-cooling-system/",
+          "status": "published"
+        }
+      }
+    },
+    {
       "id": "blog:laser-tech-service-zlota-firma-2026",
       "type": "article",
       "x_default": "/blog/laser-tech-service-zlota-firma-2026/",
@@ -307,6 +673,25 @@
         },
         "en": {
           "url": "/en/blog/laser-tech-service-zlota-firma-2026/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:lasery-dinozaury-wiek-stan-techniczny",
+      "type": "article",
+      "x_default": "/blog/lasery-dinozaury-wiek-stan-techniczny/",
+      "routes": {
+        "pl": {
+          "url": "/blog/lasery-dinozaury-wiek-stan-techniczny/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/lazery-dinozavry-vozrast-tehnicheskoe-sostoyanie/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/dinosaur-lasers-age-technical-condition/",
           "status": "published"
         }
       }
@@ -331,6 +716,26 @@
       }
     },
     {
+      "id": "blog:lumos-serwis-gwarancyjny-po-szesciu-miesiacach",
+      "type": "article",
+      "x_default": "/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/lumos-warranty-maintenance-after-six-months/",
+          "status": "published"
+        }
+      }
+    },
+    {
       "id": "blog:modul-peltiera-chlodzenie-glowicy-lasera",
       "type": "article",
       "x_default": "/blog/modul-peltiera-chlodzenie-glowicy-lasera/",
@@ -345,6 +750,85 @@
         },
         "en": {
           "url": "/en/blog/peltier-module-laser-handpiece-cooling/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego",
+      "type": "article",
+      "x_default": "/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/repair-old-aesthetic-equipment-or-buy-new/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:nubway-nbw-vsiii-dzialanie-serwis",
+      "type": "article",
+      "x_default": "/blog/nubway-nbw-vsiii-dzialanie-serwis/",
+      "routes": {
+        "pl": {
+          "url": "/blog/nubway-nbw-vsiii-dzialanie-serwis/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/nubway-nbw-vsiii-harakteristiki-obsluzhivanie/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/nubway-nbw-vsiii-features-maintenance/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:ochrona-optyki-glowicy-laserowej",
+      "type": "article",
+      "x_default": "/blog/ochrona-optyki-glowicy-laserowej/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/ochrona-optyki-glowicy-laserowej/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/uhod-za-optikoy-lazernoy-manipuly/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/laser-handpiece-optics-maintenance/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:opaski-zaciskowe-uklad-chlodzenia-lasera",
+      "type": "article",
+      "x_default": "/blog/opaski-zaciskowe-uklad-chlodzenia-lasera/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/opaski-zaciskowe-uklad-chlodzenia-lasera/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/homuty-sistema-ohlazhdeniya-lazera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/hose-clamps-laser-cooling-system/",
           "status": "published"
         }
       }
@@ -407,6 +891,109 @@
       }
     },
     {
+      "id": "blog:pomiar-mocy-lasera-laserpoint",
+      "type": "article",
+      "x_default": "/blog/pomiar-mocy-lasera-laserpoint/",
+      "routes": {
+        "pl": {
+          "url": "/blog/pomiar-mocy-lasera-laserpoint/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/izmerenie-moshchnosti-lazera-laserpoint/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/laser-power-measurement-laserpoint/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:przeglad-techniczny-lasera-diodowego-checklista",
+      "type": "article",
+      "x_default": "/blog/przeglad-techniczny-lasera-diodowego-checklista/",
+      "routes": {
+        "pl": {
+          "url": "/blog/przeglad-techniczny-lasera-diodowego-checklista/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/chek-list-obsluzhivaniya-diodnogo-lasera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/diode-laser-maintenance-checklist/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie",
+      "type": "article",
+      "x_default": "/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/",
+          "status": "published"
+        }
+      },
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:serwis-ipl",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
+      "id": "blog:przegrzewanie-glowicy-lasera-zbyt-dlugie-przewody",
+      "type": "article",
+      "x_default": "/blog/przegrzewanie-glowicy-lasera-zbyt-dlugie-przewody/",
+      "routes": {
+        "pl": {
+          "url": "/blog/przegrzewanie-glowicy-lasera-zbyt-dlugie-przewody/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/peregrev-lazernoy-manipuly-dlinnye-provoda/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/laser-handpiece-overheating-long-wires/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:sanepid-mdr-dokumentacja-lasera",
+      "type": "article",
+      "x_default": "/blog/sanepid-mdr-dokumentacja-lasera/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/sanepid-mdr-dokumentacja-lasera/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/sanepid-mdr-dokumentatsiya-lazera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/sanitary-inspection-mdr-laser-documentation/",
+          "status": "published"
+        }
+      }
+    },
+    {
       "id": "blog:serwis-glowicy-lasera-diodowego-szczelnosc-optyka",
       "type": "article",
       "x_default": "/blog/serwis-glowicy-lasera-diodowego-szczelnosc-optyka/",
@@ -421,6 +1008,82 @@
         },
         "en": {
           "url": "/en/blog/diode-laser-handpiece-seals-optics/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:serwis-laserow-przemyslowych-i-technicznych",
+      "type": "article",
+      "x_default": "/blog/serwis-laserow-przemyslowych-i-technicznych/",
+      "routes": {
+        "pl": {
+          "url": "/blog/serwis-laserow-przemyslowych-i-technicznych/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/servis-promyshlennyh-i-tehnicheskih-lazerov/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/industrial-and-technical-laser-service/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:smartpuls-ipl-linux-30000-impulsow",
+      "type": "article",
+      "x_default": "/blog/smartpuls-ipl-linux-30000-impulsow/",
+      "routes": {
+        "pl": {
+          "url": "/blog/smartpuls-ipl-linux-30000-impulsow/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/smartpuls-ipl-linux-30000-vspyshek/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/smartpuls-ipl-linux-30000-pulses/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:spalona-dioda-laserowa-naprawa-glowicy",
+      "type": "article",
+      "x_default": "/blog/spalona-dioda-laserowa-naprawa-glowicy/",
+      "routes": {
+        "pl": {
+          "url": "/blog/spalona-dioda-laserowa-naprawa-glowicy/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/sgorel-lazernyy-diod-remont-manipuly/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/burned-out-laser-diode-handpiece-repair/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:system-chlodzenia-primelase-hr-excellence",
+      "type": "article",
+      "x_default": "/blog/system-chlodzenia-primelase-hr-excellence/",
+      "routes": {
+        "pl": {
+          "url": "/blog/system-chlodzenia-primelase-hr-excellence/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/sistema-ohlazhdeniya-primelase-hr-excellence/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/primelase-hr-excellence-cooling-system/",
           "status": "published"
         }
       }
@@ -464,6 +1127,64 @@
       }
     },
     {
+      "id": "blog:water-flow-error-laser-pompa-obiegowa",
+      "type": "article",
+      "x_default": "/blog/water-flow-error-laser-pompa-obiegowa/",
+      "routes": {
+        "pl": {
+          "url": "/blog/water-flow-error-laser-pompa-obiegowa/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/laser-water-flow-error-circulation-pump/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:woda-filtry-serwis-lasera-diodowego",
+      "type": "article",
+      "x_default": "/blog/woda-filtry-serwis-lasera-diodowego/",
+      "routes": {
+        "pl": {
+          "url": "/blog/woda-filtry-serwis-lasera-diodowego/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/water-filters-diode-laser-maintenance/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:woda-z-kranu-urzadzenia-kosmetyczne",
+      "type": "article",
+      "x_default": "/blog/woda-z-kranu-urzadzenia-kosmetyczne/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/woda-z-kranu-urzadzenia-kosmetyczne/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/tap-water-aesthetic-equipment-damage/",
+          "status": "published"
+        }
+      }
+    },
+    {
       "id": "blog:wymiana-wody-w-laserze-do-depilacji",
       "type": "article",
       "x_default": "/blog/wymiana-wody-w-laserze-do-depilacji/",
@@ -479,6 +1200,116 @@
         "en": {
           "url": "/en/blog/hair-removal-laser-cooling-water-maintenance/",
           "status": "published"
+        }
+      }
+    },
+    {
+      "id": "blog:zabrudzony-filtr-awaria-pompy-lasera-diodowego",
+      "type": "article",
+      "x_default": "/blog/zabrudzony-filtr-awaria-pompy-lasera-diodowego/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/zabrudzony-filtr-awaria-pompy-lasera-diodowego/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/zagryaznennyy-filtr-polomka-pompy-lazera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/clogged-filter-diode-laser-pump-failure/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "brands",
+      "type": "brands",
+      "x_default": "/marki/",
+      "routes": {
+        "pl": {
+          "url": "/marki/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/marki/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/brands/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "error-codes",
+      "type": "error-codes",
+      "x_default": "/kody-bledow/",
+      "routes": {
+        "pl": {
+          "url": "/kody-bledow/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/kody-oshibok/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/error-codes/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "home",
+      "type": "home",
+      "x_default": "/",
+      "routes": {
+        "pl": {
+          "url": "/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "international-service",
+      "type": "services",
+      "x_default": null,
+      "routes": {
+        "en": {
+          "url": "/en/international-service/",
+          "status": "planned"
+        }
+      }
+    },
+    {
+      "id": "international-service:on-site-repair",
+      "type": "service-detail",
+      "x_default": null,
+      "routes": {
+        "en": {
+          "url": "/en/international-service/on-site-repair/",
+          "status": "planned"
+        }
+      }
+    },
+    {
+      "id": "international-service:ship-in-repair-poland",
+      "type": "service-detail",
+      "x_default": null,
+      "routes": {
+        "en": {
+          "url": "/en/international-service/ship-in-repair-poland/",
+          "status": "planned"
         }
       }
     },
@@ -577,6 +1408,44 @@
       }
     },
     {
+      "id": "realizacje:kalibracja-plotera-laserowego-longer",
+      "type": "case-study",
+      "x_default": "/realizacje/kalibracja-plotera-laserowego-longer/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/kalibracja-plotera-laserowego-longer/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/kalibrovka-lazernogo-gravera-longer/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/longer-laser-engraver-calibration/",
+          "status": "published"
+        }
+      },
+      "card_equipment": "LONGER",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "maintenance",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "LONGER",
+        "model": null,
+        "equipment_type": "Laser plotter"
+      }
+    },
+    {
       "id": "realizacje:naprawa-3000-nain-bloku-zasilania",
       "type": "case-study",
       "x_default": "/realizacje/naprawa-3000-nain-bloku-zasilania/",
@@ -651,6 +1520,44 @@
       }
     },
     {
+      "id": "realizacje:naprawa-autoklawu-klasy-b-wroclaw",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-autoklawu-klasy-b-wroclaw/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-autoklawu-klasy-b-wroclaw/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/class-b-autoclave-repair-wroclaw/",
+          "status": "published"
+        }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1000,
+        "price_basis": "documented_price",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "NBio",
+        "model": "NBio B Class",
+        "equipment_type": "Class B autoclave"
+      }
+    },
+    {
       "id": "realizacje:naprawa-beauty-planet-3d-contour-wroclaw",
       "type": "case-study",
       "x_default": "/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/",
@@ -688,6 +1595,255 @@
       }
     },
     {
+      "id": "realizacje:naprawa-chlodzenia-lightsheer-desire-wroclaw",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/",
+          "status": "published"
+        }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "Lumenis",
+        "model": "LightSheer DESIRE",
+        "equipment_type": "Diode laser"
+      }
+    },
+    {
+      "id": "realizacje:naprawa-glowicy-lasera-diodowego-poznan",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-glowicy-lasera-diodowego-poznan/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-glowicy-lasera-diodowego-poznan/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/diode-laser-handpiece-repair-poznan/",
+          "status": "published"
+        }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": 150,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1600,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null,
+        "equipment_type": "Diode laser"
+      }
+    },
+    {
+      "id": "realizacje:naprawa-ipl-elight-10-wroclaw",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-ipl-elight-10-wroclaw/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-ipl-elight-10-wroclaw/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-ipl-elight-10-wroclaw/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/elight-10-ipl-repair-wroclaw/",
+          "status": "published"
+        }
+      },
+      "card_equipment": "E-Light 10 · HW-IPL-B3",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 2200,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": "E-Light 10 / HW-IPL-B3",
+        "equipment_type": "IPL / E-Light equipment"
+      }
+    },
+    {
+      "id": "realizacje:naprawa-lasera-adss-fg2000b-katowice",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-lasera-adss-fg2000b-katowice/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-lasera-adss-fg2000b-katowice/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-lazera-adss-fg2000b-katowice/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/adss-fg2000b-laser-repair-katowice/",
+          "status": "published"
+        }
+      },
+      "card_equipment": {
+        "pl": "ADSS FG2000B",
+        "ru": "ADSS FG2000B",
+        "en": "ADSS FG2000B"
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_city": "Katowice",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": "2026-12-14",
+        "service_date": "2026-12-11",
+        "duration_minutes": 180,
+        "duration_basis": "documented",
+        "duration_days": null,
+        "warranty_months": 6,
+        "warranty_status": "confirmed",
+        "price_pln": 2000,
+        "price_basis": "actual",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "ADSS",
+        "model": "FG2000B",
+        "equipment_type": "Cosmetic diode laser",
+        "duration_label": {
+          "pl": "Czas pierwszego wyjazdu",
+          "ru": "Продолжительность первого выезда",
+          "en": "Initial visit duration"
+        },
+        "warranty_parts_months": 12,
+        "warranty_display": {
+          "pl": "12 miesięcy",
+          "ru": "12 месяцев",
+          "en": "12 months"
+        },
+        "price_display": {
+          "pl": "2 000 zł",
+          "ru": "2 000 zł",
+          "en": "2,000 PLN"
+        }
+      }
+    },
+    {
+      "id": "realizacje:naprawa-lasera-diodowego-zielona-gora",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-lasera-diodowego-zielona-gora/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-lasera-diodowego-zielona-gora/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-diodnogo-lazera-zelena-gura/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/diode-laser-repair-zielona-gora/",
+          "status": "published"
+        }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1600,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null,
+        "equipment_type": "Diode laser"
+      }
+    },
+    {
+      "id": "realizacje:naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/",
+          "status": "published"
+        }
+      },
+      "card_equipment": "ESTETECH / ARAGON PLUS",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "completion_date": "2026-12-10",
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "documented",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 2600,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "ESTETECH / ARAGON PLUS",
+        "model": null,
+        "equipment_type": "Diode laser"
+      }
+    },
+    {
       "id": "realizacje:naprawa-lumenis-lightsheer-desire-olesnica",
       "type": "case-study",
       "x_default": "/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/",
@@ -722,6 +1878,45 @@
         "travel_included": false,
         "brand": "Lumenis",
         "model": "LightSheer DESIRE",
+        "equipment_type": "Diode laser"
+      }
+    },
+    {
+      "id": "realizacje:naprawa-lumenix-pro-very-beauty-wroclaw",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/",
+          "status": "published"
+        }
+      },
+      "card_equipment": "LUMENIX PRO Very Beauty",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "completion_date": "2026-12-08",
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "Very Beauty",
+        "model": "LUMENIX PRO P-808",
         "equipment_type": "Diode laser"
       }
     },
@@ -800,6 +1995,81 @@
       }
     },
     {
+      "id": "realizacje:naprawa-pompy-lasera-e808-praga",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-pompy-lasera-e808-praga/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-pompy-lasera-e808-praga/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-pompy-lazera-e808-praga/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/e808-laser-cooling-pump-repair-prague/",
+          "status": "published"
+        }
+      },
+      "case_facts": {
+        "country_code": "CZ",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "Unique Light System",
+        "model": "E808",
+        "equipment_type": "IPL / E-Light equipment"
+      }
+    },
+    {
+      "id": "realizacje:naprawa-pompy-zasilacza-lasera-diodowego-opole",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/diode-laser-pump-power-supply-repair-opole/",
+          "status": "published"
+        }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1600,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": "ML-Photo flash equipment",
+        "equipment_type": "Diode laser"
+      }
+    },
+    {
       "id": "realizacje:naprawa-rsl-masaz-warszawa",
       "type": "case-study",
       "x_default": "/realizacje/naprawa-rsl-masaz-warszawa/",
@@ -839,6 +2109,123 @@
         "brand": null,
         "model": null,
         "equipment_type": "RSL massage equipment"
+      }
+    },
+    {
+      "id": "realizacje:naprawa-wentylatora-primelase-hr-excellence-wroclaw",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-wentylatora-primelase-hr-excellence-wroclaw/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-wentylatora-primelase-hr-excellence-wroclaw/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-ventilyatora-primelase-hr-excellence-wroclaw/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/primelase-hr-excellence-fan-repair-wroclaw/",
+          "status": "published"
+        }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": "Primelase HR Excellence",
+        "equipment_type": "Diode laser"
+      }
+    },
+    {
+      "id": "realizacje:naprawa-wycieku-chlodzenia-glowicy-klient-praga",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-wycieku-chlodzenia-glowicy-klient-praga/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-wycieku-chlodzenia-glowicy-klient-praga/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-protechki-ohlazhdeniya-manipuly-klient-praga/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/handpiece-cooling-leak-repair-prague-customer/",
+          "status": "published"
+        }
+      },
+      "card_equipment": {
+        "pl": "Laser kosmetologiczny",
+        "ru": "Косметологический лазер",
+        "en": "Aesthetic laser"
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null,
+        "service_city": "Wrocław",
+        "equipment_type": "Aesthetic laser equipment"
+      }
+    },
+    {
+      "id": "realizacje:nubway-nbw-vsiii-naprawa-zaworu-podcisnienia-wroclaw",
+      "type": "case-study",
+      "x_default": "/realizacje/nubway-nbw-vsiii-naprawa-zaworu-podcisnienia-wroclaw/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/nubway-nbw-vsiii-naprawa-zaworu-podcisnienia-wroclaw/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/nubway-nbw-vsiii-remont-klapana-vakuuma-vrotslav/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/nubway-nbw-vsiii-vacuum-release-valve-repair-wroclaw/",
+          "status": "published"
+        }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1500,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "NUBWAY",
+        "model": "NBW-VSIII",
+        "equipment_type": "RF / vacuum aesthetic system"
       }
     },
     {
@@ -1002,6 +2389,129 @@
       }
     },
     {
+      "id": "realizacje:przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy",
+      "type": "case-study",
+      "x_default": "/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/aesthetic-equipment-inspection-repair-declined/",
+          "status": "published"
+        }
+      },
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:serwis-ipl",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ],
+      "card_equipment": {
+        "pl": "Urządzenie z głowicą IPL",
+        "ru": "Аппарат с IPL-манипулой",
+        "en": "Equipment with IPL handpiece"
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "declined",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": null,
+        "warranty_status": "not_applicable",
+        "price_pln": 600,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null,
+        "equipment_type": "IPL / E-Light equipment"
+      }
+    },
+    {
+      "id": "realizacje:przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow",
+      "type": "case-study",
+      "x_default": "/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/peregrev-lazernoy-manipuly-lyubin-remont-provodov/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/",
+          "status": "published"
+        }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1200,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null,
+        "equipment_type": "Laser equipment"
+      }
+    },
+    {
+      "id": "realizacje:przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra",
+      "type": "case-study",
+      "x_default": "/realizacje/przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/peregrev-diodnogo-lazera-glivitse-zamena-filtra/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/diode-laser-overheating-gliwice-water-filter/",
+          "status": "published"
+        }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1200,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null,
+        "equipment_type": "Diode laser"
+      }
+    },
+    {
       "id": "realizacje:serwis-cavi-shape-advanced-wroclaw",
       "type": "case-study",
       "x_default": "/realizacje/serwis-cavi-shape-advanced-wroclaw/",
@@ -1155,6 +2665,162 @@
       }
     },
     {
+      "id": "realizacje:serwis-lasera-adonyss-fg2000b-bielsko-biala",
+      "type": "case-study",
+      "x_default": "/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/",
+          "status": "published"
+        }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "Adonyss",
+        "model": "Adonyss FG2000B",
+        "equipment_type": "Diode laser"
+      }
+    },
+    {
+      "id": "realizacje:serwis-lasera-aragon-wroclaw",
+      "type": "case-study",
+      "x_default": "/realizacje/serwis-lasera-aragon-wroclaw/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/serwis-lasera-aragon-wroclaw/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/obsluzhivanie-lasera-aragon-vrotslav/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/aragon-diode-laser-service-wroclaw/",
+          "status": "published"
+        }
+      },
+      "card_equipment": "Aragon / Beauty Planet",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "maintenance",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1200,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "Beauty Planet",
+        "model": "Aragon",
+        "equipment_type": "Diode laser"
+      }
+    },
+    {
+      "id": "realizacje:serwis-lasera-diodowego-808nm-warszawa",
+      "type": "case-study",
+      "x_default": "/realizacje/serwis-lasera-diodowego-808nm-warszawa/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/serwis-lasera-diodowego-808nm-warszawa/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/obsluzhivanie-diodnogo-lazera-808nm-varshava/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/808nm-diode-laser-maintenance-warsaw/",
+          "status": "published"
+        }
+      },
+      "card_equipment": "HS-A0406",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "maintenance",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1600,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": "HS-A0406",
+        "equipment_type": "Diode laser"
+      }
+    },
+    {
+      "id": "realizacje:serwis-lasera-diodowego-pure-studio-wroclaw",
+      "type": "case-study",
+      "x_default": "/realizacje/serwis-lasera-diodowego-pure-studio-wroclaw/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/serwis-lasera-diodowego-pure-studio-wroclaw/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/obsluzhivanie-diodnogo-lazera-pure-studio-vrotslav/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/diode-laser-service-pure-studio-wroclaw/",
+          "status": "published"
+        }
+      },
+      "card_equipment": {
+        "pl": "Laser diodowy",
+        "ru": "Диодный лазер",
+        "en": "Diode laser"
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1300,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null,
+        "equipment_type": "Diode laser"
+      }
+    },
+    {
       "id": "realizacje:serwis-lasera-diodowego-wymiana-glowicy-wroclaw",
       "type": "case-study",
       "x_default": "/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/",
@@ -1231,6 +2897,167 @@
         "brand": null,
         "model": null,
         "equipment_type": "Nd:YAG laser"
+      }
+    },
+    {
+      "id": "realizacje:serwis-lasera-sapphire-wymiana-plynu",
+      "type": "case-study",
+      "x_default": "/realizacje/serwis-lasera-sapphire-wymiana-plynu/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/serwis-lasera-sapphire-wymiana-plynu/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/servis-lasera-sapphire-zamena-zhidkosti/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/sapphire-coolant-replacement-maintenance/",
+          "status": "published"
+        }
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "maintenance",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1200,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": "Sapphire",
+        "equipment_type": "Laser equipment"
+      }
+    },
+    {
+      "id": "realizacje:serwis-lumos-mlada-boleslav",
+      "type": "case-study",
+      "x_default": "/realizacje/serwis-lumos-mlada-boleslav/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/serwis-lumos-mlada-boleslav/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/serwis-lumos-mlada-boleslav/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/lumos-maintenance-mlada-boleslav/",
+          "status": "published"
+        }
+      },
+      "case_facts": {
+        "country_code": "CZ",
+        "service_type": "warranty",
+        "status": "maintenance",
+        "completion_date": "2026-12-05",
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "warranty_service",
+        "price_pln": 0,
+        "price_basis": "warranty_service",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "ALIS TECH",
+        "model": "LUMOS",
+        "equipment_type": "Diode laser"
+      }
+    },
+    {
+      "id": "realizacje:smartpuls-ipl-swidnica",
+      "type": "case-study",
+      "x_default": "/realizacje/smartpuls-ipl-swidnica/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/smartpuls-ipl-swidnica/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/smartpuls-ipl-svidnica/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/smartpuls-ipl-swidnica/",
+          "status": "published"
+        }
+      },
+      "card_equipment": "smartPULS IPL",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 2200,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": "smartPULS IPL",
+        "equipment_type": "IPL / E-Light equipment"
+      }
+    },
+    {
+      "id": "realizacje:wymiana-modulu-diodowego-glowicy-lasera-wroclaw",
+      "type": "case-study",
+      "x_default": "/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/",
+          "status": "published"
+        }
+      },
+      "card_equipment": {
+        "pl": "Laser diodowy",
+        "ru": "Диодный лазер",
+        "en": "Diode laser"
+      },
+      "related_services": [
+        "service:uslugi:wymiana-i-kalibracja-diod-laserowych",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:diagnostyka-laserow-diodowych"
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "completion_date": "2026-12-10",
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "documented",
+        "warranty_months": 12,
+        "warranty_status": "standard",
+        "price_pln": 1200,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -1352,6 +3179,48 @@
         "brand": null,
         "model": null,
         "equipment_type": "Nd:YAG laser"
+      }
+    },
+    {
+      "id": "realizacje:wymiana-spalonej-diody-laserowej",
+      "type": "case-study",
+      "x_default": "/realizacje/wymiana-spalonej-diody-laserowej/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/wymiana-spalonej-diody-laserowej/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/zamena-sgorevshego-lazernogo-dioda/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/burned-out-laser-diode-replacement/",
+          "status": "published"
+        }
+      },
+      "card_equipment": {
+        "pl": "Laser diodowy",
+        "ru": "Диодный лазер",
+        "en": "Diode laser"
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "service",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "standard_estimate",
+        "warranty_months": 6,
+        "warranty_status": "standard",
+        "price_pln": 1200,
+        "price_basis": "price_list_estimate",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null,
+        "equipment_type": "Diode laser"
       }
     },
     {
@@ -1587,6 +3456,25 @@
       }
     },
     {
+      "id": "uslugi:serwis-dla-sieci-salonow",
+      "type": "service-detail",
+      "x_default": "/uslugi/serwis-dla-sieci-salonow/",
+      "routes": {
+        "pl": {
+          "url": "/uslugi/serwis-dla-sieci-salonow/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/uslugi/servis-dlya-setey-salonov/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/services/service-for-salon-chains/",
+          "status": "published"
+        }
+      }
+    },
+    {
       "id": "uslugi:serwis-ipl",
       "type": "service-detail",
       "x_default": "/uslugi/serwis-ipl/",
@@ -1720,1776 +3608,6 @@
       }
     },
     {
-      "id": "international-service",
-      "type": "services",
-      "x_default": null,
-      "routes": {
-        "en": {
-          "url": "/en/international-service/",
-          "status": "planned"
-        }
-      }
-    },
-    {
-      "id": "international-service:on-site-repair",
-      "type": "service-detail",
-      "x_default": null,
-      "routes": {
-        "en": {
-          "url": "/en/international-service/on-site-repair/",
-          "status": "planned"
-        }
-      }
-    },
-    {
-      "id": "international-service:ship-in-repair-poland",
-      "type": "service-detail",
-      "x_default": null,
-      "routes": {
-        "en": {
-          "url": "/en/international-service/ship-in-repair-poland/",
-          "status": "planned"
-        }
-      }
-    },
-    {
-      "id": "realizacje:wymiana-spalonej-diody-laserowej",
-      "type": "case-study",
-      "x_default": "/realizacje/wymiana-spalonej-diody-laserowej/",
-      "routes": {
-        "pl": {
-          "url": "/realizacje/wymiana-spalonej-diody-laserowej/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/zamena-sgorevshego-lazernogo-dioda/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/burned-out-laser-diode-replacement/",
-          "status": "published"
-        }
-      },
-      "card_equipment": {
-        "pl": "Laser diodowy",
-        "ru": "Диодный лазер",
-        "en": "Diode laser"
-      },
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "service",
-        "status": "repair",
-        "completion_date": null,
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 6,
-        "warranty_status": "standard",
-        "price_pln": 1200,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": null,
-        "model": null,
-        "equipment_type": "Diode laser"
-      }
-    },
-    {
-      "id": "blog:spalona-dioda-laserowa-naprawa-glowicy",
-      "type": "article",
-      "x_default": "/blog/spalona-dioda-laserowa-naprawa-glowicy/",
-      "routes": {
-        "pl": {
-          "url": "/blog/spalona-dioda-laserowa-naprawa-glowicy/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/sgorel-lazernyy-diod-remont-manipuly/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/burned-out-laser-diode-handpiece-repair/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:naprawa-chlodzenia-lightsheer-desire-wroclaw",
-      "type": "case-study",
-      "x_default": "/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/",
-      "routes": {
-        "pl": {
-          "url": "/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/",
-          "status": "published"
-        }
-      },
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "service",
-        "status": "repair",
-        "completion_date": null,
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 6,
-        "warranty_status": "standard",
-        "price_pln": 1300,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": "Lumenis",
-        "model": "LightSheer DESIRE",
-        "equipment_type": "Diode laser"
-      }
-    },
-    {
-      "id": "blog:laser-po-roku-przestoju-uklad-chlodzenia",
-      "type": "article",
-      "x_default": "/blog/laser-po-roku-przestoju-uklad-chlodzenia/",
-      "routes": {
-        "pl": {
-          "url": "/blog/laser-po-roku-przestoju-uklad-chlodzenia/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/lazer-posle-goda-prostoya-sistema-ohlazhdeniya/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/laser-unused-for-a-year-cooling-system/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "uslugi:serwis-dla-sieci-salonow",
-      "type": "service-detail",
-      "x_default": "/uslugi/serwis-dla-sieci-salonow/",
-      "routes": {
-        "pl": {
-          "url": "/uslugi/serwis-dla-sieci-salonow/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/uslugi/servis-dlya-setey-salonov/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/services/service-for-salon-chains/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:serwis-lasera-sapphire-wymiana-plynu",
-      "type": "case-study",
-      "x_default": "/realizacje/serwis-lasera-sapphire-wymiana-plynu/",
-      "routes": {
-        "pl": {
-          "url": "/realizacje/serwis-lasera-sapphire-wymiana-plynu/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/servis-lasera-sapphire-zamena-zhidkosti/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/sapphire-coolant-replacement-maintenance/",
-          "status": "published"
-        }
-      },
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "onsite",
-        "status": "maintenance",
-        "completion_date": null,
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 3,
-        "warranty_status": "standard",
-        "price_pln": 1200,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": null,
-        "model": "Sapphire",
-        "equipment_type": "Laser equipment"
-      }
-    },
-    {
-      "id": "blog:lasery-dinozaury-wiek-stan-techniczny",
-      "type": "article",
-      "x_default": "/blog/lasery-dinozaury-wiek-stan-techniczny/",
-      "routes": {
-        "pl": {
-          "url": "/blog/lasery-dinozaury-wiek-stan-techniczny/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/lazery-dinozavry-vozrast-tehnicheskoe-sostoyanie/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/dinosaur-lasers-age-technical-condition/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra",
-      "type": "case-study",
-      "x_default": "/realizacje/przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra/",
-      "routes": {
-        "pl": {
-          "url": "/realizacje/przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/peregrev-diodnogo-lazera-glivitse-zamena-filtra/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/diode-laser-overheating-gliwice-water-filter/",
-          "status": "published"
-        }
-      },
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "onsite",
-        "status": "repair",
-        "completion_date": null,
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 6,
-        "warranty_status": "standard",
-        "price_pln": 1200,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": null,
-        "model": null,
-        "equipment_type": "Diode laser"
-      }
-    },
-    {
-      "id": "blog:filtr-wody-laser-diodowy-kiedy-wymieniac",
-      "type": "article",
-      "x_default": "/blog/filtr-wody-laser-diodowy-kiedy-wymieniac/",
-      "routes": {
-        "pl": {
-          "url": "/blog/filtr-wody-laser-diodowy-kiedy-wymieniac/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/kogda-menyat-vodyanoy-filtr-diodnogo-lazera/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/diode-laser-water-filter-replacement/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow",
-      "type": "case-study",
-      "x_default": "/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/",
-      "routes": {
-        "pl": {
-          "url": "/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/peregrev-lazernoy-manipuly-lyubin-remont-provodov/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/",
-          "status": "published"
-        }
-      },
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "onsite",
-        "status": "repair",
-        "completion_date": null,
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 6,
-        "warranty_status": "standard",
-        "price_pln": 1200,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": null,
-        "model": null,
-        "equipment_type": "Laser equipment"
-      }
-    },
-    {
-      "id": "blog:przegrzewanie-glowicy-lasera-zbyt-dlugie-przewody",
-      "type": "article",
-      "x_default": "/blog/przegrzewanie-glowicy-lasera-zbyt-dlugie-przewody/",
-      "routes": {
-        "pl": {
-          "url": "/blog/przegrzewanie-glowicy-lasera-zbyt-dlugie-przewody/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/peregrev-lazernoy-manipuly-dlinnye-provoda/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/laser-handpiece-overheating-long-wires/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:naprawa-pompy-lasera-e808-praga",
-      "type": "case-study",
-      "x_default": "/realizacje/naprawa-pompy-lasera-e808-praga/",
-      "routes": {
-        "pl": {
-          "url": "/realizacje/naprawa-pompy-lasera-e808-praga/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/remont-pompy-lazera-e808-praga/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/e808-laser-cooling-pump-repair-prague/",
-          "status": "published"
-        }
-      },
-      "case_facts": {
-        "country_code": "CZ",
-        "service_type": "onsite",
-        "status": "repair",
-        "completion_date": null,
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 6,
-        "warranty_status": "standard",
-        "price_pln": 1300,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": "Unique Light System",
-        "model": "E808",
-        "equipment_type": "IPL / E-Light equipment"
-      }
-    },
-    {
-      "id": "blog:water-flow-error-laser-pompa-obiegowa",
-      "type": "article",
-      "x_default": "/blog/water-flow-error-laser-pompa-obiegowa/",
-      "routes": {
-        "pl": {
-          "url": "/blog/water-flow-error-laser-pompa-obiegowa/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/laser-water-flow-error-circulation-pump/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:naprawa-wycieku-chlodzenia-glowicy-klient-praga",
-      "type": "case-study",
-      "x_default": "/realizacje/naprawa-wycieku-chlodzenia-glowicy-klient-praga/",
-      "routes": {
-        "pl": {
-          "url": "/realizacje/naprawa-wycieku-chlodzenia-glowicy-klient-praga/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/remont-protechki-ohlazhdeniya-manipuly-klient-praga/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/handpiece-cooling-leak-repair-prague-customer/",
-          "status": "published"
-        }
-      },
-      "card_equipment": {
-        "pl": "Laser kosmetologiczny",
-        "ru": "Косметологический лазер",
-        "en": "Aesthetic laser"
-      },
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "workshop",
-        "status": "repair",
-        "completion_date": null,
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 6,
-        "warranty_status": "standard",
-        "price_pln": 1300,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": null,
-        "model": null,
-        "service_city": "Wrocław",
-        "equipment_type": "Aesthetic laser equipment"
-      }
-    },
-    {
-      "id": "blog:dlaczego-przewody-chlodzenia-glowicy-przeciekaja",
-      "type": "article",
-      "x_default": "/blog/dlaczego-przewody-chlodzenia-glowicy-przeciekaja/",
-      "routes": {
-        "pl": {
-          "url": "/blog/dlaczego-przewody-chlodzenia-glowicy-przeciekaja/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/pochemu-protekayut-trubki-ohlazhdeniya-manipuly/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/why-handpiece-cooling-tubes-leak/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:nubway-nbw-vsiii-naprawa-zaworu-podcisnienia-wroclaw",
-      "type": "case-study",
-      "x_default": "/realizacje/nubway-nbw-vsiii-naprawa-zaworu-podcisnienia-wroclaw/",
-      "routes": {
-        "pl": {
-          "url": "/realizacje/nubway-nbw-vsiii-naprawa-zaworu-podcisnienia-wroclaw/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/nubway-nbw-vsiii-remont-klapana-vakuuma-vrotslav/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/nubway-nbw-vsiii-vacuum-release-valve-repair-wroclaw/",
-          "status": "published"
-        }
-      },
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "service",
-        "status": "repair",
-        "completion_date": null,
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 3,
-        "warranty_status": "standard",
-        "price_pln": 1500,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": "NUBWAY",
-        "model": "NBW-VSIII",
-        "equipment_type": "RF / vacuum aesthetic system"
-      }
-    },
-    {
-      "id": "blog:nubway-nbw-vsiii-dzialanie-serwis",
-      "type": "article",
-      "x_default": "/blog/nubway-nbw-vsiii-dzialanie-serwis/",
-      "routes": {
-        "pl": {
-          "url": "/blog/nubway-nbw-vsiii-dzialanie-serwis/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/nubway-nbw-vsiii-harakteristiki-obsluzhivanie/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/nubway-nbw-vsiii-features-maintenance/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:serwis-lasera-diodowego-808nm-warszawa",
-      "type": "case-study",
-      "x_default": "/realizacje/serwis-lasera-diodowego-808nm-warszawa/",
-      "routes": {
-        "pl": {
-          "url": "/realizacje/serwis-lasera-diodowego-808nm-warszawa/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/obsluzhivanie-diodnogo-lazera-808nm-varshava/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/808nm-diode-laser-maintenance-warsaw/",
-          "status": "published"
-        }
-      },
-      "card_equipment": "HS-A0406",
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "onsite",
-        "status": "maintenance",
-        "completion_date": null,
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 3,
-        "warranty_status": "standard",
-        "price_pln": 1600,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": null,
-        "model": "HS-A0406",
-        "equipment_type": "Diode laser"
-      }
-    },
-    {
-      "id": "blog:dlaczego-serwisowac-laser-diodowy-co-6-miesiecy",
-      "type": "article",
-      "x_default": "/blog/dlaczego-serwisowac-laser-diodowy-co-6-miesiecy/",
-      "routes": {
-        "pl": {
-          "url": "/blog/dlaczego-serwisowac-laser-diodowy-co-6-miesiecy/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/zachem-obsluzhivat-diodnyj-lazer-kazhdye-6-mesyatsev/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/why-diode-laser-maintenance-every-six-months-matters/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:smartpuls-ipl-swidnica",
-      "type": "case-study",
-      "x_default": "/realizacje/smartpuls-ipl-swidnica/",
-      "routes": {
-        "pl": {
-          "url": "/realizacje/smartpuls-ipl-swidnica/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/smartpuls-ipl-svidnica/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/smartpuls-ipl-swidnica/",
-          "status": "published"
-        }
-      },
-      "card_equipment": "smartPULS IPL",
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "service",
-        "status": "repair",
-        "completion_date": null,
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 3,
-        "warranty_status": "standard",
-        "price_pln": 2200,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": null,
-        "model": "smartPULS IPL",
-        "equipment_type": "IPL / E-Light equipment"
-      }
-    },
-    {
-      "id": "blog:smartpuls-ipl-linux-30000-impulsow",
-      "type": "article",
-      "x_default": "/blog/smartpuls-ipl-linux-30000-impulsow/",
-      "routes": {
-        "pl": {
-          "url": "/blog/smartpuls-ipl-linux-30000-impulsow/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/smartpuls-ipl-linux-30000-vspyshek/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/smartpuls-ipl-linux-30000-pulses/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "about",
-      "type": "about",
-      "x_default": "/o-nas/",
-      "routes": {
-        "pl": {
-          "url": "/o-nas/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/o-nas/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/about-us/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "blog:pomiar-mocy-lasera-laserpoint",
-      "type": "article",
-      "x_default": "/blog/pomiar-mocy-lasera-laserpoint/",
-      "routes": {
-        "pl": {
-          "url": "/blog/pomiar-mocy-lasera-laserpoint/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/izmerenie-moshchnosti-lazera-laserpoint/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/laser-power-measurement-laserpoint/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:serwis-lasera-diodowego-pure-studio-wroclaw",
-      "type": "case-study",
-      "x_default": "/realizacje/serwis-lasera-diodowego-pure-studio-wroclaw/",
-      "routes": {
-        "pl": {
-          "url": "/realizacje/serwis-lasera-diodowego-pure-studio-wroclaw/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/obsluzhivanie-diodnogo-lazera-pure-studio-vrotslav/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/diode-laser-service-pure-studio-wroclaw/",
-          "status": "published"
-        }
-      },
-      "card_equipment": {
-        "pl": "Laser diodowy",
-        "ru": "Диодный лазер",
-        "en": "Diode laser"
-      },
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "onsite",
-        "status": "repair",
-        "completion_date": null,
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 6,
-        "warranty_status": "standard",
-        "price_pln": 1300,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": null,
-        "model": null,
-        "equipment_type": "Diode laser"
-      }
-    },
-    {
-      "id": "blog:dlaczego-regularny-serwis-lasera-jest-wazny-pure-studio",
-      "type": "article",
-      "x_default": "/blog/dlaczego-regularny-serwis-lasera-jest-wazny-pure-studio/",
-      "routes": {
-        "pl": {
-          "url": "/blog/dlaczego-regularny-serwis-lasera-jest-wazny-pure-studio/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/pochemu-vazhno-obsluzhivat-lazer-pure-studio/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/why-regular-laser-maintenance-matters-pure-studio/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "blog:kontrola-uzywanego-lasera-przed-zakupem",
-      "type": "article",
-      "x_default": "/blog/kontrola-uzywanego-lasera-przed-zakupem/",
-      "routes": {
-        "pl": {
-          "url": "/blog/kontrola-uzywanego-lasera-przed-zakupem/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/proverka-bu-lazera-pered-pokupkoy/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/used-aesthetic-laser-pre-purchase-inspection/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:naprawa-lasera-diodowego-zielona-gora",
-      "type": "case-study",
-      "x_default": "/realizacje/naprawa-lasera-diodowego-zielona-gora/",
-      "routes": {
-        "pl": {
-          "url": "/realizacje/naprawa-lasera-diodowego-zielona-gora/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/remont-diodnogo-lazera-zelena-gura/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/diode-laser-repair-zielona-gora/",
-          "status": "published"
-        }
-      },
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "onsite",
-        "status": "repair",
-        "completion_date": null,
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 6,
-        "warranty_status": "standard",
-        "price_pln": 1600,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": null,
-        "model": null,
-        "equipment_type": "Diode laser"
-      }
-    },
-    {
-      "id": "blog:laser-nie-dziala-czujnik-przeplywu-wody",
-      "type": "article",
-      "x_default": "/blog/laser-nie-dziala-czujnik-przeplywu-wody/",
-      "routes": {
-        "pl": {
-          "url": "/blog/laser-nie-dziala-czujnik-przeplywu-wody/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/lazer-ne-zapuskaetsya-datchik-potoka-vody/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/diode-laser-not-starting-water-flow-sensor/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:serwis-lasera-aragon-wroclaw",
-      "type": "case-study",
-      "x_default": "/realizacje/serwis-lasera-aragon-wroclaw/",
-      "routes": {
-        "pl": {
-          "url": "/realizacje/serwis-lasera-aragon-wroclaw/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/obsluzhivanie-lasera-aragon-vrotslav/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/aragon-diode-laser-service-wroclaw/",
-          "status": "published"
-        }
-      },
-      "card_equipment": "Aragon / Beauty Planet",
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "onsite",
-        "status": "maintenance",
-        "completion_date": null,
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 3,
-        "warranty_status": "standard",
-        "price_pln": 1200,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": "Beauty Planet",
-        "model": "Aragon",
-        "equipment_type": "Diode laser"
-      }
-    },
-    {
-      "id": "blog:filtr-chlodzenia-lasera-diodowego",
-      "type": "article",
-      "x_default": "/blog/filtr-chlodzenia-lasera-diodowego/",
-      "routes": {
-        "pl": {
-          "url": "/blog/filtr-chlodzenia-lasera-diodowego/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/filtr-ohlazhdeniya-diodnogo-lasera/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/diode-laser-cooling-filter-maintenance/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "blog:przeglad-techniczny-lasera-diodowego-checklista",
-      "type": "article",
-      "x_default": "/blog/przeglad-techniczny-lasera-diodowego-checklista/",
-      "routes": {
-        "pl": {
-          "url": "/blog/przeglad-techniczny-lasera-diodowego-checklista/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/chek-list-obsluzhivaniya-diodnogo-lasera/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/diode-laser-maintenance-checklist/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "blog:jaka-woda-do-lasera-diodowego",
-      "type": "article",
-      "x_default": "/blog/jaka-woda-do-lasera-diodowego/",
-      "routes": {
-        "pl": {
-          "url": "/blog/jaka-woda-do-lasera-diodowego/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/kakuyu-vodu-zalivat-v-diodnyy-lazer/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/diode-laser-cooling-water-guide/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "blog:czyszczenie-glowicy-lasera",
-      "type": "article",
-      "x_default": "/blog/czyszczenie-glowicy-lasera/",
-      "routes": {
-        "pl": {
-          "url": "/blog/czyszczenie-glowicy-lasera/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/chistka-manipuly-lazera/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/laser-handpiece-cleaning/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "blog:jak-czesto-serwisowac-laser-do-depilacji",
-      "type": "article",
-      "x_default": "/blog/jak-czesto-serwisowac-laser-do-depilacji/",
-      "routes": {
-        "pl": {
-          "url": "/blog/jak-czesto-serwisowac-laser-do-depilacji/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/kak-chasto-obsluzhivat-lazer/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/laser-hair-removal-maintenance-schedule/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "blog:chlodzenie-lasera-a-skutecznosc-depilacji",
-      "type": "article",
-      "x_default": "/blog/chlodzenie-lasera-a-skutecznosc-depilacji/",
-      "routes": {
-        "pl": {
-          "url": "/blog/chlodzenie-lasera-a-skutecznosc-depilacji/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/ohlazhdenie-lazera-i-effektivnost-epilyatsii/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/laser-cooling-system-and-hair-removal-performance/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "blog:system-chlodzenia-primelase-hr-excellence",
-      "type": "article",
-      "x_default": "/blog/system-chlodzenia-primelase-hr-excellence/",
-      "routes": {
-        "pl": {
-          "url": "/blog/system-chlodzenia-primelase-hr-excellence/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/sistema-ohlazhdeniya-primelase-hr-excellence/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/primelase-hr-excellence-cooling-system/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:naprawa-wentylatora-primelase-hr-excellence-wroclaw",
-      "type": "case-study",
-      "x_default": "/realizacje/naprawa-wentylatora-primelase-hr-excellence-wroclaw/",
-      "routes": {
-        "pl": {
-          "url": "/realizacje/naprawa-wentylatora-primelase-hr-excellence-wroclaw/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/remont-ventilyatora-primelase-hr-excellence-wroclaw/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/primelase-hr-excellence-fan-repair-wroclaw/",
-          "status": "published"
-        }
-      },
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "service",
-        "status": "repair",
-        "completion_date": null,
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 6,
-        "warranty_status": "standard",
-        "price_pln": 1300,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": null,
-        "model": "Primelase HR Excellence",
-        "equipment_type": "Diode laser"
-      }
-    },
-    {
-      "id": "realizacje:kalibracja-plotera-laserowego-longer",
-      "type": "case-study",
-      "x_default": "/realizacje/kalibracja-plotera-laserowego-longer/",
-      "routes": {
-        "pl": {
-          "url": "/realizacje/kalibracja-plotera-laserowego-longer/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/kalibrovka-lazernogo-gravera-longer/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/longer-laser-engraver-calibration/",
-          "status": "published"
-        }
-      },
-      "card_equipment": "LONGER",
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "service",
-        "status": "maintenance",
-        "completion_date": null,
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 3,
-        "warranty_status": "standard",
-        "price_pln": 1300,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": "LONGER",
-        "model": null,
-        "equipment_type": "Laser plotter"
-      }
-    },
-    {
-      "id": "blog:serwis-laserow-przemyslowych-i-technicznych",
-      "type": "article",
-      "x_default": "/blog/serwis-laserow-przemyslowych-i-technicznych/",
-      "routes": {
-        "pl": {
-          "url": "/blog/serwis-laserow-przemyslowych-i-technicznych/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/servis-promyshlennyh-i-tehnicheskih-lazerov/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/industrial-and-technical-laser-service/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "blog:konserwacja-laserow-kosmetycznych",
-      "type": "article",
-      "x_default": "/blog/konserwacja-laserow-kosmetycznych/",
-      "routes": {
-        "pl": {
-          "url": "/blog/konserwacja-laserow-kosmetycznych/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/obsluzhivanie-kosmetologicheskih-lazerov/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/aesthetic-laser-maintenance/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:naprawa-glowicy-lasera-diodowego-poznan",
-      "type": "case-study",
-      "x_default": "/realizacje/naprawa-glowicy-lasera-diodowego-poznan/",
-      "routes": {
-        "pl": {
-          "url": "/realizacje/naprawa-glowicy-lasera-diodowego-poznan/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/diode-laser-handpiece-repair-poznan/",
-          "status": "published"
-        }
-      },
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "onsite",
-        "status": "repair",
-        "completion_date": null,
-        "duration_minutes": 150,
-        "duration_days": null,
-        "duration_basis": "documented",
-        "warranty_months": 6,
-        "warranty_status": "standard",
-        "price_pln": 1600,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": null,
-        "model": null,
-        "equipment_type": "Diode laser"
-      }
-    },
-    {
-      "id": "blog:koszt-przestoju-lasera-serwis-z-dojazdem",
-      "type": "article",
-      "x_default": "/blog/koszt-przestoju-lasera-serwis-z-dojazdem/",
-      "routes": {
-        "pl": {
-          "url": "/blog/koszt-przestoju-lasera-serwis-z-dojazdem/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/cosmetic-laser-downtime-cost-on-site-repair/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "blog:woda-filtry-serwis-lasera-diodowego",
-      "type": "article",
-      "x_default": "/blog/woda-filtry-serwis-lasera-diodowego/",
-      "routes": {
-        "pl": {
-          "url": "/blog/woda-filtry-serwis-lasera-diodowego/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/water-filters-diode-laser-maintenance/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:naprawa-ipl-elight-10-wroclaw",
-      "type": "case-study",
-      "x_default": "/realizacje/naprawa-ipl-elight-10-wroclaw/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/realizacje/naprawa-ipl-elight-10-wroclaw/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/remont-ipl-elight-10-wroclaw/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/elight-10-ipl-repair-wroclaw/",
-          "status": "published"
-        }
-      },
-      "card_equipment": "E-Light 10 · HW-IPL-B3",
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "service",
-        "status": "repair",
-        "completion_date": null,
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 3,
-        "warranty_status": "standard",
-        "price_pln": 2200,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": null,
-        "model": "E-Light 10 / HW-IPL-B3",
-        "equipment_type": "IPL / E-Light equipment"
-      }
-    },
-    {
-      "id": "blog:naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego",
-      "type": "article",
-      "x_default": "/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/repair-old-aesthetic-equipment-or-buy-new/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "blog:sanepid-mdr-dokumentacja-lasera",
-      "type": "article",
-      "x_default": "/blog/sanepid-mdr-dokumentacja-lasera/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/blog/sanepid-mdr-dokumentacja-lasera/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/sanepid-mdr-dokumentatsiya-lazera/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/sanitary-inspection-mdr-laser-documentation/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:naprawa-autoklawu-klasy-b-wroclaw",
-      "type": "case-study",
-      "x_default": "/realizacje/naprawa-autoklawu-klasy-b-wroclaw/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/realizacje/naprawa-autoklawu-klasy-b-wroclaw/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/class-b-autoclave-repair-wroclaw/",
-          "status": "published"
-        }
-      },
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "workshop",
-        "status": "repair",
-        "completion_date": null,
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 3,
-        "warranty_status": "standard",
-        "price_pln": 1000,
-        "price_basis": "documented_price",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": "NBio",
-        "model": "NBio B Class",
-        "equipment_type": "Class B autoclave"
-      }
-    },
-    {
-      "id": "blog:woda-z-kranu-urzadzenia-kosmetyczne",
-      "type": "article",
-      "x_default": "/blog/woda-z-kranu-urzadzenia-kosmetyczne/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/blog/woda-z-kranu-urzadzenia-kosmetyczne/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/tap-water-aesthetic-equipment-damage/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:serwis-lasera-adonyss-fg2000b-bielsko-biala",
-      "type": "case-study",
-      "x_default": "/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/",
-          "status": "published"
-        }
-      },
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "onsite",
-        "status": "repair",
-        "completion_date": null,
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 6,
-        "warranty_status": "standard",
-        "price_pln": 1300,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": "Adonyss",
-        "model": "Adonyss FG2000B",
-        "equipment_type": "Diode laser"
-      }
-    },
-    {
-      "id": "blog:opaski-zaciskowe-uklad-chlodzenia-lasera",
-      "type": "article",
-      "x_default": "/blog/opaski-zaciskowe-uklad-chlodzenia-lasera/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/blog/opaski-zaciskowe-uklad-chlodzenia-lasera/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/homuty-sistema-ohlazhdeniya-lazera/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/hose-clamps-laser-cooling-system/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:serwis-lumos-mlada-boleslav",
-      "type": "case-study",
-      "x_default": "/realizacje/serwis-lumos-mlada-boleslav/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/realizacje/serwis-lumos-mlada-boleslav/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/serwis-lumos-mlada-boleslav/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/lumos-maintenance-mlada-boleslav/",
-          "status": "published"
-        }
-      },
-      "case_facts": {
-        "country_code": "CZ",
-        "service_type": "warranty",
-        "status": "maintenance",
-        "completion_date": "2026-12-05",
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 3,
-        "warranty_status": "warranty_service",
-        "price_pln": 0,
-        "price_basis": "warranty_service",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": "ALIS TECH",
-        "model": "LUMOS",
-        "equipment_type": "Diode laser"
-      }
-    },
-    {
-      "id": "blog:lumos-serwis-gwarancyjny-po-szesciu-miesiacach",
-      "type": "article",
-      "x_default": "/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/lumos-warranty-maintenance-after-six-months/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:naprawa-pompy-zasilacza-lasera-diodowego-opole",
-      "type": "case-study",
-      "x_default": "/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/diode-laser-pump-power-supply-repair-opole/",
-          "status": "published"
-        }
-      },
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "onsite",
-        "status": "repair",
-        "completion_date": null,
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 6,
-        "warranty_status": "standard",
-        "price_pln": 1600,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": null,
-        "model": "ML-Photo flash equipment",
-        "equipment_type": "Diode laser"
-      }
-    },
-    {
-      "id": "blog:zabrudzony-filtr-awaria-pompy-lasera-diodowego",
-      "type": "article",
-      "x_default": "/blog/zabrudzony-filtr-awaria-pompy-lasera-diodowego/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/blog/zabrudzony-filtr-awaria-pompy-lasera-diodowego/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/zagryaznennyy-filtr-polomka-pompy-lazera/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/clogged-filter-diode-laser-pump-failure/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:naprawa-lumenix-pro-very-beauty-wroclaw",
-      "type": "case-study",
-      "x_default": "/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/",
-          "status": "published"
-        }
-      },
-      "card_equipment": "LUMENIX PRO Very Beauty",
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "workshop",
-        "status": "repair",
-        "completion_date": "2026-12-08",
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": 6,
-        "warranty_status": "standard",
-        "price_pln": 1300,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": "Very Beauty",
-        "model": "LUMENIX PRO P-808",
-        "equipment_type": "Diode laser"
-      }
-    },
-    {
-      "id": "blog:jak-czesto-wymieniac-filtry-w-laserze-diodowym",
-      "type": "article",
-      "x_default": "/blog/jak-czesto-wymieniac-filtry-w-laserze-diodowym/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/blog/jak-czesto-wymieniac-filtry-w-laserze-diodowym/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/kak-chasto-menyat-filtry-diodnogo-lazera/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/how-often-to-replace-diode-laser-filters/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "blog:ochrona-optyki-glowicy-laserowej",
-      "type": "article",
-      "x_default": "/blog/ochrona-optyki-glowicy-laserowej/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/blog/ochrona-optyki-glowicy-laserowej/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/uhod-za-optikoy-lazernoy-manipuly/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/laser-handpiece-optics-maintenance/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "blog:dlaczego-laser-pikosekundowy-traci-moc",
-      "type": "article",
-      "x_default": "/blog/dlaczego-laser-pikosekundowy-traci-moc/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/blog/dlaczego-laser-pikosekundowy-traci-moc/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/pochemu-pikosekundnyy-lazer-teryaet-moshchnost/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/why-picosecond-laser-loses-power/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw",
-      "type": "case-study",
-      "x_default": "/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/",
-          "status": "published"
-        }
-      },
-      "card_equipment": "ESTETECH / ARAGON PLUS",
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "workshop",
-        "status": "repair",
-        "completion_date": "2026-12-10",
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "documented",
-        "warranty_months": 6,
-        "warranty_status": "standard",
-        "price_pln": 2600,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": "ESTETECH / ARAGON PLUS",
-        "model": null,
-        "equipment_type": "Diode laser"
-      }
-    },
-    {
-      "id": "blog:biofilm-brak-przeplywu-wody-laser-diodowy",
-      "type": "article",
-      "x_default": "/blog/biofilm-brak-przeplywu-wody-laser-diodowy/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/blog/biofilm-brak-przeplywu-wody-laser-diodowy/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:wymiana-modulu-diodowego-glowicy-lasera-wroclaw",
-      "type": "case-study",
-      "x_default": "/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/",
-          "status": "published"
-        }
-      },
-      "card_equipment": {
-        "pl": "Laser diodowy",
-        "ru": "Диодный лазер",
-        "en": "Diode laser"
-      },
-      "related_services": [
-        "service:uslugi:wymiana-i-kalibracja-diod-laserowych",
-        "service:uslugi:regeneracja-glowic-i-manipulatorow",
-        "service:uslugi:diagnostyka-laserow-diodowych"
-      ],
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "workshop",
-        "status": "repair",
-        "completion_date": "2026-12-10",
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "documented",
-        "warranty_months": 12,
-        "warranty_status": "standard",
-        "price_pln": 1200,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": null,
-        "model": null,
-        "equipment_type": "Diode laser"
-      }
-    },
-    {
-      "id": "blog:dobor-modulu-diodowego-do-glowicy-lasera",
-      "type": "article",
-      "x_default": "/blog/dobor-modulu-diodowego-do-glowicy-lasera/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/blog/dobor-modulu-diodowego-do-glowicy-lasera/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/podbor-diodnogo-modulya-dlya-manipuly-lazera/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/choosing-compatible-diode-laser-handpiece-module/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "realizacje:przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy",
-      "type": "case-study",
-      "x_default": "/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/case-studies/aesthetic-equipment-inspection-repair-declined/",
-          "status": "published"
-        }
-      },
-      "related_services": [
-        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
-        "service:uslugi:serwis-ipl",
-        "service:uslugi:regeneracja-glowic-i-manipulatorow",
-        "service:uslugi:naprawa-ukladow-chlodzenia"
-      ],
-      "card_equipment": {
-        "pl": "Urządzenie z głowicą IPL",
-        "ru": "Аппарат с IPL-манипулой",
-        "en": "Equipment with IPL handpiece"
-      },
-      "case_facts": {
-        "country_code": "PL",
-        "service_type": "onsite",
-        "status": "declined",
-        "completion_date": null,
-        "duration_minutes": null,
-        "duration_days": 1,
-        "duration_basis": "standard_estimate",
-        "warranty_months": null,
-        "warranty_status": "not_applicable",
-        "price_pln": 600,
-        "price_basis": "price_list_estimate",
-        "parts_included": false,
-        "travel_included": false,
-        "brand": null,
-        "model": null,
-        "equipment_type": "IPL / E-Light equipment"
-      }
-    },
-    {
-      "id": "blog:przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie",
-      "type": "article",
-      "x_default": "/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/",
-          "status": "published"
-        }
-      },
-      "related_services": [
-        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
-        "service:uslugi:serwis-ipl",
-        "service:uslugi:regeneracja-glowic-i-manipulatorow",
-        "service:uslugi:naprawa-ukladow-chlodzenia"
-      ]
-    },
-    {
       "id": "warranty-policy",
       "type": "warranty-policy",
       "x_default": "/warunki-gwarancji/",
@@ -3507,37 +3625,6 @@
           "status": "published"
         }
       }
-    },
-    {
-      "id": "blog:laser-handpiece-repair-cost",
-      "type": "article",
-      "x_default": "/blog/ile-kosztuje-naprawa-glowicy-lasera/",
-      "include_publication_metadata": true,
-      "routes": {
-        "pl": {
-          "url": "/blog/ile-kosztuje-naprawa-glowicy-lasera/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/blog/skolko-stoit-remont-manipuly-lasera/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/blog/laser-handpiece-repair-cost/",
-          "status": "published"
-        }
-      },
-      "related_services": [
-        "uslugi:regeneracja-glowic-i-manipulatorow",
-        "uslugi:diagnostyka-laserow-diodowych",
-        "uslugi:wymiana-i-kalibracja-diod-laserowych",
-        "uslugi:naprawa-ukladow-chlodzenia",
-        "uslugi:serwis-laserow-nd-yag",
-        "uslugi:serwis-ipl",
-        "uslugi:serwis-laserow-co2",
-        "uslugi:konserwacja-urzadzen-kosmetologicznych",
-        "uslugi:cennik"
-      ]
     },
     {
       "id": "case-catalog-page-2",

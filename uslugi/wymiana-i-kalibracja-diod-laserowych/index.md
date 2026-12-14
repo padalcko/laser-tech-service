@@ -125,7 +125,7 @@ Laser diodowy · Wrocław, Polska
 
 **Rezultat:** Uszkodzony moduł diodowy wymieniono na nowy. Naprawę zakończono 10 grudnia 2026 roku w ciągu jednego dnia.
 
-Data realizacji
+Data zakończenia
 
 10.12.2026
 

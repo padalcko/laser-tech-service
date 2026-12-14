@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <title>Диодный лазер не излучает импульсы — причины</title>
+        <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Laser Tech Service" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700&amp;display=swap" />
+    <link rel="stylesheet" href="/css/reset.css" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="stylesheet" href="/css/blog.css" />
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-6QFRWP5RX5"
+    ></script>
+<script>
+      window.dataLayer = window.dataLayer || [];
+
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+
+      gtag("js", new Date());
+      gtag("config", "G-6QFRWP5RX5");
+    </script>
+<script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+
+        w[l].push({
+          "gtm.start": new Date().getTime(),
+          event: "gtm.js",
+        });
+
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-PT7BMHKW");
+    </script>
+<script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+
+        w[l].push({
+          "gtm.start": new Date().getTime(),
+          event: "gtm.js",
+        });
+
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-MF33VG4R");
+    </script>
+<script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=AW-17614450660"
+    ></script>
+<script>
+      window.dataLayer = window.dataLayer || [];
+
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+
+      gtag("js", new Date());
+      gtag("config", "AW-17614450660");
+    </script>
+<link rel="stylesheet" href="/css/maintenance-tools.css" />
+<meta name="author" content="Дмитрий Зайцев" />
+<meta name="description" content="Почему диодный лазер перестаёт излучать? Диагностика блока питания, MOSFET и охлаждения на примере завершённого ремонта ADSS FG2000B." />
+<meta property="og:title" content="Диодный лазер не излучает импульсы — причины" />
+<meta property="og:description" content="Почему диодный лазер перестаёт излучать? Диагностика блока питания, MOSFET и охлаждения на примере завершённого ремонта ADSS FG2000B." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/" />
+<meta property="og:site_name" content="Laser Tech Service" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="og:image" content="https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-pcb-14002-v2.webp" />
+<meta property="og:image:width" content="1536" />
+<meta property="og:image:height" content="1024" />
+<meta property="og:image:alt" content="Косметологический аппарат E-Light 10 с технологиями IPL и RF" />
+<meta property="article:published_time" content="2026-12-14" />
+<meta property="article:modified_time" content="2026-12-14" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Диодный лазер не излучает импульсы — причины" />
+<meta name="twitter:description" content="Почему диодный лазер перестаёт излучать? Диагностика блока питания, MOSFET и охлаждения на примере завершённого ремонта ADSS FG2000B." />
+<meta name="twitter:image" content="https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-pcb-14002-v2.webp" />
+<meta name="twitter:image:alt" content="Косметологический аппарат E-Light 10 с технологиями IPL и RF" />
+<link rel="canonical" href="https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/" />
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/#article",
+  "headline": "Диодный лазер не излучает импульсы — причины",
+  "description": "Почему диодный лазер перестаёт излучать? Диагностика блока питания, MOSFET и охлаждения на примере завершённого ремонта ADSS FG2000B.",
+  "datePublished": "2026-12-14",
+  "dateModified": "2026-12-14",
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-pcb-14002-v2.webp"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Дмитрий Зайцев",
+    "jobTitle": "Главный технический специалист",
+    "worksFor": {
+      "@type": "Organization",
+      "@id": "https://lasertechservice.pl/#organization",
+      "name": "Laser Tech Service",
+      "url": "https://lasertechservice.pl/"
+    },
+    "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+    "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev",
+    "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+  },
+  "publisher": {
+    "@id": "https://lasertechservice.pl/#organization"
+  },
+  "inLanguage": "ru",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/"
+  },
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "E-Light 10",
+      "identifier": "HW-IPL-B3"
+    },
+    {
+      "@type": "Thing",
+      "name": "IPL + RF"
+    }
+  ],
+  "mentions": [
+    {
+      "@type": "Place",
+      "name": "Laser Tech Service",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Wrocław",
+        "addressCountry": "PL"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "LTS Market",
+      "url": "https://ltsmarket.pl/"
+    },
+    {
+      "@id": "https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/#article"
+    }
+  ],
+  "articleSection": "Стоимость сервиса"
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://lasertechservice.pl/ru/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Блог",
+      "item": "https://lasertechservice.pl/ru/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Диодный лазер не излучает импульсы — причины",
+      "item": "https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/"
+    }
+  ]
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://lasertechservice.pl/#organization",
+  "name": "Laser Tech Service",
+  "url": "https://lasertechservice.pl/"
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Почему диодный лазер перестаёт излучать импульсы во время процедуры?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Причина может находиться в силовой электронике, блоке питания, системе управления, охлаждении, проводах или диодном модуле. Точная причина устанавливается при диагностике."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Означает ли отсутствие излучения неисправность диодов?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Нет. Исправный диодный модуль также не будет генерировать импульсы без необходимого питания и управления."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли отремонтировать блок питания без полной замены?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "В некоторых случаях возможна замена повреждённых компонентов. Это зависит от состояния платы, доступности деталей и возможности проверки ремонта."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Опасна ли утечка охлаждающей жидкости?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да. Она может привести к потере жидкости и попаданию влаги на электронику. Необходимо устранить негерметичность."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Сколько длится диагностика лазера ADSS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "В описанном случае FG2000B причина была установлена за 30 минут. Продолжительность диагностики других аппаратов зависит от неисправности."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Выезжает ли Laser Tech Service в салоны Катовице?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да. Компания выполняет выездную диагностику и ремонт косметологических лазеров в Катовице и других регионах Польши."
+      }
+    }
+  ]
+}</script>
+<link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/" /><link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/" /><link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/" /><link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/" />
+<!-- AI resources: generated -->
+    <link rel="alternate" type="text/markdown" href="https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/index.md" />
+    <link rel="describedby" href="/llms.txt" />
+<!-- /AI resources -->
+</head>
+
+  <body class="ru">
+    <!-- GTM NOSCRIPT - OLD -->
+
+    <noscript>
+      <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-PT7BMHKW"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe>
+    </noscript>
+
+    <!-- GTM NOSCRIPT - NEW -->
+
+    <noscript>
+      <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-MF33VG4R"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe>
+    </noscript>
+
+    <!-- =====================================================
+         01. FLOATING SOCIAL MENU
+    ====================================================== -->
+
+    <div class="menu">
+      <menu>
+        <a
+          href="https://www.instagram.com/lasertech.service/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="action"
+          aria-label="Instagram Laser Tech Service"
+        >
+          <img
+            src="/img/icons/instagram2.svg"
+            alt="Instagram Laser Tech Service"
+           width="876" height="876"/>
+        </a>
+
+        <a
+          href="https://www.facebook.com/profile.php?id=61580851687389"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="action"
+          aria-label="Facebook Laser Tech Service"
+        >
+          <img
+            src="/img/icons/facebook2.svg"
+            alt="Facebook Laser Tech Service"
+           width="701" height="701"/>
+        </a>
+
+        <a
+          href="https://wa.me/48790402597"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="action"
+          aria-label="WhatsApp Laser Tech Service"
+        >
+          <img
+            src="/img/icons/whatsapp2.svg"
+            alt="WhatsApp Laser Tech Service"
+           width="875" height="907"/>
+        </a>
+
+        <a
+          href="https://t.me/lasertechservice"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="action"
+          aria-label="Telegram Laser Tech Service"
+        >
+          <img
+            src="/img/icons/telegram2.svg"
+            alt="Telegram Laser Tech Service"
+           width="1000" height="1000"/>
+        </a>
+
+        <a
+          href="tel:+48790402597"
+          class="action"
+          aria-label="Позвонить в Laser Tech Service"
+        >
+          <img src="/img/icons/phone.svg" alt="Телефон Laser Tech Service"  width="684" height="684"/>
+        </a>
+
+        <button
+          type="button"
+          class="trigger pulse"
+          aria-label="Открыть меню контактов"
+        >
+          <img
+            src="/img/icons/social.svg"
+            alt="Меню контактов Laser Tech Service"
+           width="700" height="700"/>
+        </button>
+      </menu>
+    </div>
+
+    <!-- =====================================================
+         02. NAVIGATION
+    ====================================================== -->
+
+    <nav class="nav" id="siteNav" aria-label="Основная навигация">
+      <div class="container">
+        <div class="nav-row">
+          <a
+            href="/ru/"
+            class="logo"
+            aria-label="Laser Tech Service — главная страница"
+          >
+            <span class="brand-laser-tech"> LASER TECH </span>
+            <span class="brand-service"> SERVICE </span>
+          </a>
+
+          <ul class="nav-list" id="primaryNavigation">
+            <li class="nav-list__item">
+              <a
+                href="/ru/"
+                class="nav-list__link"
+              >
+                Главная
+              </a>
+            </li>
+            <li class="nav-list__item nav-services"><div class="nav-services__row"><a href="/ru/uslugi/" class="nav-list__link"> Услуги </a><button class="nav-submenu-toggle" type="button" aria-label="Подменю услуг" aria-expanded="false" aria-controls="servicesSubmenu" hidden><span aria-hidden="true">▾</span></button></div><ul class="nav-submenu" id="servicesSubmenu" hidden><li><a href="/ru/uslugi/cennik/">Прайс-лист</a></li><li><a href="/ru/uslugi/servis-dlya-setey-salonov/">Для сетей и салонов</a></li><li><a href="/ru/marki/">Обслуживаемые бренды</a></li></ul></li>
+            <li class="nav-list__item nav-services nav-work"><div class="nav-services__row"><button class="nav-list__link nav-submenu-toggle nav-list__link--active" type="button" aria-expanded="false" aria-controls="workSubmenu">База знаний<span aria-hidden="true">▾</span></button></div><ul class="nav-submenu" id="workSubmenu" hidden><li><a href="/ru/realizacje/">Реализации</a></li><li><a href="/ru/blog/">Блог</a></li><li><a href="/ru/kody-oshibok/">Коды ошибок</a></li></ul></li>
+            <li class="nav-list__item">
+              <a
+                href="https://ltsmarket.pl/"
+                class="nav-list__link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LTS Market
+              </a>
+            </li>
+            <li class="nav-list__item">
+              <a href="/ru/partnerzy/" class="nav-list__link"> Партнёры </a>
+            </li>
+            <li class="nav-list__item"><a href="/ru/o-nas/" class="nav-list__link">О нас</a></li>
+            <li class="nav-list__item">
+              <a href="/ru/kontakt/" class="nav-list__link"> Контакты </a>
+            </li>
+          </ul>
+
+          <div class="language-switcher" aria-label="Выбор языка">
+  <details class="language-switcher__dropdown">
+    <summary class="language-switcher__toggle" aria-label="Выбор языка: Русский"><svg class="language-switcher__globe" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a17 17 0 0 1 0 20 17 17 0 0 1 0-20Z"/></svg><span>RU</span> <span aria-hidden="true">▾</span></summary>
+    <ul class="language-switcher__options">
+      <li><a href="/blog/laser-diodowy-przestaje-emitowac-impulsy/" class="language-switcher__link" lang="pl" hreflang="pl">Polski</a></li>
+      <li><a href="/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/" class="language-switcher__link language-switcher__link--active" lang="ru" hreflang="ru" aria-current="page">Русский</a></li>
+      <li><a href="/en/blog/diode-laser-stops-emitting-pulses/" class="language-switcher__link" lang="en" hreflang="en">English</a></li>
+    </ul>
+  </details>
+</div>
+
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-label="Открыть меню"
+            aria-controls="primaryNavigation"
+            aria-expanded="false"
+          >
+            <span class="nav-toggle__line"></span>
+            <span class="nav-toggle__line"></span>
+            <span class="nav-toggle__line"></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- =====================================================
+         03. ARTICLE
+    ====================================================== -->
+
+    <main class="article-page" data-blog-layout="maintenance"><article class="article"><div class="container"><nav class="article-breadcrumbs" aria-label="Blog"><a href="/ru/">Главная</a><span>/</span><a href="/ru/blog/">Блог</a><span>/</span><span aria-current="page">Диодный лазер перестаёт излучать импульсы во время процедуры: причины и диагностика</span></nav><header class="article-header"><h1>Диодный лазер перестаёт излучать импульсы во время процедуры: причины и диагностика</h1><div class="article-meta"><time datetime="2026-12-14">14.12.2026</time></div></header><div class="article-content"><p>Диодный лазер нормально включается, манипула охлаждает кожу, а на дисплее нет очевидных признаков неисправности. Однако спустя некоторое время аппарат перестаёт генерировать лазерные импульсы.</p><p>Для владельца салона это означает прерванную процедуру, перенос записей и потенциальную потерю дохода.</p><p>Означает ли это необходимость замены манипулы? Не всегда. Причина может находиться в электронике питания диодного модуля.</p><h2>Почему лазер работает только несколько сотен импульсов?</h2><p>Неисправности, возникающие под нагрузкой, могут быть сложнее для диагностики, чем полное отсутствие запуска аппарата.</p><p>Некоторые электронные компоненты сохраняют работоспособность при небольшой нагрузке, но теряют стабильность при продолжительной работе или повышении температуры.</p><p>Возможные причины:</p><ul><li>повреждение силовых транзисторов;</li><li>нестабильная работа блока питания;</li><li>неисправности управления излучением;</li><li>перегрев электроники;</li><li>недостаточное охлаждение;</li><li>повреждение проводов и соединений;</li><li>неисправность диодного модуля.</li></ul><p>По одному симптому невозможно точно определить неисправный компонент.</p><h2>Какую функцию выполняют MOSFET?</h2><p>MOSFET — полупроводниковые транзисторы, используемые в силовой электронике.</p><p>В зависимости от конструкции аппарата они могут участвовать в коммутации и регулировании электрической энергии, поступающей к лазерному модулю.</p><p>Их повреждение может вызывать нестабильное питание, прерывание излучения или полное отсутствие лазерных импульсов.</p><p>Замена манипулы не устранит неисправность, если причина находится в питающей её электронике.</p><h2>Реальный случай ADSS FG2000B в Катовице</h2><figure class="article-image" data-photo-width="480" data-photo-height="480" style="max-width: 480px; --article-photo-height: 480px;"><img src="/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-pcb-14002-v2.webp" alt="Плата ADSS PCB-14002 V2" loading="lazy" decoding="async" sizes="(max-width: 528px) calc(100vw - 48px), 480px"><figcaption>Плата ADSS PCB-14002 V2</figcaption></figure><p>11 декабря 2026 года Laser Tech Service получил заявку на диагностику диодного лазера ADSS FG2000B.</p><p>После приблизительно 400–600 импульсов манипула переставала излучать лазерный свет и создавать ощутимое тепло.</p><p>Клиент обратился около 16:00. Через два часа специалисты начали диагностику непосредственно в салоне.</p><p>За 30 минут обнаружены два повреждённых силовых компонента на плате ADSS PCB-14002 V2.</p><p>Предварительно компоненты определены как MOSFET-транзисторы IRFP4110.</p><p>После первого выезда, во время которого повреждённые компоненты демонтировали, запчастей ожидали в течение выходных. Ремонт блока питания завершили 14 декабря 2026 года.</p><p>Стоимость ремонта составила 2 000 PLN. Гарантия: 6 месяцев на работы и 12 месяцев на запасные части.</p><p><a class="lts-inline-link" href="/ru/realizacje/remont-lazera-adss-fg2000b-katowice/">реализации ADSS FG2000B в Катовице</a></p><h2>Почему необходимо проверять систему охлаждения?</h2><figure class="article-image" data-photo-width="480" data-photo-height="480" style="max-width: 480px; --article-photo-height: 480px;"><img src="/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-cooling-hose-connection.webp" alt="Соединение шланга системы охлаждения ADSS FG2000B" loading="lazy" decoding="async" sizes="(max-width: 528px) calc(100vw - 48px), 480px"><figcaption>Соединение шланга системы охлаждения ADSS FG2000B</figcaption></figure><p>Электроника, система охлаждения и лазерный модуль работают совместно.</p><p>При диагностике ADSS FG2000B специалисты дополнительно обнаружили утечку охлаждающей жидкости в месте соединения шланга.</p><p>Негерметичный элемент заменили, устранив протекание.</p><p>Даже небольшая утечка со временем может привести к потере охлаждающей жидкости или попаданию влаги на электронные компоненты.</p><p>Однако в данном случае не установлено, что именно утечка стала причиной повреждения силовой электроники.</p><p><a class="lts-inline-link" href="/ru/uslugi/remont-sistem-ohlazhdeniya/">ремонте системы охлаждения</a></p><h2>Нужно ли менять всю манипулу?</h2><p>Отсутствие лазерного излучения само по себе не является достаточным основанием для покупки новой манипулы.</p><p>Необходимо определить, получает ли диодный модуль необходимое питание и управляющие сигналы.</p><p>Если неисправна силовая электроника, ремонт соответствующего узла может оказаться более рациональным решением.</p><p>Если же повреждён сам диодный модуль, восстановление блока питания не вернёт лазерное излучение.</p><p>Решение должно приниматься на основании результатов профессиональной диагностики.</p><p><a class="lts-inline-link" href="/ru/uslugi/vosstanovlenie-golovok-i-manipul/">ремонте манипулы</a></p><h2>Компонентный ремонт или замена блока питания?</h2><p>Компонентный ремонт может снизить стоимость запчастей и сохранить оригинальный узел оборудования.</p><p>Стоимость ремонта блока питания составляет 1 500–2 000 PLN в зависимости от неисправности.</p><p>Однако не каждый блок питания целесообразно восстанавливать.</p><p>Обширные повреждения платы, отсутствие компонентов, последствия предыдущих ремонтов или невозможность безопасной проверки могут сделать замену всего блока более рациональной.</p><p>Laser Tech Service оценивает целесообразность каждого решения индивидуально.</p><p>Главная задача — не ремонт любой ценой, а технически обоснованное восстановление работоспособности оборудования.</p><h2>Сколько времени занимает ремонт?</h2><p>В случае ADSS FG2000B в Катовице:</p><ul><li>время реагирования — 2 часа;</li><li>установление причины — 30 минут;</li><li>первый выезд — 3 часа.</li></ul><p>Общий срок восстановления зависит также от доступности запчастей.</p><p>В этом случае обращение поступило в пятницу после полудня. После ожидания запчастей в выходные ремонт завершили в понедельник, 14 декабря 2026 года.</p><h2>Что делать, если лазер перестал генерировать импульсы?</h2><p>Следует прекратить выполнение процедур, зафиксировать симптомы неисправности и обратиться в сервис.</p><p>Полезно сообщить модель аппарата, наличие сообщений об ошибках и условия, при которых возникает проблема.</p><p>Не следует увеличивать параметры процедуры для компенсации отсутствия излучения или самостоятельно вмешиваться в силовую электронику.</p><p><a class="lts-inline-link" href="/ru/kody-oshibok/">каталогу кодов ошибок</a></p><h2>Профессиональная диагностика диодных лазеров</h2><p>Laser Tech Service выполняет диагностику и ремонт электроники, манипул и систем охлаждения косметологических лазеров.</p><p>Специалисты обслуживают салоны в Катовице, Силезии и других регионах Польши.</p><p>Возможность ремонта конкретной модели определяется индивидуально.</p><p><a class="lts-inline-link" href="/ru/uslugi/diagnostika-diodnyh-lazerov/">диагностике диодных лазеров</a></p><p>CTA: Ваш лазер перестаёт излучать импульсы во время процедуры? Обратитесь в Laser Tech Service для диагностики.</p><h2>Частые вопросы</h2><details class="article-faq" data-article-faq><summary>Почему диодный лазер перестаёт излучать импульсы во время процедуры?</summary><p>Причина может находиться в силовой электронике, блоке питания, системе управления, охлаждении, проводах или диодном модуле. Точная причина устанавливается при диагностике.</p></details><details class="article-faq" data-article-faq><summary>Означает ли отсутствие излучения неисправность диодов?</summary><p>Нет. Исправный диодный модуль также не будет генерировать импульсы без необходимого питания и управления.</p></details><details class="article-faq" data-article-faq><summary>Можно ли отремонтировать блок питания без полной замены?</summary><p>В некоторых случаях возможна замена повреждённых компонентов. Это зависит от состояния платы, доступности деталей и возможности проверки ремонта.</p></details><details class="article-faq" data-article-faq><summary>Опасна ли утечка охлаждающей жидкости?</summary><p>Да. Она может привести к потере жидкости и попаданию влаги на электронику. Необходимо устранить негерметичность.</p></details><details class="article-faq" data-article-faq><summary>Сколько длится диагностика лазера ADSS?</summary><p>В описанном случае FG2000B причина была установлена за 30 минут. Продолжительность диагностики других аппаратов зависит от неисправности.</p></details><details class="article-faq" data-article-faq><summary>Выезжает ли Laser Tech Service в салоны Катовице?</summary><p>Да. Компания выполняет выездную диагностику и ремонт косметологических лазеров в Катовице и других регионах Польши.</p></details><div class="article-cta"><span class="article-cta__eyebrow">Laser Tech Service</span><h2>Нужен сервис оборудования?</h2><p>Пришлите модель аппарата, фотографии и краткое описание проблемы, чтобы обсудить дальнейшие действия.</p><div class="article-cta__actions"><a class="article-cta__button article-cta__button--primary" href="/ru/kontakt/">Связаться с сервисом</a><a class="article-cta__button article-cta__button--secondary" href="https://wa.me/48790402597" target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div><div class="article-signature"><a class="lts-inline-link" href="https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev">Дмитрий Зайцев</a><br /><a href="https://lasertechservice.pl/ru/" target="_blank" rel="noopener noreferrer">Laser Tech Service</a><br />Главный технический специалист<br /><time datetime="2026-12-14">14.12.2026</time></div></div></div></article></main>
+
+    <!-- =====================================================
+         04. FOOTER
+    ====================================================== -->
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__main">
+          <div class="footer__company">
+            <a href="/ru/" class="footer__brand" aria-label="Laser Tech Service">
+              <span class="brand-laser-tech"> LASER TECH </span>
+              <span class="brand-service"> SERVICE </span>
+            </a>
+            <p class="footer__description">Профессиональный сервис лазерного и косметологического оборудования по всей Польше.</p>
+            <div class="footer__social">
+              <a href="https://www.instagram.com/lasertech.service/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Laser Tech Service"><img src="/img/icons/gold-instagram.svg" alt="Instagram Laser Tech Service" width="35" height="35" /></a>
+              <a href="https://wa.me/48790402597" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Laser Tech Service"><img src="/img/icons/gold-whatsapp.svg" alt="WhatsApp Laser Tech Service" width="35" height="35" /></a>
+              <a href="https://www.facebook.com/profile.php?id=61580851687389" target="_blank" rel="noopener noreferrer" aria-label="Facebook Laser Tech Service"><img src="/img/icons/gold-facebook.svg" alt="Facebook Laser Tech Service" width="38" height="38" /></a>
+              <a href="https://t.me/lasertechservice" target="_blank" rel="noopener noreferrer" aria-label="Telegram Laser Tech Service"><img src="/img/icons/gold-telegram.svg" alt="Telegram Laser Tech Service" width="32" height="32" /></a>
+            </div>
+          </div>
+          <div class="footer__column">
+            <h3 class="footer__heading">Контакты</h3>
+            <ul class="footer__contact-list">
+              <li><span class="footer__label">Телефон</span><a href="tel:+48790402597">+48 790 402 597</a></li>
+              <li><span class="footer__label">WhatsApp</span><a href="https://wa.me/48790402597" target="_blank" rel="noopener noreferrer">Написать нам</a></li>
+              <li><span class="footer__label">Электронная почта</span><a href="mailto:service@lasertechservice.pl">service@lasertechservice.pl</a></li>
+            </ul>
+          </div>
+          <div class="footer__column footer__service-centre">
+            <h3 class="footer__heading">Сервисный центр</h3>
+            <address>ul. Rybacka 7<br />53-656 Wrocław<br />Польша</address>
+            <a class="footer__map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Rybacka+7+53-656+Wroclaw" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z"></path><path d="M9 3v15M15 6v15"></path></svg>Посмотреть на карте</a>
+          </div>
+          <div class="footer__column footer__company-data">
+            <h3 class="footer__heading">Реквизиты компании</h3>
+            <address><strong>Laser Tech Service sp. z o.o.</strong><br /><strong>Юридический адрес</strong><br />ul. Marsz. Józefa Piłsudskiego 74 lok. 320<br />50-020 Wrocław<br />Польша</address>
+            <dl class="footer__legal-data">
+              <div><dt>NIP</dt><dd>8971959502</dd></div>
+              <div><dt>KRS</dt><dd>0001193879</dd></div>
+              <div><dt>REGON</dt><dd>542701591</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <p class="footer__copyright">© 2026 Laser Tech Service sp. z o.o. <span aria-hidden="true">|</span> <a class="footer__policy-link" href="/ru/warunki-gwarancji/">Условия гарантии</a></p>
+          <p class="footer__creator">Created by <a href="https://raccoon-studio.com.ua/" target="_blank" rel="noopener noreferrer">Raccoon Studio</a> © 2026</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="/js/main.js"></script>
+  </body>
+</html>

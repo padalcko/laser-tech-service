@@ -156,6 +156,34 @@ Wyjaśniamy zakres prac, możliwe rozwiązania i warunki gwarancji.
 
 Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczne. Zobacz wybrane realizacje Laser Tech Service.
 
+![Wyjazdowa diagnostyka lasera ADSS FG2000B w Katowicach](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+ADSS FG2000B · Katowice, Polska
+
+### [Naprawa lasera diodowego ADSS FG2000B w Katowicach](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
+
+Laser Tech Service przeprowadził wyjazdową diagnostykę lasera diodowego ADSS FG2000B w salonie kosmetycznym w Katowicach. Urządzenie przestawało emitować impulsy laserowe po wykonaniu około 400–600 strzałów. Przyczynę usterki zlokalizowano w ciągu 30 minut od rozpoczęcia diagnostyki.
+
+Data zakończenia
+
+14.12.2026
+
+Czas pierwszego wyjazdu
+
+3 godz.
+
+Gwarancja
+
+12 miesięcy
+
+Koszt prac
+
+2 000 zł
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Wnętrze urządzenia kosmetycznego podczas oceny stanu technicznego](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 
 Serwis mobilnyOdmowa naprawy
@@ -194,7 +222,7 @@ Laser diodowy · Wrocław, Polska
 
 Wymiana spalonego modułu diodowego w głowicy lasera do depilacji. Naprawa wykonana w jeden dzień w centrum Laser Tech Service we Wrocławiu.
 
-Data realizacji
+Data zakończenia
 
 10.12.2026
 
@@ -211,34 +239,6 @@ Szacowany koszt prac
 1 200 PLN*
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
-![Laser ESTETECH z otwartą obudową w serwisie](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
-
-Serwis stacjonarnyNaprawa zakończona
-
-ESTETECH / ARAGON PLUS · Wrocław, Polska
-
-### [Naprawa ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)
-
-Naprawa dwóch laserów diodowych we Wrocławiu w jeden dzień. Zatkane filtry, brak przepływu wody i wymiana uszkodzonej pompy.
-
-Data realizacji
-
-10.12.2026
-
-Czas realizacji
-
-1 dzień
-
-Gwarancja
-
-6 miesięcy
-
-Szacowany koszt prac
-
-2 600 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
@@ -289,6 +289,6 @@ Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gw
 
 ## Powiązane realizacje
 
+- [Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
 - [Przegląd techniczny urządzenia kosmetycznego – dlaczego odmówiliśmy naprawy?](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)
 - [Wymiana spalonego modułu diodowego w głowicy lasera – Wrocław](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)
-- [Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)

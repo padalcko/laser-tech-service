@@ -10,6 +10,12 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/), [
 
 Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń laserowych oraz kosmetycznych.
 
+Diagnostyka laserów14.12.2026
+
+## [Laser diodowy — przerwane impulsy podczas zabiegu](https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/)
+
+Laser diodowy uruchamia się prawidłowo, głowica chłodzi skórę, a ekran nie wskazuje oczywistej awarii. Po pewnym czasie urządzenie przestaje jednak emitować impulsy laserowe.
+
 Moduły diodowe i głowice14.12.2026
 
 ## [Naprawa głowicy lasera — koszt i opłacalność](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
@@ -372,6 +378,7 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [Laser diodowy przestaje emitować impulsy podczas zabiegu – przyczyny i diagnostyka](https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/)
 - [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
 - [Przegląd techniczny lasera kosmetycznego – kiedy należy wycofać urządzenie z eksploatacji?](https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/)
 - [Jak dobrać moduł diodowy do głowicy lasera? Kompatybilność i kontrola po wymianie](https://lasertechservice.pl/blog/dobor-modulu-diodowego-do-glowicy-lasera/)

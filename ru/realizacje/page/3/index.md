@@ -16,6 +16,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Экран Lumenis LightSheer DESIRE с предупреждением ET BP over temperature](https://lasertechservice.pl/img/realizacje/lightsheer-desire-wroclaw/lumenis-lightsheer-desire-cooling-error.webp)
+
+СервисРемонт завершён
+
+Lumenis LightSheer DESIRE · Вроцлав, Польша
+
+### [LightSheer DESIRE — ремонт трубок охлаждения](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/)
+
+Сервис Lumenis LightSheer DESIRE во Вроцлаве: ET BP over temperature, замена загрязнённых трубок и жидкости, восстановление циркуляции.
+
+Дата публикации
+
+27.10.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+6 месяцев
+
+Расчётная стоимость работ
+
+1 300 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Специалист Laser Tech Service работает с разобранной лазерной манипулой](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/serwis-laserow-wymiana-diody-laserowej.webp)
 
 СервисРемонт завершён
@@ -324,34 +352,6 @@ LSO Medical Pharaon 1470 · Вроцлав, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/przeglad-serwis-pharaon-1470-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
-![Диагностика электрической цепи разобранной манипулы Beauty Planet 3D Contour в Laser Tech Service](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/beauty-planet-3d-contour-naprawa-przewodu-wroclaw.webp)
-
-Выездной сервисРемонт завершён
-
-Beauty Planet 3D Contour · Вроцлав, Польша
-
-### [Beauty Planet 3D Contour — замена кабеля](https://lasertechservice.pl/ru/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/)
-
-В манипуле Beauty Planet 3D Contour в studio Tiamo во Вроцлаве не работал вакуум. Диагностика цепи, замена повреждённого кабеля питания и проверка после ремонта.
-
-Дата публикации
-
-30.09.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-6 месяцев
-
-Расчётная стоимость работ
-
-1 500 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
 ## Ремонтируем оборудование, не заменяя его без необходимости
 
 Каждый ремонт начинаем с технической диагностики. Она позволяет точно определить причину неисправности и объём необходимых работ.
@@ -374,6 +374,7 @@ Beauty Planet 3D Contour · Вроцлав, Польша
 
 ## Связанные работы
 
+- [Ремонт системы охлаждения Lumenis LightSheer DESIRE — замена трубок и восстановление циркуляции](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/)
 - [Замена сгоревшего лазерного диода — ремонт манипулы](https://lasertechservice.pl/ru/realizacje/zamena-sgorevshego-lazernogo-dioda/)
 - [Один аппарат — две неисправности: замена элемента Пельтье и ремонт лазера ND](https://lasertechservice.pl/ru/realizacje/zamena-pelte-remont-lazera-nd-yag/)
 - [Замена модуля Пельтье в манипуле лазера ESTETECH — ремонт системы охлаждения в Познани](https://lasertechservice.pl/ru/realizacje/zamena-modulya-pelte-estetech-poznan/)
@@ -385,4 +386,3 @@ Beauty Planet 3D Contour · Вроцлав, Польша
 - [Замена диодного модуля лазера после залития — Познань](https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
 - [GME ExSys 308 — ремонт проводки манипулы](https://lasertechservice.pl/ru/realizacje/serwis-gme-exsys-308/)
 - [Pharaon 1470 — диагностика и обслуживание во Вроцлаве](https://lasertechservice.pl/ru/realizacje/przeglad-serwis-pharaon-1470-wroclaw/)
-- [Beauty Planet 3D Contour — замена кабеля питания манипулы во Вроцлаве](https://lasertechservice.pl/ru/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/)

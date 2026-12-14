@@ -16,6 +16,34 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Wyjazdowa diagnostyka lasera ADSS FG2000B w Katowicach](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+ADSS FG2000B · Katowice, Polska
+
+### [Naprawa lasera diodowego ADSS FG2000B w Katowicach](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
+
+Laser Tech Service przeprowadził wyjazdową diagnostykę lasera diodowego ADSS FG2000B w salonie kosmetycznym w Katowicach. Urządzenie przestawało emitować impulsy laserowe po wykonaniu około 400–600 strzałów. Przyczynę usterki zlokalizowano w ciągu 30 minut od rozpoczęcia diagnostyki.
+
+Data zakończenia
+
+14.12.2026
+
+Czas pierwszego wyjazdu
+
+3 godz.
+
+Gwarancja
+
+12 miesięcy
+
+Koszt prac
+
+2 000 zł
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Wnętrze urządzenia kosmetycznego podczas oceny stanu technicznego](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 
 Serwis mobilnyOdmowa naprawy
@@ -54,7 +82,7 @@ Laser diodowy · Wrocław, Polska
 
 Wymiana spalonego modułu diodowego w głowicy lasera do depilacji. Naprawa wykonana w jeden dzień w centrum Laser Tech Service we Wrocławiu.
 
-Data realizacji
+Data zakończenia
 
 10.12.2026
 
@@ -82,7 +110,7 @@ ESTETECH / ARAGON PLUS · Wrocław, Polska
 
 Naprawa dwóch laserów diodowych we Wrocławiu w jeden dzień. Zatkane filtry, brak przepływu wody i wymiana uszkodzonej pompy.
 
-Data realizacji
+Data zakończenia
 
 10.12.2026
 
@@ -110,7 +138,7 @@ Very Beauty LUMENIX PRO P-808 · Wrocław, Polska
 
 Naprawa lasera diodowego LUMENIX PRO Very Beauty we Wrocławiu. Wymiana czujnika przepływu wody i filtrów układu chłodzenia.
 
-Data realizacji
+Data zakończenia
 
 08.12.2026
 
@@ -166,7 +194,7 @@ ALIS TECH LUMOS · Mladá Boleslav, Czechy
 
 Planowy przegląd gwarancyjny lasera LUMOS po sześciu miesiącach eksploatacji. Wymiana filtra i płynu chłodzącego.
 
-Data realizacji
+Data zakończenia
 
 05.12.2026
 
@@ -178,7 +206,7 @@ Gwarancja
 
 3 miesiące
 
-Koszt prac
+Szacowany koszt prac
 
 0 PLN*
 
@@ -234,7 +262,7 @@ Gwarancja
 
 3 miesiące
 
-Koszt prac
+Szacowany koszt prac
 
 1 000 PLN*
 
@@ -324,34 +352,6 @@ Szacowany koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
-![Serwis lasera Primelase we Wrocławiu](https://lasertechservice.pl/img/realizacje/primelase-hr-excellence/primelase-laser-service-wroclaw.webp)
-
-SerwisNaprawa zakończona
-
-Primelase HR Excellence · Wrocław, Polska
-
-### [Primelase HR Excellence — naprawa wentylatora](https://lasertechservice.pl/realizacje/naprawa-wentylatora-primelase-hr-excellence-wroclaw/)
-
-Wymiana łożyska wentylatora lasera Primelase HR Excellence, czyszczenie chłodnicy i kompleksowy przegląd techniczny we Wrocławiu.
-
-Data publikacji
-
-25.11.2026
-
-Szacowany czas
-
-1 dzień
-
-Gwarancja
-
-6 miesięcy
-
-Szacowany koszt prac
-
-1 300 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-wentylatora-primelase-hr-excellence-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
 ## Najczęściej zadawane pytania
 
 ### Ile kosztuje naprawa lasera kosmetycznego?
@@ -398,6 +398,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
 - [Przegląd techniczny urządzenia kosmetycznego – dlaczego odmówiliśmy naprawy?](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)
 - [Wymiana spalonego modułu diodowego w głowicy lasera – Wrocław](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)
 - [Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)
@@ -409,4 +410,3 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 - [Naprawa płyty głównej i głowicy IPL E-Light 10 we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/)
 - [Naprawa głowicy lasera diodowego 1200 W w Poznaniu](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/)
 - [Kalibracja plotera laserowego LONGER do cięcia i grawerowania](https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/)
-- [Naprawa wentylatora Primelase HR Excellence i wymiana łożyska we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-wentylatora-primelase-hr-excellence-wroclaw/)

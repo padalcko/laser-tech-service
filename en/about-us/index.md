@@ -156,6 +156,34 @@ We explain the proposed work, available solutions and applicable warranty condit
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![On-site diagnostics of an ADSS FG2000B laser in Katowice](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
+
+On-site serviceRepair completed
+
+ADSS FG2000B · Katowice, Poland
+
+### [ADSS FG2000B diode laser repair in Katowice](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
+
+Laser Tech Service performed on-site diagnostics of an ADSS FG2000B diode laser at a beauty salon in Katowice, Poland. The device stopped emitting laser pulses after approximately 400–600 shots. The fault was identified within 30 minutes.
+
+Completion date
+
+14.12.2026
+
+Initial visit duration
+
+3 hours
+
+Warranty
+
+12 months
+
+Service cost
+
+2,000 PLN
+
+[View case study](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![Internal aesthetic equipment components during condition assessment](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 
 On-site serviceRepair declined
@@ -212,34 +240,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
-![ESTETECH laser with its enclosure open at the service centre](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
-
-Workshop serviceRepair completed
-
-ESTETECH / ARAGON PLUS · Wrocław, Poland
-
-### [ESTETECH and ARAGON PLUS Repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
-
-Same-day repair of two diode lasers in Wrocław with contaminated cooling circuits, clogged filters and one failed circulation pump.
-
-Completion date
-
-10.12.2026
-
-Service duration
-
-1 day
-
-Warranty
-
-6 months
-
-Estimated service cost
-
-2 600 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
 ![Laser Tech Service Recognition — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -289,6 +289,6 @@ Warranty terms depend on the work and parts involved. [Warranty Terms](https://l
 
 ## Related repairs
 
+- [ADSS FG2000B diode laser repair in Katowice: power supply diagnostics](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
 - [Technical inspection of aesthetic equipment: why we declined the repair](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
 - [Replacement of a burned diode laser module in a handpiece in Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
-- [ESTETECH and ARAGON PLUS diode laser repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)

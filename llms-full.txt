@@ -596,6 +596,34 @@ We explain the proposed work, available solutions and applicable warranty condit
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![On-site diagnostics of an ADSS FG2000B laser in Katowice](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
+
+On-site serviceRepair completed
+
+ADSS FG2000B · Katowice, Poland
+
+##### [ADSS FG2000B diode laser repair in Katowice](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
+
+Laser Tech Service performed on-site diagnostics of an ADSS FG2000B diode laser at a beauty salon in Katowice, Poland. The device stopped emitting laser pulses after approximately 400–600 shots. The fault was identified within 30 minutes.
+
+Completion date
+
+14.12.2026
+
+Initial visit duration
+
+3 hours
+
+Warranty
+
+12 months
+
+Service cost
+
+2,000 PLN
+
+[View case study](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![Internal aesthetic equipment components during condition assessment](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 
 On-site serviceRepair declined
@@ -652,34 +680,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
-![ESTETECH laser with its enclosure open at the service centre](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
-
-Workshop serviceRepair completed
-
-ESTETECH / ARAGON PLUS · Wrocław, Poland
-
-##### [ESTETECH and ARAGON PLUS Repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
-
-Same-day repair of two diode lasers in Wrocław with contaminated cooling circuits, clogged filters and one failed circulation pump.
-
-Completion date
-
-10.12.2026
-
-Service duration
-
-1 day
-
-Warranty
-
-6 months
-
-Estimated service cost
-
-2 600 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
 ![Laser Tech Service Recognition — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -729,9 +729,9 @@ Warranty terms depend on the work and parts involved. [Warranty Terms](https://l
 
 #### Related repairs
 
+- [ADSS FG2000B diode laser repair in Katowice: power supply diagnostics](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
 - [Technical inspection of aesthetic equipment: why we declined the repair](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
 - [Replacement of a burned diode laser module in a handpiece in Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
-- [ESTETECH and ARAGON PLUS diode laser repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
 
 ### Poznaj Laser Tech Service
 
@@ -891,6 +891,34 @@ Wyjaśniamy zakres prac, możliwe rozwiązania i warunki gwarancji.
 
 Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczne. Zobacz wybrane realizacje Laser Tech Service.
 
+![Wyjazdowa diagnostyka lasera ADSS FG2000B w Katowicach](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+ADSS FG2000B · Katowice, Polska
+
+##### [Naprawa lasera diodowego ADSS FG2000B w Katowicach](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
+
+Laser Tech Service przeprowadził wyjazdową diagnostykę lasera diodowego ADSS FG2000B w salonie kosmetycznym w Katowicach. Urządzenie przestawało emitować impulsy laserowe po wykonaniu około 400–600 strzałów. Przyczynę usterki zlokalizowano w ciągu 30 minut od rozpoczęcia diagnostyki.
+
+Data zakończenia
+
+14.12.2026
+
+Czas pierwszego wyjazdu
+
+3 godz.
+
+Gwarancja
+
+12 miesięcy
+
+Koszt prac
+
+2 000 zł
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Wnętrze urządzenia kosmetycznego podczas oceny stanu technicznego](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 
 Serwis mobilnyOdmowa naprawy
@@ -929,7 +957,7 @@ Laser diodowy · Wrocław, Polska
 
 Wymiana spalonego modułu diodowego w głowicy lasera do depilacji. Naprawa wykonana w jeden dzień w centrum Laser Tech Service we Wrocławiu.
 
-Data realizacji
+Data zakończenia
 
 10.12.2026
 
@@ -946,34 +974,6 @@ Szacowany koszt prac
 1 200 PLN*
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
-![Laser ESTETECH z otwartą obudową w serwisie](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
-
-Serwis stacjonarnyNaprawa zakończona
-
-ESTETECH / ARAGON PLUS · Wrocław, Polska
-
-##### [Naprawa ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)
-
-Naprawa dwóch laserów diodowych we Wrocławiu w jeden dzień. Zatkane filtry, brak przepływu wody i wymiana uszkodzonej pompy.
-
-Data realizacji
-
-10.12.2026
-
-Czas realizacji
-
-1 dzień
-
-Gwarancja
-
-6 miesięcy
-
-Szacowany koszt prac
-
-2 600 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
@@ -1024,9 +1024,9 @@ Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gw
 
 #### Powiązane realizacje
 
+- [Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
 - [Przegląd techniczny urządzenia kosmetycznego – dlaczego odmówiliśmy naprawy?](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)
 - [Wymiana spalonego modułu diodowego w głowicy lasera – Wrocław](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)
-- [Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)
 
 ### Сервис и ремонт косметологических лазеров в Польше
 
@@ -1403,6 +1403,34 @@ Frontend Developer & SEO Engineer
 
 Каждый ремонт — отдельная техническая задача. Посмотрите реальные примеры неисправностей и выполненных работ.
 
+![Выездная диагностика ADSS FG2000B в Катовице](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
+
+Выездной сервисРемонт завершён
+
+ADSS FG2000B · Katowice, Польша
+
+##### [Ремонт диодного лазера ADSS FG2000B в Катовице](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)
+
+Специалисты Laser Tech Service провели выездную диагностику диодного лазера ADSS FG2000B в косметологическом салоне в Катовице. Аппарат прекращал лазерное излучение после приблизительно 400–600 импульсов. Причина неисправности была установлена за 30 минут.
+
+Дата завершения
+
+14.12.2026
+
+Продолжительность первого выезда
+
+3 часа
+
+Гарантия
+
+12 месяцев
+
+Стоимость работ
+
+2 000 zł
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Внутренние компоненты косметологического аппарата при оценке состояния](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 
 Выездной сервисОтказ от ремонта
@@ -1441,7 +1469,7 @@ Frontend Developer & SEO Engineer
 
 Замена сгоревшего диодного модуля в манипуле лазера для эпиляции. Ремонт выполнен за один день в сервисном центре Laser Tech Service.
 
-Дата выполнения
+Дата завершения
 
 10.12.2026
 
@@ -1458,34 +1486,6 @@ Frontend Developer & SEO Engineer
 1 200 PLN*
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
-![Лазер ESTETECH с открытым корпусом в сервисе](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
-
-Ремонт в сервисеРемонт завершён
-
-ESTETECH / ARAGON PLUS · Вроцлав, Польша
-
-##### [Ремонт ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
-
-Ремонт двух диодных лазеров во Вроцлаве за один день. Засорение фильтров, отсутствие потока воды и замена неисправной помпы.
-
-Дата выполнения
-
-10.12.2026
-
-Время выполнения
-
-1 день
-
-Гарантия
-
-6 месяцев
-
-Расчётная стоимость работ
-
-2 600 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
@@ -1536,9 +1536,9 @@ Polska
 
 #### Связанные работы
 
+- [Ремонт диодного лазера ADSS FG2000B в Катовице — диагностика блока питания](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)
 - [Технический осмотр косметологического аппарата — почему мы отказались от ремонта?](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
 - [Замена сгоревшего диодного модуля в манипуле лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
-- [Ремонт двух диодных лазеров ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
 
 ## Services
 
@@ -5713,7 +5713,7 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 
 **Результат:** Ремонты завершены 10.12.2026 за один день; неисправная помпа одного аппарата заменена.
 
-Дата выполнения
+Дата завершения
 
 10.12.2026
 
@@ -6944,7 +6944,7 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 
 **Результат:** Ремонты завершены 10.12.2026 за один день; неисправная помпа одного аппарата заменена.
 
-Дата выполнения
+Дата завершения
 
 10.12.2026
 
@@ -8441,7 +8441,7 @@ Nd:YAG-лазер · Вроцлав, Польша
 
 **Результат:** Повреждённый диодный модуль заменён новым. Ремонт завершён 10 декабря 2026 года в течение одного дня.
 
-Дата выполнения
+Дата завершения
 
 10.12.2026
 
@@ -8754,7 +8754,7 @@ ESTETECH · Познань, Польша
 
 **Результат:** Повреждённый диодный модуль заменён новым. Ремонт завершён 10 декабря 2026 года в течение одного дня.
 
-Дата выполнения
+Дата завершения
 
 10.12.2026
 
@@ -9385,7 +9385,7 @@ ESTETECH / ARAGON PLUS · Wrocław, Polska
 
 **Rezultat:** Naprawy zakończono 10.12.2026 w ciągu jednego dnia; wymieniono niesprawną pompę jednego aparatu.
 
-Data realizacji
+Data zakończenia
 
 10.12.2026
 
@@ -9980,7 +9980,7 @@ ESTETECH / ARAGON PLUS · Wrocław, Polska
 
 **Rezultat:** Naprawy zakończono 10.12.2026 w ciągu jednego dnia; wymieniono niesprawną pompę jednego aparatu.
 
-Data realizacji
+Data zakończenia
 
 10.12.2026
 
@@ -10853,7 +10853,7 @@ Laser diodowy · Wrocław, Polska
 
 **Rezultat:** Uszkodzony moduł diodowy wymieniono na nowy. Naprawę zakończono 10 grudnia 2026 roku w ciągu jednego dnia.
 
-Data realizacji
+Data zakończenia
 
 10.12.2026
 
@@ -12426,7 +12426,7 @@ Laser diodowy · Wrocław, Polska
 
 **Rezultat:** Uszkodzony moduł diodowy wymieniono na nowy. Naprawę zakończono 10 grudnia 2026 roku w ciągu jednego dnia.
 
-Data realizacji
+Data zakończenia
 
 10.12.2026
 
@@ -13677,6 +13677,163 @@ Yes. We provide on-site servicing of Adonyss diode lasers, including cooling sys
 #### Related articles
 
 - [Hose Clamps in Cosmetic Lasers: Small Components, Major Failure Risks](https://lasertechservice.pl/en/blog/hose-clamps-laser-cooling-system/)
+
+### ADSS FG2000B diode laser repair in Katowice: power supply diagnostics
+
+HTML source: [ADSS FG2000B diode laser repair in Katowice: power supply diagnostics](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/), [Русский](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)
+
+> ADSS FG2000B power supply repair in Katowice completed on 14 December 2026. Cost: PLN 2,000. Cooling leak repaired; warranties apply to work and parts.
+
+Author: Dmitry Zaytsev
+
+Publication date: 2026-12-14
+
+Case facts: {"country_code": "PL", "service_city": "Katowice", "service_type": "onsite", "status": "repair", "completion_date": "2026-12-14", "service_date": "2026-12-11", "duration_minutes": 180, "duration_basis": "documented", "duration_days": null, "warranty_months": 6, "warranty_status": "confirmed", "price_pln": 2000, "price_basis": "actual", "parts_included": false, "travel_included": false, "brand": "ADSS", "model": "FG2000B", "equipment_type": "Cosmetic diode laser", "duration_label": {"pl": "Czas pierwszego wyjazdu", "ru": "Продолжительность первого выезда", "en": "Initial visit duration"}, "warranty_parts_months": 12, "warranty_display": {"pl": "12 miesięcy", "ru": "12 месяцев", "en": "12 months"}, "price_display": {"pl": "2 000 zł", "ru": "2 000 zł", "en": "2,000 PLN"}}
+
+**Repair completed**
+
+Laser Tech Service performed on-site diagnostics of an ADSS FG2000B diode laser at a beauty salon in Katowice, Poland. The device stopped emitting laser pulses after approximately 400–600 shots. The fault was identified within 30 minutes.
+
+![On-site ADSS FG2000B laser diagnostics at a Katowice salon](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
+
+- Equipment: ADSS FG2000B · diode laser
+
+- Location: Katowice
+
+- Repair cost: 2,000 PLN
+
+- Warranty: 6 months on work · 12 months on parts
+
+![ADSS FG2000B diode laser — full view](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-overview.webp)
+
+ADSS FG2000B diode laser — full view
+
+#### Customer request and response time
+
+The customer contacted Laser Tech Service at approximately 4 PM on Friday, 11 December 2026.
+
+By 6 PM, service technicians had arrived at the salon and started diagnostics.
+
+The response time was two hours.
+
+![ADSS FG2000B laser control panel](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-control-panel.webp)
+
+ADSS FG2000B laser control panel
+
+#### Laser malfunction symptoms
+
+The device started normally and initially generated laser pulses. However, after approximately 400–600 pulses, the handpiece stopped emitting laser light and producing perceptible heat.
+
+These symptoms do not necessarily indicate a defective diode module. The fault may also originate in the power supply or emission control circuitry.
+
+![ADSS FG2000B laser nameplate](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-nameplate.webp)
+
+ADSS FG2000B laser nameplate
+
+#### Power electronics diagnostics
+
+Electrical measurements identified two damaged power semiconductor components on the ADSS PCB-14002 V2 circuit board.
+
+The components were preliminarily identified as IRFP4110 power MOSFETs.
+
+The defective components were removed in preparation for further power electronics repair.
+
+![Internal components of the ADSS FG2000B laser](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-internal-components.webp)
+
+Internal components of the ADSS FG2000B laser
+
+#### Additional cooling system leakage
+
+A detailed internal inspection also revealed coolant leakage at a hose connection in the water cooling circuit.
+
+The leaking connection component was replaced, eliminating the leak during the initial service visit.
+
+No direct causal relationship between the coolant leak and the power electronics failure has been established.
+
+#### Service duration and completed work
+
+The initial service visit lasted three hours. The primary fault was identified within the first 30 minutes.
+
+Completed work included electronic diagnostics, removal of defective components and elimination of the cooling system leak.
+
+#### Repair completed
+
+After the service request on Friday, 11 December, replacement parts were awaited over the weekend. The power supply repair was completed on 14 December 2026.
+
+During the initial visit on 11 December, the cooling system leak was repaired. The first visit lasted three hours.
+
+#### Diode laser service in Katowice
+
+Laser Tech Service provides on-site diagnostics and repair of cosmetic laser equipment, as well as workshop service at its service centre in Wrocław.
+
+Component-level electronic repair may help avoid unnecessary replacement of the complete power supply or laser handpiece when technically appropriate.
+
+#### Related articles and services
+
+[Diode laser diagnostics — why pulse emission stops](https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/)
+
+[Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/) · [Cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/) · [Power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)
+
+#### Diagnostics and repair photographs
+
+![Removal of the ADSS FG2000B laser power supply](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-power-supply-removal.webp)
+
+Removal of the ADSS FG2000B laser power supply
+
+![ADSS FG2000B power electronics board](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-power-electronics-board.webp)
+
+ADSS FG2000B power electronics board
+
+![ADSS PCB-14002 V2 circuit board](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-pcb-14002-v2.webp)
+
+ADSS PCB-14002 V2 circuit board
+
+![Power transistor diagnostics in an ADSS FG2000B laser](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-mosfet-diagnostics.webp)
+
+Power transistor diagnostics in an ADSS FG2000B laser
+
+![Electrical measurements on an ADSS FG2000B laser](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-electrical-measurements.webp)
+
+Electrical measurements on an ADSS FG2000B laser
+
+![ADSS FG2000B cooling hose connection](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-cooling-hose-connection.webp)
+
+ADSS FG2000B cooling hose connection
+
+![Removed ADSS FG2000B power transistors](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-removed-mosfets.webp)
+
+Removed ADSS FG2000B power transistors
+
+![ADSS FG2000B laser cooling components](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-cooling-components.webp)
+
+ADSS FG2000B laser cooling components
+
+#### Repair cost and warranty
+
+The power supply repair cost was PLN 2,000. This is the final price for this case.
+
+Warranty: 6 months on repair work and 12 months on replacement parts.
+
+Spare parts and technician travel are charged separately under LTS terms.
+
+[Pricing](https://lasertechservice.pl/en/pricing/#ceny) · [Warranty terms](https://lasertechservice.pl/en/warranty-terms/)
+
+#### Service offerings
+
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
+- [Service pricing](https://lasertechservice.pl/en/pricing/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
+- [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
+- [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)
+
+#### Related articles
+
+- [Diode laser stops emitting pulses during treatment: causes and diagnostics](https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/)
 
 ### Technical inspection of aesthetic equipment: why we declined the repair
 
@@ -20037,6 +20194,163 @@ Więcej informacji na temat opłacalności napraw starszych urządzeń przedstaw
 
 - [Naprawiać stare urządzenie kosmetyczne czy kupić nowe?](https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/)
 - [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
+### Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza
+
+Źródło HTML: [Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/), [English](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
+
+> Naprawa zasilacza ADSS FG2000B w Katowicach zakończona 14.12.2026. Koszt 2 000 zł, usunięcie wycieku chłodzenia oraz gwarancja na prace i części.
+
+Autor: Dmitrij Zajcew
+
+Data publikacji: 2026-12-14
+
+Dane realizacji: {"country_code": "PL", "service_city": "Katowice", "service_type": "onsite", "status": "repair", "completion_date": "2026-12-14", "service_date": "2026-12-11", "duration_minutes": 180, "duration_basis": "documented", "duration_days": null, "warranty_months": 6, "warranty_status": "confirmed", "price_pln": 2000, "price_basis": "actual", "parts_included": false, "travel_included": false, "brand": "ADSS", "model": "FG2000B", "equipment_type": "Cosmetic diode laser", "duration_label": {"pl": "Czas pierwszego wyjazdu", "ru": "Продолжительность первого выезда", "en": "Initial visit duration"}, "warranty_parts_months": 12, "warranty_display": {"pl": "12 miesięcy", "ru": "12 месяцев", "en": "12 months"}, "price_display": {"pl": "2 000 zł", "ru": "2 000 zł", "en": "2,000 PLN"}}
+
+**Naprawa zakończona**
+
+Laser Tech Service przeprowadził wyjazdową diagnostykę lasera diodowego ADSS FG2000B w salonie kosmetycznym w Katowicach. Urządzenie przestawało emitować impulsy laserowe po wykonaniu około 400–600 strzałów. Przyczynę usterki zlokalizowano w ciągu 30 minut od rozpoczęcia diagnostyki.
+
+![Wyjazdowa diagnostyka lasera ADSS FG2000B w salonie w Katowicach](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
+
+- Urządzenie: ADSS FG2000B · laser diodowy
+
+- Miejsce: Katowice
+
+- Koszt naprawy: 2 000 zł
+
+- Gwarancja: 6 miesięcy na prace · 12 miesięcy na części
+
+![ADSS FG2000B — ogólny widok urządzenia](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-overview.webp)
+
+ADSS FG2000B — ogólny widok urządzenia
+
+#### Zgłoszenie i szybka reakcja serwisu
+
+Klient zgłosił awarię w piątek, 11 grudnia 2026 roku, około godziny 16:00. Już o godzinie 18:00 technicy Laser Tech Service rozpoczęli diagnostykę urządzenia bezpośrednio w salonie.
+
+Czas reakcji serwisu wyniósł dwie godziny.
+
+![Panel sterowania lasera ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-control-panel.webp)
+
+Panel sterowania lasera ADSS FG2000B
+
+#### Objawy awarii lasera ADSS FG2000B
+
+Urządzenie uruchamiało się i początkowo umożliwiało wykonywanie impulsów laserowych.
+
+Po około 400–600 impulsach głowica przestawała emitować światło laserowe i wytwarzać odczuwalne ciepło.
+
+Taki objaw nie oznacza automatycznie uszkodzenia modułu diodowego. Przyczyna może znajdować się również w układzie zasilania lub sterowania emisją.
+
+![Tabliczka znamionowa lasera ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-nameplate.webp)
+
+Tabliczka znamionowa lasera ADSS FG2000B
+
+#### Diagnostyka elektroniki mocy
+
+Po przeprowadzeniu pomiarów elektrycznych technicy zlokalizowali dwa uszkodzone elementy półprzewodnikowe na płycie ADSS PCB-14002 V2.
+
+Wstępnie zidentyfikowano je jako tranzystory mocy MOSFET IRFP4110.
+
+Uszkodzone komponenty zostały zdemontowane w celu przygotowania naprawy układu zasilania lasera.
+
+![Wewnętrzne komponenty lasera ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-internal-components.webp)
+
+Wewnętrzne komponenty lasera ADSS FG2000B
+
+#### Dodatkowa nieszczelność układu chłodzenia
+
+Podczas szczegółowej kontroli wnętrza urządzenia wykryto również wyciek cieczy chłodzącej w miejscu połączenia przewodu układu wodnego.
+
+Nieszczelny element połączenia wymieniono na nowy, eliminując wyciek podczas pierwszej wizyty serwisowej.
+
+Nie ustalono, czy nieszczelność była bezpośrednią przyczyną uszkodzenia elektroniki mocy.
+
+#### Zakres i czas wykonanych prac
+
+Pierwsza wizyta serwisowa trwała trzy godziny. Przyczynę głównej usterki zlokalizowano w ciągu 30 minut.
+
+Wykonano diagnostykę elektroniki, demontaż uszkodzonych elementów oraz usunięcie nieszczelności chłodzenia.
+
+#### Zakończenie naprawy
+
+Po zgłoszeniu w piątek, 11 grudnia, na części zamienne oczekiwano przez weekend. Naprawę bloku zasilania zakończono 14 grudnia 2026 roku.
+
+Podczas pierwszego wyjazdu 11 grudnia usunięto nieszczelność układu chłodzenia. Pierwszy wyjazd trwał trzy godziny.
+
+#### Serwis laserów diodowych w Katowicach
+
+Laser Tech Service wykonuje diagnostykę i naprawy laserów kosmetycznych bezpośrednio w gabinetach oraz w centrum serwisowym we Wrocławiu.
+
+Naprawa elektroniki na poziomie komponentów może pozwolić uniknąć niepotrzebnej wymiany kompletnego zasilacza lub głowicy laserowej, jeżeli stan techniczny urządzenia umożliwia takie rozwiązanie.
+
+#### Materiały i usługi powiązane
+
+[Diagnostyka lasera diodowego — przyczyny przerw w emisji impulsów](https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/)
+
+[Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/) · [Naprawa układów chłodzenia](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/) · [Naprawa zasilaczy i elektroniki](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)
+
+#### Zdjęcia z diagnostyki i naprawy
+
+![Demontaż bloku zasilania lasera ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-power-supply-removal.webp)
+
+Demontaż bloku zasilania lasera ADSS FG2000B
+
+![Płyta elektroniki mocy lasera ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-power-electronics-board.webp)
+
+Płyta elektroniki mocy lasera ADSS FG2000B
+
+![Płyta ADSS PCB-14002 V2](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-pcb-14002-v2.webp)
+
+Płyta ADSS PCB-14002 V2
+
+![Diagnostyka tranzystorów mocy w laserze ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-mosfet-diagnostics.webp)
+
+Diagnostyka tranzystorów mocy w laserze ADSS FG2000B
+
+![Pomiary elektryczne w laserze ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-electrical-measurements.webp)
+
+Pomiary elektryczne w laserze ADSS FG2000B
+
+![Połączenie przewodu układu chłodzenia ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-cooling-hose-connection.webp)
+
+Połączenie przewodu układu chłodzenia ADSS FG2000B
+
+![Zdemontowane tranzystory mocy ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-removed-mosfets.webp)
+
+Zdemontowane tranzystory mocy ADSS FG2000B
+
+![Komponenty układu chłodzenia lasera ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-cooling-components.webp)
+
+Komponenty układu chłodzenia lasera ADSS FG2000B
+
+#### Koszt naprawy i gwarancja
+
+Koszt naprawy bloku zasilania wyniósł 2 000 zł. Jest to ostateczna cena tej realizacji.
+
+Gwarancja: 6 miesięcy na wykonane prace i 12 miesięcy na części zamienne.
+
+Koszt części zamiennych i dojazdu specjalisty jest rozliczany oddzielnie zgodnie z zasadami LTS.
+
+[Cennik](https://lasertechservice.pl/uslugi/cennik/#ceny) · [Warunki gwarancji](https://lasertechservice.pl/warunki-gwarancji/)
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
+- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
+- [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
+- [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)
+
+#### Powiązane artykuły
+
+- [Laser diodowy przestaje emitować impulsy podczas zabiegu – przyczyny i diagnostyka](https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/)
 
 ### Naprawa lasera diodowego w Zielonej Górze. Wymiana czujnika przepływu wody
 
@@ -27375,6 +27689,161 @@ Adonyss FG2000B · Диодный лазер · Бельско-Бяла
 #### Связанные статьи
 
 - [Хомуты в косметологических лазерах: маленькая деталь, большая причина поломки](https://lasertechservice.pl/ru/blog/homuty-sistema-ohlazhdeniya-lazera/)
+
+### Ремонт диодного лазера ADSS FG2000B в Катовице — диагностика блока питания
+
+Источник HTML: [Ремонт диодного лазера ADSS FG2000B в Катовице — диагностика блока питания](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/), [English](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
+
+> Ремонт блока питания ADSS FG2000B в Катовице завершён 14.12.2026. Стоимость — 2 000 PLN; устранена утечка охлаждения. Гарантия на работы и запчасти.
+
+Автор: Laser Tech Service
+
+Дата публикации: 2026-12-14
+
+Данные реализации: {"country_code": "PL", "service_city": "Katowice", "service_type": "onsite", "status": "repair", "completion_date": "2026-12-14", "service_date": "2026-12-11", "duration_minutes": 180, "duration_basis": "documented", "duration_days": null, "warranty_months": 6, "warranty_status": "confirmed", "price_pln": 2000, "price_basis": "actual", "parts_included": false, "travel_included": false, "brand": "ADSS", "model": "FG2000B", "equipment_type": "Cosmetic diode laser", "duration_label": {"pl": "Czas pierwszego wyjazdu", "ru": "Продолжительность первого выезда", "en": "Initial visit duration"}, "warranty_parts_months": 12, "warranty_display": {"pl": "12 miesięcy", "ru": "12 месяцев", "en": "12 months"}, "price_display": {"pl": "2 000 zł", "ru": "2 000 zł", "en": "2,000 PLN"}}
+
+**Ремонт завершён**
+
+Специалисты Laser Tech Service провели выездную диагностику диодного лазера ADSS FG2000B в косметологическом салоне в Катовице. Аппарат прекращал лазерное излучение после приблизительно 400–600 импульсов. Причина неисправности была установлена за 30 минут.
+
+![Выездная диагностика лазера ADSS FG2000B в салоне в Катовице](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
+
+- Аппарат: ADSS FG2000B · диодный лазер
+
+- Место: Katowice
+
+- Стоимость ремонта: 2 000 zł
+
+- Гарантия: 6 месяцев на работы · 12 месяцев на запчасти
+
+![ADSS FG2000B — общий вид аппарата](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-overview.webp)
+
+ADSS FG2000B — общий вид аппарата
+
+#### Обращение клиента и оперативный выезд
+
+Клиент обратился в сервис в пятницу, 11 декабря 2026 года, около 16:00. Уже в 18:00 специалисты приступили к диагностике непосредственно в салоне.
+
+Время реагирования составило два часа.
+
+![Панель управления лазера ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-control-panel.webp)
+
+Панель управления лазера ADSS FG2000B
+
+#### Симптомы неисправности
+
+Лазер включался и первоначально генерировал импульсы. Однако после 400–600 импульсов манипула переставала излучать лазерный свет и создавать ощутимое тепло.
+
+Такие симптомы не всегда свидетельствуют о неисправности диодного модуля. Причина может находиться в системе питания или управления излучением.
+
+![Заводская табличка лазера ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-nameplate.webp)
+
+Заводская табличка лазера ADSS FG2000B
+
+#### Диагностика силовой электроники
+
+В результате электрических измерений на плате ADSS PCB-14002 V2 были обнаружены два повреждённых силовых полупроводниковых компонента.
+
+Предварительно они идентифицированы как MOSFET-транзисторы IRFP4110.
+
+Неисправные компоненты демонтированы для последующего восстановления системы питания лазера.
+
+![Внутренние компоненты лазера ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-internal-components.webp)
+
+Внутренние компоненты лазера ADSS FG2000B
+
+#### Дополнительная неисправность охлаждения
+
+При детальном осмотре внутренних компонентов аппарата обнаружена утечка охлаждающей жидкости в месте соединения шланга водяного контура.
+
+Негерметичный соединительный элемент заменён на новый. Протекание устранено во время первого выезда.
+
+Прямая причинно-следственная связь между утечкой и повреждением силовой электроники не установлена.
+
+#### Выполненные работы и продолжительность
+
+Первый выезд занял три часа. Причина основной неисправности установлена за 30 минут.
+
+Выполнены диагностика электроники, демонтаж повреждённых компонентов и устранение утечки охлаждающей жидкости.
+
+#### Завершение ремонта
+
+После обращения в пятницу, 11 декабря, запчастей ожидали в течение выходных. Ремонт блока питания завершили 14 декабря 2026 года.
+
+Во время первого выезда 11 декабря устранили негерметичность системы охлаждения. Первый выезд занял три часа.
+
+#### Сервис диодных лазеров в Катовице
+
+Laser Tech Service выполняет выездную диагностику и ремонт косметологических лазеров, а также обслуживание в сервисном центре во Вроцлаве.
+
+Компонентный ремонт электроники может позволить избежать необоснованной замены всего блока питания или манипулы, если техническое состояние оборудования допускает восстановление.
+
+#### Связанные материалы и услуги
+
+[Диагностика диодного лазера — причины прекращения импульсов](https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/)
+
+[Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/) · [Ремонт систем охлаждения](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/) · [Ремонт блоков питания и электроники](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/)
+
+#### Фотографии диагностики и ремонта
+
+![Демонтаж блока питания лазера ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-power-supply-removal.webp)
+
+Демонтаж блока питания лазера ADSS FG2000B
+
+![Плата силовой электроники лазера ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-power-electronics-board.webp)
+
+Плата силовой электроники лазера ADSS FG2000B
+
+![Плата ADSS PCB-14002 V2](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-pcb-14002-v2.webp)
+
+Плата ADSS PCB-14002 V2
+
+![Диагностика силовых транзисторов лазера ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-mosfet-diagnostics.webp)
+
+Диагностика силовых транзисторов лазера ADSS FG2000B
+
+![Электрические измерения лазера ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-electrical-measurements.webp)
+
+Электрические измерения лазера ADSS FG2000B
+
+![Соединение шланга системы охлаждения ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-cooling-hose-connection.webp)
+
+Соединение шланга системы охлаждения ADSS FG2000B
+
+![Демонтированные силовые транзисторы ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-removed-mosfets.webp)
+
+Демонтированные силовые транзисторы ADSS FG2000B
+
+![Компоненты системы охлаждения лазера ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-cooling-components.webp)
+
+Компоненты системы охлаждения лазера ADSS FG2000B
+
+#### Стоимость ремонта и гарантия
+
+Стоимость ремонта блока питания составила 2 000 PLN. Это окончательная цена данной реализации.
+
+Гарантия: 6 месяцев на выполненные работы и 12 месяцев на запасные части.
+
+Запасные части и выезд специалиста оплачиваются отдельно согласно правилам LTS.
+
+[Прайс-лист](https://lasertechservice.pl/ru/uslugi/cennik/#ceny) · [Гарантийные условия](https://lasertechservice.pl/ru/warunki-gwarancji/)
+
+#### Услуги сервиса
+
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
+- [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
+- [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/)
+
+#### Связанные статьи
+
+- [Диодный лазер перестаёт излучать импульсы во время процедуры: причины и диагностика](https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/)
 
 ### Ремонт Lumenis LightSheer DESIRE в Олеснице — утечка жидкости и неисправность системы охлаждения
 
@@ -35732,6 +36201,203 @@ Tak rozumiemy [serwis i diagnostyka laserów CO₂](https://lasertechservice.pl/
 #### Powiązane artykuły
 
 - [Dlaczego mały przewód powoduje duże problemy?](https://lasertechservice.pl/blog/dlaczego-maly-przewod-powoduje-duze-problemy/)
+
+### Laser diodowy przestaje emitować impulsy podczas zabiegu – przyczyny i diagnostyka
+
+Źródło HTML: [Laser diodowy przestaje emitować impulsy podczas zabiegu – przyczyny i diagnostyka](https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/), [English](https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/)
+
+> Dlaczego laser diodowy przestaje emitować impulsy? Diagnostyka zasilacza, tranzystorów MOSFET i chłodzenia na przykładzie zakończonej naprawy ADSS FG2000B.
+
+Autor: Dmitry Zaytsev
+
+Data publikacji: 2026-12-14
+
+Laser diodowy uruchamia się prawidłowo, głowica chłodzi skórę, a ekran nie wskazuje oczywistej awarii. Po pewnym czasie urządzenie przestaje jednak emitować impulsy laserowe.
+
+Dla właściciela gabinetu oznacza to przerwany zabieg, konieczność zmiany terminów wizyt i potencjalną utratę przychodów.
+
+Czy oznacza to konieczność wymiany głowicy? Nie zawsze. Przyczyna może znajdować się w elektronice zasilającej moduł diodowy.
+
+#### Dlaczego laser działa tylko przez kilkaset impulsów?
+
+Usterki występujące dopiero podczas pracy urządzenia mogą być trudniejsze do zlokalizowania niż awarie uniemożliwiające jego uruchomienie.
+
+Niektóre elementy elektroniczne działają prawidłowo przy niewielkim obciążeniu, ale tracą stabilność podczas dłuższej pracy lub po wzroście temperatury.
+
+Do potencjalnych przyczyn należą:
+
+- uszkodzenia tranzystorów mocy;
+
+- niestabilna praca zasilacza;
+
+- problemy ze sterowaniem emisją;
+
+- przegrzewanie elektroniki;
+
+- nieprawidłowe chłodzenie;
+
+- uszkodzenia przewodów i połączeń;
+
+- usterki modułu diodowego.
+
+Sam objaw nie pozwala jednoznacznie określić uszkodzonego podzespołu.
+
+#### Jaką funkcję pełnią tranzystory MOSFET?
+
+Tranzystory MOSFET są elementami półprzewodnikowymi wykorzystywanymi w układach elektroniki mocy.
+
+W zależności od konstrukcji urządzenia mogą uczestniczyć w przełączaniu i regulacji energii elektrycznej dostarczanej do modułu laserowego.
+
+Ich uszkodzenie może powodować niestabilność zasilania, przerwy w emisji lub całkowity brak impulsów.
+
+Wymiana głowicy nie rozwiąże problemu, jeżeli przyczyna znajduje się w zasilającej ją elektronice.
+
+#### Przypadek ADSS FG2000B z Katowic
+
+![Płyta ADSS PCB-14002 V2 podczas diagnostyki zasilania lasera FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-pcb-14002-v2.webp)
+
+Płyta ADSS PCB-14002 V2 podczas diagnostyki zasilania lasera FG2000B
+
+11 grudnia 2026 roku Laser Tech Service otrzymał zgłoszenie dotyczące lasera ADSS FG2000B.
+
+Urządzenie przestawało emitować światło laserowe i wytwarzać odczuwalne ciepło po około 400–600 impulsach.
+
+Klient skontaktował się z serwisem około godziny 16:00. Dwie godziny później technicy rozpoczęli diagnostykę w salonie.
+
+W ciągu 30 minut zlokalizowano uszkodzenie dwóch elementów elektroniki mocy na płycie ADSS PCB-14002 V2.
+
+Komponenty wstępnie zidentyfikowano jako tranzystory MOSFET IRFP4110.
+
+Po pierwszej wizycie, podczas której zdemontowano uszkodzone elementy, przez weekend oczekiwano na części zamienne. Naprawę bloku zasilania zakończono 14 grudnia 2026 roku.
+
+Koszt naprawy wyniósł 2 000 zł. Gwarancja obejmuje 6 miesięcy na wykonane prace i 12 miesięcy na części zamienne.
+
+[realizacji ADSS FG2000B w Katowicach](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
+
+#### Dlaczego kontrolujemy również układ chłodzenia?
+
+![Połączenie przewodu układu chłodzenia ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-cooling-hose-connection.webp)
+
+Połączenie przewodu układu chłodzenia ADSS FG2000B
+
+Laser diodowy jest urządzeniem, w którym elektronika, układ chłodzenia i moduł laserowy współpracują ze sobą.
+
+Podczas diagnostyki ADSS FG2000B technicy wykryli dodatkowo nieszczelność połączenia przewodu wodnego.
+
+Uszkodzony element wymieniono na nowy, eliminując wyciek.
+
+Nawet niewielka nieszczelność może z czasem prowadzić do poważniejszych problemów, w tym zawilgocenia elektroniki lub utraty cieczy chłodzącej.
+
+Nie oznacza to jednak, że każdy wyciek jest przyczyną awarii zasilacza. W opisanym przypadku taki związek nie został potwierdzony.
+
+[naprawie układu chłodzenia](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
+
+#### Czy trzeba wymienić całą głowicę?
+
+Brak emisji laserowej nie jest wystarczającym powodem do zamówienia nowej głowicy.
+
+Przed podjęciem decyzji należy ustalić, czy moduł diodowy otrzymuje prawidłowe zasilanie i sygnały sterujące.
+
+Jeżeli uszkodzenie znajduje się w elektronice mocy, naprawa odpowiedniego układu może być właściwszym rozwiązaniem.
+
+Z kolei w przypadku rzeczywistego uszkodzenia modułu diodowego naprawa zasilacza nie przywróci emisji.
+
+Decyzja powinna wynikać z pomiarów, a nie wyłącznie z obserwowanych objawów.
+
+[naprawie głowic i manipulatorów](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+
+#### Naprawa komponentowa czy wymiana całego zasilacza?
+
+Naprawa komponentowa może ograniczyć koszt części i pozwolić zachować oryginalny podzespół.
+
+Koszt naprawy bloku zasilania wynosi 1 500–2 000 zł, zależnie od rodzaju usterki.
+
+Nie każdy zasilacz kwalifikuje się jednak do takiej naprawy.
+
+Rozległe uszkodzenia płyty, niedostępność części, wcześniejsze nieprawidłowe naprawy lub brak możliwości bezpiecznej weryfikacji mogą przemawiać za wymianą całego modułu.
+
+Laser Tech Service ocenia opłacalność każdego rozwiązania indywidualnie.
+
+Celem nie jest naprawa za wszelką cenę, lecz przywrócenie sprawności urządzenia w sposób technicznie uzasadniony.
+
+#### Ile trwa diagnostyka i naprawa?
+
+W przypadku ADSS FG2000B z Katowic:
+
+- czas reakcji: 2 godziny;
+
+- lokalizacja głównej usterki: 30 minut;
+
+- pierwsza wizyta: 3 godziny.
+
+Termin zakończenia naprawy zależy również od dostępności części.
+
+W opisanym przypadku zgłoszenie wpłynęło w piątek po południu. Po oczekiwaniu na części w weekend naprawę zakończono w poniedziałek, 14 grudnia 2026 roku.
+
+#### Co zrobić, gdy laser przestaje emitować impulsy?
+
+Należy przerwać wykonywanie zabiegów, zanotować objawy i skontaktować się z serwisem.
+
+Warto przekazać technikowi model urządzenia, informacje o komunikatach błędów oraz okolicznościach, w których pojawia się problem.
+
+Nie należy zwiększać parametrów zabiegowych w celu kompensowania braku emisji ani samodzielnie ingerować w elektronikę wysokiej mocy.
+
+[katalogu kodów błędów](https://lasertechservice.pl/kody-bledow/)
+
+#### Profesjonalna diagnostyka laserów diodowych
+
+Laser Tech Service wykonuje diagnostykę i naprawy elektroniki, głowic oraz układów chłodzenia laserów kosmetycznych.
+
+Obsługujemy gabinety kosmetyczne w Katowicach, na Śląsku oraz w innych regionach Polski.
+
+Możliwość naprawy konkretnego modelu ustalamy na podstawie zgłoszenia i stanu technicznego urządzenia.
+
+[diagnostyce laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
+
+CTA: Twój laser przestaje emitować impulsy podczas zabiegu? Skontaktuj się z Laser Tech Service i umów diagnostykę.
+
+#### Najczęstsze pytania
+
+##### Dlaczego laser diodowy przestaje emitować impulsy podczas zabiegu?
+
+Przyczyną może być usterka elektroniki mocy, zasilacza, układu sterowania, chłodzenia, przewodów lub modułu diodowego. Dokładną przyczynę ustala się podczas diagnostyki technicznej.
+
+##### Czy brak emisji oznacza uszkodzenie diod?
+
+Nie. Sprawny moduł diodowy również nie będzie emitował impulsów, jeżeli nie otrzyma prawidłowego zasilania lub sygnałów sterujących.
+
+##### Czy można naprawić zasilacz bez wymiany całego modułu?
+
+W niektórych przypadkach możliwa jest wymiana uszkodzonych komponentów. Zależy to od stanu płyty, dostępności części i możliwości weryfikacji naprawy.
+
+##### Czy wyciek chłodziwa jest niebezpieczny?
+
+Tak. Może powodować utratę cieczy chłodzącej i zawilgocenie elektroniki. Wymaga kontroli oraz usunięcia nieszczelności.
+
+##### Ile trwa diagnostyka lasera ADSS?
+
+W opisanym przypadku FG2000B główną usterkę zlokalizowano w 30 minut. Czas diagnostyki innych urządzeń zależy od rodzaju awarii.
+
+##### Czy Laser Tech Service dojeżdża do salonów w Katowicach?
+
+Tak. Laser Tech Service wykonuje wyjazdową diagnostykę i naprawy laserów kosmetycznych w Katowicach oraz innych regionach Polski.
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
+- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
+- [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+- [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
+
+#### Powiązane realizacje
+
+- [Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
 
 ### Laser nie działa? Czasami winny jest mały czujnik, a nie drogi moduł laserowy
 
@@ -44328,6 +44994,203 @@ Phone and WhatsApp: [+48 790 402 597](tel:+48790402597)
 #### Related repairs
 
 - [Diode Laser Repair in Zielona Góra. Water Flow Sensor Replacement](https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/)
+
+### Diode laser stops emitting pulses during treatment: causes and diagnostics
+
+HTML source: [Diode laser stops emitting pulses during treatment: causes and diagnostics](https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/), [Русский](https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/)
+
+> Why does a diode laser stop emitting pulses? Power electronics, MOSFET and cooling diagnostics from the completed ADSS FG2000B repair.
+
+Author: Dmitry Zaytsev
+
+Publication date: 2026-12-14
+
+A diode laser starts normally, the handpiece cools the skin and the display shows no obvious malfunction. However, after operating for some time, the device stops generating laser pulses.
+
+For a salon owner, this can mean interrupted treatments, rescheduled appointments and potential lost revenue.
+
+Does this mean the handpiece must be replaced? Not necessarily. The fault may originate in the electronics powering the diode module.
+
+#### Why does a laser stop working after several hundred pulses?
+
+Faults that appear under operating conditions can be more difficult to diagnose than failures that prevent the device from starting.
+
+Some electronic components may operate normally under light loads but become unstable during prolonged operation or at elevated temperatures.
+
+Potential causes include:
+
+- damaged power transistors;
+
+- unstable power supply operation;
+
+- emission control circuitry faults;
+
+- overheating electronics;
+
+- inadequate cooling;
+
+- damaged cables or connections;
+
+- diode module failure.
+
+Symptoms alone cannot reliably identify the defective component.
+
+#### What do MOSFET transistors do?
+
+MOSFETs are semiconductor transistors used in power electronics.
+
+Depending on the device design, they may participate in switching and regulating electrical energy supplied to the laser module.
+
+Their failure may result in unstable power delivery, interrupted emission or complete loss of laser pulses.
+
+Replacing the handpiece will not resolve a fault originating in the electronics supplying it.
+
+#### ADSS FG2000B case in Katowice
+
+![ADSS PCB-14002 V2 circuit board](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-pcb-14002-v2.webp)
+
+ADSS PCB-14002 V2 circuit board
+
+On 11 December 2026, Laser Tech Service received a service request concerning an ADSS FG2000B diode laser.
+
+After approximately 400–600 pulses, the handpiece stopped emitting laser light and producing perceptible heat.
+
+The customer contacted the service team at approximately 4 PM. Two hours later, technicians started diagnostics at the salon.
+
+Within 30 minutes, two defective power electronic components were identified on the ADSS PCB-14002 V2 circuit board.
+
+The components were preliminarily identified as IRFP4110 power MOSFETs.
+
+After the initial visit, during which the damaged components were removed, replacement parts were awaited over the weekend. The power supply repair was completed on 14 December 2026.
+
+The repair cost was 2,000 PLN. The warranty covers 6 months on repair work and 12 months on replacement parts.
+
+[ADSS FG2000B case in Katowice](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
+
+#### Why should the cooling system also be inspected?
+
+![ADSS FG2000B cooling hose connection](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-cooling-hose-connection.webp)
+
+ADSS FG2000B cooling hose connection
+
+A diode laser relies on the combined operation of its electronics, cooling system and laser module.
+
+During diagnostics of the ADSS FG2000B, technicians also discovered coolant leakage at a hose connection.
+
+The leaking component was replaced, eliminating the leak.
+
+Even a small leak can eventually cause coolant loss or expose electronic components to moisture.
+
+However, no direct causal relationship between the leak and the power electronics failure was established in this particular case.
+
+[cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
+
+#### Does the complete handpiece need to be replaced?
+
+Loss of laser emission alone is not sufficient reason to purchase a replacement handpiece.
+
+Diagnostics should establish whether the diode module receives the required power and control signals.
+
+If the fault originates in the power electronics, repairing the affected circuit may be more appropriate.
+
+Conversely, repairing the power supply will not restore emission if the diode module itself is defective.
+
+The decision should be based on professional diagnostic findings, rather than symptoms alone.
+
+[handpiece repair](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+
+#### Component-level repair or complete power supply replacement?
+
+Component-level repair may reduce spare parts costs and preserve the original assembly.
+
+Power supply repairs cost PLN 1,500–2,000 depending on the fault.
+
+However, not every power supply is suitable for this type of repair.
+
+Extensive circuit board damage, unavailable components, previous improper repairs or the inability to verify safe operation may make complete replacement more appropriate.
+
+Laser Tech Service evaluates each repair option individually.
+
+The objective is technically justified restoration of equipment functionality, rather than repair at any cost.
+
+#### How long do diagnostics and repair take?
+
+In the ADSS FG2000B case in Katowice:
+
+- response time: 2 hours;
+
+- primary fault identification: 30 minutes;
+
+- initial service visit: 3 hours.
+
+The overall repair timeframe also depends on spare parts availability.
+
+In this case, the request arrived on Friday afternoon. After parts were awaited over the weekend, the repair was completed on Monday, 14 December 2026.
+
+#### What should you do when a laser stops emitting pulses?
+
+Stop performing treatments, record the malfunction symptoms and contact a professional service provider.
+
+Provide the equipment model, any displayed error messages and the conditions under which the fault occurs.
+
+Do not increase treatment parameters to compensate for missing emission or attempt to repair power electronics without appropriate qualifications.
+
+[error code directory](https://lasertechservice.pl/en/error-codes/)
+
+#### Professional diode laser diagnostics
+
+Laser Tech Service provides diagnostics and repair of cosmetic laser electronics, handpieces and cooling systems.
+
+The company serves beauty salons in Katowice, the Silesian region and other regions of Poland.
+
+Repair availability for a particular model is assessed individually.
+
+[diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
+
+CTA: Does your laser stop emitting pulses during treatment? Contact Laser Tech Service to arrange professional diagnostics.
+
+#### Frequently asked questions
+
+##### Why does a diode laser stop emitting pulses during treatment?
+
+Potential causes include power electronics, power supply, control circuitry, cooling, wiring or diode module faults. Professional diagnostics are required to identify the cause.
+
+##### Does loss of emission mean the laser diodes are defective?
+
+No. A functional diode module cannot generate pulses without appropriate power and control signals.
+
+##### Can a laser power supply be repaired without replacing the entire unit?
+
+Component-level repair is possible in some cases, depending on board condition, parts availability and the ability to verify the repair.
+
+##### Is coolant leakage dangerous?
+
+Yes. It may cause coolant loss or expose electronics to moisture. The leak should be investigated and eliminated.
+
+##### How long do ADSS laser diagnostics take?
+
+In the documented FG2000B case, the primary fault was identified within 30 minutes. Other faults may require different diagnostic times.
+
+##### Does Laser Tech Service provide on-site repairs in Katowice?
+
+Yes. Laser Tech Service provides on-site diagnostics and repair of cosmetic lasers in Katowice and other regions of Poland.
+
+#### Service offerings
+
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
+- [Service pricing](https://lasertechservice.pl/en/pricing/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
+- [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+- [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
+
+#### Related repairs
+
+- [ADSS FG2000B diode laser repair in Katowice: power supply diagnostics](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
 
 ### Why Is Regular Water Filter Replacement Important in Diode Lasers?
 
@@ -53797,6 +54660,203 @@ CO₂-аппарат в студии медицинской эстетики п�
 #### Связанные статьи
 
 - [Почему маленький кабель создаёт большие проблемы](https://lasertechservice.pl/ru/blog/pochemu-malenkiy-kabel-sozdayot-bolshie-problemy/)
+
+### Диодный лазер перестаёт излучать импульсы во время процедуры: причины и диагностика
+
+Источник HTML: [Диодный лазер перестаёт излучать импульсы во время процедуры: причины и диагностика](https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/), [English](https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/)
+
+> Почему диодный лазер перестаёт излучать? Диагностика блока питания, MOSFET и охлаждения на примере завершённого ремонта ADSS FG2000B.
+
+Автор: Дмитрий Зайцев
+
+Дата публикации: 2026-12-14
+
+Диодный лазер нормально включается, манипула охлаждает кожу, а на дисплее нет очевидных признаков неисправности. Однако спустя некоторое время аппарат перестаёт генерировать лазерные импульсы.
+
+Для владельца салона это означает прерванную процедуру, перенос записей и потенциальную потерю дохода.
+
+Означает ли это необходимость замены манипулы? Не всегда. Причина может находиться в электронике питания диодного модуля.
+
+#### Почему лазер работает только несколько сотен импульсов?
+
+Неисправности, возникающие под нагрузкой, могут быть сложнее для диагностики, чем полное отсутствие запуска аппарата.
+
+Некоторые электронные компоненты сохраняют работоспособность при небольшой нагрузке, но теряют стабильность при продолжительной работе или повышении температуры.
+
+Возможные причины:
+
+- повреждение силовых транзисторов;
+
+- нестабильная работа блока питания;
+
+- неисправности управления излучением;
+
+- перегрев электроники;
+
+- недостаточное охлаждение;
+
+- повреждение проводов и соединений;
+
+- неисправность диодного модуля.
+
+По одному симптому невозможно точно определить неисправный компонент.
+
+#### Какую функцию выполняют MOSFET?
+
+MOSFET — полупроводниковые транзисторы, используемые в силовой электронике.
+
+В зависимости от конструкции аппарата они могут участвовать в коммутации и регулировании электрической энергии, поступающей к лазерному модулю.
+
+Их повреждение может вызывать нестабильное питание, прерывание излучения или полное отсутствие лазерных импульсов.
+
+Замена манипулы не устранит неисправность, если причина находится в питающей её электронике.
+
+#### Реальный случай ADSS FG2000B в Катовице
+
+![Плата ADSS PCB-14002 V2](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-pcb-14002-v2.webp)
+
+Плата ADSS PCB-14002 V2
+
+11 декабря 2026 года Laser Tech Service получил заявку на диагностику диодного лазера ADSS FG2000B.
+
+После приблизительно 400–600 импульсов манипула переставала излучать лазерный свет и создавать ощутимое тепло.
+
+Клиент обратился около 16:00. Через два часа специалисты начали диагностику непосредственно в салоне.
+
+За 30 минут обнаружены два повреждённых силовых компонента на плате ADSS PCB-14002 V2.
+
+Предварительно компоненты определены как MOSFET-транзисторы IRFP4110.
+
+После первого выезда, во время которого повреждённые компоненты демонтировали, запчастей ожидали в течение выходных. Ремонт блока питания завершили 14 декабря 2026 года.
+
+Стоимость ремонта составила 2 000 PLN. Гарантия: 6 месяцев на работы и 12 месяцев на запасные части.
+
+[реализации ADSS FG2000B в Катовице](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)
+
+#### Почему необходимо проверять систему охлаждения?
+
+![Соединение шланга системы охлаждения ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-cooling-hose-connection.webp)
+
+Соединение шланга системы охлаждения ADSS FG2000B
+
+Электроника, система охлаждения и лазерный модуль работают совместно.
+
+При диагностике ADSS FG2000B специалисты дополнительно обнаружили утечку охлаждающей жидкости в месте соединения шланга.
+
+Негерметичный элемент заменили, устранив протекание.
+
+Даже небольшая утечка со временем может привести к потере охлаждающей жидкости или попаданию влаги на электронные компоненты.
+
+Однако в данном случае не установлено, что именно утечка стала причиной повреждения силовой электроники.
+
+[ремонте системы охлаждения](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
+
+#### Нужно ли менять всю манипулу?
+
+Отсутствие лазерного излучения само по себе не является достаточным основанием для покупки новой манипулы.
+
+Необходимо определить, получает ли диодный модуль необходимое питание и управляющие сигналы.
+
+Если неисправна силовая электроника, ремонт соответствующего узла может оказаться более рациональным решением.
+
+Если же повреждён сам диодный модуль, восстановление блока питания не вернёт лазерное излучение.
+
+Решение должно приниматься на основании результатов профессиональной диагностики.
+
+[ремонте манипулы](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+
+#### Компонентный ремонт или замена блока питания?
+
+Компонентный ремонт может снизить стоимость запчастей и сохранить оригинальный узел оборудования.
+
+Стоимость ремонта блока питания составляет 1 500–2 000 PLN в зависимости от неисправности.
+
+Однако не каждый блок питания целесообразно восстанавливать.
+
+Обширные повреждения платы, отсутствие компонентов, последствия предыдущих ремонтов или невозможность безопасной проверки могут сделать замену всего блока более рациональной.
+
+Laser Tech Service оценивает целесообразность каждого решения индивидуально.
+
+Главная задача — не ремонт любой ценой, а технически обоснованное восстановление работоспособности оборудования.
+
+#### Сколько времени занимает ремонт?
+
+В случае ADSS FG2000B в Катовице:
+
+- время реагирования — 2 часа;
+
+- установление причины — 30 минут;
+
+- первый выезд — 3 часа.
+
+Общий срок восстановления зависит также от доступности запчастей.
+
+В этом случае обращение поступило в пятницу после полудня. После ожидания запчастей в выходные ремонт завершили в понедельник, 14 декабря 2026 года.
+
+#### Что делать, если лазер перестал генерировать импульсы?
+
+Следует прекратить выполнение процедур, зафиксировать симптомы неисправности и обратиться в сервис.
+
+Полезно сообщить модель аппарата, наличие сообщений об ошибках и условия, при которых возникает проблема.
+
+Не следует увеличивать параметры процедуры для компенсации отсутствия излучения или самостоятельно вмешиваться в силовую электронику.
+
+[каталогу кодов ошибок](https://lasertechservice.pl/ru/kody-oshibok/)
+
+#### Профессиональная диагностика диодных лазеров
+
+Laser Tech Service выполняет диагностику и ремонт электроники, манипул и систем охлаждения косметологических лазеров.
+
+Специалисты обслуживают салоны в Катовице, Силезии и других регионах Польши.
+
+Возможность ремонта конкретной модели определяется индивидуально.
+
+[диагностике диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
+
+CTA: Ваш лазер перестаёт излучать импульсы во время процедуры? Обратитесь в Laser Tech Service для диагностики.
+
+#### Частые вопросы
+
+##### Почему диодный лазер перестаёт излучать импульсы во время процедуры?
+
+Причина может находиться в силовой электронике, блоке питания, системе управления, охлаждении, проводах или диодном модуле. Точная причина устанавливается при диагностике.
+
+##### Означает ли отсутствие излучения неисправность диодов?
+
+Нет. Исправный диодный модуль также не будет генерировать импульсы без необходимого питания и управления.
+
+##### Можно ли отремонтировать блок питания без полной замены?
+
+В некоторых случаях возможна замена повреждённых компонентов. Это зависит от состояния платы, доступности деталей и возможности проверки ремонта.
+
+##### Опасна ли утечка охлаждающей жидкости?
+
+Да. Она может привести к потере жидкости и попаданию влаги на электронику. Необходимо устранить негерметичность.
+
+##### Сколько длится диагностика лазера ADSS?
+
+В описанном случае FG2000B причина была установлена за 30 минут. Продолжительность диагностики других аппаратов зависит от неисправности.
+
+##### Выезжает ли Laser Tech Service в салоны Катовице?
+
+Да. Компания выполняет выездную диагностику и ремонт косметологических лазеров в Катовице и других регионах Польши.
+
+#### Услуги сервиса
+
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
+- [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+- [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
+
+#### Связанные работы
+
+- [Ремонт диодного лазера ADSS FG2000B в Катовице — диагностика блока питания](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)
 
 ### Фильтр охлаждения диодного лазера. Почему его необходимо своевременно менять?
 
@@ -87938,6 +88998,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Polski: Kupujesz używany laser kosmetyczny? Sprawdź, ile może kosztować pozorna oszczędność](https://lasertechservice.pl/blog/kontrola-uzywanego-lasera-przed-zakupem/) — [Русский](https://lasertechservice.pl/ru/blog/proverka-bu-lazera-pered-pokupkoy/) — [English](https://lasertechservice.pl/en/blog/used-aesthetic-laser-pre-purchase-inspection/)
 - [Polski: Ile kosztuje przestój lasera kosmetycznego? Kiedy serwis z dojazdem jest bardziej opłacalny?](https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/) — [Русский](https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/) — [English](https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/)
 - [Polski: Laser CO₂ nie reaguje na pedał? Objaw to jeszcze nie diagnoza](https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/) — [Русский](https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/) — [English](https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/)
+- [Polski: Laser diodowy przestaje emitować impulsy podczas zabiegu – przyczyny i diagnostyka](https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/) — [Русский](https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/) — [English](https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/)
 - [Polski: Laser nie działa? Czasami winny jest mały czujnik, a nie drogi moduł laserowy](https://lasertechservice.pl/blog/laser-nie-dziala-czujnik-przeplywu-wody/) — [Русский](https://lasertechservice.pl/ru/blog/lazer-ne-zapuskaetsya-datchik-potoka-vody/) — [English](https://lasertechservice.pl/en/blog/diode-laser-not-starting-water-flow-sensor/)
 - [Polski: Laser nie pracował przez rok? Dlaczego długi przestój może doprowadzić do kosztownej naprawy układu chłodzenia](https://lasertechservice.pl/blog/laser-po-roku-przestoju-uklad-chlodzenia/) — [Русский](https://lasertechservice.pl/ru/blog/lazer-posle-goda-prostoya-sistema-ohlazhdeniya/) — [English](https://lasertechservice.pl/en/blog/laser-unused-for-a-year-cooling-system/)
 - [Polski: Laser Tech Service z nagrodą Złota Firma 2026](https://lasertechservice.pl/blog/laser-tech-service-zlota-firma-2026/) — [Русский](https://lasertechservice.pl/ru/blog/laser-tech-service-zlota-firma-2026/) — [English](https://lasertechservice.pl/en/blog/laser-tech-service-zlota-firma-2026/)
@@ -87984,6 +89045,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Polski: Naprawa układu chłodzenia Lumenis LightSheer DESIRE – wymiana przewodów i przywrócenie cyrkulacji](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/) — [English](https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/)
 - [Polski: Naprawa głowicy lasera diodowego 1200 W w Poznaniu](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/) — [English](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
 - [Polski: Naprawa płyty głównej i głowicy IPL E-Light 10 we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/)
+- [Polski: Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/) — [English](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
 - [Polski: Naprawa lasera diodowego w Zielonej Górze. Wymiana czujnika przepływu wody](https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/) — [English](https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/)
 - [Polski: Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
 - [Polski: Naprawa Lumenis LightSheer DESIRE w Oleśnicy – wyciek płynu i awaria układu chłodzenia](https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/) — [English](https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/)

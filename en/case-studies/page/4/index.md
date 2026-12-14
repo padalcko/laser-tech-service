@@ -16,6 +16,34 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![Electrical diagnostics of a dismantled Beauty Planet 3D Contour handpiece at Laser Tech Service](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/beauty-planet-3d-contour-naprawa-przewodu-wroclaw.webp)
+
+On-site serviceRepair completed
+
+Beauty Planet 3D Contour · Wrocław, Poland
+
+### [Beauty Planet 3D Contour — handpiece cable repair](https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/)
+
+No vacuum in a Beauty Planet 3D Contour handpiece at Tiamo studio in Wrocław. Diagnostics, damaged power cable replacement and vacuum testing.
+
+Publication date
+
+30.09.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+1 500 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![A team member beside a 3000 NAIN with its side cover removed](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-3000-nain-laser-tech-service-karta.webp)
 
 ServiceRepair completed
@@ -346,6 +374,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [Beauty Planet 3D Contour — handpiece power cable replacement in Wrocław](https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/)
 - [3000 NAIN — power supply diagnostics and repair](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)
 - [Beauty Planet 3D Contour repair — vacuum and RF](https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/)
 - [ESTELASE POWER P-808L maintenance — filter and water replacement](https://lasertechservice.pl/en/case-studies/estelase-power-p808l-maintenance/)

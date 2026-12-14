@@ -16,6 +16,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Выездная диагностика ADSS FG2000B в Катовице](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
+
+Выездной сервисРемонт завершён
+
+ADSS FG2000B · Katowice, Польша
+
+### [Ремонт диодного лазера ADSS FG2000B в Катовице](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)
+
+Специалисты Laser Tech Service провели выездную диагностику диодного лазера ADSS FG2000B в косметологическом салоне в Катовице. Аппарат прекращал лазерное излучение после приблизительно 400–600 импульсов. Причина неисправности была установлена за 30 минут.
+
+Дата завершения
+
+14.12.2026
+
+Продолжительность первого выезда
+
+3 часа
+
+Гарантия
+
+12 месяцев
+
+Стоимость работ
+
+2 000 zł
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Внутренние компоненты косметологического аппарата при оценке состояния](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 
 Выездной сервисОтказ от ремонта
@@ -54,7 +82,7 @@
 
 Замена сгоревшего диодного модуля в манипуле лазера для эпиляции. Ремонт выполнен за один день в сервисном центре Laser Tech Service.
 
-Дата выполнения
+Дата завершения
 
 10.12.2026
 
@@ -82,7 +110,7 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 
 Ремонт двух диодных лазеров во Вроцлаве за один день. Засорение фильтров, отсутствие потока воды и замена неисправной помпы.
 
-Дата выполнения
+Дата завершения
 
 10.12.2026
 
@@ -110,7 +138,7 @@ Very Beauty LUMENIX PRO P-808 · Вроцлав, Польша
 
 Ремонт диодного лазера LUMENIX PRO Very Beauty во Вроцлаве. Замена датчика потока воды и фильтров системы охлаждения.
 
-Дата выполнения
+Дата завершения
 
 08.12.2026
 
@@ -166,7 +194,7 @@ ALIS TECH LUMOS · Млада-Болеслав, Чехия
 
 Плановое гарантийное обслуживание лазера LUMOS после шести месяцев эксплуатации. Замена фильтра и охлаждающей жидкости.
 
-Дата выполнения
+Дата завершения
 
 05.12.2026
 
@@ -178,7 +206,7 @@ ALIS TECH LUMOS · Млада-Болеслав, Чехия
 
 3 месяца
 
-Стоимость работ
+Расчётная стоимость работ
 
 0 PLN*
 
@@ -234,7 +262,7 @@ NBio NBio B Class · Вроцлав, Польша
 
 3 месяца
 
-Стоимость работ
+Расчётная стоимость работ
 
 1 000 PLN*
 
@@ -324,34 +352,6 @@ LONGER · Вроцлав, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
-![Сервис лазера Primelase во Вроцлаве](https://lasertechservice.pl/img/realizacje/primelase-hr-excellence/primelase-laser-service-wroclaw.webp)
-
-СервисРемонт завершён
-
-Primelase HR Excellence · Вроцлав, Польша
-
-### [Primelase HR Excellence — ремонт вентилятора](https://lasertechservice.pl/ru/realizacje/remont-ventilyatora-primelase-hr-excellence-wroclaw/)
-
-Замена подшипника вентилятора Primelase HR Excellence, очистка радиатора и полное техническое обслуживание лазера во Вроцлаве.
-
-Дата публикации
-
-25.11.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-6 месяцев
-
-Расчётная стоимость работ
-
-1 300 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-ventilyatora-primelase-hr-excellence-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
 ## Частые вопросы
 
 ### Сколько стоит ремонт косметологического лазера?
@@ -398,6 +398,7 @@ Primelase HR Excellence · Вроцлав, Польша
 
 ## Связанные работы
 
+- [Ремонт диодного лазера ADSS FG2000B в Катовице — диагностика блока питания](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)
 - [Технический осмотр косметологического аппарата — почему мы отказались от ремонта?](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
 - [Замена сгоревшего диодного модуля в манипуле лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
 - [Ремонт двух диодных лазеров ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
@@ -409,4 +410,3 @@ Primelase HR Excellence · Вроцлав, Польша
 - [Ремонт платы управления и манипулы IPL E-Light 10 во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/)
 - [Ремонт манипулы диодного лазера 1200 Вт в Познани](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)
 - [Калибровка лазерного гравера LONGER для резки и гравировки](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/)
-- [Ремонт вентилятора Primelase HR Excellence и замена подшипника во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ventilyatora-primelase-hr-excellence-wroclaw/)

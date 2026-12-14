@@ -10,6 +10,12 @@ Other language version: [Polski](https://lasertechservice.pl/blog/), [Русск
 
 Practical knowledge about servicing, diagnostics, repairs and operation of laser and aesthetic equipment.
 
+Laser diagnostics14.12.2026
+
+## [Diode laser — pulse emission stops during treatment](https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/)
+
+A diode laser starts normally, the handpiece cools the skin and the display shows no obvious malfunction. However, after operating for some time, the device stops generating laser pulses.
+
 Diode modules and handpieces14.12.2026
 
 ## [Laser Handpiece Repair: Cost and Value](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
@@ -372,6 +378,7 @@ Warranty, work documentation, service history, prompt on-site visits and respons
 
 ## Related articles
 
+- [Diode laser stops emitting pulses during treatment: causes and diagnostics](https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/)
 - [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
 - [Aesthetic laser technical inspection: when should equipment be taken out of operation?](https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/)
 - [Choosing a diode laser handpiece module: compatibility and post-replacement assessment](https://lasertechservice.pl/en/blog/choosing-compatible-diode-laser-handpiece-module/)

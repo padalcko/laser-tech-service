@@ -151,6 +151,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/blog/laser-diodowy-przestaje-emitowac-impulsy/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /blog/laser-nie-dziala-czujnik-przeplywu-wody/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -401,6 +406,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/blog/diode-laser-not-starting-water-flow-sensor/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/en/blog/diode-laser-stops-emitting-pulses/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /en/blog/diode-laser-water-filter-replacement/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -640,6 +650,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/en/case-studies/adss-fg2000b-laser-repair-katowice/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /en/case-studies/aesthetic-equipment-inspection-repair-declined/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -1061,6 +1076,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/realizacje/naprawa-lasera-adss-fg2000b-katowice/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /realizacje/naprawa-lasera-diodowego-zielona-gora/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -1310,6 +1330,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /ru/blog/filtr-ohlazhdeniya-diodnogo-lasera/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -1730,6 +1755,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/ru/realizacje/remont-lazera-adss-fg2000b-katowice/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/index.md
   Content-Type: text/markdown; charset=utf-8

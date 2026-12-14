@@ -241,6 +241,14 @@
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/" />
   </url>
   <url>
+    <loc>https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/" />
+  </url>
+  <url>
     <loc>https://lasertechservice.pl/blog/laser-nie-dziala-czujnik-przeplywu-wody/</loc>
     <lastmod>2026-11-20</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/laser-nie-dziala-czujnik-przeplywu-wody/" />
@@ -641,6 +649,14 @@
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/laser-nie-dziala-czujnik-przeplywu-wody/" />
   </url>
   <url>
+    <loc>https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/" />
+  </url>
+  <url>
     <loc>https://lasertechservice.pl/en/blog/diode-laser-water-filter-replacement/</loc>
     <lastmod>2026-10-28</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/filtr-wody-laser-diodowy-kiedy-wymieniac/" />
@@ -994,7 +1010,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/" />
@@ -1023,6 +1039,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/</loc>
@@ -1322,7 +1346,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/2/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/2/" />
@@ -1330,7 +1354,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/3/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/3/" />
@@ -1338,7 +1362,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/4/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/4/" />
@@ -1618,7 +1642,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/" />
@@ -1695,6 +1719,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/</loc>
@@ -1794,7 +1826,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/2/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/2/" />
@@ -1802,7 +1834,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/3/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/3/" />
@@ -1810,7 +1842,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/4/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/4/" />
@@ -2095,6 +2127,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/blog/filtr-ohlazhdeniya-diodnogo-lasera/</loc>
@@ -2554,7 +2594,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/" />
@@ -2658,7 +2698,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/2/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/2/" />
@@ -2666,7 +2706,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/3/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/3/" />
@@ -2674,7 +2714,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/4/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/4/" />
@@ -2767,6 +2807,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/</loc>

@@ -122,7 +122,7 @@ ESTETECH / ARAGON PLUS · Wrocław, Polska
 
 **Rezultat:** Naprawy zakończono 10.12.2026 w ciągu jednego dnia; wymieniono niesprawną pompę jednego aparatu.
 
-Data realizacji
+Data zakończenia
 
 10.12.2026
 

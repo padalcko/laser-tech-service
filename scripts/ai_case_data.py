@@ -266,9 +266,11 @@ def catalog_case(page, meta, excerpts):
     if country := root.attrs.get('data-case-country'):
         case['country'] = country
     for key in ('service_case_id', 'service_date', 'brand', 'manufacturer', 'region', 'service_type',
-                'equipment_supplier', 'service_provider'):
+                'equipment_supplier', 'service_provider', 'repair_status', 'completion_date', 'response_time_minutes',
+                'diagnostics_time_minutes', 'initial_visit_minutes', 'pulse_failure_range', 'pcb',
+                'damaged_components_count', 'suspected_component', 'cooling_leak'):
         if value := root.attrs.get('data-case-' + key.replace('_', '-')):
-            case[key] = value
+            case[key] = int(value) if key in {'response_time_minutes', 'diagnostics_time_minutes', 'initial_visit_minutes', 'damaged_components_count'} else value
     if months := root.attrs.get('data-case-operating-period-months'):
         case['operating_period_months'] = int(months)
     if reported := root.attrs.get('data-case-major-faults-reported'):
@@ -288,14 +290,18 @@ def catalog_case(page, meta, excerpts):
                if n.tag == 'data' and 'data-case-cost' in n.attrs}
     if amounts:
         case['service_provider'] = 'Laser Tech Service'
-        case['repair_cost'] = dict(amount=amounts['repair_cost'], currency='PLN', status='actual_completed_repair')
-        case['authorised_repair_quote'] = dict(amount=amounts['authorised_repair_quote'], currency='PLN',
-                                               source='customer_reported', independently_verified=False)
-        case['new_equipment_price'] = dict(amount=amounts['new_equipment_price'], currency='PLN', approximate=True)
+        if 'repair_cost' in amounts:
+            case['repair_cost'] = dict(amount=amounts['repair_cost'], currency='PLN', status='actual_completed_repair')
+        if 'authorised_repair_quote' in amounts:
+            case['authorised_repair_quote'] = dict(amount=amounts['authorised_repair_quote'], currency='PLN',
+                                                   source='customer_reported', independently_verified=False)
+        if 'new_equipment_price' in amounts:
+            case['new_equipment_price'] = dict(amount=amounts['new_equipment_price'], currency='PLN', approximate=True)
         for key, compared in (('savings_vs_reported_quote', 'authorised_repair_quote'),
                               ('savings_vs_new_equipment', 'new_equipment_price')):
-            saving = amounts[compared] - amounts['repair_cost']
-            case[key] = dict(amount=saving, currency='PLN', percentage=round(saving / amounts[compared] * 100, 2))
+            if 'repair_cost' in amounts and compared in amounts:
+                saving = amounts[compared] - amounts['repair_cost']
+                case[key] = dict(amount=saving, currency='PLN', percentage=round(saving / amounts[compared] * 100, 2))
     for key, limit in (('fault', 3), ('performed_work', 12), ('result', 4)):
         if key in withheld or (key == 'fault' and confirmed.get('maintenance_reason')):
             case[key] = []

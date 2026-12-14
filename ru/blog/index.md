@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Диагностика лазеров14.12.2026
+
+## [Диодный лазер — прекращение импульсов во время процедуры](https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/)
+
+Диодный лазер нормально включается, манипула охлаждает кожу, а на дисплее нет очевидных признаков неисправности. Однако спустя некоторое время аппарат перестаёт генерировать лазерные импульсы.
+
 Диодные модули и манипулы14.12.2026
 
 ## [Ремонт манипулы лазера: цена и целесообразность](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
@@ -372,6 +378,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Диодный лазер перестаёт излучать импульсы во время процедуры: причины и диагностика](https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/)
 - [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
 - [Технический осмотр косметологического лазера — когда необходимо прекратить эксплуатацию?](https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/)
 - [Как подобрать диодный модуль для манипулы лазера? Совместимость и контроль после замены](https://lasertechservice.pl/ru/blog/podbor-diodnogo-modulya-dlya-manipuly-lazera/)

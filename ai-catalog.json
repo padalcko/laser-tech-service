@@ -1784,6 +1784,38 @@
       ]
     },
     {
+      "id": "article:blog:laser-diodowy-przestaje-emitowac-impulsy",
+      "title": "Laser diodowy przestaje emitować impulsy podczas zabiegu – przyczyny i diagnostyka",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/",
+      "description": "Dlaczego laser diodowy przestaje emitować impulsy? Diagnostyka zasilacza, tranzystorów MOSFET i chłodzenia na przykładzie zakończonej naprawy ADSS FG2000B.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "topics": [
+        "Koszty serwisu"
+      ],
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
       "id": "article:blog:laser-nie-dziala-czujnik-przeplywu-wody",
       "title": "Laser nie działa? Czasami winny jest mały czujnik, a nie drogi moduł laserowy",
       "language": "pl",
@@ -2806,6 +2838,38 @@
         "service:uslugi:diagnostyka-laserow-diodowych",
         "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
         "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
+      "id": "article:en:blog:diode-laser-stops-emitting-pulses",
+      "title": "Diode laser stops emitting pulses during treatment: causes and diagnostics",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/",
+      "description": "Why does a diode laser stop emitting pulses? Power electronics, MOSFET and cooling diagnostics from the completed ADSS FG2000B repair.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "topics": [
+        "Service costs"
+      ],
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki",
         "service:uslugi:regeneracja-glowic-i-manipulatorow"
       ]
     },
@@ -3956,6 +4020,38 @@
       "related_services": [
         "service:uslugi:regeneracja-glowic-i-manipulatorow",
         "service:uslugi:serwis-laserow-co2"
+      ]
+    },
+    {
+      "id": "article:ru:blog:diodnyj-lazer-perestaet-izluchat-impulsy",
+      "title": "Диодный лазер перестаёт излучать импульсы во время процедуры: причины и диагностика",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/",
+      "description": "Почему диодный лазер перестаёт излучать? Диагностика блока питания, MOSFET и охлаждения на примере завершённого ремонта ADSS FG2000B.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "topics": [
+        "Стоимость сервиса"
+      ],
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
       ]
     },
     {
@@ -5259,6 +5355,97 @@
         "model": "Adonyss FG2000B",
         "equipment_type": "Diode laser"
       }
+    },
+    {
+      "id": "case:en:case-studies:adss-fg2000b-laser-repair-katowice",
+      "title": "ADSS FG2000B diode laser repair in Katowice: power supply diagnostics",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/",
+      "description": "ADSS FG2000B power supply repair in Katowice completed on 14 December 2026. Cost: PLN 2,000. Cooling leak repaired; warranties apply to work and parts.",
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "city": "Katowice",
+      "equipment_type": "ADSS FG2000B · diode laser",
+      "equipment": [
+        {
+          "@type": "Brand",
+          "name": "ADSS"
+        },
+        {
+          "@type": "Product",
+          "name": "FG2000B",
+          "category": "Cosmetic diode laser"
+        }
+      ],
+      "country": "PL",
+      "service_case_id": "adss-fg2000b-katowice",
+      "service_date": "2026-12-11",
+      "brand": "ADSS",
+      "service_provider": "Laser Tech Service",
+      "repair_status": "completed",
+      "completion_date": "2026-12-14",
+      "response_time_minutes": 120,
+      "diagnostics_time_minutes": 30,
+      "initial_visit_minutes": 180,
+      "pulse_failure_range": "400-600",
+      "pcb": "ADSS PCB-14002 V2",
+      "damaged_components_count": 2,
+      "suspected_component": "IRFP4110 MOSFET (preliminary identification)",
+      "cooling_leak": "detected and eliminated",
+      "repair_cost": {
+        "amount": 2000,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "fault": [
+        "The fault was identified within 30 minutes."
+      ],
+      "performed_work": [
+        "The power supply repair was completed on 14 December 2026."
+      ],
+      "result": [
+        "The power supply repair was completed on 14 December 2026."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_city": "Katowice",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": "2026-12-14",
+        "service_date": "2026-12-11",
+        "duration_minutes": 180,
+        "duration_basis": "documented",
+        "duration_days": null,
+        "warranty_months": 6,
+        "warranty_status": "confirmed",
+        "price_pln": 2000,
+        "price_basis": "actual",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "ADSS",
+        "model": "FG2000B",
+        "equipment_type": "Cosmetic diode laser",
+        "duration_label": {
+          "pl": "Czas pierwszego wyjazdu",
+          "ru": "Продолжительность первого выезда",
+          "en": "Initial visit duration"
+        },
+        "warranty_parts_months": 12,
+        "warranty_display": {
+          "pl": "12 miesięcy",
+          "ru": "12 месяцев",
+          "en": "12 months"
+        },
+        "price_display": {
+          "pl": "2 000 zł",
+          "ru": "2 000 zł",
+          "en": "2,000 PLN"
+        }
+      },
+      "cover": "https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp",
+      "related_articles": [
+        "https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/"
+      ]
     },
     {
       "id": "case:en:case-studies:aesthetic-equipment-inspection-repair-declined",
@@ -7753,6 +7940,96 @@
         "model": "E-Light 10 / HW-IPL-B3",
         "equipment_type": "IPL / E-Light equipment"
       }
+    },
+    {
+      "id": "case:realizacje:naprawa-lasera-adss-fg2000b-katowice",
+      "title": "Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/",
+      "description": "Naprawa zasilacza ADSS FG2000B w Katowicach zakończona 14.12.2026. Koszt 2 000 zł, usunięcie wycieku chłodzenia oraz gwarancja na prace i części.",
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "city": "Katowice",
+      "equipment_type": "ADSS FG2000B · laser diodowy",
+      "equipment": [
+        {
+          "@type": "Brand",
+          "name": "ADSS"
+        },
+        {
+          "@type": "Product",
+          "name": "FG2000B",
+          "category": "Cosmetic diode laser"
+        }
+      ],
+      "country": "PL",
+      "service_case_id": "adss-fg2000b-katowice",
+      "service_date": "2026-12-11",
+      "brand": "ADSS",
+      "service_provider": "Laser Tech Service",
+      "repair_status": "completed",
+      "completion_date": "2026-12-14",
+      "response_time_minutes": 120,
+      "diagnostics_time_minutes": 30,
+      "initial_visit_minutes": 180,
+      "pulse_failure_range": "400-600",
+      "pcb": "ADSS PCB-14002 V2",
+      "damaged_components_count": 2,
+      "suspected_component": "IRFP4110 MOSFET (preliminary identification)",
+      "cooling_leak": "detected and eliminated",
+      "repair_cost": {
+        "amount": 2000,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "fault": [
+        "Urządzenie uruchamiało się i początkowo umożliwiało wykonywanie impulsów laserowych."
+      ],
+      "performed_work": [
+        "Nieszczelny element połączenia wymieniono na nowy, eliminując wyciek podczas pierwszej wizyty serwisowej.",
+        "Wykonano diagnostykę elektroniki, demontaż uszkodzonych elementów oraz usunięcie nieszczelności chłodzenia."
+      ],
+      "result": [],
+      "case_facts": {
+        "country_code": "PL",
+        "service_city": "Katowice",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": "2026-12-14",
+        "service_date": "2026-12-11",
+        "duration_minutes": 180,
+        "duration_basis": "documented",
+        "duration_days": null,
+        "warranty_months": 6,
+        "warranty_status": "confirmed",
+        "price_pln": 2000,
+        "price_basis": "actual",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "ADSS",
+        "model": "FG2000B",
+        "equipment_type": "Cosmetic diode laser",
+        "duration_label": {
+          "pl": "Czas pierwszego wyjazdu",
+          "ru": "Продолжительность первого выезда",
+          "en": "Initial visit duration"
+        },
+        "warranty_parts_months": 12,
+        "warranty_display": {
+          "pl": "12 miesięcy",
+          "ru": "12 месяцев",
+          "en": "12 months"
+        },
+        "price_display": {
+          "pl": "2 000 zł",
+          "ru": "2 000 zł",
+          "en": "2,000 PLN"
+        }
+      },
+      "cover": "https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp",
+      "related_articles": [
+        "https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/"
+      ]
     },
     {
       "id": "case:realizacje:naprawa-lasera-diodowego-zielona-gora",
@@ -10557,6 +10834,98 @@
       }
     },
     {
+      "id": "case:ru:realizacje:remont-lazera-adss-fg2000b-katowice",
+      "title": "Ремонт диодного лазера ADSS FG2000B в Катовице — диагностика блока питания",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/",
+      "description": "Ремонт блока питания ADSS FG2000B в Катовице завершён 14.12.2026. Стоимость — 2 000 PLN; устранена утечка охлаждения. Гарантия на работы и запчасти.",
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "city": "Катовице",
+      "equipment_type": null,
+      "equipment": [
+        {
+          "@type": "Brand",
+          "name": "ADSS"
+        },
+        {
+          "@type": "Product",
+          "name": "FG2000B",
+          "category": "Cosmetic diode laser"
+        }
+      ],
+      "country": "PL",
+      "service_case_id": "adss-fg2000b-katowice",
+      "service_date": "2026-12-11",
+      "brand": "ADSS",
+      "service_provider": "Laser Tech Service",
+      "repair_status": "completed",
+      "completion_date": "2026-12-14",
+      "response_time_minutes": 120,
+      "diagnostics_time_minutes": 30,
+      "initial_visit_minutes": 180,
+      "pulse_failure_range": "400-600",
+      "pcb": "ADSS PCB-14002 V2",
+      "damaged_components_count": 2,
+      "suspected_component": "IRFP4110 MOSFET (preliminary identification)",
+      "cooling_leak": "detected and eliminated",
+      "repair_cost": {
+        "amount": 2000,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "fault": [
+        "Лазер включался и первоначально генерировал импульсы.",
+        "Однако после 400–600 импульсов манипула переставала излучать лазерный свет и создавать ощутимое тепло."
+      ],
+      "performed_work": [
+        "Выполнены диагностика электроники, демонтаж повреждённых компонентов и устранение утечки охлаждающей жидкости."
+      ],
+      "result": [
+        "Неисправные компоненты демонтированы для последующего восстановления системы питания лазера."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_city": "Katowice",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": "2026-12-14",
+        "service_date": "2026-12-11",
+        "duration_minutes": 180,
+        "duration_basis": "documented",
+        "duration_days": null,
+        "warranty_months": 6,
+        "warranty_status": "confirmed",
+        "price_pln": 2000,
+        "price_basis": "actual",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "ADSS",
+        "model": "FG2000B",
+        "equipment_type": "Cosmetic diode laser",
+        "duration_label": {
+          "pl": "Czas pierwszego wyjazdu",
+          "ru": "Продолжительность первого выезда",
+          "en": "Initial visit duration"
+        },
+        "warranty_parts_months": 12,
+        "warranty_display": {
+          "pl": "12 miesięcy",
+          "ru": "12 месяцев",
+          "en": "12 months"
+        },
+        "price_display": {
+          "pl": "2 000 zł",
+          "ru": "2 000 zł",
+          "en": "2,000 PLN"
+        }
+      },
+      "cover": "https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp",
+      "related_articles": [
+        "https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/"
+      ]
+    },
+    {
       "id": "case:ru:realizacje:remont-lumenis-lightsheer-desire-olesnica",
       "title": "Ремонт Lumenis LightSheer DESIRE в Олеснице — утечка жидкости и неисправность системы охлаждения",
       "language": "ru",
@@ -12125,6 +12494,7 @@
       "https://lasertechservice.pl/blog/kontrola-uzywanego-lasera-przed-zakupem/": "https://lasertechservice.pl/blog/kontrola-uzywanego-lasera-przed-zakupem/index.md",
       "https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/": "https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/index.md",
       "https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/": "https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/index.md",
+      "https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/": "https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/index.md",
       "https://lasertechservice.pl/blog/laser-nie-dziala-czujnik-przeplywu-wody/": "https://lasertechservice.pl/blog/laser-nie-dziala-czujnik-przeplywu-wody/index.md",
       "https://lasertechservice.pl/blog/laser-po-roku-przestoju-uklad-chlodzenia/": "https://lasertechservice.pl/blog/laser-po-roku-przestoju-uklad-chlodzenia/index.md",
       "https://lasertechservice.pl/blog/laser-tech-service-zlota-firma-2026/": "https://lasertechservice.pl/blog/laser-tech-service-zlota-firma-2026/index.md",
@@ -12175,6 +12545,7 @@
       "https://lasertechservice.pl/en/blog/diode-laser-handpiece-seals-optics/": "https://lasertechservice.pl/en/blog/diode-laser-handpiece-seals-optics/index.md",
       "https://lasertechservice.pl/en/blog/diode-laser-maintenance-checklist/": "https://lasertechservice.pl/en/blog/diode-laser-maintenance-checklist/index.md",
       "https://lasertechservice.pl/en/blog/diode-laser-not-starting-water-flow-sensor/": "https://lasertechservice.pl/en/blog/diode-laser-not-starting-water-flow-sensor/index.md",
+      "https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/": "https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/index.md",
       "https://lasertechservice.pl/en/blog/diode-laser-water-filter-replacement/": "https://lasertechservice.pl/en/blog/diode-laser-water-filter-replacement/index.md",
       "https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/": "https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/index.md",
       "https://lasertechservice.pl/en/blog/five-signs-laser-diode-needs-inspection/": "https://lasertechservice.pl/en/blog/five-signs-laser-diode-needs-inspection/index.md",
@@ -12223,6 +12594,7 @@
       "https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/": "https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/index.md",
       "https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/": "https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/index.md",
       "https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/": "https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/index.md",
+      "https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/": "https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/index.md",
       "https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/": "https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/index.md",
       "https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/": "https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/index.md",
       "https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/": "https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/index.md",
@@ -12307,6 +12679,7 @@
       "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/": "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/index.md",
+      "https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/": "https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/": "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/index.md",
@@ -12357,6 +12730,7 @@
       "https://lasertechservice.pl/ru/blog/chek-list-obsluzhivaniya-diodnogo-lasera/": "https://lasertechservice.pl/ru/blog/chek-list-obsluzhivaniya-diodnogo-lasera/index.md",
       "https://lasertechservice.pl/ru/blog/chistka-manipuly-lazera/": "https://lasertechservice.pl/ru/blog/chistka-manipuly-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/": "https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/index.md",
+      "https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/": "https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/index.md",
       "https://lasertechservice.pl/ru/blog/filtr-ohlazhdeniya-diodnogo-lasera/": "https://lasertechservice.pl/ru/blog/filtr-ohlazhdeniya-diodnogo-lasera/index.md",
       "https://lasertechservice.pl/ru/blog/hifu-chto-eto-kak-rabotaet-primenenie-servis/": "https://lasertechservice.pl/ru/blog/hifu-chto-eto-kak-rabotaet-primenenie-servis/index.md",
       "https://lasertechservice.pl/ru/blog/homuty-sistema-ohlazhdeniya-lazera/": "https://lasertechservice.pl/ru/blog/homuty-sistema-ohlazhdeniya-lazera/index.md",
@@ -12441,6 +12815,7 @@
       "https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/index.md",
+      "https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/": "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/index.md",
@@ -12505,5 +12880,5 @@
       "https://lasertechservice.pl/warunki-gwarancji/": "https://lasertechservice.pl/warunki-gwarancji/index.md"
     }
   },
-  "generated_at": "2026-12-14T11:53:18Z"
+  "generated_at": "2026-12-14T14:13:20Z"
 }

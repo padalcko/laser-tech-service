@@ -90,7 +90,7 @@ def case_details(files):
         if isinstance(badge, dict):
             badge = badge.get(lang)
         model = (badge or localized.get('model') or localized.get('equipment_type') or subject)
-        equipment_type = localized.get('equipment_type')
+        equipment_type = localized.get('equipment_type') or group.get('case_facts', {}).get('equipment_type')
         category = equipment_category(equipment_type, localized.get('model'), localized.get('title'), model)
         city = localized.get('city') or own.get('city')
         if not city:
@@ -112,24 +112,37 @@ def case_card(card, heading, service, details, lang, href):
     if not f:
         return False
     labels = {
-        'pl': ('Data realizacji','Data publikacji','Czas realizacji','Szacowany czas','Gwarancja','Koszt prac','Szacowany koszt prac','Nie dotyczy','1 dzień','2,5 godz.','Cena nie obejmuje kosztów części zamiennych ani','dojazdu serwisanta','/uslugi/cennik/#ceny'),
-        'ru': ('Дата выполнения','Дата публикации','Время выполнения','Ориентировочное время','Гарантия','Стоимость работ','Расчётная стоимость работ','Не применяется','1 день','2,5 часа','В стоимость не включены запасные части и','выезд специалиста','/ru/uslugi/cennik/#ceny'),
-        'en': ('Completion date','Publication date','Service duration','Estimated duration','Warranty','Service cost','Estimated service cost','Not applicable','1 day','2.5 hours','The price excludes spare parts and','technician travel costs','/en/pricing/#ceny')
+        'pl': ('Data interwencji','Data publikacji','Czas realizacji','Szacowany czas','Gwarancja','Koszt prac','Szacowany koszt prac','Nie dotyczy','1 dzień','2,5 godz.','Cena nie obejmuje kosztów części zamiennych ani','dojazdu serwisanta','/uslugi/cennik/#ceny'),
+        'ru': ('Дата выезда','Дата публикации','Время выполнения','Ориентировочное время','Гарантия','Стоимость работ','Расчётная стоимость работ','Не применяется','1 день','2,5 часа','В стоимость не включены запасные части и','выезд специалиста','/ru/uslugi/cennik/#ceny'),
+        'en': ('Service date','Publication date','Service duration','Estimated duration','Warranty','Service cost','Estimated service cost','Not applicable','1 day','2.5 hours','The price excludes spare parts and','technician travel costs','/en/pricing/#ceny')
     }[lang]
     types = {'pl': ('Serwis stacjonarny','Serwis mobilny','Serwis gwarancyjny','Serwis'), 'ru': ('Ремонт в сервисе','Выездной сервис','Гарантийное обслуживание','Сервис'), 'en': ('Workshop service','On-site service','Warranty service','Service')}[lang]
-    statuses = {'pl': ('Naprawa zakończona','Przegląd zakończony','Odmowa naprawy'), 'ru': ('Ремонт завершён','Обслуживание завершено','Отказ от ремонта'), 'en': ('Repair completed','Maintenance completed','Repair declined')}[lang]
+    statuses = {'pl': ('Naprawa zakończona','Przegląd zakończony','Odmowa naprawy','Naprawa w toku — oczekiwanie na części'), 'ru': ('Ремонт завершён','Обслуживание завершено','Отказ от ремонта','Ремонт продолжается — ожидание запчастей'), 'en': ('Repair completed','Maintenance completed','Repair declined','Repair in progress — awaiting spare parts')}[lang]
     countries = {'pl': {'PL':'Polska','CZ':'Czechy','DE':'Niemcy'}, 'ru': {'PL':'Польша','CZ':'Чехия','DE':'Германия'}, 'en': {'PL':'Poland','CZ':'Czechia','DE':'Germany'}}[lang]
     typ = types[('workshop','onsite','warranty','service').index(f['service_type'])]
-    status = statuses[('repair','maintenance','declined').index(f['status'])]
+    status = statuses[('repair','maintenance','declined','in_progress').index(f['status'])]
     months = f['warranty_months']
-    warranty = labels[7] if months is None else str(months) + {'pl':' miesiące' if months==3 else ' miesięcy','ru':' месяца' if months==3 else ' месяцев','en':' months'}[lang]
-    d = f.get('completion_date'); published = details['date']
+    if f.get('warranty_parts_months') is not None:
+        warranty = {'pl': f"{months} miesięcy na prace · {f['warranty_parts_months']} miesięcy na części", 'ru': f"{months} месяцев на работы · {f['warranty_parts_months']} месяцев на запчасти", 'en': f"{months} months on work · {f['warranty_parts_months']} months on parts"}[lang]
+    else:
+        warranty = labels[7] if months is None else str(months) + {'pl':' miesiące' if months==3 else ' miesięcy','ru':' месяца' if months==3 else ' месяцев','en':' months'}[lang]
+    warranty_display = f.get('warranty_display')
+    if isinstance(warranty_display, dict):
+        warranty = warranty_display.get(lang) or warranty
+    d = f.get('completion_date') or f.get('service_date'); published = details['date']
     iso = d or (published.isoformat() if published else '')
     display = '.'.join(reversed(iso.split('-'))) if iso else '—'
     date_html = f'<time datetime="{escape(iso)}">{escape(display)}</time>' if iso else display
-    duration = labels[9] if f.get('duration_minutes') == 150 else labels[8]
-    price = f"{f['price_pln']:,}".replace(',', ' ') + ' PLN*'
-    values = [(labels[0] if d else labels[1],date_html),(labels[2] if f['duration_basis']=='documented' else labels[3],escape(duration)),(labels[4],escape(warranty)),(labels[5] if f['price_basis']!='price_list_estimate' else labels[6],escape(price))]
+    duration = labels[9] if f.get('duration_minutes') == 150 else ({'pl':'3 godz.','ru':'3 часа','en':'3 hours'}[lang] if f.get('duration_minutes') == 180 else labels[8])
+    duration_label = f.get('duration_label')
+    if isinstance(duration_label, dict): duration_label = duration_label.get(lang)
+    duration_label = duration_label or (labels[2] if f['duration_basis']=='documented' else labels[3])
+    price_display = f.get('price_display')
+    if isinstance(price_display, dict): price_display = price_display.get(lang)
+    price = price_display or ((f"{f['price_pln']:,}".replace(',', ' ') + ' PLN*') if f.get('price_pln') is not None else {'pl':'Wycena indywidualna','ru':'Индивидуальный расчёт','en':'Individual estimate'}[lang])
+    completion_labels = {'pl':'Data zakończenia','ru':'Дата завершения','en':'Completion date'}
+    date_label = completion_labels[lang] if f.get('completion_date') else (labels[0] if f.get('service_date') else labels[1])
+    values = [(date_label,date_html),(duration_label,escape(duration)),(labels[4],escape(warranty)),(labels[5] if f['price_basis'] in ('actual','actual_invoice') else labels[6],escape(price))]
     icons = ['<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/>','<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>','<path d="M12 3l8 3v6c0 5-8 9-8 9s-8-4-8-9V6zM8 12l3 3 5-6"/>','<path d="M3 3h8l10 10-8 8L3 11z"/><circle cx="7.5" cy="7.5" r="1"/>']
     facts = ''.join(f'<div><dt><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">{icon}</svg>{escape(label)}</dt><dd>{value}</dd></div>' for (label,value),icon in zip(values,icons))
     image = next(iter(card.all(tag='img')), None)
