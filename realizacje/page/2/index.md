@@ -16,6 +16,34 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Ploter laserowy CNC LONGER podczas kalibracji w Laser Tech Service](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-engraver-calibration.webp)
+
+SerwisPrzegląd zakończony
+
+LONGER · Wrocław, Polska
+
+### [Kalibracja plotera laserowego LONGER](https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/)
+
+Diagnostyka, usunięcie problemu oraz kalibracja techniczna i programowa urządzenia do cięcia i grawerowania.
+
+Data publikacji
+
+25.11.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+3 miesiące
+
+Szacowany koszt prac
+
+1 300 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Serwis lasera Primelase we Wrocławiu](https://lasertechservice.pl/img/realizacje/primelase-hr-excellence/primelase-laser-service-wroclaw.webp)
 
 SerwisNaprawa zakończona
@@ -324,34 +352,6 @@ Szacowany koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
-![Laser Sapphire przed obsługą serwisową](https://lasertechservice.pl/img/realizacje/sapphire-serwis/sapphire-serwis-lasera.webp)
-
-Serwis mobilnyPrzegląd zakończony
-
-Sapphire · Legnica, Polska
-
-### [Sapphire — wymiana płynu i konserwacja](https://lasertechservice.pl/realizacje/serwis-lasera-sapphire-wymiana-plynu/)
-
-Serwis Sapphire w Legnicy: usunięcie resztek starego płynu, napełnienie układu, oczyszczenie aparatu oraz uruchomienie i sprawdzenie działania.
-
-Data publikacji
-
-27.10.2026
-
-Szacowany czas
-
-1 dzień
-
-Gwarancja
-
-3 miesiące
-
-Szacowany koszt prac
-
-1 200 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-lasera-sapphire-wymiana-plynu/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
 ## Naprawiamy urządzenia, zamiast wymieniać je bez potrzeby
 
 Każdą naprawę rozpoczynamy od diagnostyki technicznej. Pozwala nam to dokładnie określić przyczynę problemu oraz zakres niezbędnych prac.
@@ -374,6 +374,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Kalibracja plotera laserowego LONGER do cięcia i grawerowania](https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/)
 - [Naprawa wentylatora Primelase HR Excellence i wymiana łożyska we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-wentylatora-primelase-hr-excellence-wroclaw/)
 - [Serwis lasera diodowego Aragon we Wrocławiu. Wymiana filtra i konserwacja układu chłodzenia](https://lasertechservice.pl/realizacje/serwis-lasera-aragon-wroclaw/)
 - [Naprawa lasera diodowego w Zielonej Górze. Wymiana czujnika przepływu wody](https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/)
@@ -385,4 +386,3 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 - [Naprawa pompy chłodzenia lasera Unique Light System E808 w Pradze](https://lasertechservice.pl/realizacje/naprawa-pompy-lasera-e808-praga/)
 - [Przegrzewanie głowicy lasera w Lubinie — naprawa przewodów diody laserowej](https://lasertechservice.pl/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/)
 - [Przegrzewanie lasera diodowego w Gliwicach — pilna wymiana filtra wody](https://lasertechservice.pl/realizacje/przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra/)
-- [Serwis lasera Sapphire – wymiana płynu chłodzącego i konserwacja urządzenia](https://lasertechservice.pl/realizacje/serwis-lasera-sapphire-wymiana-plynu/)

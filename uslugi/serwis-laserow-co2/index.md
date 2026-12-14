@@ -128,6 +128,38 @@ Po wykonaniu naprawy sprawdzamy współpracę obsługiwanych układów, zamiast 
 
 Udokumentowany przypadek dotyczy usterki obwodu sterowania; nie jest przykładem naprawy źródła ani kalibracji skanera.
 
+![Naprawa lasera CO₂ ADSS FG900B-S we Wrocławiu](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
+
+Serwis stacjonarnyNaprawa zakończona
+
+ADSS FG900B-S · Wrocław, Polska
+
+### Naprawa CO₂ ADSS FG900B-S
+
+**Objaw:** Promieniowanie wydostawało się przez otwór w plastikowej obudowie.
+
+**Przyczyna:** Niewłaściwy element optyczny odbijał promieniowanie poza przewidziany tor.
+
+**Rezultat:** Wymieniono element, wyregulowano układ optyczny i przeprowadzono kalibrację. Naprawa zakończona.
+
+Data zakończenia
+
+11.12.2026
+
+Czas realizacji
+
+4 godziny
+
+Gwarancja
+
+6 miesięcy
+
+Koszt prac
+
+2200 zł
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Oczekiwanie na część: około 14 dniCena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![CO₂ w Poznaniu — diagnostyka przewodów manipuły](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/manipula-lasera-diagnostyka-multimetrem.webp)
 
 Serwis mobilnyNaprawa zakończona
@@ -173,6 +205,10 @@ Szacowany koszt prac
 - [Przeglądy i obsługa techniczna — cennik i warunki](https://lasertechservice.pl/uslugi/cennik/)
 
 - [CO₂ nie reaguje na pedał: dlaczego potrzebna jest diagnostyka](https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/)
+
+- [Naprawa lasera CO₂ ADSS FG900B-S](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
+
+- [Nieprawidłowa naprawa lasera CO₂ — zagrożenia](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/)
 
 ## Pytania o serwis laserów CO₂
 
@@ -223,8 +259,10 @@ Dojazd płatny osobno. Kalibracja według cennika: 1 600 zł — nie jest automa
 
 ## Powiązane realizacje
 
+- [Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
 - [Pilna naprawa lasera CO₂ w Poznaniu — serwis u klienta](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)
 
 ## Powiązane artykuły
 
 - [Laser CO₂ nie reaguje na pedał? Objaw to jeszcze nie diagnoza](https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/)
+- [Nieprawidłowa naprawa lasera CO₂ może doprowadzić do urazu operatora. Prawdziwy przypadek z serwisu](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/)

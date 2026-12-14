@@ -44,6 +44,34 @@ Service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
+![ADSS FG900B-S CO₂ laser repair](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
+
+Workshop serviceRepair completed
+
+ADSS FG900B-S · Wrocław, Poland
+
+### [ADSS FG900B-S CO₂ repair](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
+
+Replacement of an incompatible optical component, optical path adjustment and calibration following a hazardous fault caused by a previous repair.
+
+Completion date
+
+11.12.2026
+
+Service duration
+
+4 hours
+
+Warranty
+
+6 months
+
+Service cost
+
+PLN 2,200
+
+[View case study](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)Parts delivery: approximately 14 daysThe price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![Internal aesthetic equipment components during condition assessment](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 
 On-site serviceRepair declined
@@ -324,34 +352,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
-![LONGER CNC laser engraver during calibration at Laser Tech Service](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-engraver-calibration.webp)
-
-ServiceMaintenance completed
-
-LONGER · Wrocław, Poland
-
-### [LONGER Laser Engraver Calibration](https://lasertechservice.pl/en/case-studies/longer-laser-engraver-calibration/)
-
-Diagnostics, troubleshooting, technical and software calibration of laser cutting and engraving equipment.
-
-Publication date
-
-25.11.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-3 months
-
-Estimated service cost
-
-1 300 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/longer-laser-engraver-calibration/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
 ## Frequently asked questions
 
 ### How much does cosmetic laser repair cost?
@@ -399,6 +399,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 ## Related repairs
 
 - [ADSS FG2000B diode laser repair in Katowice: power supply diagnostics](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
+- [ADSS FG900B-S Fractional CO₂ Laser Repair After Incorrect Optical Component Replacement – Wrocław](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
 - [Technical inspection of aesthetic equipment: why we declined the repair](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
 - [Replacement of a burned diode laser module in a handpiece in Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
 - [ESTETECH and ARAGON PLUS diode laser repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
@@ -409,4 +410,3 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [NBio B Class Autoclave Repair in Wrocław: Error 8 and Limescale Removal](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)
 - [E-Light 10 IPL Mainboard and Handpiece Repair in Wrocław](https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/)
 - [1200 W Diode Laser Handpiece Repair in Poznan](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
-- [LONGER Laser Engraver Calibration for Cutting and Engraving](https://lasertechservice.pl/en/case-studies/longer-laser-engraver-calibration/)

@@ -16,6 +16,34 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Pharaon 1470 z włączonym panelem sterowania w klinice Denica](https://lasertechservice.pl/img/realizacje/pharaon-1470/pharaon-1470-panel-sterowania.webp)
+
+SerwisPrzegląd zakończony
+
+LSO Medical Pharaon 1470 · Wrocław, Polska
+
+### [Przegląd i serwis Pharaon 1470 — Wrocław](https://lasertechservice.pl/realizacje/przeglad-serwis-pharaon-1470-wroclaw/)
+
+Pharaon 1470 w klinice Denica we Wrocławiu: diagnostyka, czyszczenie wnętrza, planowy przegląd i wpis do dokumentacji serwisowej urządzenia.
+
+Data publikacji
+
+30.09.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+3 miesiące
+
+Szacowany koszt prac
+
+1 200 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/przeglad-serwis-pharaon-1470-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Diagnostyka elektryczna rozebranej manipuły Beauty Planet 3D Contour w Laser Tech Service](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/beauty-planet-3d-contour-naprawa-przewodu-wroclaw.webp)
 
 Serwis mobilnyNaprawa zakończona
@@ -324,34 +352,6 @@ Szacowany koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
-![Serwis lasera do usuwania tatuażu – wymiana filtra](https://lasertechservice.pl/img/realizacje/serwis-lasera-tatuaz.webp)
-
-SerwisNaprawa zakończona
-
-ML-ND YAG LASER A1 · Legnica, Polska
-
-### [Naprawa lasera Nd:YAG — wymiana kryształu](https://lasertechservice.pl/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)
-
-Urządzenie utraciło moc wyjściową. Stwierdzono uszkodzenie kryształu laserowego. Wymieniono uszkodzony kryształ laserowy. Przeprowadzono również przegląd techniczny, czyszczenie urządzenia oraz wymianę filtra.
-
-Data publikacji
-
-27.08.2026
-
-Szacowany czas
-
-1 dzień
-
-Gwarancja
-
-6 miesięcy
-
-Szacowany koszt prac
-
-2 200 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
 ## Naprawiamy urządzenia, zamiast wymieniać je bez potrzeby
 
 Każdą naprawę rozpoczynamy od diagnostyki technicznej. Pozwala nam to dokładnie określić przyczynę problemu oraz zakres niezbędnych prac.
@@ -374,6 +374,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Przegląd i serwis Pharaon 1470 — Wrocław](https://lasertechservice.pl/realizacje/przeglad-serwis-pharaon-1470-wroclaw/)
 - [Beauty Planet 3D Contour — wymiana przewodu zasilającego manipułę we Wrocławiu](https://lasertechservice.pl/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/)
 - [3000 NAIN — diagnostyka i naprawa bloku zasilania](https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/)
 - [Naprawa Beauty Planet 3D Contour – vacuum i RF](https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/)
@@ -385,4 +386,3 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 - [Serwis HIFU KIMED K1-W1601 – naprawa głowicy i obsługa techniczna](https://lasertechservice.pl/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/)
 - [Naprawa urządzenia Multipolar RF w Lublinie](https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/)
 - [Naprawa NUBWAY NBW-VSIII – serwis RF i układu podciśnienia](https://lasertechservice.pl/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)
-- [Naprawa lasera Nd:YAG — wymiana kryształu i przegląd](https://lasertechservice.pl/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)

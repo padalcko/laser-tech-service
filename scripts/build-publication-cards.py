@@ -133,13 +133,17 @@ def case_card(card, heading, service, details, lang, href):
     iso = d or (published.isoformat() if published else '')
     display = '.'.join(reversed(iso.split('-'))) if iso else '—'
     date_html = f'<time datetime="{escape(iso)}">{escape(display)}</time>' if iso else display
-    duration = labels[9] if f.get('duration_minutes') == 150 else ({'pl':'3 godz.','ru':'3 часа','en':'3 hours'}[lang] if f.get('duration_minutes') == 180 else labels[8])
+    duration_display = f.get('duration_display')
+    duration = duration_display.get(lang) if isinstance(duration_display, dict) else None
+    duration = duration or (labels[9] if f.get('duration_minutes') == 150 else ({'pl':'3 godz.','ru':'3 часа','en':'3 hours'}[lang] if f.get('duration_minutes') == 180 else labels[8]))
     duration_label = f.get('duration_label')
     if isinstance(duration_label, dict): duration_label = duration_label.get(lang)
     duration_label = duration_label or (labels[2] if f['duration_basis']=='documented' else labels[3])
     price_display = f.get('price_display')
     if isinstance(price_display, dict): price_display = price_display.get(lang)
     price = price_display or ((f"{f['price_pln']:,}".replace(',', ' ') + ' PLN*') if f.get('price_pln') is not None else {'pl':'Wycena indywidualna','ru':'Индивидуальный расчёт','en':'Individual estimate'}[lang])
+    if service and lang == 'en' and f.get('model') == 'FG900B-S' and f['price_basis'] in ('actual','actual_invoice') and price.startswith('PLN '):
+        price = price.removeprefix('PLN ') + ' PLN'
     completion_labels = {'pl':'Data zakończenia','ru':'Дата завершения','en':'Completion date'}
     date_label = completion_labels[lang] if f.get('completion_date') else (labels[0] if f.get('service_date') else labels[1])
     values = [(date_label,date_html),(duration_label,escape(duration)),(labels[4],escape(warranty)),(labels[5] if f['price_basis'] in ('actual','actual_invoice') else labels[6],escape(price))]
@@ -162,7 +166,10 @@ def case_card(card, heading, service, details, lang, href):
     card.set('data-equipment-category', details.get('equipment_category') or equipment_category(details.get('equipment_type'), equipment, heading.text()))
     card.set('data-city', str(city))
     card.classes('service-case' if service else 'realizacja-card','lts-card','lts-card--case','lts-case-card')
-    card.children = [f'<figure class="lts-case-media">{media}<div class="lts-case-badges"><span>{escape(typ)}</span><span data-status="{f["status"]}">{escape(status)}</span></div></figure>',f'<div class="lts-case-identity">{escape(identity)}</div>',heading.render(),f'<div class="lts-case-description lts-card__description">{description}</div>',f'<dl class="lts-case-facts">{facts}</dl>',f'<a class="lts-card__cta realizacja-card__link" href="{escape(href,quote=True)}">{LABELS[lang][1]} <span aria-hidden="true">→</span></a>',f'<small class="lts-case-note">* {escape(labels[10])} <a href="{labels[12]}">{escape(labels[11])}</a>.</small>']
+    waiting = f.get('parts_waiting_display')
+    waiting_note = f'<small class="lts-case-note">{escape(waiting[lang])}</small>' if isinstance(waiting, dict) and waiting.get(lang) else ''
+    note_prefix = '' if f.get('model') == 'FG900B-S' and f['price_basis'] in ('actual','actual_invoice') else '* '
+    card.children = [f'<figure class="lts-case-media">{media}<div class="lts-case-badges"><span>{escape(typ)}</span><span data-status="{f["status"]}">{escape(status)}</span></div></figure>',f'<div class="lts-case-identity">{escape(identity)}</div>',heading.render(),f'<div class="lts-case-description lts-card__description">{description}</div>',f'<dl class="lts-case-facts">{facts}</dl>',f'<a class="lts-card__cta realizacja-card__link" href="{escape(href,quote=True)}">{LABELS[lang][1]} <span aria-hidden="true">→</span></a>',waiting_note,f'<small class="lts-case-note">{note_prefix}{escape(labels[10])} <a href="{labels[12]}">{escape(labels[11])}</a>.</small>']
     return True
 
 def transform(source, page_route, details_for, missing_dates):

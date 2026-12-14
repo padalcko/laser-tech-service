@@ -184,6 +184,34 @@ ADSS FG2000B · Katowice, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
+![Ремонт CO₂-лазера ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
+
+Ремонт в сервисеРемонт завершён
+
+ADSS FG900B-S · Wrocław, Польша
+
+### [Ремонт CO₂ ADSS FG900B-S](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
+
+Замена неподходящего оптического компонента, регулировка оптического тракта и калибровка CO₂-лазера после опасной неисправности, возникшей при предыдущем ремонте.
+
+Дата завершения
+
+11.12.2026
+
+Время выполнения
+
+4 часа
+
+Гарантия
+
+6 месяцев
+
+Стоимость работ
+
+2200 PLN
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Ожидание запчасти: около 14 днейВ стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Внутренние компоненты косметологического аппарата при оценке состояния](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 
 Выездной сервисОтказ от ремонта
@@ -211,34 +239,6 @@ ADSS FG2000B · Katowice, Польша
 600 PLN*
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
-![Специалист Laser Tech Service во время ремонта лазерной манипулы во Вроцлаве](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
-
-Ремонт в сервисеРемонт завершён
-
-Диодный лазер · Вроцлав, Польша
-
-### [Замена диодного модуля — Вроцлав](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
-
-Замена сгоревшего диодного модуля в манипуле лазера для эпиляции. Ремонт выполнен за один день в сервисном центре Laser Tech Service.
-
-Дата завершения
-
-10.12.2026
-
-Время выполнения
-
-1 день
-
-Гарантия
-
-12 месяцев
-
-Расчётная стоимость работ
-
-1 200 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
@@ -290,5 +290,5 @@ Polska
 ## Связанные работы
 
 - [Ремонт диодного лазера ADSS FG2000B в Катовице — диагностика блока питания](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)
+- [Ремонт фракционного CO₂-лазера ADSS FG900B-S после неправильной замены оптики — Вроцлав](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
 - [Технический осмотр косметологического аппарата — почему мы отказались от ремонта?](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
-- [Замена сгоревшего диодного модуля в манипуле лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)

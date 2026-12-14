@@ -16,6 +16,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Лазерный гравер CNC LONGER во время калибровки в Laser Tech Service](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-engraver-calibration.webp)
+
+СервисОбслуживание завершено
+
+LONGER · Вроцлав, Польша
+
+### [Калибровка лазерного гравера LONGER](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/)
+
+Диагностика, устранение проблемы, техническая и программная калибровка оборудования для резки и гравировки.
+
+Дата публикации
+
+25.11.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+3 месяца
+
+Расчётная стоимость работ
+
+1 300 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Сервис лазера Primelase во Вроцлаве](https://lasertechservice.pl/img/realizacje/primelase-hr-excellence/primelase-laser-service-wroclaw.webp)
 
 СервисРемонт завершён
@@ -324,34 +352,6 @@ Unique Light System E808 · Прага, Чехия
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/peregrev-diodnogo-lazera-glivitse-zamena-filtra/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
-![Лазер Sapphire перед сервисным обслуживанием](https://lasertechservice.pl/img/realizacje/sapphire-serwis/sapphire-serwis-lasera.webp)
-
-Выездной сервисОбслуживание завершено
-
-Sapphire · Легница, Польша
-
-### [Sapphire — замена жидкости и обслуживание](https://lasertechservice.pl/ru/realizacje/servis-lasera-sapphire-zamena-zhidkosti/)
-
-Обслуживание Sapphire в Легнице: удаление остатков старой жидкости, заполнение контура, очистка аппарата, запуск и проверка работы.
-
-Дата публикации
-
-27.10.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-3 месяца
-
-Расчётная стоимость работ
-
-1 200 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/servis-lasera-sapphire-zamena-zhidkosti/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
 ## Ремонтируем оборудование, не заменяя его без необходимости
 
 Каждый ремонт начинаем с технической диагностики. Она позволяет точно определить причину неисправности и объём необходимых работ.
@@ -374,6 +374,7 @@ Sapphire · Легница, Польша
 
 ## Связанные работы
 
+- [Калибровка лазерного гравера LONGER для резки и гравировки](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/)
 - [Ремонт вентилятора Primelase HR Excellence и замена подшипника во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ventilyatora-primelase-hr-excellence-wroclaw/)
 - [Техническое обслуживание диодного лазера Aragon во Вроцлаве. Замена фильтра и охлаждающей жидкости](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-lasera-aragon-vrotslav/)
 - [Ремонт диодного лазера в Зелёна-Гуре. Замена датчика потока воды](https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/)
@@ -385,4 +386,3 @@ Sapphire · Легница, Польша
 - [Ремонт помпы охлаждения лазера Unique Light System E808 в Праге](https://lasertechservice.pl/ru/realizacje/remont-pompy-lazera-e808-praga/)
 - [Перегрев лазерной манипулы в Любине — ремонт подключения лазерного диода](https://lasertechservice.pl/ru/realizacje/peregrev-lazernoy-manipuly-lyubin-remont-provodov/)
 - [Перегрев диодного лазера в Гливице — срочная замена водяного фильтра](https://lasertechservice.pl/ru/realizacje/peregrev-diodnogo-lazera-glivitse-zamena-filtra/)
-- [Сервис лазера Sapphire — замена охлаждающей жидкости и обслуживание аппарата](https://lasertechservice.pl/ru/realizacje/servis-lasera-sapphire-zamena-zhidkosti/)

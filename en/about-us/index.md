@@ -184,6 +184,34 @@ Service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
+![ADSS FG900B-S CO₂ laser repair](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
+
+Workshop serviceRepair completed
+
+ADSS FG900B-S · Wrocław, Poland
+
+### [ADSS FG900B-S CO₂ repair](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
+
+Replacement of an incompatible optical component, optical path adjustment and calibration following a hazardous fault caused by a previous repair.
+
+Completion date
+
+11.12.2026
+
+Service duration
+
+4 hours
+
+Warranty
+
+6 months
+
+Service cost
+
+PLN 2,200
+
+[View case study](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)Parts delivery: approximately 14 daysThe price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![Internal aesthetic equipment components during condition assessment](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 
 On-site serviceRepair declined
@@ -211,34 +239,6 @@ Estimated service cost
 600 PLN*
 
 [View case study](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
-![Laser Tech Service technician repairing a laser handpiece in Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
-
-Workshop serviceRepair completed
-
-Diode laser · Wrocław, Poland
-
-### [Diode module replacement – Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
-
-Replacement of a burned diode module in a laser hair removal handpiece. Same-day repair at the Laser Tech Service centre in Wrocław, Poland.
-
-Completion date
-
-10.12.2026
-
-Service duration
-
-1 day
-
-Warranty
-
-12 months
-
-Estimated service cost
-
-1 200 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
@@ -290,5 +290,5 @@ Warranty terms depend on the work and parts involved. [Warranty Terms](https://l
 ## Related repairs
 
 - [ADSS FG2000B diode laser repair in Katowice: power supply diagnostics](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
+- [ADSS FG900B-S Fractional CO₂ Laser Repair After Incorrect Optical Component Replacement – Wrocław](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
 - [Technical inspection of aesthetic equipment: why we declined the repair](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
-- [Replacement of a burned diode laser module in a handpiece in Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)

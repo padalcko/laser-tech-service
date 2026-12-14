@@ -184,6 +184,34 @@ Koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
+![Naprawa lasera CO₂ ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
+
+Serwis stacjonarnyNaprawa zakończona
+
+ADSS FG900B-S · Wrocław, Polska
+
+### [Naprawa CO₂ ADSS FG900B-S](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
+
+Wymiana niewłaściwego elementu optycznego, regulacja toru optycznego i kalibracja lasera CO₂ po niebezpiecznej awarii spowodowanej wcześniejszą naprawą.
+
+Data zakończenia
+
+11.12.2026
+
+Czas realizacji
+
+4 godziny
+
+Gwarancja
+
+6 miesięcy
+
+Koszt prac
+
+2200 zł
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Oczekiwanie na część: około 14 dniCena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Wnętrze urządzenia kosmetycznego podczas oceny stanu technicznego](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 
 Serwis mobilnyOdmowa naprawy
@@ -211,34 +239,6 @@ Szacowany koszt prac
 600 PLN*
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
-![Technik Laser Tech Service podczas naprawy głowicy laserowej we Wrocławiu](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
-
-Serwis stacjonarnyNaprawa zakończona
-
-Laser diodowy · Wrocław, Polska
-
-### [Wymiana modułu diodowego – Wrocław](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)
-
-Wymiana spalonego modułu diodowego w głowicy lasera do depilacji. Naprawa wykonana w jeden dzień w centrum Laser Tech Service we Wrocławiu.
-
-Data zakończenia
-
-10.12.2026
-
-Czas realizacji
-
-1 dzień
-
-Gwarancja
-
-12 miesięcy
-
-Szacowany koszt prac
-
-1 200 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
@@ -290,5 +290,5 @@ Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gw
 ## Powiązane realizacje
 
 - [Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
+- [Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
 - [Przegląd techniczny urządzenia kosmetycznego – dlaczego odmówiliśmy naprawy?](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)
-- [Wymiana spalonego modułu diodowego w głowicy lasera – Wrocław](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)

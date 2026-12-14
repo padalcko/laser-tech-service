@@ -1986,6 +1986,32 @@
       ]
     },
     {
+      "id": "article:blog:nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo",
+      "title": "Nieprawidłowa naprawa lasera CO₂ może doprowadzić do urazu operatora. Prawdziwy przypadek z serwisu",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/",
+      "description": "Czy laser CO₂ po naprawie może być niebezpieczny? Poznaj przypadek ADSS FG900B-S, skutki błędnego doboru optyki i zasady bezpiecznego serwisu.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        }
+      },
+      "topics": [
+        "Serwis laserów CO₂"
+      ],
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "related_services": [
+        "service:uslugi:serwis-laserow-co2"
+      ]
+    },
+    {
       "id": "article:blog:nubway-nbw-vsiii-dzialanie-serwis",
       "title": "NUBWAY NBW-VSIII – jak działa urządzenie do masażu próżniowego i dlaczego warto o nie dbać?",
       "language": "pl",
@@ -3089,6 +3115,32 @@
       "dateModified": "2026-10-12",
       "related_services": [
         "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
+      "id": "article:en:blog:improper-co2-laser-repair-safety",
+      "title": "How Improper CO₂ Laser Repair Can Injure an Operator: A Real Service Case",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/",
+      "description": "A real ADSS FG900B-S repair case explains how incompatible optics can damage a CO₂ laser enclosure and injure an operator. Learn the warning signs.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        }
+      },
+      "topics": [
+        "CO₂ laser service"
+      ],
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "related_services": [
+        "service:uslugi:serwis-laserow-co2"
       ]
     },
     {
@@ -4390,6 +4442,32 @@
       ]
     },
     {
+      "id": "article:ru:blog:nepravilnyj-remont-co2-lazera-bezopasnost",
+      "title": "Как неправильный ремонт CO₂-лазера может привести к травме оператора: реальный случай из практики сервиса",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/",
+      "description": "Реальный случай ремонта ADSS FG900B-S: неправильная оптика, повреждение корпуса и травма оператора. Почему важны диагностика и калибровка.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        }
+      },
+      "topics": [
+        "Сервис CO₂-лазеров"
+      ],
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "related_services": [
+        "service:uslugi:serwis-laserow-co2"
+      ]
+    },
+    {
       "id": "article:ru:blog:nubway-nbw-vsiii-harakteristiki-obsluzhivanie",
       "title": "NUBWAY NBW-VSIII: как работает аппарат вакуумного массажа, его преимущества и особенности обслуживания",
       "language": "ru",
@@ -5446,6 +5524,79 @@
       "related_articles": [
         "https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/"
       ]
+    },
+    {
+      "id": "case:en:case-studies:adss-fg900b-s-co2-laser-repair-wroclaw",
+      "title": "ADSS FG900B-S Fractional CO₂ Laser Repair After Incorrect Optical Component Replacement – Wrocław",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/",
+      "description": "ADSS FG900B-S CO₂ laser optical system repair in Wrocław following incorrect optical component replacement. PLN 2,200, 4 hours, 6-month warranty.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/#person-dmytro-zaitsev",
+        "name": "Dmitry Zaytsev",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "city": "Wrocław",
+      "equipment_type": "ADSS FG900B-S · CO₂",
+      "equipment": [
+        {
+          "@type": "Thing",
+          "name": "ADSS FG900B-S"
+        },
+        {
+          "@type": "Thing",
+          "name": "CO₂ laser optical system"
+        }
+      ],
+      "fault": [
+        "Radiation escaped through an opening in the plastic enclosure."
+      ],
+      "performed_work": [
+        "CO₂ laser service"
+      ],
+      "result": [
+        "The component was replaced, the optical system adjusted and the laser calibrated. Repair completed."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_city": "Wrocław",
+        "service_type": "workshop",
+        "status": "repair",
+        "completion_date": "2026-12-11",
+        "duration_minutes": 240,
+        "duration_display": {
+          "pl": "4 godziny",
+          "ru": "4 часа",
+          "en": "4 hours"
+        },
+        "parts_waiting_display": {
+          "pl": "Oczekiwanie na część: około 14 dni",
+          "ru": "Ожидание запчасти: около 14 дней",
+          "en": "Parts delivery: approximately 14 days"
+        },
+        "duration_basis": "documented",
+        "warranty_months": 6,
+        "warranty_status": "documented",
+        "price_pln": 2200,
+        "price_basis": "actual",
+        "price_display": {
+          "pl": "2200 zł",
+          "ru": "2200 PLN",
+          "en": "PLN 2,200"
+        },
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "ADSS",
+        "model": "FG900B-S",
+        "equipment_type": "Fractional CO2 laser",
+        "parts_waiting_days_approx": 14
+      },
+      "related_services": []
     },
     {
       "id": "case:en:case-studies:aesthetic-equipment-inspection-repair-declined",
@@ -8032,6 +8183,79 @@
       ]
     },
     {
+      "id": "case:realizacje:naprawa-lasera-co2-adss-fg900-wroclaw",
+      "title": "Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/",
+      "description": "Naprawa optyki lasera CO₂ ADSS FG900B-S we Wrocławiu po błędnej wymianie elementu optycznego. Koszt 2200 zł, czas pracy 4 godziny, gwarancja 6 miesięcy.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/#person-dmytro-zaitsev",
+        "name": "Dmitry Zaytsev",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "city": "Wrocław",
+      "equipment_type": "ADSS FG900B-S · CO₂",
+      "equipment": [
+        {
+          "@type": "Thing",
+          "name": "ADSS FG900B-S"
+        },
+        {
+          "@type": "Thing",
+          "name": "CO₂ laser optical system"
+        }
+      ],
+      "fault": [
+        "Promieniowanie wydostawało się przez otwór w plastikowej obudowie."
+      ],
+      "performed_work": [
+        "Serwis laserów CO₂"
+      ],
+      "result": [
+        "Wymieniono element, wyregulowano układ optyczny i przeprowadzono kalibrację. Naprawa zakończona."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_city": "Wrocław",
+        "service_type": "workshop",
+        "status": "repair",
+        "completion_date": "2026-12-11",
+        "duration_minutes": 240,
+        "duration_display": {
+          "pl": "4 godziny",
+          "ru": "4 часа",
+          "en": "4 hours"
+        },
+        "parts_waiting_display": {
+          "pl": "Oczekiwanie na część: około 14 dni",
+          "ru": "Ожидание запчасти: около 14 дней",
+          "en": "Parts delivery: approximately 14 days"
+        },
+        "duration_basis": "documented",
+        "warranty_months": 6,
+        "warranty_status": "documented",
+        "price_pln": 2200,
+        "price_basis": "actual",
+        "price_display": {
+          "pl": "2200 zł",
+          "ru": "2200 PLN",
+          "en": "PLN 2,200"
+        },
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "ADSS",
+        "model": "FG900B-S",
+        "equipment_type": "Fractional CO2 laser",
+        "parts_waiting_days_approx": 14
+      },
+      "related_services": []
+    },
+    {
       "id": "case:realizacje:naprawa-lasera-diodowego-zielona-gora",
       "title": "Naprawa lasera diodowego w Zielonej Górze. Wymiana czujnika przepływu wody",
       "language": "pl",
@@ -10005,6 +10229,79 @@
         "model": "3D Contour",
         "equipment_type": "RF / vacuum aesthetic system"
       }
+    },
+    {
+      "id": "case:ru:realizacje:naprawa-lasera-co2-adss-fg900-wroclaw",
+      "title": "Ремонт фракционного CO₂-лазера ADSS FG900B-S после неправильной замены оптики — Вроцлав",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/",
+      "description": "Ремонт оптики CO₂-лазера ADSS FG900B-S после неправильной замены оптического компонента. Цена 2200 PLN, работа 4 часа, гарантия 6 месяцев.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/#person-dmytro-zaitsev",
+        "name": "Дмитрий Зайцев",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "city": "Вроцлав",
+      "equipment_type": null,
+      "equipment": [
+        {
+          "@type": "Thing",
+          "name": "ADSS FG900B-S"
+        },
+        {
+          "@type": "Thing",
+          "name": "CO₂ laser optical system"
+        }
+      ],
+      "fault": [
+        "Излучение выходило через отверстие в пластиковом корпусе."
+      ],
+      "performed_work": [
+        "Сервис CO₂-лазеров"
+      ],
+      "result": [
+        "Элемент заменён, оптическая система отрегулирована, лазер откалиброван. Ремонт завершён."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_city": "Wrocław",
+        "service_type": "workshop",
+        "status": "repair",
+        "completion_date": "2026-12-11",
+        "duration_minutes": 240,
+        "duration_display": {
+          "pl": "4 godziny",
+          "ru": "4 часа",
+          "en": "4 hours"
+        },
+        "parts_waiting_display": {
+          "pl": "Oczekiwanie na część: około 14 dni",
+          "ru": "Ожидание запчасти: около 14 дней",
+          "en": "Parts delivery: approximately 14 days"
+        },
+        "duration_basis": "documented",
+        "warranty_months": 6,
+        "warranty_status": "documented",
+        "price_pln": 2200,
+        "price_basis": "actual",
+        "price_display": {
+          "pl": "2200 zł",
+          "ru": "2200 PLN",
+          "en": "PLN 2,200"
+        },
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "ADSS",
+        "model": "FG900B-S",
+        "equipment_type": "Fractional CO2 laser",
+        "parts_waiting_days_approx": 14
+      },
+      "related_services": []
     },
     {
       "id": "case:ru:realizacje:naprawa-multipolar-rf-lublin",
@@ -12503,6 +12800,7 @@
       "https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/": "https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/index.md",
       "https://lasertechservice.pl/blog/modul-peltiera-chlodzenie-glowicy-lasera/": "https://lasertechservice.pl/blog/modul-peltiera-chlodzenie-glowicy-lasera/index.md",
       "https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/": "https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/index.md",
+      "https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/": "https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/index.md",
       "https://lasertechservice.pl/blog/nubway-nbw-vsiii-dzialanie-serwis/": "https://lasertechservice.pl/blog/nubway-nbw-vsiii-dzialanie-serwis/index.md",
       "https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/": "https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/index.md",
       "https://lasertechservice.pl/blog/opaski-zaciskowe-uklad-chlodzenia-lasera/": "https://lasertechservice.pl/blog/opaski-zaciskowe-uklad-chlodzenia-lasera/index.md",
@@ -12555,6 +12853,7 @@
       "https://lasertechservice.pl/en/blog/hose-clamps-laser-cooling-system/": "https://lasertechservice.pl/en/blog/hose-clamps-laser-cooling-system/index.md",
       "https://lasertechservice.pl/en/blog/how-often-to-replace-diode-laser-filters/": "https://lasertechservice.pl/en/blog/how-often-to-replace-diode-laser-filters/index.md",
       "https://lasertechservice.pl/en/blog/how-to-buy-a-used-hair-removal-laser/": "https://lasertechservice.pl/en/blog/how-to-buy-a-used-hair-removal-laser/index.md",
+      "https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/": "https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/index.md",
       "https://lasertechservice.pl/en/blog/industrial-and-technical-laser-service/": "https://lasertechservice.pl/en/blog/industrial-and-technical-laser-service/index.md",
       "https://lasertechservice.pl/en/blog/laser-cooling-system-and-hair-removal-performance/": "https://lasertechservice.pl/en/blog/laser-cooling-system-and-hair-removal-performance/index.md",
       "https://lasertechservice.pl/en/blog/laser-cooling-system-cleaning-overheating/": "https://lasertechservice.pl/en/blog/laser-cooling-system-cleaning-overheating/index.md",
@@ -12595,6 +12894,7 @@
       "https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/": "https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/index.md",
       "https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/": "https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/index.md",
       "https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/": "https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/index.md",
+      "https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/": "https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/index.md",
       "https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/": "https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/index.md",
       "https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/": "https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/index.md",
@@ -12635,6 +12935,7 @@
       "https://lasertechservice.pl/en/case-studies/page/2/": "https://lasertechservice.pl/en/case-studies/page/2/index.md",
       "https://lasertechservice.pl/en/case-studies/page/3/": "https://lasertechservice.pl/en/case-studies/page/3/index.md",
       "https://lasertechservice.pl/en/case-studies/page/4/": "https://lasertechservice.pl/en/case-studies/page/4/index.md",
+      "https://lasertechservice.pl/en/case-studies/page/5/": "https://lasertechservice.pl/en/case-studies/page/5/index.md",
       "https://lasertechservice.pl/en/case-studies/peltier-replacement-nd-yag-laser-repair/": "https://lasertechservice.pl/en/case-studies/peltier-replacement-nd-yag-laser-repair/index.md",
       "https://lasertechservice.pl/en/case-studies/pharaon-1470-maintenance-wroclaw/": "https://lasertechservice.pl/en/case-studies/pharaon-1470-maintenance-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/primelase-hr-excellence-fan-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/primelase-hr-excellence-fan-repair-wroclaw/index.md",
@@ -12680,6 +12981,7 @@
       "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/": "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/": "https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/index.md",
+      "https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/": "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/index.md",
@@ -12695,6 +12997,7 @@
       "https://lasertechservice.pl/realizacje/page/2/": "https://lasertechservice.pl/realizacje/page/2/index.md",
       "https://lasertechservice.pl/realizacje/page/3/": "https://lasertechservice.pl/realizacje/page/3/index.md",
       "https://lasertechservice.pl/realizacje/page/4/": "https://lasertechservice.pl/realizacje/page/4/index.md",
+      "https://lasertechservice.pl/realizacje/page/5/": "https://lasertechservice.pl/realizacje/page/5/index.md",
       "https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/": "https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/index.md",
       "https://lasertechservice.pl/realizacje/przeglad-estelase-power-p808l/": "https://lasertechservice.pl/realizacje/przeglad-estelase-power-p808l/index.md",
       "https://lasertechservice.pl/realizacje/przeglad-serwis-pharaon-1470-wroclaw/": "https://lasertechservice.pl/realizacje/przeglad-serwis-pharaon-1470-wroclaw/index.md",
@@ -12747,6 +13050,7 @@
       "https://lasertechservice.pl/ru/blog/lightsheer-desire-ohlazhdenie-nadezhnost/": "https://lasertechservice.pl/ru/blog/lightsheer-desire-ohlazhdenie-nadezhnost/index.md",
       "https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/": "https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/index.md",
       "https://lasertechservice.pl/ru/blog/modul-pelte-ohlazhdenie-manipuly-lazera/": "https://lasertechservice.pl/ru/blog/modul-pelte-ohlazhdenie-manipuly-lazera/index.md",
+      "https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/": "https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/index.md",
       "https://lasertechservice.pl/ru/blog/nubway-nbw-vsiii-harakteristiki-obsluzhivanie/": "https://lasertechservice.pl/ru/blog/nubway-nbw-vsiii-harakteristiki-obsluzhivanie/index.md",
       "https://lasertechservice.pl/ru/blog/obsluzhivanie-kosmetologicheskih-lazerov/": "https://lasertechservice.pl/ru/blog/obsluzhivanie-kosmetologicheskih-lazerov/index.md",
       "https://lasertechservice.pl/ru/blog/obsluzhivanie-manipuly-lazera-germetichnost-optika/": "https://lasertechservice.pl/ru/blog/obsluzhivanie-manipuly-lazera-germetichnost-optika/index.md",
@@ -12794,6 +13098,7 @@
       "https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/": "https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/index.md",
       "https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/": "https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/index.md",
       "https://lasertechservice.pl/ru/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/": "https://lasertechservice.pl/ru/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/index.md",
+      "https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/": "https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/naprawa-multipolar-rf-lublin/": "https://lasertechservice.pl/ru/realizacje/naprawa-multipolar-rf-lublin/index.md",
       "https://lasertechservice.pl/ru/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/": "https://lasertechservice.pl/ru/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/naprawa-rsl-masaz-warszawa/": "https://lasertechservice.pl/ru/realizacje/naprawa-rsl-masaz-warszawa/index.md",
@@ -12804,6 +13109,7 @@
       "https://lasertechservice.pl/ru/realizacje/page/2/": "https://lasertechservice.pl/ru/realizacje/page/2/index.md",
       "https://lasertechservice.pl/ru/realizacje/page/3/": "https://lasertechservice.pl/ru/realizacje/page/3/index.md",
       "https://lasertechservice.pl/ru/realizacje/page/4/": "https://lasertechservice.pl/ru/realizacje/page/4/index.md",
+      "https://lasertechservice.pl/ru/realizacje/page/5/": "https://lasertechservice.pl/ru/realizacje/page/5/index.md",
       "https://lasertechservice.pl/ru/realizacje/peregrev-diodnogo-lazera-glivitse-zamena-filtra/": "https://lasertechservice.pl/ru/realizacje/peregrev-diodnogo-lazera-glivitse-zamena-filtra/index.md",
       "https://lasertechservice.pl/ru/realizacje/peregrev-lazernoy-manipuly-lyubin-remont-provodov/": "https://lasertechservice.pl/ru/realizacje/peregrev-lazernoy-manipuly-lyubin-remont-provodov/index.md",
       "https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/": "https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/index.md",
@@ -12880,5 +13186,5 @@
       "https://lasertechservice.pl/warunki-gwarancji/": "https://lasertechservice.pl/warunki-gwarancji/index.md"
     }
   },
-  "generated_at": "2026-12-14T14:13:20Z"
+  "generated_at": "2026-12-14T14:55:33Z"
 }

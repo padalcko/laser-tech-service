@@ -10,6 +10,12 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/), [
 
 Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń laserowych oraz kosmetycznych.
 
+Diagnostyka i naprawa14.12.2026
+
+## [Nieprawidłowa naprawa lasera CO₂](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/)
+
+Działający laser CO₂ nie zawsze jest bezpieczny. Przypadek ADSS FG900B-S pokazuje, jakie konsekwencje może mieć zastosowanie niewłaściwego elementu optycznego.
+
 Diagnostyka laserów14.12.2026
 
 ## [Laser diodowy — przerwane impulsy podczas zabiegu](https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/)
@@ -378,6 +384,7 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [Nieprawidłowa naprawa lasera CO₂ może doprowadzić do urazu operatora. Prawdziwy przypadek z serwisu](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/)
 - [Laser diodowy przestaje emitować impulsy podczas zabiegu – przyczyny i diagnostyka](https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/)
 - [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
 - [Przegląd techniczny lasera kosmetycznego – kiedy należy wycofać urządzenie z eksploatacji?](https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/)

@@ -44,6 +44,34 @@ ADSS FG2000B · Katowice, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
+![Ремонт CO₂-лазера ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
+
+Ремонт в сервисеРемонт завершён
+
+ADSS FG900B-S · Wrocław, Польша
+
+### [Ремонт CO₂ ADSS FG900B-S](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
+
+Замена неподходящего оптического компонента, регулировка оптического тракта и калибровка CO₂-лазера после опасной неисправности, возникшей при предыдущем ремонте.
+
+Дата завершения
+
+11.12.2026
+
+Время выполнения
+
+4 часа
+
+Гарантия
+
+6 месяцев
+
+Стоимость работ
+
+2200 PLN
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Ожидание запчасти: около 14 днейВ стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Внутренние компоненты косметологического аппарата при оценке состояния](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 
 Выездной сервисОтказ от ремонта
@@ -324,34 +352,6 @@ E-Light 10 / HW-IPL-B3 · Вроцлав, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
-![Лазерный гравер CNC LONGER во время калибровки в Laser Tech Service](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-engraver-calibration.webp)
-
-СервисОбслуживание завершено
-
-LONGER · Вроцлав, Польша
-
-### [Калибровка лазерного гравера LONGER](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/)
-
-Диагностика, устранение проблемы, техническая и программная калибровка оборудования для резки и гравировки.
-
-Дата публикации
-
-25.11.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-3 месяца
-
-Расчётная стоимость работ
-
-1 300 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
 ## Частые вопросы
 
 ### Сколько стоит ремонт косметологического лазера?
@@ -399,6 +399,7 @@ LONGER · Вроцлав, Польша
 ## Связанные работы
 
 - [Ремонт диодного лазера ADSS FG2000B в Катовице — диагностика блока питания](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)
+- [Ремонт фракционного CO₂-лазера ADSS FG900B-S после неправильной замены оптики — Вроцлав](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
 - [Технический осмотр косметологического аппарата — почему мы отказались от ремонта?](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
 - [Замена сгоревшего диодного модуля в манипуле лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
 - [Ремонт двух диодных лазеров ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
@@ -409,4 +410,3 @@ LONGER · Вроцлав, Польша
 - [Ремонт автоклава NBio B Class во Вроцлаве: ошибка № 8 и удаление накипи](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)
 - [Ремонт платы управления и манипулы IPL E-Light 10 во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/)
 - [Ремонт манипулы диодного лазера 1200 Вт в Познани](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)
-- [Калибровка лазерного гравера LONGER для резки и гравировки](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/)

@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Диагностика и ремонт14.12.2026
+
+## [Неправильный ремонт CO₂-лазера](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/)
+
+Работающий CO₂-лазер не всегда безопасен. На примере ADSS FG900B-S объясняем последствия неправильного подбора оптических компонентов.
+
 Диагностика лазеров14.12.2026
 
 ## [Диодный лазер — прекращение импульсов во время процедуры](https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/)
@@ -378,6 +384,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Как неправильный ремонт CO₂-лазера может привести к травме оператора: реальный случай из практики сервиса](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/)
 - [Диодный лазер перестаёт излучать импульсы во время процедуры: причины и диагностика](https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/)
 - [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
 - [Технический осмотр косметологического лазера — когда необходимо прекратить эксплуатацию?](https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/)

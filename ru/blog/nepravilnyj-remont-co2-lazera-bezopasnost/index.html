@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <!-- =====================================================
+         01. BASIC META
+    ====================================================== -->
+
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+
+    <title>Неправильный ремонт CO₂-лазера: риски и безопасность</title>
+
+    <meta
+      name="description"
+      content="Реальный случай ремонта ADSS FG900B-S: неправильная оптика, повреждение корпуса и травма оператора. Почему важны диагностика и калибровка."
+    />
+
+    <meta name="author" content="Дмитрий Зайцев" />
+
+    <!-- =====================================================
+         02. CANONICAL + HREFLANG
+    ====================================================== -->
+
+    <link
+      rel="canonical"
+      href="https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/"
+    />
+
+    <!-- =====================================================
+         03. OPEN GRAPH
+    ====================================================== -->
+
+    <meta property="og:type" content="article" />
+
+    <meta
+      property="og:title"
+      content="Неправильный ремонт CO₂-лазера: риски и безопасность"
+    />
+
+    <meta
+      property="og:description"
+      content="Реальный случай ремонта ADSS FG900B-S: неправильная оптика, повреждение корпуса и травма оператора. Почему важны диагностика и калибровка."
+    />
+
+    <meta
+      property="og:url"
+      content="https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/"
+    />
+
+    <meta
+      property="og:image"
+      content="https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9146.webp"
+    />
+
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:locale:alternate" content="pl_PL" />
+    <meta property="og:site_name" content="Laser Tech Service" />
+
+
+    <!-- =====================================================
+         04. TWITTER
+    ====================================================== -->
+
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta
+      name="twitter:title"
+      content="Неправильный ремонт CO₂-лазера: риски и безопасность"
+    />
+
+    <meta
+      name="twitter:description"
+      content="Реальный случай ремонта ADSS FG900B-S: неправильная оптика, повреждение корпуса и травма оператора. Почему важны диагностика и калибровка."
+    />
+
+    <meta
+      name="twitter:image"
+      content="https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9146.webp"
+    />
+
+    <!-- =====================================================
+         05. FAVICON
+    ====================================================== -->
+
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <link rel="shortcut icon" href="/favicon.ico" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <meta name="apple-mobile-web-app-title" content="Laser Tech Service" />
+
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- =====================================================
+         06. CSS
+    ====================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700&amp;display=swap" />
+    <link rel="stylesheet" href="/css/reset.css" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="stylesheet" href="/css/blog.css" />
+    <link rel="stylesheet" href="/css/maintenance-tools.css" />
+
+    
+
+    
+
+    <!-- =====================================================
+         08. FAQ SCHEMA
+    ====================================================== -->
+
+    
+
+    <!-- =====================================================
+         09. BREADCRUMB SCHEMA
+    ====================================================== -->
+
+    
+
+    <!-- =====================================================
+         10. GOOGLE ANALYTICS
+    ====================================================== -->
+
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-6QFRWP5RX5"
+    ></script>
+
+    <script>
+      window.dataLayer = window.dataLayer || [];
+
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+
+      gtag("js", new Date());
+      gtag("config", "G-6QFRWP5RX5");
+    </script>
+
+    <!-- =====================================================
+         11. GTM OLD
+    ====================================================== -->
+
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+
+        w[l].push({
+          "gtm.start": new Date().getTime(),
+          event: "gtm.js",
+        });
+
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+
+        j.async = true;
+
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-PT7BMHKW");
+    </script>
+
+    <!-- =====================================================
+         12. GTM NEW
+    ====================================================== -->
+
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+
+        w[l].push({
+          "gtm.start": new Date().getTime(),
+          event: "gtm.js",
+        });
+
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+
+        j.async = true;
+
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-MF33VG4R");
+    </script>
+
+    <!-- =====================================================
+         13. GOOGLE ADS
+    ====================================================== -->
+
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=AW-17614450660"
+    ></script>
+
+    <script>
+      window.dataLayer = window.dataLayer || [];
+
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+
+      gtag("js", new Date());
+
+      gtag("config", "AW-17614450660");
+    </script>
+      <meta property="og:image:width" content="864" />
+    <meta property="og:image:height" content="1536" />
+    <meta property="og:image:alt" content="Отверстие в корпусе CO2-лазера вследствие неправильного направления излучения" />
+    <meta name="twitter:image:alt" content="Отверстие в корпусе CO2-лазера вследствие неправильного направления излучения" />
+      
+    
+      <meta property="article:published_time" content="2026-12-14" />
+    <meta property="article:modified_time" content="2026-12-14" />
+  
+
+
+
+
+
+
+
+<meta property="og:locale:alternate" content="en_GB" />
+
+<link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/">
+<link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/">
+<link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/">
+<link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Как неправильный ремонт CO₂-лазера может привести к травме оператора: реальный случай из практики сервиса",
+  "description": "Реальный случай ремонта ADSS FG900B-S: неправильная оптика, повреждение корпуса и травма оператора. Почему важны диагностика и калибровка.",
+  "image": [
+    "https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9146.webp"
+  ],
+  "datePublished": "2026-12-14",
+  "dateModified": "2026-12-14",
+  "inLanguage": "ru-RU",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Дмитрий Зайцев",
+    "jobTitle": "Главный технический специалист",
+    "worksFor": {
+      "@type": "Organization",
+      "@id": "https://lasertechservice.pl/#organization",
+      "name": "Laser Tech Service",
+      "url": "https://lasertechservice.pl/"
+    }
+  },
+  "publisher": {
+    "@id": "https://lasertechservice.pl/#organization"
+  },
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "ADSS FG900B-S"
+    },
+    {
+      "@type": "Thing",
+      "name": "CO₂ laser optical system"
+    }
+  ]
+}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://lasertechservice.pl/ru/"}, {"@type": "ListItem", "position": 2, "name": "Блог", "item": "https://lasertechservice.pl/ru/blog/"}, {"@type": "ListItem", "position": 3, "name": "Как неправильный ремонт CO₂-лазера может привести к травме оператора: реальный случай из практики сервиса", "item": "https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Может ли CO₂-лазер повредить собственный корпус?", "acceptedAnswer": {"@type": "Answer", "text": "Да. При неправильном направлении излучения возможно термическое повреждение внутренних компонентов или корпуса оборудования."}}, {"@type": "Question", "name": "Видно ли излучение CO₂-лазера?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Рабочее излучение с длиной волны 10 600 нм невидимо для человеческого глаза."}}, {"@type": "Question", "name": "Можно ли установить любую линзу подходящего диаметра?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Компонент должен соответствовать необходимым оптическим характеристикам и конструкции оборудования."}}, {"@type": "Question", "name": "Означает ли красная точка правильную работу лазера?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Прицельный луч сам по себе не подтверждает правильное прохождение рабочего излучения."}}, {"@type": "Question", "name": "Можно ли пользоваться лазером после обнаружения оплавления корпуса?", "acceptedAnswer": {"@type": "Answer", "text": "Необходимо прекратить эксплуатацию до установления причины повреждения специализированным сервисом."}}, {"@type": "Question", "name": "Сколько времени занимает ремонт оптики CO₂-лазера?", "acceptedAnswer": {"@type": "Answer", "text": "Это зависит от неисправности и доступности компонентов. В описанном случае работа заняла четыре часа, а доставка детали около двух недель."}}, {"@type": "Question", "name": "Сколько стоил ремонт ADSS FG900B-S?", "acceptedAnswer": {"@type": "Answer", "text": "Стоимость выполненного ремонта составила 2200 PLN. Цена других ремонтов зависит от характера повреждения и необходимых запасных частей."}}, {"@type": "Question", "name": "Какую гарантию получил клиент?", "acceptedAnswer": {"@type": "Answer", "text": "На описанный ремонт действует шестимесячная гарантия согласно гарантийной политике Laser Tech Service."}}]}</script>
+<!-- AI resources: generated -->
+    <link rel="alternate" type="text/markdown" href="https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/index.md" />
+    <link rel="describedby" href="/llms.txt" />
+<!-- /AI resources -->
+</head>
+
+  <body class="ru">
+    <!-- =====================================================
+         GTM NOSCRIPT OLD
+    ====================================================== -->
+
+    <noscript>
+      <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-PT7BMHKW"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe>
+    </noscript>
+
+    <!-- =====================================================
+         GTM NOSCRIPT NEW
+    ====================================================== -->
+
+    <noscript>
+      <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-MF33VG4R"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe>
+    </noscript>
+
+    <!-- =====================================================
+         01. FLOATING SOCIAL MENU
+    ====================================================== -->
+
+    <div class="menu">
+      <menu>
+        <a
+          href="https://www.instagram.com/lasertech.service/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="action"
+          aria-label="Instagram Laser Tech Service"
+        >
+          <img
+            src="/img/icons/instagram2.svg"
+            alt="Instagram Laser Tech Service"
+           width="876" height="876"/>
+        </a>
+
+        <a
+          href="https://www.facebook.com/profile.php?id=61580851687389"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="action"
+          aria-label="Facebook Laser Tech Service"
+        >
+          <img
+            src="/img/icons/facebook2.svg"
+            alt="Facebook Laser Tech Service"
+           width="701" height="701"/>
+        </a>
+
+        <a
+          href="https://wa.me/48790402597"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="action"
+          aria-label="WhatsApp Laser Tech Service"
+        >
+          <img
+            src="/img/icons/whatsapp2.svg"
+            alt="WhatsApp Laser Tech Service"
+           width="875" height="907"/>
+        </a>
+
+        <a
+          href="https://t.me/lasertechservice"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="action"
+          aria-label="Telegram Laser Tech Service"
+        >
+          <img
+            src="/img/icons/telegram2.svg"
+            alt="Telegram Laser Tech Service"
+           width="1000" height="1000"/>
+        </a>
+
+        <a
+          href="tel:+48790402597"
+          class="action"
+          aria-label="Позвонить в Laser Tech Service"
+        >
+          <img src="/img/icons/phone.svg" alt="Телефон Laser Tech Service"  width="684" height="684"/>
+        </a>
+
+        <button
+          type="button"
+          class="trigger pulse"
+          aria-label="Открыть меню контактов"
+        >
+          <img src="/img/icons/social.svg" alt="Контакты Laser Tech Service"  width="700" height="700"/>
+        </button>
+      </menu>
+    </div>
+
+    <!-- =====================================================
+         02. NAVIGATION
+    ====================================================== -->
+
+    <nav class="nav" id="siteNav" aria-label="Основная навигация">
+      <div class="container">
+        <div class="nav-row">
+          <a
+            href="/ru/"
+            class="logo"
+            aria-label="Laser Tech Service — главная страница"
+          >
+            <span class="brand-laser-tech"> LASER TECH </span>
+            <span class="brand-service"> SERVICE </span>
+          </a>
+
+          <ul class="nav-list" id="primaryNavigation">
+            <li class="nav-list__item">
+              <a
+                href="/ru/"
+                class="nav-list__link"
+              >
+                Главная
+              </a>
+            </li>
+            <li class="nav-list__item nav-services"><div class="nav-services__row"><a href="/ru/uslugi/" class="nav-list__link"> Услуги </a><button class="nav-submenu-toggle" type="button" aria-label="Подменю услуг" aria-expanded="false" aria-controls="servicesSubmenu" hidden><span aria-hidden="true">▾</span></button></div><ul class="nav-submenu" id="servicesSubmenu" hidden><li><a href="/ru/uslugi/cennik/">Прайс-лист</a></li><li><a href="/ru/uslugi/servis-dlya-setey-salonov/">Для сетей и салонов</a></li><li><a href="/ru/marki/">Обслуживаемые бренды</a></li></ul></li>
+            <li class="nav-list__item nav-services nav-work"><div class="nav-services__row"><button class="nav-list__link nav-submenu-toggle nav-list__link--active" type="button" aria-expanded="false" aria-controls="workSubmenu">База знаний<span aria-hidden="true">▾</span></button></div><ul class="nav-submenu" id="workSubmenu" hidden><li><a href="/ru/realizacje/">Реализации</a></li><li><a href="/ru/blog/">Блог</a></li><li><a href="/ru/kody-oshibok/">Коды ошибок</a></li></ul></li>
+            <li class="nav-list__item">
+              <a
+                href="https://ltsmarket.pl/"
+                class="nav-list__link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LTS Market
+              </a>
+            </li>
+            <li class="nav-list__item">
+              <a href="/ru/partnerzy/" class="nav-list__link"> Партнёры </a>
+            </li>
+            <li class="nav-list__item"><a href="/ru/o-nas/" class="nav-list__link">О нас</a></li>
+            <li class="nav-list__item">
+              <a href="/ru/kontakt/" class="nav-list__link"> Контакты </a>
+            </li>
+          </ul>
+
+          <div class="language-switcher" aria-label="Выбор языка">
+  <details class="language-switcher__dropdown">
+    <summary class="language-switcher__toggle" aria-label="Выбор языка: Русский"><svg class="language-switcher__globe" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a17 17 0 0 1 0 20 17 17 0 0 1 0-20Z"/></svg><span>RU</span> <span aria-hidden="true">▾</span></summary>
+    <ul class="language-switcher__options">
+      <li><a href="/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/" class="language-switcher__link" lang="pl" hreflang="pl">Polski</a></li>
+      <li><a href="/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/" class="language-switcher__link language-switcher__link--active" lang="ru" hreflang="ru" aria-current="page">Русский</a></li>
+      <li><a href="/en/blog/improper-co2-laser-repair-safety/" class="language-switcher__link" lang="en" hreflang="en">English</a></li>
+    </ul>
+  </details>
+</div>
+
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-label="Открыть меню"
+            aria-controls="primaryNavigation"
+            aria-expanded="false"
+          >
+            <span class="nav-toggle__line"></span>
+            <span class="nav-toggle__line"></span>
+            <span class="nav-toggle__line"></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- =====================================================
+         03. ARTICLE
+    ====================================================== -->
+
+    <main class="article-page" data-blog-layout="maintenance"><article class="article"><div class="container"><nav class="article-breadcrumbs" aria-label="Breadcrumbs"><a href="/ru/">Главная</a><span aria-hidden="true">/</span><a href="/ru/blog/">Blog</a><span aria-hidden="true">/</span><span aria-current="page">ADSS FG900B-S</span></nav><header class="article-header"><span class="article-category">Сервис CO₂-лазеров</span><h1>Как неправильный ремонт CO₂-лазера может привести к травме оператора: реальный случай из практики сервиса</h1><p class="article-lead">Косметологический лазер, который включается, реагирует на команды оператора и генерирует импульсы, не всегда является безопасным оборудованием.</p><div class="article-meta"><time datetime="2026-12-14">14 декабря 2026</time></div></header><div class="article-content"><figure class="article-image" data-photo-width="480" data-photo-height="480" style="max-width: 480px; --article-photo-height: 480px;"><img src="/img/realizacje/adss-fg900b-s/IMG_9146.webp" width="864" height="1536" alt="Отверстие в корпусе CO2-лазера вследствие неправильного направления излучения" decoding="async" loading="lazy" sizes="(max-width: 528px) calc(100vw - 48px), 480px"></figure><p>Особенно это касается CO₂-лазеров, в которых излучение передаётся через точно спроектированную оптическую систему.</p><p>Ошибка при ремонте может привести к ситуации, когда аппарат внешне работает, но излучение распространяется в непредусмотренном направлении.</p><p>В сервисном центре Laser Tech Service мы столкнулись со случаем, когда неправильный подбор оптического компонента привёл к повреждению корпуса лазера и, по сообщению клиента, травме оператора.</p><section><h2>Как работает оптическая система CO₂-лазера?</h2><figure class="article-image" data-photo-width="480" data-photo-height="480" style="max-width: 480px; --article-photo-height: 480px;"><img src="/img/realizacje/adss-fg900b-s/IMG_9148.webp" width="864" height="1536" alt="Сравнение оптических компонентов CO2-лазера" decoding="async" loading="lazy" sizes="(max-width: 528px) calc(100vw - 48px), 480px"></figure><p>CO₂-лазер генерирует инфракрасное излучение с длиной волны около 10 600 нм.</p><p>Это излучение невидимо для человеческого глаза.</p><p>В аппаратах с шарнирным оптическим рукавом лазерный луч передаётся через систему специально подобранных оптических элементов и зеркал к рабочей манипуле.</p><p>Каждый элемент выполняет определённую функцию. Одни компоненты отражают излучение, другие обеспечивают его прохождение или фокусировку.</p><p>Оптические свойства зависят от материала, покрытия, длины волны и конструкции конкретного элемента.</p><p>Поэтому две детали одинакового диаметра могут иметь совершенно разное назначение.</p></section><section><h2>Реальный случай: ADSS FG900B-S</h2><figure class="article-image" data-photo-width="480" data-photo-height="480" style="max-width: 480px; --article-photo-height: 480px;"><img src="/img/realizacje/adss-fg900b-s/IMG_9147.webp" width="864" height="1536" alt="Внутренний оптический узел лазера ADSS FG900B-S" decoding="async" loading="lazy" sizes="(max-width: 528px) calc(100vw - 48px), 480px"></figure><p>В Laser Tech Service поступил фракционный CO₂-лазер ADSS FG900B-S.</p><p>Ранее аппарат ремонтировал сторонний специалист. После этого вмешательства излучение начало выходить через небольшое отверстие в пластиковом корпусе.</p><p>По информации клиента, во время работы оборудования оператор получила травму ноги.</p><p>Диагностика показала, что установленный ранее оптический компонент отражал излучение в неправильном направлении вместо его правильной передачи к оптическому рукаву.</p><p>В результате луч воздействовал на корпус аппарата, вызывая термическое повреждение материала.</p><p>После подбора соответствующего компонента мы выполнили его замену, регулировку оптической системы и калибровку лазера.</p><p>Непосредственные работы заняли четыре часа. Поставка необходимой детали заняла около двух недель.</p><p>Стоимость завершённого ремонта составила 2200 PLN.</p><p><a class="lts-inline-link" href="/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/">Подробное описание работ и фотографии доступны в связанной реализации ADSS FG900B-S.</a></p></section><section><h2>Почему красная точка не подтверждает безопасность лазера?</h2><p>Многие CO₂-лазеры оснащены видимым прицельным лучом, который помогает оператору определить место проведения процедуры.</p><p>Однако это не то же самое излучение, которое обеспечивает терапевтическое воздействие аппарата.</p><p>Правильная работа красной точки сама по себе не доказывает, что рабочее CO₂-излучение правильно проходит через всю оптическую систему.</p><p>Аналогично, визуально правильный фракционный рисунок не заменяет соответствующую проверку безопасности.</p><p>Для оценки оборудования необходима техническая диагностика с учётом конструкции конкретной модели.</p></section><section><h2>Какие признаки должны насторожить?</h2><div class="lts-maintenance-table"><table><thead><tr><th scope="col">Признак</th><th scope="col">Возможное значение</th></tr></thead><tbody><tr><td>Запах горелого пластика</td><td>Термическое повреждение внутренних компонентов</td></tr><tr><td>Оплавление корпуса</td><td>Неправильное тепловое или оптическое воздействие</td></tr><tr><td>Неравномерный фракционный рисунок</td><td>Проблема с оптикой или сканером</td></tr><tr><td>Снижение эффективности процедур</td><td>Возможная потеря энергии в оптической системе</td></tr><tr><td>Неожиданные следы прожигания</td><td>Неправильная работа оборудования</td></tr><tr><td>Необычное поведение после ремонта</td><td>Необходимость повторной диагностики</td></tr></tbody></table></div><p>При подозрении на неконтролируемое лазерное излучение необходимо немедленно прекратить эксплуатацию аппарата.</p><p>Не следует выполнять дополнительные импульсы для самостоятельного подтверждения неисправности.</p></section><section><h2>Требуется ли калибровка после каждого ремонта?</h2><p>Объём контрольных работ зависит от характера ремонта и конструкции оборудования.</p><p>При вмешательстве в оптическую систему особенно важны проверка оптического тракта, параметров излучения и работы манипулы.</p><p>Сам факт включения аппарата не является достаточным подтверждением правильности ремонта.</p><p>Функциональная проверка и оценка безопасности должны соответствовать объёму выполненных работ и техническим требованиям конкретной модели.</p></section><section><h2>Почему профессиональный ремонт может потребовать ожидания запчастей?</h2><p>В описанном случае подходящий оптический компонент был доступен под заказ.</p><p>Установка детали аналогичного размера без подтверждения её характеристик не обеспечивает оптической совместимости.</p><p>В Laser Tech Service мы подбираем компоненты по их назначению и технической совместимости, а не только по наличию на складе.</p><p>Иногда ожидание подходящей детали необходимо, чтобы избежать повторной поломки и неоправданного риска.</p><p>Две недели ожидания могут обойтись дешевле, чем повторный ремонт, потеря доверия клиентов или последствия несчастного случая.</p></section><section><h2>Как выбрать <a class="lts-inline-link" href="/ru/uslugi/servis-lazerov-co2/">сервис CO₂-лазеров</a>?</h2><p>Перед заказом ремонта следует выяснить, имеет ли сервис опыт работы с CO₂-оборудованием, может ли определить причину неисправности, подбирает ли детали по их назначению и какие контрольные работы выполняет после ремонта.</p><p>Также важны прозрачные гарантийные условия, документирование выполненных работ и понятная информация о сроках поставки деталей.</p><p>Самая низкая цена не должна быть единственным критерием выбора сервиса оборудования, генерирующего лазерное излучение.</p></section><section><h2>Сколько стоит ремонт оптики CO₂-лазера?</h2><p>Стоимость зависит от характера повреждения, конструкции оборудования, необходимых запчастей, объёма регулировки и калибровки.</p><p>В случае ADSS FG900B-S стоимость завершённого ремонта составила 2200 PLN.</p><p>Это не универсальная цена ремонта всех CO₂-лазеров.</p><p>Актуальные цены услуг доступны в <a class="lts-inline-link" href="/ru/uslugi/cennik/">прайс-листе Laser Tech Service</a>.</p></section><section><h2>FAQ</h2><details class="article-faq" data-article-faq open><summary>Может ли CO₂-лазер повредить собственный корпус?</summary><p>Да. При неправильном направлении излучения возможно термическое повреждение внутренних компонентов или корпуса оборудования.</p></details><details class="article-faq" data-article-faq open><summary>Видно ли излучение CO₂-лазера?</summary><p>Нет. Рабочее излучение с длиной волны 10 600 нм невидимо для человеческого глаза.</p></details><details class="article-faq" data-article-faq open><summary>Можно ли установить любую линзу подходящего диаметра?</summary><p>Нет. Компонент должен соответствовать необходимым оптическим характеристикам и конструкции оборудования.</p></details><details class="article-faq" data-article-faq open><summary>Означает ли красная точка правильную работу лазера?</summary><p>Нет. Прицельный луч сам по себе не подтверждает правильное прохождение рабочего излучения.</p></details><details class="article-faq" data-article-faq open><summary>Можно ли пользоваться лазером после обнаружения оплавления корпуса?</summary><p>Необходимо прекратить эксплуатацию до установления причины повреждения специализированным сервисом.</p></details><details class="article-faq" data-article-faq open><summary>Сколько времени занимает ремонт оптики CO₂-лазера?</summary><p>Это зависит от неисправности и доступности компонентов. В описанном случае работа заняла четыре часа, а доставка детали около двух недель.</p></details><details class="article-faq" data-article-faq open><summary>Сколько стоил ремонт ADSS FG900B-S?</summary><p><a class="lts-inline-link" href="/ru/uslugi/cennik/">Стоимость выполненного ремонта</a> составила 2200 PLN. Цена других ремонтов зависит от характера повреждения и необходимых запасных частей.</p></details><details class="article-faq" data-article-faq open><summary>Какую гарантию получил клиент?</summary><p>На описанный ремонт действует шестимесячная <a class="lts-inline-link" href="/ru/warunki-gwarancji/">гарантия</a> согласно гарантийной политике Laser Tech Service.</p></details></section><section><h2>Заключение</h2><p>Профессиональный ремонт CO₂-лазера заключается не только в восстановлении возможности генерации импульсов.</p><p>Не менее важны правильная работа оптической системы, совместимость компонентов и выполнение соответствующих контрольных процедур.</p><p>Если после ремонта аппарат ведёт себя необычно, не стоит рисковать здоровьем оператора или клиента.</p><p>Laser Tech Service выполняет диагностику, ремонт и калибровку CO₂-лазеров в <a class="lts-inline-link" href="/ru/kontakt/">сервисном центре во Вроцлаве</a> по адресу ul. Rybacka 7.</p></section><div class="article-cta"><span class="article-cta__eyebrow">Laser Tech Service</span><h2>Нужен сервис CO₂-лазера?</h2><p>Опишите модель оборудования и проблему, чтобы обсудить дальнейшие действия.</p><div class="article-cta__actions"><a class="article-cta__button article-cta__button--primary" href="/ru/kontakt/">Связаться с сервисом</a><a class="article-cta__button article-cta__button--secondary" href="/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/">Смотреть реализацию</a><a class="article-cta__button article-cta__button--secondary" href="https://wa.me/48790402597" target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div><div class="article-signature">Дмитрий Зайцев<br /><a href="https://lasertechservice.pl/ru/" target="_blank" rel="noopener noreferrer">Laser Tech Service</a><br />Главный технический специалист<br /><time datetime="2026-12-14">14.12.2026</time></div></div></div></article></main>
+
+    <!-- =====================================================
+         04. FOOTER
+    ====================================================== -->
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__main">
+          <div class="footer__company">
+            <a href="/ru/" class="footer__brand" aria-label="Laser Tech Service">
+              <span class="brand-laser-tech"> LASER TECH </span>
+              <span class="brand-service"> SERVICE </span>
+            </a>
+            <p class="footer__description">Профессиональный сервис лазерного и косметологического оборудования по всей Польше.</p>
+            <div class="footer__social">
+              <a href="https://www.instagram.com/lasertech.service/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Laser Tech Service"><img src="/img/icons/gold-instagram.svg" alt="Instagram Laser Tech Service" width="35" height="35" /></a>
+              <a href="https://wa.me/48790402597" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Laser Tech Service"><img src="/img/icons/gold-whatsapp.svg" alt="WhatsApp Laser Tech Service" width="35" height="35" /></a>
+              <a href="https://www.facebook.com/profile.php?id=61580851687389" target="_blank" rel="noopener noreferrer" aria-label="Facebook Laser Tech Service"><img src="/img/icons/gold-facebook.svg" alt="Facebook Laser Tech Service" width="38" height="38" /></a>
+              <a href="https://t.me/lasertechservice" target="_blank" rel="noopener noreferrer" aria-label="Telegram Laser Tech Service"><img src="/img/icons/gold-telegram.svg" alt="Telegram Laser Tech Service" width="32" height="32" /></a>
+            </div>
+          </div>
+          <div class="footer__column">
+            <h3 class="footer__heading">Контакты</h3>
+            <ul class="footer__contact-list">
+              <li><span class="footer__label">Телефон</span><a href="tel:+48790402597">+48 790 402 597</a></li>
+              <li><span class="footer__label">WhatsApp</span><a href="https://wa.me/48790402597" target="_blank" rel="noopener noreferrer">Написать нам</a></li>
+              <li><span class="footer__label">Электронная почта</span><a href="mailto:service@lasertechservice.pl">service@lasertechservice.pl</a></li>
+            </ul>
+          </div>
+          <div class="footer__column footer__service-centre">
+            <h3 class="footer__heading">Сервисный центр</h3>
+            <address>ul. Rybacka 7<br />53-656 Wrocław<br />Польша</address>
+            <a class="footer__map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Rybacka+7+53-656+Wroclaw" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z"></path><path d="M9 3v15M15 6v15"></path></svg>Посмотреть на карте</a>
+          </div>
+          <div class="footer__column footer__company-data">
+            <h3 class="footer__heading">Реквизиты компании</h3>
+            <address><strong>Laser Tech Service sp. z o.o.</strong><br /><strong>Юридический адрес</strong><br />ul. Marsz. Józefa Piłsudskiego 74 lok. 320<br />50-020 Wrocław<br />Польша</address>
+            <dl class="footer__legal-data">
+              <div><dt>NIP</dt><dd>8971959502</dd></div>
+              <div><dt>KRS</dt><dd>0001193879</dd></div>
+              <div><dt>REGON</dt><dd>542701591</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <p class="footer__copyright">© 2026 Laser Tech Service sp. z o.o. <span aria-hidden="true">|</span> <a class="footer__policy-link" href="/ru/warunki-gwarancji/">Условия гарантии</a></p>
+          <p class="footer__creator">Created by <a href="https://raccoon-studio.com.ua/" target="_blank" rel="noopener noreferrer">Raccoon Studio</a> © 2026</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+  </body>
+</html>

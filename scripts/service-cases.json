@@ -352,9 +352,42 @@
   "co2-laser-service": {
     "pages": {
       "pl": "/uslugi/serwis-laserow-co2/",
-      "ru": "/ru/uslugi/servis-lazerov-co2/"
+      "ru": "/ru/uslugi/servis-lazerov-co2/",
+      "en": "/en/services/co2-laser-service/"
     },
     "cases": [
+      {
+        "pages": {
+          "pl": "/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/",
+          "ru": "/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/",
+          "en": "/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/"
+        },
+        "image": {
+          "src": "/img/realizacje/adss-fg900b-s/IMG_9142.webp",
+          "width": "864",
+          "height": "1536"
+        },
+        "content": {
+          "pl": {
+            "title": "Naprawa lasera CO₂ ADSS FG900B-S we Wrocławiu",
+            "symptom": "Promieniowanie wydostawało się przez otwór w plastikowej obudowie.",
+            "cause": "Niewłaściwy element optyczny odbijał promieniowanie poza przewidziany tor.",
+            "result": "Wymieniono element, wyregulowano układ optyczny i przeprowadzono kalibrację. Naprawa zakończona."
+          },
+          "ru": {
+            "title": "Ремонт CO₂-лазера ADSS FG900B-S во Вроцлаве",
+            "symptom": "Излучение выходило через отверстие в пластиковом корпусе.",
+            "cause": "Неподходящий оптический элемент отражал излучение за пределы предусмотренного тракта.",
+            "result": "Элемент заменён, оптическая система отрегулирована, лазер откалиброван. Ремонт завершён."
+          },
+          "en": {
+            "title": "ADSS FG900B-S CO₂ laser repair in Wrocław",
+            "symptom": "Radiation escaped through an opening in the plastic enclosure.",
+            "cause": "An incompatible optical component reflected radiation outside the intended path.",
+            "result": "The component was replaced, the optical system adjusted and the laser calibrated. Repair completed."
+          }
+        }
+      },
       {
         "pages": {
           "pl": "/realizacje/pilna-naprawa-lasera-co2-poznan/",

@@ -128,6 +128,38 @@
 
 Документированный случай показывает поиск неисправности в цепи управления; он не является примером ремонта источника или калибровки сканера.
 
+![Ремонт CO₂-лазера ADSS FG900B-S во Вроцлаве](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
+
+Ремонт в сервисеРемонт завершён
+
+ADSS FG900B-S · Wrocław, Польша
+
+### Ремонт CO₂ ADSS FG900B-S
+
+**Симптом:** Излучение выходило через отверстие в пластиковом корпусе.
+
+**Причина:** Неподходящий оптический элемент отражал излучение за пределы предусмотренного тракта.
+
+**Результат:** Элемент заменён, оптическая система отрегулирована, лазер откалиброван. Ремонт завершён.
+
+Дата завершения
+
+11.12.2026
+
+Время выполнения
+
+4 часа
+
+Гарантия
+
+6 месяцев
+
+Стоимость работ
+
+2200 PLN
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Ожидание запчасти: около 14 днейВ стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![CO₂ в Познани — диагностика проводов манипулы](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/manipula-lasera-diagnostyka-multimetrem.webp)
 
 Выездной сервисРемонт завершён
@@ -173,6 +205,10 @@ CO₂-лазер · Познань, Польша
 - [Техническое обслуживание — прайс и условия](https://lasertechservice.pl/ru/uslugi/cennik/)
 
 - [CO₂ не реагирует на педаль: почему нужна диагностика](https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/)
+
+- [Ремонт CO₂-лазера ADSS FG900B-S](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
+
+- [Неправильный ремонт CO₂-лазера — риски](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/)
 
 ## Вопросы о сервисе лазеров CO₂
 
@@ -223,8 +259,10 @@ CO₂-лазер · Познань, Польша
 
 ## Связанные работы
 
+- [Ремонт фракционного CO₂-лазера ADSS FG900B-S после неправильной замены оптики — Вроцлав](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
 - [Срочный ремонт CO₂-аппарата в Познани с выездом к клиенту](https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/)
 
 ## Связанные статьи
 
 - [CO₂-лазер не реагирует на педаль: симптом — ещё не диагноз](https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/)
+- [Как неправильный ремонт CO₂-лазера может привести к травме оператора: реальный случай из практики сервиса](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/)

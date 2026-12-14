@@ -624,6 +624,34 @@ Service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
+![ADSS FG900B-S CO₂ laser repair](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
+
+Workshop serviceRepair completed
+
+ADSS FG900B-S · Wrocław, Poland
+
+##### [ADSS FG900B-S CO₂ repair](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
+
+Replacement of an incompatible optical component, optical path adjustment and calibration following a hazardous fault caused by a previous repair.
+
+Completion date
+
+11.12.2026
+
+Service duration
+
+4 hours
+
+Warranty
+
+6 months
+
+Service cost
+
+PLN 2,200
+
+[View case study](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)Parts delivery: approximately 14 daysThe price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![Internal aesthetic equipment components during condition assessment](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 
 On-site serviceRepair declined
@@ -651,34 +679,6 @@ Estimated service cost
 600 PLN*
 
 [View case study](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
-![Laser Tech Service technician repairing a laser handpiece in Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
-
-Workshop serviceRepair completed
-
-Diode laser · Wrocław, Poland
-
-##### [Diode module replacement – Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
-
-Replacement of a burned diode module in a laser hair removal handpiece. Same-day repair at the Laser Tech Service centre in Wrocław, Poland.
-
-Completion date
-
-10.12.2026
-
-Service duration
-
-1 day
-
-Warranty
-
-12 months
-
-Estimated service cost
-
-1 200 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
@@ -730,8 +730,8 @@ Warranty terms depend on the work and parts involved. [Warranty Terms](https://l
 #### Related repairs
 
 - [ADSS FG2000B diode laser repair in Katowice: power supply diagnostics](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
+- [ADSS FG900B-S Fractional CO₂ Laser Repair After Incorrect Optical Component Replacement – Wrocław](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
 - [Technical inspection of aesthetic equipment: why we declined the repair](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
-- [Replacement of a burned diode laser module in a handpiece in Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
 
 ### Poznaj Laser Tech Service
 
@@ -919,6 +919,34 @@ Koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
+![Naprawa lasera CO₂ ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
+
+Serwis stacjonarnyNaprawa zakończona
+
+ADSS FG900B-S · Wrocław, Polska
+
+##### [Naprawa CO₂ ADSS FG900B-S](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
+
+Wymiana niewłaściwego elementu optycznego, regulacja toru optycznego i kalibracja lasera CO₂ po niebezpiecznej awarii spowodowanej wcześniejszą naprawą.
+
+Data zakończenia
+
+11.12.2026
+
+Czas realizacji
+
+4 godziny
+
+Gwarancja
+
+6 miesięcy
+
+Koszt prac
+
+2200 zł
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Oczekiwanie na część: około 14 dniCena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Wnętrze urządzenia kosmetycznego podczas oceny stanu technicznego](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 
 Serwis mobilnyOdmowa naprawy
@@ -946,34 +974,6 @@ Szacowany koszt prac
 600 PLN*
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
-![Technik Laser Tech Service podczas naprawy głowicy laserowej we Wrocławiu](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
-
-Serwis stacjonarnyNaprawa zakończona
-
-Laser diodowy · Wrocław, Polska
-
-##### [Wymiana modułu diodowego – Wrocław](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)
-
-Wymiana spalonego modułu diodowego w głowicy lasera do depilacji. Naprawa wykonana w jeden dzień w centrum Laser Tech Service we Wrocławiu.
-
-Data zakończenia
-
-10.12.2026
-
-Czas realizacji
-
-1 dzień
-
-Gwarancja
-
-12 miesięcy
-
-Szacowany koszt prac
-
-1 200 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
@@ -1025,8 +1025,8 @@ Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gw
 #### Powiązane realizacje
 
 - [Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
+- [Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
 - [Przegląd techniczny urządzenia kosmetycznego – dlaczego odmówiliśmy naprawy?](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)
-- [Wymiana spalonego modułu diodowego w głowicy lasera – Wrocław](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)
 
 ### Сервис и ремонт косметологических лазеров в Польше
 
@@ -1431,6 +1431,34 @@ ADSS FG2000B · Katowice, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
+![Ремонт CO₂-лазера ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
+
+Ремонт в сервисеРемонт завершён
+
+ADSS FG900B-S · Wrocław, Польша
+
+##### [Ремонт CO₂ ADSS FG900B-S](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
+
+Замена неподходящего оптического компонента, регулировка оптического тракта и калибровка CO₂-лазера после опасной неисправности, возникшей при предыдущем ремонте.
+
+Дата завершения
+
+11.12.2026
+
+Время выполнения
+
+4 часа
+
+Гарантия
+
+6 месяцев
+
+Стоимость работ
+
+2200 PLN
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Ожидание запчасти: около 14 днейВ стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Внутренние компоненты косметологического аппарата при оценке состояния](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 
 Выездной сервисОтказ от ремонта
@@ -1458,34 +1486,6 @@ ADSS FG2000B · Katowice, Польша
 600 PLN*
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
-![Специалист Laser Tech Service во время ремонта лазерной манипулы во Вроцлаве](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
-
-Ремонт в сервисеРемонт завершён
-
-Диодный лазер · Вроцлав, Польша
-
-##### [Замена диодного модуля — Вроцлав](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
-
-Замена сгоревшего диодного модуля в манипуле лазера для эпиляции. Ремонт выполнен за один день в сервисном центре Laser Tech Service.
-
-Дата завершения
-
-10.12.2026
-
-Время выполнения
-
-1 день
-
-Гарантия
-
-12 месяцев
-
-Расчётная стоимость работ
-
-1 200 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
@@ -1537,8 +1537,8 @@ Polska
 #### Связанные работы
 
 - [Ремонт диодного лазера ADSS FG2000B в Катовице — диагностика блока питания](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)
+- [Ремонт фракционного CO₂-лазера ADSS FG900B-S после неправильной замены оптики — Вроцлав](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
 - [Технический осмотр косметологического аппарата — почему мы отказались от ремонта?](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
-- [Замена сгоревшего диодного модуля в манипуле лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
 
 ## Services
 
@@ -2215,6 +2215,38 @@ After repair, we check how the serviced systems operate together rather than sto
 
 This documented case concerns a control circuit fault; it is not an example of source repair or scanner calibration.
 
+![ADSS FG900B-S CO₂ laser repair in Wrocław](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
+
+Workshop serviceRepair completed
+
+ADSS FG900B-S · Wrocław, Poland
+
+##### ADSS FG900B-S CO₂ repair
+
+**Symptom:** Radiation escaped through an opening in the plastic enclosure.
+
+**Cause:** An incompatible optical component reflected radiation outside the intended path.
+
+**Result:** The component was replaced, the optical system adjusted and the laser calibrated. Repair completed.
+
+Completion date
+
+11.12.2026
+
+Service duration
+
+4 hours
+
+Warranty
+
+6 months
+
+Service cost
+
+2,200 PLN
+
+[View case study](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)Parts delivery: approximately 14 daysThe price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![CO₂ in Poznań — handpiece cable diagnostics](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/manipula-lasera-diagnostyka-multimetrem.webp)
 
 On-site serviceRepair completed
@@ -2260,6 +2292,10 @@ Estimated service cost
 - [Inspections and maintenance — prices and terms](https://lasertechservice.pl/en/pricing/)
 
 - [CO₂ laser not responding to the pedal: why diagnostics are needed](https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/)
+
+- [ADSS FG900B-S CO₂ laser repair](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
+
+- [Improper CO₂ laser repair — safety risks](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/)
 
 #### CO₂ laser service questions
 
@@ -2310,11 +2346,13 @@ Travel is charged separately. Calibration is listed at EUR 440 and is not automa
 
 #### Related repairs
 
+- [ADSS FG900B-S Fractional CO₂ Laser Repair After Incorrect Optical Component Replacement – Wrocław](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
 - [Urgent CO₂ laser repair in Poznań — on-site service](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)
 
 #### Related articles
 
 - [CO₂ laser not responding to the foot pedal? A symptom is not yet a diagnosis](https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/)
+- [How Improper CO₂ Laser Repair Can Injure an Operator: A Real Service Case](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/)
 
 ### Cryotherapy and cryolipolysis equipment servicing
 
@@ -7494,6 +7532,38 @@ Laser Tech Service предлагает индивидуальные услов�
 
 Документированный случай показывает поиск неисправности в цепи управления; он не является примером ремонта источника или калибровки сканера.
 
+![Ремонт CO₂-лазера ADSS FG900B-S во Вроцлаве](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
+
+Ремонт в сервисеРемонт завершён
+
+ADSS FG900B-S · Wrocław, Польша
+
+##### Ремонт CO₂ ADSS FG900B-S
+
+**Симптом:** Излучение выходило через отверстие в пластиковом корпусе.
+
+**Причина:** Неподходящий оптический элемент отражал излучение за пределы предусмотренного тракта.
+
+**Результат:** Элемент заменён, оптическая система отрегулирована, лазер откалиброван. Ремонт завершён.
+
+Дата завершения
+
+11.12.2026
+
+Время выполнения
+
+4 часа
+
+Гарантия
+
+6 месяцев
+
+Стоимость работ
+
+2200 PLN
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Ожидание запчасти: около 14 днейВ стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![CO₂ в Познани — диагностика проводов манипулы](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/manipula-lasera-diagnostyka-multimetrem.webp)
 
 Выездной сервисРемонт завершён
@@ -7539,6 +7609,10 @@ CO₂-лазер · Познань, Польша
 - [Техническое обслуживание — прайс и условия](https://lasertechservice.pl/ru/uslugi/cennik/)
 
 - [CO₂ не реагирует на педаль: почему нужна диагностика](https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/)
+
+- [Ремонт CO₂-лазера ADSS FG900B-S](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
+
+- [Неправильный ремонт CO₂-лазера — риски](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/)
 
 #### Вопросы о сервисе лазеров CO₂
 
@@ -7589,11 +7663,13 @@ CO₂-лазер · Познань, Польша
 
 #### Связанные работы
 
+- [Ремонт фракционного CO₂-лазера ADSS FG900B-S после неправильной замены оптики — Вроцлав](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
 - [Срочный ремонт CO₂-аппарата в Познани с выездом к клиенту](https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/)
 
 #### Связанные статьи
 
 - [CO₂-лазер не реагирует на педаль: симптом — ещё не диагноз](https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/)
+- [Как неправильный ремонт CO₂-лазера может привести к травме оператора: реальный случай из практики сервиса](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/)
 
 ### Сервис и ремонт лазеров ND:YAG
 
@@ -11480,6 +11556,38 @@ Po wykonaniu naprawy sprawdzamy współpracę obsługiwanych układów, zamiast 
 
 Udokumentowany przypadek dotyczy usterki obwodu sterowania; nie jest przykładem naprawy źródła ani kalibracji skanera.
 
+![Naprawa lasera CO₂ ADSS FG900B-S we Wrocławiu](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
+
+Serwis stacjonarnyNaprawa zakończona
+
+ADSS FG900B-S · Wrocław, Polska
+
+##### Naprawa CO₂ ADSS FG900B-S
+
+**Objaw:** Promieniowanie wydostawało się przez otwór w plastikowej obudowie.
+
+**Przyczyna:** Niewłaściwy element optyczny odbijał promieniowanie poza przewidziany tor.
+
+**Rezultat:** Wymieniono element, wyregulowano układ optyczny i przeprowadzono kalibrację. Naprawa zakończona.
+
+Data zakończenia
+
+11.12.2026
+
+Czas realizacji
+
+4 godziny
+
+Gwarancja
+
+6 miesięcy
+
+Koszt prac
+
+2200 zł
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Oczekiwanie na część: około 14 dniCena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![CO₂ w Poznaniu — diagnostyka przewodów manipuły](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/manipula-lasera-diagnostyka-multimetrem.webp)
 
 Serwis mobilnyNaprawa zakończona
@@ -11525,6 +11633,10 @@ Szacowany koszt prac
 - [Przeglądy i obsługa techniczna — cennik i warunki](https://lasertechservice.pl/uslugi/cennik/)
 
 - [CO₂ nie reaguje na pedał: dlaczego potrzebna jest diagnostyka](https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/)
+
+- [Naprawa lasera CO₂ ADSS FG900B-S](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
+
+- [Nieprawidłowa naprawa lasera CO₂ — zagrożenia](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/)
 
 #### Pytania o serwis laserów CO₂
 
@@ -11575,11 +11687,13 @@ Dojazd płatny osobno. Kalibracja według cennika: 1 600 zł — nie jest automa
 
 #### Powiązane realizacje
 
+- [Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
 - [Pilna naprawa lasera CO₂ w Poznaniu — serwis u klienta](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)
 
 #### Powiązane artykuły
 
 - [Laser CO₂ nie reaguje na pedał? Objaw to jeszcze nie diagnoza](https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/)
+- [Nieprawidłowa naprawa lasera CO₂ może doprowadzić do urazu operatora. Prawdziwy przypadek z serwisu](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/)
 
 ### Serwis i naprawa laserów Nd:YAG
 
@@ -13834,6 +13948,159 @@ Spare parts and technician travel are charged separately under LTS terms.
 #### Related articles
 
 - [Diode laser stops emitting pulses during treatment: causes and diagnostics](https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/)
+
+### ADSS FG900B-S Fractional CO₂ Laser Repair After Incorrect Optical Component Replacement – Wrocław
+
+HTML source: [ADSS FG900B-S Fractional CO₂ Laser Repair After Incorrect Optical Component Replacement – Wrocław](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/), [Русский](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
+
+> ADSS FG900B-S CO₂ laser optical system repair in Wrocław following incorrect optical component replacement. PLN 2,200, 4 hours, 6-month warranty.
+
+Author: Dmitry Zaytsev
+
+Publication date: 2026-12-11
+
+Case facts: {"country_code": "PL", "service_city": "Wrocław", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-11", "duration_minutes": 240, "duration_display": {"pl": "4 godziny", "ru": "4 часа", "en": "4 hours"}, "parts_waiting_display": {"pl": "Oczekiwanie na część: około 14 dni", "ru": "Ожидание запчасти: около 14 дней", "en": "Parts delivery: approximately 14 days"}, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "documented", "price_pln": 2200, "price_basis": "actual", "price_display": {"pl": "2200 zł", "ru": "2200 PLN", "en": "PLN 2,200"}, "parts_included": false, "travel_included": false, "brand": "ADSS", "model": "FG900B-S", "equipment_type": "Fractional CO2 laser", "parts_waiting_days_approx": 14}
+
+ADSS FG900B-S · CO₂ · Wrocław
+
+An ADSS FG900B-S fractional CO₂ laser was delivered to the Laser Tech Service workshop in Wrocław with a hazardous optical system fault following a previous third-party repair.
+
+Laser radiation was escaping through an opening in the plastic enclosure. According to the customer, the incident resulted in an injury to the operator's leg.
+
+The optical system repair and calibration required four hours and cost PLN 2,200.
+
+![ADSS FG900B-S fractional CO2 laser at the Laser Tech Service workshop in Wrocław](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
+
+- Equipment: ADSS FG900B-S · CO₂
+
+- Location: Laser Tech Service · Wrocław
+
+- Repair date: 11 December 2026
+
+- Work performed: CO₂ laser service
+
+![Opening in the CO2 laser enclosure caused by misdirected laser radiation](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9146.webp)
+
+#### Reported fault
+
+Following the previous repair, laser radiation was travelling outside its intended optical path.
+
+A small opening had formed in the plastic enclosure, allowing laser radiation to escape.
+
+Continued operation presented a serious hazard to the operator and people near the equipment.
+
+![Internal optical assembly of the ADSS FG900B-S laser](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9147.webp)
+
+#### Optical system diagnostics
+
+After removing the enclosure, Laser Tech Service technicians inspected the internal optical assembly.
+
+An optical component with unsuitable optical properties had been installed during the previous repair.
+
+Instead of correctly transmitting radiation towards the articulated mirror arm, the component reflected the beam in an unintended direction.
+
+The radiation caused thermal damage to the internal surface of the plastic enclosure, eventually creating an opening through which radiation escaped.
+
+The underlying problem was not the plastic enclosure itself but the incorrect radiation path caused by an incompatible optical component.
+
+![Comparison of CO2 laser optical components](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9148.webp)
+
+#### Repair work performed
+
+- Equipment enclosure removal.
+
+- Optical system diagnostics.
+
+- Identification of the incorrect radiation path.
+
+- Removal of the unsuitable optical component.
+
+- Selection and ordering of a compatible replacement.
+
+- Optical component replacement.
+
+- Optical path adjustment.
+
+- Laser calibration.
+
+- Functional testing of the fractional handpiece.
+
+- Verification of the fractional pattern on test material.
+
+#### Repair duration and cost
+
+The actual repair and calibration required four hours.
+
+Delivery of the required optical component from the supplier took approximately two weeks.
+
+[The completed repair cost](https://lasertechservice.pl/en/pricing/) PLN 2,200.
+
+The parts delivery period was separate from the actual service work duration.
+
+A six-month [warranty](https://lasertechservice.pl/en/warranty-terms/) applies in accordance with the Laser Tech Service warranty policy.
+
+#### Repair outcome
+
+Following replacement of the unsuitable optical component, the intended transmission of laser radiation towards the treatment handpiece was restored.
+
+The equipment was calibrated, and the fractional scanner underwent functional testing on test material.
+
+The repair was completed.
+
+#### Why optical compatibility matters
+
+CO₂ lasers operate using invisible infrared radiation at a wavelength of 10,600 nm.
+
+Optical components must match the wavelength, intended function and technical design of the equipment.
+
+Identical physical dimensions do not guarantee optical compatibility.
+
+Incorrect optical components may cause equipment damage, reduced treatment performance and injuries.
+
+#### Professional CO₂ laser servicing
+
+[Laser Tech Service provides diagnostics, repairs and calibration](https://lasertechservice.pl/en/services/co2-laser-service/) of aesthetic CO₂ laser equipment.
+
+If unintended laser emission is suspected, the equipment must be taken out of service immediately and assessed by a [qualified specialist](https://lasertechservice.pl/en/contact/).
+
+Read the [related article on our blog](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/) for more information about the risks of improper optical system repairs.
+
+#### Photo gallery
+
+![Front housing of the ADSS FG900B-S CO2 laser](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9143.webp)
+
+![Rear of the ADSS FG900B-S CO2 laser in the workshop](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9144.webp)
+
+![Side view of the ADSS FG900B-S CO2 laser](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9145.webp)
+
+![Optical component mounting position inside the CO2 laser](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9149.webp)
+
+![CO2 laser operating mode selection screen](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9150.webp)
+
+![Red aiming beam check on test material](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9151.webp)
+
+![Fractional pattern verification on test material](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9152.webp)
+
+![Technician holding the laser handpiece over test material](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9153.webp)
+
+![ADSS FG900B-S CO2 laser with its enclosure removed](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9162.webp)
+
+![Internal components of the ADSS FG900B-S CO2 laser](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9163.webp)
+
+#### Service offerings
+
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
+- [Service pricing](https://lasertechservice.pl/en/pricing/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [CO₂ laser servicing and repair](https://lasertechservice.pl/en/services/co2-laser-service/)
+
+#### Related articles
+
+- [How Improper CO₂ Laser Repair Can Injure an Operator: A Real Service Case](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/)
 
 ### Technical inspection of aesthetic equipment: why we declined the repair
 
@@ -20352,6 +20619,159 @@ Koszt części zamiennych i dojazdu specjalisty jest rozliczany oddzielnie zgodn
 
 - [Laser diodowy przestaje emitować impulsy podczas zabiegu – przyczyny i diagnostyka](https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/)
 
+### Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław
+
+Źródło HTML: [Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/), [English](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
+
+> Naprawa optyki lasera CO₂ ADSS FG900B-S we Wrocławiu po błędnej wymianie elementu optycznego. Koszt 2200 zł, czas pracy 4 godziny, gwarancja 6 miesięcy.
+
+Autor: Dmitry Zaytsev
+
+Data publikacji: 2026-12-11
+
+Dane realizacji: {"country_code": "PL", "service_city": "Wrocław", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-11", "duration_minutes": 240, "duration_display": {"pl": "4 godziny", "ru": "4 часа", "en": "4 hours"}, "parts_waiting_display": {"pl": "Oczekiwanie na część: około 14 dni", "ru": "Ожидание запчасти: около 14 дней", "en": "Parts delivery: approximately 14 days"}, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "documented", "price_pln": 2200, "price_basis": "actual", "price_display": {"pl": "2200 zł", "ru": "2200 PLN", "en": "PLN 2,200"}, "parts_included": false, "travel_included": false, "brand": "ADSS", "model": "FG900B-S", "equipment_type": "Fractional CO2 laser", "parts_waiting_days_approx": 14}
+
+ADSS FG900B-S · CO₂ · Wrocław
+
+Do centrum serwisowego Laser Tech Service we Wrocławiu trafił laser frakcyjny CO₂ ADSS FG900B-S z niebezpieczną usterką układu optycznego, która wystąpiła po wcześniejszej naprawie przez innego serwisanta.
+
+Promieniowanie laserowe wydostawało się przez otwór w plastikowej obudowie urządzenia. Według informacji przekazanych przez klienta doprowadziło to do urazu nogi operatorki.
+
+Naprawa układu optycznego wraz z kalibracją zajęła cztery godziny i kosztowała 2200 zł.
+
+![Laser frakcyjny CO2 ADSS FG900B-S w centrum serwisowym Laser Tech Service we Wrocławiu](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
+
+- Urządzenie: ADSS FG900B-S · CO₂
+
+- Miejsce: Laser Tech Service · Wrocław
+
+- Data naprawy: 11 grudnia 2026
+
+- Zakres prac: Serwis laserów CO₂
+
+![Otwór w obudowie lasera CO2 powstały wskutek nieprawidłowego kierunku promieniowania](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9146.webp)
+
+#### Problem zgłoszony przez klienta
+
+Po wcześniejszej ingerencji serwisowej urządzenie emitowało promieniowanie poza przewidzianym torem optycznym.
+
+W plastikowej obudowie powstał niewielki otwór, przez który wydostawało się promieniowanie laserowe.
+
+Dalsza eksploatacja urządzenia stwarzała zagrożenie dla operatora oraz osób znajdujących się w jego pobliżu.
+
+![Wewnętrzny układ optyczny lasera ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9147.webp)
+
+#### Diagnostyka układu optycznego
+
+Po demontażu obudowy technicy Laser Tech Service przeprowadzili kontrolę wewnętrznego układu optycznego.
+
+Ustalono, że podczas poprzedniej naprawy zamontowano element optyczny o niewłaściwych właściwościach.
+
+Zamiast zapewniać prawidłowe przekazywanie promieniowania do systemu luster ramienia przegubowego, komponent odbijał wiązkę w niepożądanym kierunku.
+
+Promieniowanie oddziaływało na wewnętrzną powierzchnię plastikowej obudowy, powodując uszkodzenie termiczne materiału i powstanie otworu.
+
+Przyczyną problemu nie był sam plastikowy element obudowy, lecz nieprawidłowy przebieg promieniowania spowodowany zastosowaniem niewłaściwej optyki.
+
+![Porównanie elementów optycznych lasera CO2](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9148.webp)
+
+#### Zakres wykonanych prac
+
+- Demontaż obudowy urządzenia.
+
+- Diagnostyka układu optycznego.
+
+- Ustalenie przyczyny nieprawidłowego kierunku promieniowania.
+
+- Demontaż niewłaściwego elementu optycznego.
+
+- Dobór i zamówienie odpowiedniego komponentu.
+
+- Wymiana elementu optycznego.
+
+- Regulacja toru optycznego.
+
+- Kalibracja urządzenia.
+
+- Kontrola działania głowicy frakcyjnej.
+
+- Sprawdzenie wzoru frakcyjnego na materiale testowym.
+
+#### Czas i koszt naprawy
+
+Bezpośrednie prace serwisowe wraz z kalibracją zajęły cztery godziny.
+
+Czas oczekiwania na odpowiedni element optyczny od dostawcy wyniósł około dwóch tygodni.
+
+[Koszt wykonanej naprawy](https://lasertechservice.pl/uslugi/cennik/) wyniósł 2200 zł.
+
+Czas oczekiwania na część nie był czasem wykonywania prac serwisowych.
+
+Na wykonaną naprawę obowiązuje sześciomiesięczna [gwarancja](https://lasertechservice.pl/warunki-gwarancji/) zgodnie z polityką gwarancyjną Laser Tech Service.
+
+#### Rezultat naprawy
+
+Po wymianie niewłaściwego elementu optycznego przywrócono prawidłowe przekazywanie promieniowania w kierunku głowicy zabiegowej.
+
+Przeprowadzono kalibrację urządzenia oraz funkcjonalną kontrolę skanera frakcyjnego na materiale testowym.
+
+Naprawa została zakończona.
+
+#### Dlaczego właściwy dobór optyki jest tak ważny?
+
+Laser CO₂ emituje niewidzialne promieniowanie podczerwone o długości fali 10 600 nm.
+
+Elementy optyczne muszą odpowiadać długości fali, funkcji oraz konstrukcji urządzenia.
+
+Podobny wygląd lub identyczna średnica komponentu nie oznaczają jego zgodności technicznej.
+
+Nieprawidłowa ingerencja w układ optyczny może prowadzić do utraty skuteczności urządzenia, uszkodzenia jego podzespołów oraz zagrożenia zdrowia operatora.
+
+#### Profesjonalny serwis laserów CO₂
+
+[Laser Tech Service wykonuje diagnostykę, naprawy oraz kalibrację laserów kosmetologicznych CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/).
+
+W przypadku podejrzenia niekontrolowanej emisji promieniowania należy natychmiast wyłączyć urządzenie z eksploatacji i [skontaktować się](https://lasertechservice.pl/kontakt/) ze specjalistycznym serwisem.
+
+Więcej informacji o zagrożeniach związanych z nieprawidłową naprawą układu optycznego przedstawiamy [w powiązanym artykule naszego bloga](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/).
+
+#### Galeria zdjęć
+
+![Obudowa lasera CO2 ADSS FG900B-S widziana z przodu](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9143.webp)
+
+![Tylna część lasera CO2 ADSS FG900B-S w centrum serwisowym](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9144.webp)
+
+![Boczny widok lasera CO2 ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9145.webp)
+
+![Miejsce montażu elementu optycznego wewnątrz lasera CO2](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9149.webp)
+
+![Ekran wyboru trybu pracy lasera CO2](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9150.webp)
+
+![Kontrola czerwonego promienia celowniczego na materiale testowym](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9151.webp)
+
+![Kontrola wzoru frakcyjnego na materiale testowym](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9152.webp)
+
+![Pracownik trzyma głowicę lasera nad materiałem testowym](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9153.webp)
+
+![Laser CO2 ADSS FG900B-S ze zdjętą obudową](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9162.webp)
+
+![Wewnętrzne komponenty lasera CO2 ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9163.webp)
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
+- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Serwis i naprawa laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/)
+
+#### Powiązane artykuły
+
+- [Nieprawidłowa naprawa lasera CO₂ może doprowadzić do urazu operatora. Prawdziwy przypadek z serwisu](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/)
+
 ### Naprawa lasera diodowego w Zielonej Górze. Wymiana czujnika przepływu wody
 
 Źródło HTML: [Naprawa lasera diodowego w Zielonej Górze. Wymiana czujnika przepływu wody](https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/)
@@ -25582,6 +26002,159 @@ Laser Tech Service выполняет диагностику и ремонт п�
 #### Связанные работы
 
 - [Beauty Planet 3D Contour — замена кабеля питания манипулы во Вроцлаве](https://lasertechservice.pl/ru/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/)
+
+### Ремонт фракционного CO₂-лазера ADSS FG900B-S после неправильной замены оптики — Вроцлав
+
+Источник HTML: [Ремонт фракционного CO₂-лазера ADSS FG900B-S после неправильной замены оптики — Вроцлав](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/), [English](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
+
+> Ремонт оптики CO₂-лазера ADSS FG900B-S после неправильной замены оптического компонента. Цена 2200 PLN, работа 4 часа, гарантия 6 месяцев.
+
+Автор: Дмитрий Зайцев
+
+Дата публикации: 2026-12-11
+
+Данные реализации: {"country_code": "PL", "service_city": "Wrocław", "service_type": "workshop", "status": "repair", "completion_date": "2026-12-11", "duration_minutes": 240, "duration_display": {"pl": "4 godziny", "ru": "4 часа", "en": "4 hours"}, "parts_waiting_display": {"pl": "Oczekiwanie na część: około 14 dni", "ru": "Ожидание запчасти: около 14 дней", "en": "Parts delivery: approximately 14 days"}, "duration_basis": "documented", "warranty_months": 6, "warranty_status": "documented", "price_pln": 2200, "price_basis": "actual", "price_display": {"pl": "2200 zł", "ru": "2200 PLN", "en": "PLN 2,200"}, "parts_included": false, "travel_included": false, "brand": "ADSS", "model": "FG900B-S", "equipment_type": "Fractional CO2 laser", "parts_waiting_days_approx": 14}
+
+ADSS FG900B-S · CO₂ · Wrocław
+
+В сервисный центр [Laser Tech Service](https://lasertechservice.pl/ru/kontakt/) во Вроцлаве поступил фракционный CO₂-лазер ADSS FG900B-S с опасной неисправностью оптической системы, возникшей после предыдущего ремонта сторонним специалистом.
+
+Лазерное излучение выходило через отверстие в пластиковом корпусе аппарата. По информации клиента, это привело к травме ноги оператора.
+
+Ремонт оптической системы вместе с калибровкой занял четыре часа и стоил 2200 PLN.
+
+![Фракционный CO2-лазер ADSS FG900B-S в сервисном центре Laser Tech Service во Вроцлаве](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
+
+- Аппарат: ADSS FG900B-S · CO₂
+
+- Место: Laser Tech Service · Wrocław
+
+- Дата ремонта: 11 декабря 2026
+
+- Объём работ: Сервис CO₂-лазеров
+
+![Отверстие в корпусе CO2-лазера вследствие неправильного направления излучения](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9146.webp)
+
+#### Проблема, с которой обратился клиент
+
+После предыдущего сервисного вмешательства лазерное излучение распространялось за пределами предусмотренного оптического тракта.
+
+В пластиковом корпусе образовалось небольшое отверстие, через которое выходило лазерное излучение.
+
+Дальнейшая эксплуатация оборудования представляла опасность для оператора и находящихся рядом людей.
+
+![Внутренний оптический узел лазера ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9147.webp)
+
+#### Диагностика оптической системы
+
+После демонтажа корпуса специалисты Laser Tech Service провели проверку внутренних компонентов оптической системы.
+
+Установлено, что во время предыдущего ремонта был установлен оптический элемент с неподходящими характеристиками.
+
+Вместо правильной передачи излучения к системе зеркал шарнирного оптического рукава компонент отражал луч в неправильном направлении.
+
+Излучение воздействовало на внутреннюю поверхность пластикового корпуса, вызвало термическое повреждение материала и образование сквозного отверстия.
+
+Причиной неисправности был не сам пластиковый корпус, а неправильное направление излучения вследствие использования неподходящего оптического компонента.
+
+![Сравнение оптических компонентов CO2-лазера](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9148.webp)
+
+#### Выполненные работы
+
+- Демонтаж корпуса оборудования.
+
+- Диагностика оптической системы.
+
+- Установление причины неправильного направления излучения.
+
+- Демонтаж неподходящего оптического элемента.
+
+- Подбор и заказ соответствующего компонента.
+
+- Замена оптического элемента.
+
+- Регулировка оптического тракта.
+
+- Калибровка лазера.
+
+- Функциональная проверка фракционной манипулы.
+
+- Проверка формирования фракционного рисунка на тестовом материале.
+
+#### Продолжительность и стоимость ремонта
+
+Непосредственные ремонтные работы вместе с калибровкой заняли четыре часа.
+
+Ожидание необходимого оптического компонента от поставщика составило около двух недель.
+
+[Стоимость выполненного ремонта](https://lasertechservice.pl/ru/uslugi/cennik/) составила 2200 PLN.
+
+Время ожидания запасной части не является временем непосредственного выполнения ремонтных работ.
+
+На выполненный ремонт предоставляется [гарантия](https://lasertechservice.pl/ru/warunki-gwarancji/) 6 месяцев согласно гарантийной политике Laser Tech Service.
+
+#### Результат ремонта
+
+После установки подходящего оптического элемента восстановлена правильная передача лазерного излучения в направлении рабочей манипулы.
+
+Выполнена калибровка аппарата и функциональная проверка фракционного сканера на тестовом материале.
+
+Ремонт завершён.
+
+#### Почему нельзя устанавливать произвольные оптические компоненты?
+
+CO₂-лазер работает с невидимым инфракрасным излучением с длиной волны 10 600 нм.
+
+Оптические компоненты должны соответствовать длине волны, назначению и конструкции оборудования.
+
+Одинаковые размеры деталей не гарантируют их взаимозаменяемости.
+
+Неправильный подбор оптики может привести к повреждению оборудования, снижению эффективности процедур и травмированию людей.
+
+#### Сервисное обслуживание CO₂-лазеров
+
+[Laser Tech Service выполняет профессиональную диагностику](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/), ремонт и калибровку косметологических CO₂-лазеров.
+
+При подозрении на выход лазерного излучения за пределы штатного оптического тракта необходимо немедленно прекратить эксплуатацию аппарата.
+
+Подробнее о рисках неправильного ремонта оптической системы читайте [в связанной статье нашего блога](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/).
+
+#### Фотогалерея
+
+![Корпус лазера CO2 ADSS FG900B-S спереди](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9143.webp)
+
+![Задняя часть лазера CO2 ADSS FG900B-S в сервисном центре](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9144.webp)
+
+![Боковой вид лазера CO2 ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9145.webp)
+
+![Посадочное место оптического компонента внутри CO2-лазера](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9149.webp)
+
+![Экран выбора режима работы CO2-лазера](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9150.webp)
+
+![Проверка красного прицельного луча на тестовом материале](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9151.webp)
+
+![Проверка фракционного рисунка на тестовом материале](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9152.webp)
+
+![Сотрудник держит манипулу лазера над тестовым материалом](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9153.webp)
+
+![CO2-лазер ADSS FG900B-S со снятым корпусом](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9162.webp)
+
+![Внутренние компоненты CO2-лазера ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9163.webp)
+
+#### Услуги сервиса
+
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Сервис и ремонт лазеров CO₂](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/)
+
+#### Связанные статьи
+
+- [Как неправильный ремонт CO₂-лазера может привести к травме оператора: реальный случай из практики сервиса](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/)
 
 ### Ремонт аппарата Multipolar RF в Люблине
 
@@ -37414,6 +37987,183 @@ W centralnym serwisie Laser Tech Service we Wrocławiu.
 
 - [Naprawa płyty głównej i głowicy IPL E-Light 10 we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/)
 
+### Nieprawidłowa naprawa lasera CO₂ może doprowadzić do urazu operatora. Prawdziwy przypadek z serwisu
+
+Źródło HTML: [Nieprawidłowa naprawa lasera CO₂ może doprowadzić do urazu operatora. Prawdziwy przypadek z serwisu](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/), [English](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/)
+
+> Czy laser CO₂ po naprawie może być niebezpieczny? Poznaj przypadek ADSS FG900B-S, skutki błędnego doboru optyki i zasady bezpiecznego serwisu.
+
+Autor: Dmitry Zaytsev
+
+Data publikacji: 2026-12-14
+
+Laser kosmetologiczny, który uruchamia się, reaguje na polecenia operatora i generuje impulsy, nie zawsze jest urządzeniem bezpiecznym.
+
+![Otwór w obudowie lasera CO2 powstały wskutek nieprawidłowego kierunku promieniowania](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9146.webp)
+
+Szczególnie dotyczy to laserów CO₂, w których promieniowanie jest przekazywane przez precyzyjnie zaprojektowany układ optyczny.
+
+Błąd popełniony podczas naprawy może doprowadzić do sytuacji, w której urządzenie pozornie działa, ale emituje promieniowanie w nieprzewidzianym kierunku.
+
+W centrum serwisowym Laser Tech Service spotkaliśmy się z przypadkiem, w którym niewłaściwie dobrany element optyczny doprowadził do uszkodzenia obudowy lasera i, według relacji klienta, urazu operatorki.
+
+#### Jak działa układ optyczny lasera CO₂?
+
+![Porównanie elementów optycznych lasera CO2](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9148.webp)
+
+Laser CO₂ generuje promieniowanie podczerwone o długości fali około 10 600 nm.
+
+Promieniowanie to jest niewidoczne dla ludzkiego oka.
+
+W urządzeniach wyposażonych w ramię przegubowe wiązka laserowa jest przekazywana przez system odpowiednio dobranych elementów optycznych i luster do głowicy zabiegowej.
+
+Każdy element ma określoną funkcję. Niektóre komponenty odbijają promieniowanie, inne umożliwiają jego transmisję lub ogniskowanie.
+
+Właściwości optyczne zależą między innymi od materiału, powłoki, długości fali oraz konstrukcji danego elementu.
+
+Dlatego dwie części o identycznej średnicy mogą mieć zupełnie inne przeznaczenie.
+
+#### Rzeczywisty przypadek: ADSS FG900B-S
+
+![Wewnętrzny układ optyczny lasera ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9147.webp)
+
+Do Laser Tech Service trafił laser frakcyjny CO₂ ADSS FG900B-S.
+
+Urządzenie było wcześniej naprawiane przez innego serwisanta. Po tej ingerencji promieniowanie zaczęło wydostawać się przez niewielki otwór w plastikowej obudowie.
+
+Według informacji klienta podczas pracy urządzenia doszło do urazu nogi operatorki.
+
+Diagnostyka wykazała, że zamontowany wcześniej element optyczny odbijał promieniowanie w niewłaściwym kierunku, zamiast zapewniać jego prawidłowe przekazywanie do ramienia optycznego.
+
+W rezultacie wiązka oddziaływała na obudowę urządzenia, powodując jej uszkodzenie termiczne.
+
+Po dobraniu właściwego komponentu wykonaliśmy wymianę, regulację układu optycznego oraz kalibrację lasera.
+
+Bezpośrednie prace zajęły cztery godziny. Na dostawę odpowiedniej części czekaliśmy około dwóch tygodni.
+
+Koszt zakończonej naprawy wyniósł 2200 zł.
+
+[Szczegółowy opis prac i dokumentacja fotograficzna są dostępne w powiązanej realizacji ADSS FG900B-S.](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
+
+#### Dlaczego czerwony punkt nie potwierdza bezpieczeństwa lasera?
+
+Wiele laserów CO₂ posiada widzialną wiązkę celowniczą, która pomaga operatorowi określić miejsce wykonywania zabiegu.
+
+Nie jest ona jednak tym samym promieniowaniem, które odpowiada za działanie terapeutyczne urządzenia.
+
+Prawidłowe działanie czerwonego punktu nie stanowi samodzielnego dowodu, że właściwa wiązka CO₂ przebiega prawidłowo przez cały układ optyczny.
+
+Podobnie prawidłowo wyglądający wzór frakcyjny nie zastępuje odpowiedniej kontroli bezpieczeństwa.
+
+Ocena urządzenia wymaga diagnostyki technicznej odpowiadającej konstrukcji konkretnego modelu.
+
+#### Jakie objawy powinny wzbudzić niepokój?
+
+ObjawMożliwe znaczenieZapach przypalonego plastikuUszkodzenie termiczne wewnętrznych elementówNadtopienia obudowyNieprawidłowe oddziaływanie cieplne lub optyczneNierównomierny wzór frakcyjnyProblem z optyką lub skaneremSpadek skuteczności zabiegówMożliwa utrata energii w układzie optycznymNieoczekiwane ślady przypaleniaNieprawidłowe działanie urządzeniaNietypowe zachowanie po naprawieKonieczność ponownej diagnostyki
+
+W przypadku podejrzenia niekontrolowanej emisji promieniowania urządzenie należy natychmiast wyłączyć z eksploatacji.
+
+Nie należy wykonywać kolejnych impulsów w celu samodzielnego potwierdzenia usterki.
+
+#### Czy każda naprawa lasera wymaga kalibracji?
+
+Zakres czynności kontrolnych zależy od rodzaju wykonanej naprawy oraz konstrukcji urządzenia.
+
+W przypadku ingerencji w układ optyczny szczególne znaczenie mają kontrola toru optycznego, parametrów emisji oraz działania głowicy zabiegowej.
+
+Samo uruchomienie urządzenia nie jest wystarczającym potwierdzeniem prawidłowości naprawy.
+
+Kontrola funkcjonalna i ocena bezpieczeństwa powinny odpowiadać zakresowi wykonanych prac oraz wymaganiom technicznym danego modelu.
+
+#### Dlaczego profesjonalny serwis może wymagać oczekiwania na części?
+
+W opisanym przypadku właściwy element optyczny był dostępny na zamówienie.
+
+Zastosowanie części o podobnych wymiarach bez potwierdzenia jej właściwości nie zapewnia zgodności optycznej.
+
+W Laser Tech Service dobór komponentu opieramy na jego przeznaczeniu i zgodności technicznej, a nie wyłącznie na dostępności.
+
+Czasami oczekiwanie na właściwą część jest konieczne, aby uniknąć kolejnej awarii i niepotrzebnego ryzyka.
+
+Dwa tygodnie oczekiwania mogą być mniej kosztowne niż ponowna naprawa urządzenia, utrata zaufania klientów lub konsekwencje wypadku.
+
+#### Jak wybrać serwis lasera CO₂?
+
+Przed zleceniem naprawy warto ustalić, czy [serwis posiada doświadczenie z urządzeniami CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/), czy potrafi zidentyfikować przyczynę awarii, czy dobiera części zgodnie z ich przeznaczeniem oraz jaki zakres kontroli wykonuje po naprawie.
+
+Istotne są również przejrzyste [warunki gwarancji](https://lasertechservice.pl/warunki-gwarancji/), dokumentacja wykonanych prac i jasna informacja o czasie oczekiwania na części.
+
+Najniższa cena nie powinna być jedynym kryterium wyboru serwisu urządzenia emitującego promieniowanie laserowe.
+
+#### Ile kosztuje naprawa układu optycznego lasera CO₂?
+
+Koszt zależy od rodzaju uszkodzenia, konstrukcji urządzenia, wymaganych części zamiennych oraz zakresu regulacji i kalibracji.
+
+W przypadku ADSS FG900B-S koszt zakończonej naprawy wyniósł 2200 zł.
+
+Nie jest to uniwersalna cena naprawy wszystkich laserów CO₂.
+
+Aktualne ceny usług dostępne są w [cenniku Laser Tech Service](https://lasertechservice.pl/uslugi/cennik/).
+
+#### FAQ
+
+##### Czy laser CO₂ może uszkodzić własną obudowę?
+
+Tak. W przypadku nieprawidłowego kierunku promieniowania może dojść do termicznego uszkodzenia elementów wewnętrznych lub obudowy.
+
+##### Czy promieniowanie lasera CO₂ jest widoczne?
+
+Nie. Promieniowanie robocze o długości fali 10 600 nm jest niewidoczne dla ludzkiego oka.
+
+##### Czy można zamontować dowolną soczewkę o odpowiedniej średnicy?
+
+Nie. Element musi odpowiadać wymaganym właściwościom optycznym oraz konstrukcji urządzenia.
+
+##### Czy czerwony punkt oznacza, że laser działa prawidłowo?
+
+Nie. Wiązka celownicza nie potwierdza samodzielnie prawidłowego przebiegu promieniowania roboczego.
+
+##### Czy można używać lasera po zauważeniu nadtopienia obudowy?
+
+Nie należy kontynuować pracy do czasu ustalenia przyczyny uszkodzenia przez specjalistyczny serwis.
+
+##### Ile trwa naprawa optyki lasera CO₂?
+
+Zależy to od usterki i dostępności komponentów. W opisanym przypadku prace zajęły cztery godziny, a dostawa części około dwóch tygodni.
+
+##### Ile kosztowała naprawa ADSS FG900B-S?
+
+[Koszt wykonanej naprawy](https://lasertechservice.pl/uslugi/cennik/) wyniósł 2200 zł. Cena innych napraw zależy od zakresu uszkodzenia i wymaganych części.
+
+##### Jaką gwarancję otrzymał klient?
+
+Na opisaną naprawę obowiązuje sześciomiesięczna [gwarancja](https://lasertechservice.pl/warunki-gwarancji/) zgodnie z polityką gwarancyjną Laser Tech Service.
+
+#### Podsumowanie
+
+Profesjonalna naprawa lasera CO₂ nie polega wyłącznie na przywróceniu możliwości generowania impulsów.
+
+Równie ważne jest prawidłowe działanie układu optycznego, właściwy dobór komponentów oraz przeprowadzenie odpowiednich czynności kontrolnych.
+
+Jeżeli po naprawie urządzenie zachowuje się nietypowo, nie warto ryzykować zdrowia operatora ani klienta.
+
+Laser Tech Service wykonuje diagnostykę, naprawy i kalibrację laserów CO₂ w [centrum serwisowym we Wrocławiu](https://lasertechservice.pl/kontakt/) przy ul. Rybackiej 7.
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
+- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Serwis i naprawa laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/)
+
+#### Powiązane realizacje
+
+- [Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
+
 ### NUBWAY NBW-VSIII – jak działa urządzenie do masażu próżniowego i dlaczego warto o nie dbać?
 
 Źródło HTML: [NUBWAY NBW-VSIII – jak działa urządzenie do masażu próżniowego i dlaczego warto o nie dbać?](https://lasertechservice.pl/blog/nubway-nbw-vsiii-dzialanie-serwis/)
@@ -47053,6 +47803,183 @@ A used laser can be a worthwhile investment when its condition is confirmed and 
 - [Why is regular laser cooling system cleaning so important? Dust, fan failures and overheating risks](https://lasertechservice.pl/en/blog/laser-cooling-system-cleaning-overheating/)
 - [Why should you avoid replacing laser seals yourself?](https://lasertechservice.pl/en/blog/risks-of-replacing-laser-seals-yourself/)
 - [Used diode lasers – why buy equipment with a service history?](https://lasertechservice.pl/en/blog/used-diode-laser-service-history/)
+
+### How Improper CO₂ Laser Repair Can Injure an Operator: A Real Service Case
+
+HTML source: [How Improper CO₂ Laser Repair Can Injure an Operator: A Real Service Case](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/), [Русский](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/)
+
+> A real ADSS FG900B-S repair case explains how incompatible optics can damage a CO₂ laser enclosure and injure an operator. Learn the warning signs.
+
+Author: Dmitry Zaytsev
+
+Publication date: 2026-12-14
+
+An aesthetic laser that starts, responds to operator commands and generates pulses is not necessarily safe to operate.
+
+![Opening in the CO2 laser enclosure caused by misdirected laser radiation](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9146.webp)
+
+This is particularly relevant to CO₂ lasers, where radiation is transmitted through a precisely designed optical system.
+
+A repair error can result in equipment that appears to function while emitting radiation in an unintended direction.
+
+At the Laser Tech Service workshop, we encountered a case in which an incompatible optical component caused damage to the laser enclosure and, according to the customer, an injury to the operator.
+
+#### How does a CO₂ laser optical system work?
+
+![Comparison of CO2 laser optical components](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9148.webp)
+
+A CO₂ laser generates infrared radiation at a wavelength of approximately 10,600 nm.
+
+This radiation is invisible to the human eye.
+
+In equipment fitted with an articulated optical arm, the laser beam is transmitted towards the treatment handpiece through a system of specifically selected optical components and mirrors.
+
+Each component has a defined function. Some reflect radiation, while others transmit or focus it.
+
+Optical properties depend on factors including the material, coating, wavelength and component design.
+
+Consequently, two components with identical diameters may serve entirely different purposes.
+
+#### A real service case: ADSS FG900B-S
+
+![Internal optical assembly of the ADSS FG900B-S laser](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9147.webp)
+
+An ADSS FG900B-S fractional CO₂ laser was delivered to Laser Tech Service.
+
+The equipment had previously been repaired by another service technician. Following that intervention, radiation began escaping through a small opening in the plastic enclosure.
+
+According to the customer, the operator sustained a leg injury while using the equipment.
+
+Diagnostics revealed that the previously installed optical component reflected radiation in an incorrect direction instead of transmitting it appropriately towards the articulated optical arm.
+
+The beam interacted with the enclosure, causing thermal damage to the material.
+
+After selecting a compatible component, we performed the replacement, optical system adjustment and laser calibration.
+
+The actual service work required four hours. Delivery of the appropriate replacement component took approximately two weeks.
+
+[The completed repair cost](https://lasertechservice.pl/en/pricing/) PLN 2,200.
+
+A detailed description of the repair and photographic documentation are available in the related [ADSS FG900B-S case](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/) study.
+
+#### Why does a red aiming point not prove laser safety?
+
+Many CO₂ lasers feature a visible aiming beam that helps the operator identify the treatment area.
+
+However, this is not the same radiation responsible for the therapeutic effect of the equipment.
+
+A correctly functioning red aiming point does not independently prove that the working CO₂ radiation is travelling correctly through the entire optical system.
+
+Similarly, a visually correct fractional pattern does not replace appropriate safety verification.
+
+Equipment assessment requires technical diagnostics that account for the design of the specific model.
+
+#### Which warning signs should not be ignored?
+
+Warning signPossible significanceSmell of burnt plasticThermal damage to internal componentsMelted enclosureAbnormal thermal or optical interactionUneven fractional patternOptical system or scanner faultReduced treatment effectivenessPossible optical energy lossUnexpected burn marksAbnormal equipment operationUnusual behaviour after repairFurther diagnostics required
+
+If unintended laser emission is suspected, the equipment must be taken out of service immediately.
+
+Do not generate additional pulses to confirm the suspected fault yourself.
+
+#### Does every laser repair require calibration?
+
+The required verification procedures depend on the type of repair and the equipment design.
+
+Following intervention in the optical system, particular attention should be given to the optical path, emission parameters and treatment handpiece.
+
+Simply switching the equipment on does not provide sufficient confirmation that a repair has been performed correctly.
+
+Functional testing and safety assessment should correspond to the work performed and the technical requirements of the specific model.
+
+#### Why can professional servicing require waiting for replacement parts?
+
+In this case, the appropriate optical component had to be ordered.
+
+Using a component with similar physical dimensions without confirming its optical properties does not ensure compatibility.
+
+At Laser Tech Service, components are selected according to their intended function and technical compatibility rather than availability alone.
+
+Waiting for the correct part is sometimes necessary to avoid another equipment failure and unnecessary risk.
+
+A two-week waiting period may be less costly than another repair, loss of customer confidence or the consequences of an accident.
+
+#### How should you choose a CO₂ laser service provider?
+
+Before commissioning a repair, establish whether the service provider has [experience with CO₂ equipment](https://lasertechservice.pl/en/services/co2-laser-service/), can identify the underlying cause of a fault, selects components according to their intended function and performs appropriate post-repair checks.
+
+Transparent [warranty](https://lasertechservice.pl/en/warranty-terms/) terms, documentation of completed work and clear information about parts delivery times are also important.
+
+The lowest price should not be the only criterion when selecting a service provider for equipment that emits laser radiation.
+
+#### How much does CO₂ laser optical system repair cost?
+
+The cost depends on the type of damage, equipment design, required replacement components and the scope of adjustment and calibration.
+
+In the [ADSS FG900B-S case](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/), the completed repair cost PLN 2,200.
+
+This is not a universal price for repairing all CO₂ lasers.
+
+Current service prices are available in the [Laser Tech Service price list](https://lasertechservice.pl/en/pricing/).
+
+#### FAQ
+
+##### Can a CO₂ laser damage its own enclosure?
+
+Yes. Misdirected laser radiation can cause thermal damage to internal components or the enclosure.
+
+##### Is CO₂ laser radiation visible?
+
+No. Working radiation at a wavelength of 10,600 nm is invisible to the human eye.
+
+##### Can any lens with the correct diameter be installed?
+
+No. The component must meet the required optical properties and match the equipment design.
+
+##### Does a red aiming point mean the laser is operating correctly?
+
+No. The aiming beam alone does not confirm that the working radiation is following its intended optical path.
+
+##### Can a laser be used after discovering a melted section of its enclosure?
+
+Operation should stop until a specialist service provider identifies the cause of the damage.
+
+##### How long does CO₂ laser optical system repair take?
+
+It depends on the fault and component availability. In this case, the actual repair required four hours, while parts delivery took approximately two weeks.
+
+##### How much did the ADSS FG900B-S repair cost?
+
+[The completed repair cost](https://lasertechservice.pl/en/pricing/) PLN 2,200. Other repairs depend on the damage and required replacement components.
+
+##### What warranty did the customer receive?
+
+A six-month [warranty](https://lasertechservice.pl/en/warranty-terms/) applies to the described repair under the Laser Tech Service warranty policy.
+
+#### Conclusion
+
+Professional CO₂ laser repair involves more than restoring the ability to generate pulses.
+
+Correct optical system operation, compatible components and appropriate verification procedures are equally important.
+
+If equipment behaves unusually after a repair, the health of operators and customers should not be put at risk.
+
+Laser Tech Service provides diagnostics, repairs and calibration of CO₂ lasers at its [workshop at ul. Rybacka 7 in Wrocław](https://lasertechservice.pl/en/contact/), Poland.
+
+#### Service offerings
+
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
+- [Service pricing](https://lasertechservice.pl/en/pricing/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [CO₂ laser servicing and repair](https://lasertechservice.pl/en/services/co2-laser-service/)
+
+#### Related repairs
+
+- [ADSS FG900B-S Fractional CO₂ Laser Repair After Incorrect Optical Component Replacement – Wrocław](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
 
 ### Industrial and Technical Laser Service: Beyond Aesthetic Equipment
 
@@ -57527,6 +58454,183 @@ Laser Tech Service выполняет согласованное гаранти�
 
 - [Вода в лазере для эпиляции: почему её необходимо менять и вовремя проводить обслуживание?](https://lasertechservice.pl/ru/blog/zamena-vody-v-lazere-dlya-epilyacii/)
 - [Плановое обслуживание диодного лазера — почему это важно и что оно включает?](https://lasertechservice.pl/ru/blog/planovoe-obsluzhivanie-diodnogo-lazera-pochemu-eto-vazhno/)
+
+### Как неправильный ремонт CO₂-лазера может привести к травме оператора: реальный случай из практики сервиса
+
+Источник HTML: [Как неправильный ремонт CO₂-лазера может привести к травме оператора: реальный случай из практики сервиса](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/), [English](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/)
+
+> Реальный случай ремонта ADSS FG900B-S: неправильная оптика, повреждение корпуса и травма оператора. Почему важны диагностика и калибровка.
+
+Автор: Дмитрий Зайцев
+
+Дата публикации: 2026-12-14
+
+Косметологический лазер, который включается, реагирует на команды оператора и генерирует импульсы, не всегда является безопасным оборудованием.
+
+![Отверстие в корпусе CO2-лазера вследствие неправильного направления излучения](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9146.webp)
+
+Особенно это касается CO₂-лазеров, в которых излучение передаётся через точно спроектированную оптическую систему.
+
+Ошибка при ремонте может привести к ситуации, когда аппарат внешне работает, но излучение распространяется в непредусмотренном направлении.
+
+В сервисном центре Laser Tech Service мы столкнулись со случаем, когда неправильный подбор оптического компонента привёл к повреждению корпуса лазера и, по сообщению клиента, травме оператора.
+
+#### Как работает оптическая система CO₂-лазера?
+
+![Сравнение оптических компонентов CO2-лазера](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9148.webp)
+
+CO₂-лазер генерирует инфракрасное излучение с длиной волны около 10 600 нм.
+
+Это излучение невидимо для человеческого глаза.
+
+В аппаратах с шарнирным оптическим рукавом лазерный луч передаётся через систему специально подобранных оптических элементов и зеркал к рабочей манипуле.
+
+Каждый элемент выполняет определённую функцию. Одни компоненты отражают излучение, другие обеспечивают его прохождение или фокусировку.
+
+Оптические свойства зависят от материала, покрытия, длины волны и конструкции конкретного элемента.
+
+Поэтому две детали одинакового диаметра могут иметь совершенно разное назначение.
+
+#### Реальный случай: ADSS FG900B-S
+
+![Внутренний оптический узел лазера ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9147.webp)
+
+В Laser Tech Service поступил фракционный CO₂-лазер ADSS FG900B-S.
+
+Ранее аппарат ремонтировал сторонний специалист. После этого вмешательства излучение начало выходить через небольшое отверстие в пластиковом корпусе.
+
+По информации клиента, во время работы оборудования оператор получила травму ноги.
+
+Диагностика показала, что установленный ранее оптический компонент отражал излучение в неправильном направлении вместо его правильной передачи к оптическому рукаву.
+
+В результате луч воздействовал на корпус аппарата, вызывая термическое повреждение материала.
+
+После подбора соответствующего компонента мы выполнили его замену, регулировку оптической системы и калибровку лазера.
+
+Непосредственные работы заняли четыре часа. Поставка необходимой детали заняла около двух недель.
+
+Стоимость завершённого ремонта составила 2200 PLN.
+
+[Подробное описание работ и фотографии доступны в связанной реализации ADSS FG900B-S.](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
+
+#### Почему красная точка не подтверждает безопасность лазера?
+
+Многие CO₂-лазеры оснащены видимым прицельным лучом, который помогает оператору определить место проведения процедуры.
+
+Однако это не то же самое излучение, которое обеспечивает терапевтическое воздействие аппарата.
+
+Правильная работа красной точки сама по себе не доказывает, что рабочее CO₂-излучение правильно проходит через всю оптическую систему.
+
+Аналогично, визуально правильный фракционный рисунок не заменяет соответствующую проверку безопасности.
+
+Для оценки оборудования необходима техническая диагностика с учётом конструкции конкретной модели.
+
+#### Какие признаки должны насторожить?
+
+ПризнакВозможное значениеЗапах горелого пластикаТермическое повреждение внутренних компонентовОплавление корпусаНеправильное тепловое или оптическое воздействиеНеравномерный фракционный рисунокПроблема с оптикой или сканеромСнижение эффективности процедурВозможная потеря энергии в оптической системеНеожиданные следы прожиганияНеправильная работа оборудованияНеобычное поведение после ремонтаНеобходимость повторной диагностики
+
+При подозрении на неконтролируемое лазерное излучение необходимо немедленно прекратить эксплуатацию аппарата.
+
+Не следует выполнять дополнительные импульсы для самостоятельного подтверждения неисправности.
+
+#### Требуется ли калибровка после каждого ремонта?
+
+Объём контрольных работ зависит от характера ремонта и конструкции оборудования.
+
+При вмешательстве в оптическую систему особенно важны проверка оптического тракта, параметров излучения и работы манипулы.
+
+Сам факт включения аппарата не является достаточным подтверждением правильности ремонта.
+
+Функциональная проверка и оценка безопасности должны соответствовать объёму выполненных работ и техническим требованиям конкретной модели.
+
+#### Почему профессиональный ремонт может потребовать ожидания запчастей?
+
+В описанном случае подходящий оптический компонент был доступен под заказ.
+
+Установка детали аналогичного размера без подтверждения её характеристик не обеспечивает оптической совместимости.
+
+В Laser Tech Service мы подбираем компоненты по их назначению и технической совместимости, а не только по наличию на складе.
+
+Иногда ожидание подходящей детали необходимо, чтобы избежать повторной поломки и неоправданного риска.
+
+Две недели ожидания могут обойтись дешевле, чем повторный ремонт, потеря доверия клиентов или последствия несчастного случая.
+
+#### Как выбрать [сервис CO₂-лазеров](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/)?
+
+Перед заказом ремонта следует выяснить, имеет ли сервис опыт работы с CO₂-оборудованием, может ли определить причину неисправности, подбирает ли детали по их назначению и какие контрольные работы выполняет после ремонта.
+
+Также важны прозрачные гарантийные условия, документирование выполненных работ и понятная информация о сроках поставки деталей.
+
+Самая низкая цена не должна быть единственным критерием выбора сервиса оборудования, генерирующего лазерное излучение.
+
+#### Сколько стоит ремонт оптики CO₂-лазера?
+
+Стоимость зависит от характера повреждения, конструкции оборудования, необходимых запчастей, объёма регулировки и калибровки.
+
+В случае ADSS FG900B-S стоимость завершённого ремонта составила 2200 PLN.
+
+Это не универсальная цена ремонта всех CO₂-лазеров.
+
+Актуальные цены услуг доступны в [прайс-листе Laser Tech Service](https://lasertechservice.pl/ru/uslugi/cennik/).
+
+#### FAQ
+
+##### Может ли CO₂-лазер повредить собственный корпус?
+
+Да. При неправильном направлении излучения возможно термическое повреждение внутренних компонентов или корпуса оборудования.
+
+##### Видно ли излучение CO₂-лазера?
+
+Нет. Рабочее излучение с длиной волны 10 600 нм невидимо для человеческого глаза.
+
+##### Можно ли установить любую линзу подходящего диаметра?
+
+Нет. Компонент должен соответствовать необходимым оптическим характеристикам и конструкции оборудования.
+
+##### Означает ли красная точка правильную работу лазера?
+
+Нет. Прицельный луч сам по себе не подтверждает правильное прохождение рабочего излучения.
+
+##### Можно ли пользоваться лазером после обнаружения оплавления корпуса?
+
+Необходимо прекратить эксплуатацию до установления причины повреждения специализированным сервисом.
+
+##### Сколько времени занимает ремонт оптики CO₂-лазера?
+
+Это зависит от неисправности и доступности компонентов. В описанном случае работа заняла четыре часа, а доставка детали около двух недель.
+
+##### Сколько стоил ремонт ADSS FG900B-S?
+
+[Стоимость выполненного ремонта](https://lasertechservice.pl/ru/uslugi/cennik/) составила 2200 PLN. Цена других ремонтов зависит от характера повреждения и необходимых запасных частей.
+
+##### Какую гарантию получил клиент?
+
+На описанный ремонт действует шестимесячная [гарантия](https://lasertechservice.pl/ru/warunki-gwarancji/) согласно гарантийной политике Laser Tech Service.
+
+#### Заключение
+
+Профессиональный ремонт CO₂-лазера заключается не только в восстановлении возможности генерации импульсов.
+
+Не менее важны правильная работа оптической системы, совместимость компонентов и выполнение соответствующих контрольных процедур.
+
+Если после ремонта аппарат ведёт себя необычно, не стоит рисковать здоровьем оператора или клиента.
+
+Laser Tech Service выполняет диагностику, ремонт и калибровку CO₂-лазеров в [сервисном центре во Вроцлаве](https://lasertechservice.pl/ru/kontakt/) по адресу ul. Rybacka 7.
+
+#### Услуги сервиса
+
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Сервис и ремонт лазеров CO₂](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/)
+
+#### Связанные работы
+
+- [Ремонт фракционного CO₂-лазера ADSS FG900B-S после неправильной замены оптики — Вроцлав](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
 
 ### NUBWAY NBW-VSIII: как работает аппарат вакуумного массажа, его преимущества и особенности обслуживания
 
@@ -88889,6 +89993,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Naprawa układu chłodzenia Lumenis LightSheer DESIRE – wymiana przewodów i przywrócenie cyrkulacji](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/): MiastoWrocław
 - [Naprawa głowicy lasera diodowego 1200 W w Poznaniu](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/): LokalizacjaPoznań
 - [Naprawa płyty głównej i głowicy IPL E-Light 10 we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/): Wrocław
+- [Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/): Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław
 - [Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/): Wrocław
 - [Naprawa lasera diodowego LUMENIX PRO Very Beauty we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/): LokalizacjaWarsztat Laser Tech Service, Wrocław
 - [Naprawa urządzenia Multipolar RF w Lublinie](https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/): Lokalizacja Lublin
@@ -88962,6 +90067,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Polski: LUMOS po sześciu miesiącach pracy. Gwarancja, która nie kończy się na obietnicach](https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/) — [Русский](https://lasertechservice.pl/ru/blog/lumos-garantiynoe-obsluzhivanie-posle-shesti-mesyatsev/) — [English](https://lasertechservice.pl/en/blog/lumos-warranty-maintenance-after-six-months/)
 - [Polski: Moduł Peltiera w głowicy lasera – jak działa chłodzenie i dlaczego przestaje działać?](https://lasertechservice.pl/blog/modul-peltiera-chlodzenie-glowicy-lasera/) — [Русский](https://lasertechservice.pl/ru/blog/modul-pelte-ohlazhdenie-manipuly-lazera/) — [English](https://lasertechservice.pl/en/blog/peltier-module-laser-handpiece-cooling/)
 - [Polski: Naprawiać stare urządzenie kosmetyczne czy kupić nowe?](https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/) — [Русский](https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/) — [English](https://lasertechservice.pl/en/blog/repair-old-aesthetic-equipment-or-buy-new/)
+- [Polski: Nieprawidłowa naprawa lasera CO₂ może doprowadzić do urazu operatora. Prawdziwy przypadek z serwisu](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/) — [Русский](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/) — [English](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/)
 - [Polski: NUBWAY NBW-VSIII – jak działa urządzenie do masażu próżniowego i dlaczego warto o nie dbać?](https://lasertechservice.pl/blog/nubway-nbw-vsiii-dzialanie-serwis/) — [Русский](https://lasertechservice.pl/ru/blog/nubway-nbw-vsiii-harakteristiki-obsluzhivanie/) — [English](https://lasertechservice.pl/en/blog/nubway-nbw-vsiii-features-maintenance/)
 - [Polski: Jak dbać o optykę głowicy laserowej? Czyszczenie, kontrola i wymiana szybki ochronnej](https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/) — [Русский](https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/) — [English](https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/)
 - [Polski: Opaski zaciskowe w laserach kosmetycznych: mały element, duże ryzyko awarii](https://lasertechservice.pl/blog/opaski-zaciskowe-uklad-chlodzenia-lasera/) — [Русский](https://lasertechservice.pl/ru/blog/homuty-sistema-ohlazhdeniya-lazera/) — [English](https://lasertechservice.pl/en/blog/hose-clamps-laser-cooling-system/)
@@ -89001,6 +90107,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Polski: Naprawa głowicy lasera diodowego 1200 W w Poznaniu](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/) — [English](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
 - [Polski: Naprawa płyty głównej i głowicy IPL E-Light 10 we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/)
 - [Polski: Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/) — [English](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
+- [Polski: Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
 - [Polski: Naprawa lasera diodowego w Zielonej Górze. Wymiana czujnika przepływu wody](https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/) — [English](https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/)
 - [Polski: Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
 - [Polski: Naprawa Lumenis LightSheer DESIRE w Oleśnicy – wyciek płynu i awaria układu chłodzenia](https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/) — [English](https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/)
@@ -89016,6 +90123,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Polski: Nasze realizacje – Strona 2](https://lasertechservice.pl/realizacje/page/2/) — [Русский](https://lasertechservice.pl/ru/realizacje/page/2/) — [English](https://lasertechservice.pl/en/case-studies/page/2/)
 - [Polski: Nasze realizacje – Strona 3](https://lasertechservice.pl/realizacje/page/3/) — [Русский](https://lasertechservice.pl/ru/realizacje/page/3/) — [English](https://lasertechservice.pl/en/case-studies/page/3/)
 - [Polski: Nasze realizacje – Strona 4](https://lasertechservice.pl/realizacje/page/4/) — [Русский](https://lasertechservice.pl/ru/realizacje/page/4/) — [English](https://lasertechservice.pl/en/case-studies/page/4/)
+- [Polski: Nasze realizacje – Strona 5](https://lasertechservice.pl/realizacje/page/5/) — [Русский](https://lasertechservice.pl/ru/realizacje/page/5/) — [English](https://lasertechservice.pl/en/case-studies/page/5/)
 - [Polski: Pilna naprawa lasera CO₂ w Poznaniu — serwis u klienta](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/) — [Русский](https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/) — [English](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)
 - [Polski: Przegląd lasera ESTELASE POWER P-808L — wymiana filtra i wody](https://lasertechservice.pl/realizacje/przeglad-estelase-power-p808l/) — [Русский](https://lasertechservice.pl/ru/realizacje/przeglad-estelase-power-p808l/) — [English](https://lasertechservice.pl/en/case-studies/estelase-power-p808l-maintenance/)
 - [Polski: Przegląd i serwis Pharaon 1470 — Wrocław](https://lasertechservice.pl/realizacje/przeglad-serwis-pharaon-1470-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/przeglad-serwis-pharaon-1470-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/pharaon-1470-maintenance-wroclaw/)

@@ -8,6 +8,93 @@
   },
   "pages": [
     {
+      "id": "realizacje:naprawa-lasera-co2-adss-fg900-wroclaw",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/",
+          "status": "published"
+        }
+      },
+      "related_services": [
+        "uslugi:serwis-laserow-co2",
+        "uslugi:cennik"
+      ],
+      "card_equipment": {
+        "pl": "Laser frakcyjny CO₂",
+        "ru": "Фракционный CO₂-лазер",
+        "en": "Fractional CO₂ laser"
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_city": "Wrocław",
+        "service_type": "workshop",
+        "status": "repair",
+        "completion_date": "2026-12-11",
+        "duration_minutes": 240,
+        "duration_display": {
+          "pl": "4 godziny",
+          "ru": "4 часа",
+          "en": "4 hours"
+        },
+        "parts_waiting_display": {
+          "pl": "Oczekiwanie na część: około 14 dni",
+          "ru": "Ожидание запчасти: около 14 дней",
+          "en": "Parts delivery: approximately 14 days"
+        },
+        "duration_basis": "documented",
+        "warranty_months": 6,
+        "warranty_status": "documented",
+        "price_pln": 2200,
+        "price_basis": "actual",
+        "price_display": {
+          "pl": "2200 zł",
+          "ru": "2200 PLN",
+          "en": "PLN 2,200"
+        },
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "ADSS",
+        "model": "FG900B-S",
+        "equipment_type": "Fractional CO2 laser",
+        "parts_waiting_days_approx": 14
+      }
+    },
+    {
+      "id": "blog:nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo",
+      "type": "article",
+      "x_default": "/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/improper-co2-laser-repair-safety/",
+          "status": "published"
+        }
+      },
+      "related_services": [
+        "uslugi:serwis-laserow-co2",
+        "uslugi:cennik"
+      ]
+    },
+    {
       "id": "about",
       "type": "about",
       "x_default": "/o-nas/",
@@ -3679,6 +3766,25 @@
         },
         "en": {
           "url": "/en/case-studies/page/4/",
+          "status": "published"
+        }
+      }
+    },
+    {
+      "id": "case-catalog-page-5",
+      "type": "case-studies",
+      "x_default": "/realizacje/page/5/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/page/5/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/page/5/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/page/5/",
           "status": "published"
         }
       }

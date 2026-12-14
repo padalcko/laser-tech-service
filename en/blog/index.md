@@ -10,6 +10,12 @@ Other language version: [Polski](https://lasertechservice.pl/blog/), [Русск
 
 Practical knowledge about servicing, diagnostics, repairs and operation of laser and aesthetic equipment.
 
+Diagnostics and repair14.12.2026
+
+## [Improper CO₂ laser repair](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/)
+
+A functioning CO₂ laser is not necessarily safe. The ADSS FG900B-S repair case demonstrates the risks of incompatible optical components.
+
 Laser diagnostics14.12.2026
 
 ## [Diode laser — pulse emission stops during treatment](https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/)
@@ -378,6 +384,7 @@ Warranty, work documentation, service history, prompt on-site visits and respons
 
 ## Related articles
 
+- [How Improper CO₂ Laser Repair Can Injure an Operator: A Real Service Case](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/)
 - [Diode laser stops emitting pulses during treatment: causes and diagnostics](https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/)
 - [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
 - [Aesthetic laser technical inspection: when should equipment be taken out of operation?](https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/)

@@ -128,6 +128,38 @@ After repair, we check how the serviced systems operate together rather than sto
 
 This documented case concerns a control circuit fault; it is not an example of source repair or scanner calibration.
 
+![ADSS FG900B-S CO₂ laser repair in Wrocław](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
+
+Workshop serviceRepair completed
+
+ADSS FG900B-S · Wrocław, Poland
+
+### ADSS FG900B-S CO₂ repair
+
+**Symptom:** Radiation escaped through an opening in the plastic enclosure.
+
+**Cause:** An incompatible optical component reflected radiation outside the intended path.
+
+**Result:** The component was replaced, the optical system adjusted and the laser calibrated. Repair completed.
+
+Completion date
+
+11.12.2026
+
+Service duration
+
+4 hours
+
+Warranty
+
+6 months
+
+Service cost
+
+2,200 PLN
+
+[View case study](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)Parts delivery: approximately 14 daysThe price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![CO₂ in Poznań — handpiece cable diagnostics](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/manipula-lasera-diagnostyka-multimetrem.webp)
 
 On-site serviceRepair completed
@@ -173,6 +205,10 @@ Estimated service cost
 - [Inspections and maintenance — prices and terms](https://lasertechservice.pl/en/pricing/)
 
 - [CO₂ laser not responding to the pedal: why diagnostics are needed](https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/)
+
+- [ADSS FG900B-S CO₂ laser repair](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
+
+- [Improper CO₂ laser repair — safety risks](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/)
 
 ## CO₂ laser service questions
 
@@ -223,8 +259,10 @@ Travel is charged separately. Calibration is listed at EUR 440 and is not automa
 
 ## Related repairs
 
+- [ADSS FG900B-S Fractional CO₂ Laser Repair After Incorrect Optical Component Replacement – Wrocław](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
 - [Urgent CO₂ laser repair in Poznań — on-site service](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)
 
 ## Related articles
 
 - [CO₂ laser not responding to the foot pedal? A symptom is not yet a diagnosis](https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/)
+- [How Improper CO₂ Laser Repair Can Injure an Operator: A Real Service Case](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/)
