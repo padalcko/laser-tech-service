@@ -36260,8 +36260,6 @@ Wymiana głowicy nie rozwiąże problemu, jeżeli przyczyna znajduje się w zasi
 
 ![Płyta ADSS PCB-14002 V2 podczas diagnostyki zasilania lasera FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-pcb-14002-v2.webp)
 
-Płyta ADSS PCB-14002 V2 podczas diagnostyki zasilania lasera FG2000B
-
 11 grudnia 2026 roku Laser Tech Service otrzymał zgłoszenie dotyczące lasera ADSS FG2000B.
 
 Urządzenie przestawało emitować światło laserowe i wytwarzać odczuwalne ciepło po około 400–600 impulsach.
@@ -36274,15 +36272,11 @@ Komponenty wstępnie zidentyfikowano jako tranzystory MOSFET IRFP4110.
 
 Po pierwszej wizycie, podczas której zdemontowano uszkodzone elementy, przez weekend oczekiwano na części zamienne. Naprawę bloku zasilania zakończono 14 grudnia 2026 roku.
 
-Koszt naprawy wyniósł 2 000 zł. Gwarancja obejmuje 6 miesięcy na wykonane prace i 12 miesięcy na części zamienne.
-
-[realizacji ADSS FG2000B w Katowicach](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
+Koszt naprawy wyniósł 2 000 zł. Gwarancja obejmuje 6 miesięcy na wykonane prace i 12 miesięcy na części zamienne. Opis naprawy lasera diodowego znajduje się w [realizacji ADSS FG2000B w Katowicach](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/).
 
 #### Dlaczego kontrolujemy również układ chłodzenia?
 
 ![Połączenie przewodu układu chłodzenia ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-cooling-hose-connection.webp)
-
-Połączenie przewodu układu chłodzenia ADSS FG2000B
 
 Laser diodowy jest urządzeniem, w którym elektronika, układ chłodzenia i moduł laserowy współpracują ze sobą.
 
@@ -36292,9 +36286,7 @@ Uszkodzony element wymieniono na nowy, eliminując wyciek.
 
 Nawet niewielka nieszczelność może z czasem prowadzić do poważniejszych problemów, w tym zawilgocenia elektroniki lub utraty cieczy chłodzącej.
 
-Nie oznacza to jednak, że każdy wyciek jest przyczyną awarii zasilacza. W opisanym przypadku taki związek nie został potwierdzony.
-
-[naprawie układu chłodzenia](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
+Nie oznacza to jednak, że każdy wyciek jest przyczyną awarii zasilacza. W opisanym przypadku taki związek nie został potwierdzony. Zakres usługi opisano na stronie poświęconej [naprawie układu chłodzenia](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/).
 
 #### Czy trzeba wymienić całą głowicę?
 
@@ -36306,15 +36298,13 @@ Jeżeli uszkodzenie znajduje się w elektronice mocy, naprawa odpowiedniego ukł
 
 Z kolei w przypadku rzeczywistego uszkodzenia modułu diodowego naprawa zasilacza nie przywróci emisji.
 
-Decyzja powinna wynikać z pomiarów, a nie wyłącznie z obserwowanych objawów.
-
-[naprawie głowic i manipulatorów](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+Decyzja powinna wynikać z pomiarów, a nie wyłącznie z obserwowanych objawów. Więcej informacji znajduje się na stronie poświęconej [naprawie głowic i manipulatorów](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/).
 
 #### Naprawa komponentowa czy wymiana całego zasilacza?
 
 Naprawa komponentowa może ograniczyć koszt części i pozwolić zachować oryginalny podzespół.
 
-Koszt naprawy bloku zasilania wynosi 1 500–2 000 zł, zależnie od rodzaju usterki.
+Koszt [naprawy bloku zasilania](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/) wynosi 1 500–2 000 zł, zależnie od rodzaju usterki.
 
 Nie każdy zasilacz kwalifikuje się jednak do takiej naprawy.
 
@@ -36344,9 +36334,7 @@ Należy przerwać wykonywanie zabiegów, zanotować objawy i skontaktować się 
 
 Warto przekazać technikowi model urządzenia, informacje o komunikatach błędów oraz okolicznościach, w których pojawia się problem.
 
-Nie należy zwiększać parametrów zabiegowych w celu kompensowania braku emisji ani samodzielnie ingerować w elektronikę wysokiej mocy.
-
-[katalogu kodów błędów](https://lasertechservice.pl/kody-bledow/)
+Nie należy zwiększać parametrów zabiegowych w celu kompensowania braku emisji ani samodzielnie ingerować w elektronikę wysokiej mocy. Komunikaty urządzenia można sprawdzić w [katalogu kodów błędów](https://lasertechservice.pl/kody-bledow/).
 
 #### Profesjonalna diagnostyka laserów diodowych
 
@@ -36354,11 +36342,7 @@ Laser Tech Service wykonuje diagnostykę i naprawy elektroniki, głowic oraz uk�
 
 Obsługujemy gabinety kosmetyczne w Katowicach, na Śląsku oraz w innych regionach Polski.
 
-Możliwość naprawy konkretnego modelu ustalamy na podstawie zgłoszenia i stanu technicznego urządzenia.
-
-[diagnostyce laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
-
-CTA: Twój laser przestaje emitować impulsy podczas zabiegu? Skontaktuj się z Laser Tech Service i umów diagnostykę.
+Możliwość naprawy konkretnego modelu ustalamy na podstawie zgłoszenia i stanu technicznego urządzenia. Zakres usługi przedstawiono na stronie poświęconej [diagnostyce laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/).
 
 #### Najczęstsze pytania
 
@@ -36393,6 +36377,7 @@ Tak. Laser Tech Service wykonuje wyjazdową diagnostykę i naprawy laserów kosm
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
 - [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+- [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 
 #### Powiązane realizacje
@@ -45053,8 +45038,6 @@ Replacing the handpiece will not resolve a fault originating in the electronics 
 
 ![ADSS PCB-14002 V2 circuit board](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-pcb-14002-v2.webp)
 
-ADSS PCB-14002 V2 circuit board
-
 On 11 December 2026, Laser Tech Service received a service request concerning an ADSS FG2000B diode laser.
 
 After approximately 400–600 pulses, the handpiece stopped emitting laser light and producing perceptible heat.
@@ -45067,15 +45050,11 @@ The components were preliminarily identified as IRFP4110 power MOSFETs.
 
 After the initial visit, during which the damaged components were removed, replacement parts were awaited over the weekend. The power supply repair was completed on 14 December 2026.
 
-The repair cost was 2,000 PLN. The warranty covers 6 months on repair work and 12 months on replacement parts.
-
-[ADSS FG2000B case in Katowice](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
+The repair cost was 2,000 PLN. The warranty covers 6 months on repair work and 12 months on replacement parts. This diode laser repair is documented in the [ADSS FG2000B case in Katowice](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/).
 
 #### Why should the cooling system also be inspected?
 
 ![ADSS FG2000B cooling hose connection](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-cooling-hose-connection.webp)
-
-ADSS FG2000B cooling hose connection
 
 A diode laser relies on the combined operation of its electronics, cooling system and laser module.
 
@@ -45085,9 +45064,7 @@ The leaking component was replaced, eliminating the leak.
 
 Even a small leak can eventually cause coolant loss or expose electronic components to moisture.
 
-However, no direct causal relationship between the leak and the power electronics failure was established in this particular case.
-
-[cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
+However, no direct causal relationship between the leak and the power electronics failure was established in this particular case. The service scope is described on the [cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/) page.
 
 #### Does the complete handpiece need to be replaced?
 
@@ -45099,15 +45076,13 @@ If the fault originates in the power electronics, repairing the affected circuit
 
 Conversely, repairing the power supply will not restore emission if the diode module itself is defective.
 
-The decision should be based on professional diagnostic findings, rather than symptoms alone.
-
-[handpiece repair](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+The decision should be based on professional diagnostic findings, rather than symptoms alone. The [handpiece repair](https://lasertechservice.pl/en/services/laser-handpiece-repair/) page describes this service.
 
 #### Component-level repair or complete power supply replacement?
 
 Component-level repair may reduce spare parts costs and preserve the original assembly.
 
-Power supply repairs cost PLN 1,500–2,000 depending on the fault.
+[Power supply repairs](https://lasertechservice.pl/en/services/power-supply-electronics-repair/) cost PLN 1,500–2,000 depending on the fault.
 
 However, not every power supply is suitable for this type of repair.
 
@@ -45137,9 +45112,7 @@ Stop performing treatments, record the malfunction symptoms and contact a profes
 
 Provide the equipment model, any displayed error messages and the conditions under which the fault occurs.
 
-Do not increase treatment parameters to compensate for missing emission or attempt to repair power electronics without appropriate qualifications.
-
-[error code directory](https://lasertechservice.pl/en/error-codes/)
+Do not increase treatment parameters to compensate for missing emission or attempt to repair power electronics without appropriate qualifications. Displayed messages can be checked in the [error code directory](https://lasertechservice.pl/en/error-codes/).
 
 #### Professional diode laser diagnostics
 
@@ -45147,11 +45120,7 @@ Laser Tech Service provides diagnostics and repair of cosmetic laser electronics
 
 The company serves beauty salons in Katowice, the Silesian region and other regions of Poland.
 
-Repair availability for a particular model is assessed individually.
-
-[diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
-
-CTA: Does your laser stop emitting pulses during treatment? Contact Laser Tech Service to arrange professional diagnostics.
+Repair availability for a particular model is assessed individually. The service scope is described on the [diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/) page.
 
 #### Frequently asked questions
 
@@ -45186,6 +45155,7 @@ Yes. Laser Tech Service provides on-site diagnostics and repair of cosmetic lase
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
 - [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+- [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 
 #### Related repairs
@@ -54719,8 +54689,6 @@ MOSFET — полупроводниковые транзисторы, испол
 
 ![Плата ADSS PCB-14002 V2](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-pcb-14002-v2.webp)
 
-Плата ADSS PCB-14002 V2
-
 11 декабря 2026 года Laser Tech Service получил заявку на диагностику диодного лазера ADSS FG2000B.
 
 После приблизительно 400–600 импульсов манипула переставала излучать лазерный свет и создавать ощутимое тепло.
@@ -54733,15 +54701,11 @@ MOSFET — полупроводниковые транзисторы, испол
 
 После первого выезда, во время которого повреждённые компоненты демонтировали, запчастей ожидали в течение выходных. Ремонт блока питания завершили 14 декабря 2026 года.
 
-Стоимость ремонта составила 2 000 PLN. Гарантия: 6 месяцев на работы и 12 месяцев на запасные части.
-
-[реализации ADSS FG2000B в Катовице](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)
+Стоимость ремонта составила 2 000 PLN. Гарантия: 6 месяцев на работы и 12 месяцев на запасные части. Подробности ремонта диодного лазера приведены в [реализации ADSS FG2000B в Катовице](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/).
 
 #### Почему необходимо проверять систему охлаждения?
 
 ![Соединение шланга системы охлаждения ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-cooling-hose-connection.webp)
-
-Соединение шланга системы охлаждения ADSS FG2000B
 
 Электроника, система охлаждения и лазерный модуль работают совместно.
 
@@ -54751,9 +54715,7 @@ MOSFET — полупроводниковые транзисторы, испол
 
 Даже небольшая утечка со временем может привести к потере охлаждающей жидкости или попаданию влаги на электронные компоненты.
 
-Однако в данном случае не установлено, что именно утечка стала причиной повреждения силовой электроники.
-
-[ремонте системы охлаждения](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
+Однако в данном случае не установлено, что именно утечка стала причиной повреждения силовой электроники. Подробнее об этой услуге — на странице о [ремонте системы охлаждения](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/).
 
 #### Нужно ли менять всю манипулу?
 
@@ -54765,15 +54727,13 @@ MOSFET — полупроводниковые транзисторы, испол
 
 Если же повреждён сам диодный модуль, восстановление блока питания не вернёт лазерное излучение.
 
-Решение должно приниматься на основании результатов профессиональной диагностики.
-
-[ремонте манипулы](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+Решение должно приниматься на основании результатов профессиональной диагностики. Подробнее — на странице о [ремонте манипулы](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/).
 
 #### Компонентный ремонт или замена блока питания?
 
 Компонентный ремонт может снизить стоимость запчастей и сохранить оригинальный узел оборудования.
 
-Стоимость ремонта блока питания составляет 1 500–2 000 PLN в зависимости от неисправности.
+Стоимость [ремонта блока питания](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/) составляет 1 500–2 000 PLN в зависимости от неисправности.
 
 Однако не каждый блок питания целесообразно восстанавливать.
 
@@ -54803,9 +54763,7 @@ Laser Tech Service оценивает целесообразность кажд�
 
 Полезно сообщить модель аппарата, наличие сообщений об ошибках и условия, при которых возникает проблема.
 
-Не следует увеличивать параметры процедуры для компенсации отсутствия излучения или самостоятельно вмешиваться в силовую электронику.
-
-[каталогу кодов ошибок](https://lasertechservice.pl/ru/kody-oshibok/)
+Не следует увеличивать параметры процедуры для компенсации отсутствия излучения или самостоятельно вмешиваться в силовую электронику. Сообщения аппарата можно проверить по [каталогу кодов ошибок](https://lasertechservice.pl/ru/kody-oshibok/).
 
 #### Профессиональная диагностика диодных лазеров
 
@@ -54813,11 +54771,7 @@ Laser Tech Service выполняет диагностику и ремонт э�
 
 Специалисты обслуживают салоны в Катовице, Силезии и других регионах Польши.
 
-Возможность ремонта конкретной модели определяется индивидуально.
-
-[диагностике диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
-
-CTA: Ваш лазер перестаёт излучать импульсы во время процедуры? Обратитесь в Laser Tech Service для диагностики.
+Возможность ремонта конкретной модели определяется индивидуально. Объём работ описан на странице о [диагностике диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/).
 
 #### Частые вопросы
 
@@ -54852,6 +54806,7 @@ CTA: Ваш лазер перестаёт излучать импульсы во
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
 - [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+- [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 
 #### Связанные работы

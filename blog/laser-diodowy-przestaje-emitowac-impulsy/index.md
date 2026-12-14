@@ -56,8 +56,6 @@ Wymiana głowicy nie rozwiąże problemu, jeżeli przyczyna znajduje się w zasi
 
 ![Płyta ADSS PCB-14002 V2 podczas diagnostyki zasilania lasera FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-pcb-14002-v2.webp)
 
-Płyta ADSS PCB-14002 V2 podczas diagnostyki zasilania lasera FG2000B
-
 11 grudnia 2026 roku Laser Tech Service otrzymał zgłoszenie dotyczące lasera ADSS FG2000B.
 
 Urządzenie przestawało emitować światło laserowe i wytwarzać odczuwalne ciepło po około 400–600 impulsach.
@@ -70,15 +68,11 @@ Komponenty wstępnie zidentyfikowano jako tranzystory MOSFET IRFP4110.
 
 Po pierwszej wizycie, podczas której zdemontowano uszkodzone elementy, przez weekend oczekiwano na części zamienne. Naprawę bloku zasilania zakończono 14 grudnia 2026 roku.
 
-Koszt naprawy wyniósł 2 000 zł. Gwarancja obejmuje 6 miesięcy na wykonane prace i 12 miesięcy na części zamienne.
-
-[realizacji ADSS FG2000B w Katowicach](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
+Koszt naprawy wyniósł 2 000 zł. Gwarancja obejmuje 6 miesięcy na wykonane prace i 12 miesięcy na części zamienne. Opis naprawy lasera diodowego znajduje się w [realizacji ADSS FG2000B w Katowicach](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/).
 
 ## Dlaczego kontrolujemy również układ chłodzenia?
 
 ![Połączenie przewodu układu chłodzenia ADSS FG2000B](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-cooling-hose-connection.webp)
-
-Połączenie przewodu układu chłodzenia ADSS FG2000B
 
 Laser diodowy jest urządzeniem, w którym elektronika, układ chłodzenia i moduł laserowy współpracują ze sobą.
 
@@ -88,9 +82,7 @@ Uszkodzony element wymieniono na nowy, eliminując wyciek.
 
 Nawet niewielka nieszczelność może z czasem prowadzić do poważniejszych problemów, w tym zawilgocenia elektroniki lub utraty cieczy chłodzącej.
 
-Nie oznacza to jednak, że każdy wyciek jest przyczyną awarii zasilacza. W opisanym przypadku taki związek nie został potwierdzony.
-
-[naprawie układu chłodzenia](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
+Nie oznacza to jednak, że każdy wyciek jest przyczyną awarii zasilacza. W opisanym przypadku taki związek nie został potwierdzony. Zakres usługi opisano na stronie poświęconej [naprawie układu chłodzenia](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/).
 
 ## Czy trzeba wymienić całą głowicę?
 
@@ -102,15 +94,13 @@ Jeżeli uszkodzenie znajduje się w elektronice mocy, naprawa odpowiedniego ukł
 
 Z kolei w przypadku rzeczywistego uszkodzenia modułu diodowego naprawa zasilacza nie przywróci emisji.
 
-Decyzja powinna wynikać z pomiarów, a nie wyłącznie z obserwowanych objawów.
-
-[naprawie głowic i manipulatorów](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+Decyzja powinna wynikać z pomiarów, a nie wyłącznie z obserwowanych objawów. Więcej informacji znajduje się na stronie poświęconej [naprawie głowic i manipulatorów](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/).
 
 ## Naprawa komponentowa czy wymiana całego zasilacza?
 
 Naprawa komponentowa może ograniczyć koszt części i pozwolić zachować oryginalny podzespół.
 
-Koszt naprawy bloku zasilania wynosi 1 500–2 000 zł, zależnie od rodzaju usterki.
+Koszt [naprawy bloku zasilania](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/) wynosi 1 500–2 000 zł, zależnie od rodzaju usterki.
 
 Nie każdy zasilacz kwalifikuje się jednak do takiej naprawy.
 
@@ -140,9 +130,7 @@ Należy przerwać wykonywanie zabiegów, zanotować objawy i skontaktować się 
 
 Warto przekazać technikowi model urządzenia, informacje o komunikatach błędów oraz okolicznościach, w których pojawia się problem.
 
-Nie należy zwiększać parametrów zabiegowych w celu kompensowania braku emisji ani samodzielnie ingerować w elektronikę wysokiej mocy.
-
-[katalogu kodów błędów](https://lasertechservice.pl/kody-bledow/)
+Nie należy zwiększać parametrów zabiegowych w celu kompensowania braku emisji ani samodzielnie ingerować w elektronikę wysokiej mocy. Komunikaty urządzenia można sprawdzić w [katalogu kodów błędów](https://lasertechservice.pl/kody-bledow/).
 
 ## Profesjonalna diagnostyka laserów diodowych
 
@@ -150,11 +138,7 @@ Laser Tech Service wykonuje diagnostykę i naprawy elektroniki, głowic oraz uk�
 
 Obsługujemy gabinety kosmetyczne w Katowicach, na Śląsku oraz w innych regionach Polski.
 
-Możliwość naprawy konkretnego modelu ustalamy na podstawie zgłoszenia i stanu technicznego urządzenia.
-
-[diagnostyce laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
-
-CTA: Twój laser przestaje emitować impulsy podczas zabiegu? Skontaktuj się z Laser Tech Service i umów diagnostykę.
+Możliwość naprawy konkretnego modelu ustalamy na podstawie zgłoszenia i stanu technicznego urządzenia. Zakres usługi przedstawiono na stronie poświęconej [diagnostyce laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/).
 
 ## Najczęstsze pytania
 
@@ -189,6 +173,7 @@ Tak. Laser Tech Service wykonuje wyjazdową diagnostykę i naprawy laserów kosm
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
 - [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+- [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 
 ## Powiązane realizacje

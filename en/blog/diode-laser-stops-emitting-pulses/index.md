@@ -56,8 +56,6 @@ Replacing the handpiece will not resolve a fault originating in the electronics 
 
 ![ADSS PCB-14002 V2 circuit board](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-pcb-14002-v2.webp)
 
-ADSS PCB-14002 V2 circuit board
-
 On 11 December 2026, Laser Tech Service received a service request concerning an ADSS FG2000B diode laser.
 
 After approximately 400–600 pulses, the handpiece stopped emitting laser light and producing perceptible heat.
@@ -70,15 +68,11 @@ The components were preliminarily identified as IRFP4110 power MOSFETs.
 
 After the initial visit, during which the damaged components were removed, replacement parts were awaited over the weekend. The power supply repair was completed on 14 December 2026.
 
-The repair cost was 2,000 PLN. The warranty covers 6 months on repair work and 12 months on replacement parts.
-
-[ADSS FG2000B case in Katowice](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
+The repair cost was 2,000 PLN. The warranty covers 6 months on repair work and 12 months on replacement parts. This diode laser repair is documented in the [ADSS FG2000B case in Katowice](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/).
 
 ## Why should the cooling system also be inspected?
 
 ![ADSS FG2000B cooling hose connection](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-cooling-hose-connection.webp)
-
-ADSS FG2000B cooling hose connection
 
 A diode laser relies on the combined operation of its electronics, cooling system and laser module.
 
@@ -88,9 +82,7 @@ The leaking component was replaced, eliminating the leak.
 
 Even a small leak can eventually cause coolant loss or expose electronic components to moisture.
 
-However, no direct causal relationship between the leak and the power electronics failure was established in this particular case.
-
-[cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
+However, no direct causal relationship between the leak and the power electronics failure was established in this particular case. The service scope is described on the [cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/) page.
 
 ## Does the complete handpiece need to be replaced?
 
@@ -102,15 +94,13 @@ If the fault originates in the power electronics, repairing the affected circuit
 
 Conversely, repairing the power supply will not restore emission if the diode module itself is defective.
 
-The decision should be based on professional diagnostic findings, rather than symptoms alone.
-
-[handpiece repair](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+The decision should be based on professional diagnostic findings, rather than symptoms alone. The [handpiece repair](https://lasertechservice.pl/en/services/laser-handpiece-repair/) page describes this service.
 
 ## Component-level repair or complete power supply replacement?
 
 Component-level repair may reduce spare parts costs and preserve the original assembly.
 
-Power supply repairs cost PLN 1,500–2,000 depending on the fault.
+[Power supply repairs](https://lasertechservice.pl/en/services/power-supply-electronics-repair/) cost PLN 1,500–2,000 depending on the fault.
 
 However, not every power supply is suitable for this type of repair.
 
@@ -140,9 +130,7 @@ Stop performing treatments, record the malfunction symptoms and contact a profes
 
 Provide the equipment model, any displayed error messages and the conditions under which the fault occurs.
 
-Do not increase treatment parameters to compensate for missing emission or attempt to repair power electronics without appropriate qualifications.
-
-[error code directory](https://lasertechservice.pl/en/error-codes/)
+Do not increase treatment parameters to compensate for missing emission or attempt to repair power electronics without appropriate qualifications. Displayed messages can be checked in the [error code directory](https://lasertechservice.pl/en/error-codes/).
 
 ## Professional diode laser diagnostics
 
@@ -150,11 +138,7 @@ Laser Tech Service provides diagnostics and repair of cosmetic laser electronics
 
 The company serves beauty salons in Katowice, the Silesian region and other regions of Poland.
 
-Repair availability for a particular model is assessed individually.
-
-[diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
-
-CTA: Does your laser stop emitting pulses during treatment? Contact Laser Tech Service to arrange professional diagnostics.
+Repair availability for a particular model is assessed individually. The service scope is described on the [diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/) page.
 
 ## Frequently asked questions
 
@@ -189,6 +173,7 @@ Yes. Laser Tech Service provides on-site diagnostics and repair of cosmetic lase
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
 - [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+- [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 
 ## Related repairs
