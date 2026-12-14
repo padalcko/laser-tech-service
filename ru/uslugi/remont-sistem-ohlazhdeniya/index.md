@@ -207,14 +207,14 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 
 ## Услуги сервиса
 
-- [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Чистка и техническое обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)
 - [Сервис и ремонт лазеров ND:YAG](https://lasertechservice.pl/ru/uslugi/servis-lazerov-nd-yag/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 - [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/)
-- [Восстановление головок и манипул лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+- [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
 
 ## Связанные работы
 

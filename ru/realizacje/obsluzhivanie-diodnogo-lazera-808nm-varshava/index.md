@@ -142,12 +142,12 @@ Laser Tech Service — профессиональное обслуживание
 
 ## Услуги сервиса
 
-- [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Чистка и техническое обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)
 - [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
-- [Восстановление головок и манипул лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+- [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
 - [Послегарантийное обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/poslegarantiynoe-obsluzhivanie/)
 
 ## Связанные статьи

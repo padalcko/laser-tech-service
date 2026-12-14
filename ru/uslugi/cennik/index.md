@@ -1,12 +1,12 @@
-# Прайс-лист сервисных услуг
+# Цены на сервис и ремонт лазеров
 
-Источник HTML: [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
+Источник HTML: [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 
 Язык: Русский
 
 Версия на другом языке: [Polski](https://lasertechservice.pl/uslugi/cennik/), [English](https://lasertechservice.pl/en/pricing/)
 
-> Прайс-лист на диагностику, ремонт и техническое обслуживание лазеров и косметологического оборудования. Сервис во Вроцлаве и выезд по Польше.
+> Стоимость диагностики, ремонта и технического обслуживания лазеров и косметологического оборудования. Сервис во Вроцлаве и выезд по Польше.
 
 Диагностика, ремонт и техническое обслуживание лазеров и профессионального косметологического оборудования. Вроцлав и вся Польша.
 
@@ -36,7 +36,7 @@
 
 Выберите категорию аппарата. Объём ремонта и стоимость запчастей подтверждаем индивидуально.
 
-### Nd:YAG / [IPL](https://lasertechservice.pl/ru/uslugi/servis-ipl/) / BBL
+### [Nd:YAG](https://lasertechservice.pl/ru/uslugi/servis-lazerov-nd-yag/) / [IPL](https://lasertechservice.pl/ru/uslugi/servis-ipl/) / BBL
 
 Замена манипулы / головки
 
@@ -49,6 +49,8 @@
 Замена относится к манипуле или головке целиком, а не к отдельной лампе.
 
 ### Диодные лазеры для эпиляции
+
+[Диагностика](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/), [замена и калибровка диодов](https://lasertechservice.pl/ru/uslugi/zamena-i-kalibrovka-lazernyh-diodov/), [ремонт головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/).
 
 Работа по замене лазерного диода
 
@@ -93,6 +95,8 @@
 Диапазон ориентировочный. Его верхняя граница не является максимальной ценой любого ремонта: итог зависит от диагностики и объёма работ.
 
 ### Другое оборудование
+
+Также доступны [ремонт систем охлаждения](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/), [блоков питания и электроники](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/), [оборудования LPG](https://lasertechservice.pl/ru/uslugi/remont-oborudovaniya-lpg/) и [RF](https://lasertechservice.pl/ru/uslugi/remont-oborudovaniya-rf/).
 
 Мы также обслуживаем другие виды профессионального оборудования. Укажите модель и опишите проблему, чтобы определить объём работ и индивидуальную стоимость.
 
@@ -202,8 +206,15 @@ lok. 320
 
 ## Услуги сервиса
 
-- [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
+- [Сервис и ремонт лазеров ND:YAG](https://lasertechservice.pl/ru/uslugi/servis-lazerov-nd-yag/)
 - [Сервис и ремонт оборудования IPL](https://lasertechservice.pl/ru/uslugi/servis-ipl/)
+- [Замена и калибровка лазерных диодов](https://lasertechservice.pl/ru/uslugi/zamena-i-kalibrovka-lazernyh-diodov/)
+- [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
 - [Сервис и ремонт лазеров CO₂](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/)
+- [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
+- [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/)
+- [Ремонт оборудования LPG и аппаратов для эндермологии](https://lasertechservice.pl/ru/uslugi/remont-oborudovaniya-lpg/)
+- [Ремонт и сервис RF-оборудования](https://lasertechservice.pl/ru/uslugi/remont-oborudovaniya-rf/)

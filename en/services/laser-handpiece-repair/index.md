@@ -1,12 +1,12 @@
-# Laser handpiece and applicator refurbishment
+# Laser handpiece repair and refurbishment
 
-HTML source: [Laser handpiece and applicator refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+HTML source: [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
 
 Language: English
 
 Other language version: [Polski](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/), [Русский](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
 
-> Laser handpiece and applicator repair from EUR 220. Diodes, cooling and seals. Free diagnostics with a repair order; travel charged separately.
+> Repair and refurbishment of laser handpieces and applicators from EUR 220. Diagnostics are free with a repair order; travel is charged separately.
 
 We diagnose, repair and refurbish laser handpieces and applicators. We tailor the work to the equipment's design and condition to restore correct operation. Servicing in Wrocław for customers throughout Poland.
 
@@ -316,7 +316,7 @@ Diagnostic findings, the extent of damage, compatible parts availability and req
 
 ## Service offerings
 
-- [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
 - [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)

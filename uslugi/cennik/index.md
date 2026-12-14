@@ -1,12 +1,12 @@
-# Cennik usług serwisowych
+# Cennik serwisu i naprawy laserów
 
-Źródło HTML: [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
+Źródło HTML: [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 
 Język: Polski
 
 Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/uslugi/cennik/), [English](https://lasertechservice.pl/en/pricing/)
 
-> Sprawdź ceny diagnostyki, naprawy i konserwacji laserów oraz urządzeń kosmetologicznych. Serwis we Wrocławiu i dojazd do klientów w całej Polsce.
+> Ceny diagnostyki, naprawy i przeglądów laserów oraz urządzeń kosmetologicznych. Serwis we Wrocławiu i dojazd w całej Polsce.
 
 Diagnostyka, naprawa i konserwacja laserów oraz profesjonalnych urządzeń kosmetologicznych. Wrocław i cała Polska.
 
@@ -36,7 +36,7 @@ Stawka orientacyjna. Ostateczny koszt przejazdu i liczbę rozliczanych kilometr�
 
 Wybierz kategorię urządzenia. Zakres naprawy i koszty części potwierdzamy indywidualnie.
 
-### Nd:YAG / [IPL](https://lasertechservice.pl/uslugi/serwis-ipl/) / BBL
+### [Nd:YAG](https://lasertechservice.pl/uslugi/serwis-laserow-nd-yag/) / [IPL](https://lasertechservice.pl/uslugi/serwis-ipl/) / BBL
 
 Wymiana manipuły / głowicy
 
@@ -49,6 +49,8 @@ Regeneracja manipuły
 Pozycja wymiany dotyczy całej manipuły lub głowicy, a nie samej lampy.
 
 ### Lasery diodowe do depilacji
+
+[Diagnostyka](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/), [wymiana i kalibracja diod](https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/) oraz [naprawa głowic](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/).
 
 Robocizna przy wymianie diody laserowej
 
@@ -80,7 +82,7 @@ Wymiana rolek w manipule
 
 Zakres naprawy oraz to, czy dana pozycja obejmuje części, potwierdzamy w wycenie.
 
-### [Lasery CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/) i pikosekundowe
+### [Lasery CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/) i [pikosekundowe](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/)
 
 Kalibracja
 
@@ -94,6 +96,8 @@ Przedział jest orientacyjny. Górna granica nie stanowi maksymalnej ceny każde
 
 ### Inne urządzenia
 
+Sprawdź także [naprawę układów chłodzenia](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/), [zasilaczy i elektroniki](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/), [urządzeń LPG](https://lasertechservice.pl/uslugi/naprawa-urzadzen-lpg/) oraz [RF](https://lasertechservice.pl/uslugi/naprawa-urzadzen-rf/).
+
 Serwisujemy również inne rodzaje profesjonalnego sprzętu. Opisz model i problem, aby ustalić zakres prac oraz indywidualną wycenę.
 
 [Zapytaj o wycenę](https://lasertechservice.pl/kontakt/)
@@ -101,6 +105,8 @@ Serwisujemy również inne rodzaje profesjonalnego sprzętu. Opisz model i probl
 ## Przegląd techniczny i konserwacja urządzeń
 
 Zakres obsługi dobieramy do konstrukcji i stanu konkretnego aparatu. Regularny przegląd pomaga ocenić jego stan, ale nie gwarantuje wyeliminowania wszystkich przyszłych awarii.
+
+[Szczegóły planowego przeglądu i konserwacji urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/).
 
 ### Obsługa w naszym serwisie
 
@@ -202,8 +208,17 @@ lok. 320
 
 ## Usługi serwisowe
 
-- [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
+- [Serwis i naprawa laserów Nd:YAG](https://lasertechservice.pl/uslugi/serwis-laserow-nd-yag/)
 - [Serwis i naprawa urządzeń IPL](https://lasertechservice.pl/uslugi/serwis-ipl/)
+- [Wymiana i kalibracja diod laserowych](https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/)
+- [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
 - [Serwis i naprawa laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/)
+- [Serwis i naprawa laserów pikosekundowych](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/)
+- [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
+- [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)
+- [Serwis i naprawa urządzeń LPG do endermologii](https://lasertechservice.pl/uslugi/naprawa-urzadzen-lpg/)
+- [Serwis i naprawa urządzeń RF](https://lasertechservice.pl/uslugi/naprawa-urzadzen-rf/)
+- [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)

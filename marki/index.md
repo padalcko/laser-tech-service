@@ -1,6 +1,6 @@
-# Serwis laserów kosmetycznych wszystkich marek
+# Serwis laserów kosmetycznych wielu producentów
 
-Źródło HTML: [Serwis laserów kosmetycznych wszystkich marek](https://lasertechservice.pl/marki/)
+Źródło HTML: [Serwis laserów kosmetycznych wielu producentów](https://lasertechservice.pl/marki/)
 
 Język: Polski
 
@@ -8,7 +8,7 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/marki/), 
 
 > Serwis laserów kosmetycznych i urządzeń wielu marek w Polsce. Diagnostyka, naprawa i konserwacja laserów, IPL i RF. Laser Tech Service Wrocław.
 
-Laser Tech Service zapewnia diagnostykę, naprawę i konserwację laserów oraz urządzeń kosmetycznych niemal wszystkich producentów dostępnych na polskim rynku. Dobieramy zakres prac do technologii, konstrukcji i stanu technicznego urządzenia, niezależnie od jego marki, modelu czy wieku.
+Laser Tech Service diagnozuje, naprawia i konserwuje lasery oraz urządzenia kosmetyczne wielu producentów. Możliwość i zakres naprawy potwierdzamy dla konkretnego modelu po ocenie jego konstrukcji, stanu technicznego i dostępności części.
 
 ![Urządzenia laserowe i kosmetyczne do zabiegów medycyny estetycznej](https://lasertechservice.pl/img/marki/laser-equipment-hero-1648.webp)
 
@@ -66,9 +66,9 @@ Laser Tech Service świadczy niezależne usługi serwisowe. Nazwy marek służą
 
 ## Najczęściej zadawane pytania
 
-### Czy Laser Tech Service naprawia lasery wszystkich marek?
+### Czy Laser Tech Service naprawia lasery różnych marek?
 
-Laser Tech Service obsługuje urządzenia wielu producentów dostępnych na polskim rynku. Możliwość naprawy konkretnego aparatu zależy od jego konstrukcji, rodzaju usterki oraz dostępności części zamiennych.
+Laser Tech Service obsługuje urządzenia wielu producentów. Możliwość naprawy konkretnego aparatu zależy od jego konstrukcji, rodzaju usterki oraz dostępności części zamiennych i jest potwierdzana indywidualnie.
 
 ### Czy serwisujecie urządzenia chińskich producentów?
 
@@ -100,8 +100,8 @@ Nie. Laser Tech Service świadczy niezależne usługi serwisowe. Obecność mark
 
 ## Usługi serwisowe
 
-- [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
-- [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
+- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 - [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)

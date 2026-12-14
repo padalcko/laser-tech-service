@@ -1,12 +1,12 @@
-# Regeneracja głowic i manipulatorów laserowych
+# Naprawa i regeneracja głowic laserowych
 
-Źródło HTML: [Regeneracja głowic i manipulatorów laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+Źródło HTML: [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
 
 Język: Polski
 
 Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/), [English](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
 
-> Naprawa głowic i manipulatorów laserowych od 800 zł. Diody, chłodzenie, uszczelnienia. Diagnostyka bezpłatna przy zleceniu naprawy; dojazd osobno.
+> Naprawa i regeneracja głowic laserowych od 800 zł. Serwisujemy głowice i manipulatory; diagnostyka bezpłatna przy zleceniu naprawy, dojazd osobno.
 
 Diagnozujemy, naprawiamy i regenerujemy głowice oraz manipulatory urządzeń laserowych. Dobieramy prace do konstrukcji i stanu technicznego sprzętu, aby przywrócić jego prawidłowe działanie. Serwis we Wrocławiu i obsługa klientów w całej Polsce.
 
@@ -316,8 +316,8 @@ Od wyniku diagnostyki, zakresu uszkodzeń, dostępności kompatybilnych części
 
 ## Usługi serwisowe
 
-- [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
-- [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
+- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 - [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)

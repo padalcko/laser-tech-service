@@ -36,7 +36,7 @@ Indicative rate. We agree the final travel cost and billable distance with you b
 
 Choose an equipment category. We confirm the repair scope and parts costs individually.
 
-### Nd:YAG / [IPL](https://lasertechservice.pl/en/services/ipl-equipment-service/) / BBL
+### [Nd:YAG](https://lasertechservice.pl/en/services/nd-yag-laser-service/) / [IPL](https://lasertechservice.pl/en/services/ipl-equipment-service/) / BBL
 
 Handpiece / treatment head replacement
 
@@ -49,6 +49,8 @@ EUR 605
 The replacement item covers the complete handpiece or treatment head, not just the lamp.
 
 ### Diode lasers for hair removal
+
+[Diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/), [diode replacement and calibration](https://lasertechservice.pl/en/services/laser-diode-replacement-calibration/), and [handpiece repair](https://lasertechservice.pl/en/services/laser-handpiece-repair/).
 
 Laser diode replacement labour
 
@@ -93,6 +95,8 @@ EUR 330–495 + parts costs
 This range is indicative. The upper figure is not a maximum price for every repair; the final quotation depends on diagnostics and the scope of work.
 
 ### Other equipment
+
+See also [cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/), [power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/), [LPG equipment repair](https://lasertechservice.pl/en/services/lpg-endermology-equipment-repair/) and [RF equipment repair](https://lasertechservice.pl/en/services/rf-equipment-repair/).
 
 We also service other types of professional equipment. Describe the model and fault so we can establish the scope of work and prepare an individual quotation.
 
@@ -202,8 +206,15 @@ Unit 320
 
 ## Service offerings
 
-- [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
+- [Nd:YAG laser servicing and repair](https://lasertechservice.pl/en/services/nd-yag-laser-service/)
 - [IPL equipment servicing and repair](https://lasertechservice.pl/en/services/ipl-equipment-service/)
+- [Laser diode replacement and calibration](https://lasertechservice.pl/en/services/laser-diode-replacement-calibration/)
+- [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
 - [CO₂ laser servicing and repair](https://lasertechservice.pl/en/services/co2-laser-service/)
+- [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
+- [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)
+- [LPG endermology equipment servicing and repair](https://lasertechservice.pl/en/services/lpg-endermology-equipment-repair/)
+- [RF equipment servicing and repair](https://lasertechservice.pl/en/services/rf-equipment-repair/)

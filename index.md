@@ -1,14 +1,14 @@
-# Naprawa laserów diodowych do depilacji – profesjonalny serwis w Polsce
+# Serwis i naprawa laserów kosmetycznych w Polsce
 
-Źródło HTML: [Naprawa laserów diodowych do depilacji – profesjonalny serwis w Polsce](https://lasertechservice.pl/)
+Źródło HTML: [Serwis i naprawa laserów kosmetycznych w Polsce](https://lasertechservice.pl/)
 
 Język: Polski
 
 Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/), [English](https://lasertechservice.pl/en/)
 
-> Profesjonalny serwis i naprawa laserów kosmetycznych, medycznych oraz CO2 w Polsce. Szybka diagnostyka i usuwanie awarii. Sprawdź naszą ofertę!
+> Serwis laserów kosmetycznych i medycznych. Diagnostyka, naprawa, kalibracja i przeglądy techniczne. Centrum serwisowe we Wrocławiu, dojazd w całej Polsce.
 
-Specjalizujemy się w kompleksowej naprawie i regeneracji laserów diodowych: wymianie diod, naprawie systemów chłodzenia, elektroniki oraz głowic. Wrocław i cała Polska.
+Laser Tech Service specjalizuje się w diagnostyce, naprawie, regeneracji i konserwacji laserów kosmetycznych oraz profesjonalnych urządzeń wykorzystywanych w medycynie estetycznej. Serwisujemy między innymi lasery diodowe, CO₂, Nd:YAG, urządzenia pikosekundowe i IPL. Prowadzimy centrum serwisowe we Wrocławiu oraz realizujemy naprawy u klientów na terenie całej Polski.
 
 [Skontaktuj się przez WhatsApp](https://wa.me/48790402597)
 
@@ -18,7 +18,7 @@ Specjalizujemy się w kompleksowej naprawie i regeneracji laserów diodowych: wy
 
 - **Setki** naprawionych urządzeń kosmetologicznych – od drobnych usterek po kompleksowe naprawy.
 
-- Serwisujemy **wszystkie marki** laserów diodowych.
+- Serwisujemy urządzenia wielu producentów; możliwość naprawy potwierdzamy dla konkretnego modelu.
 
 - **Ekspresowa diagnostyka** i możliwość serwisu **bezpośrednio u klienta.**
 
@@ -197,11 +197,11 @@ Polska
 
 ## Usługi serwisowe
 
-- [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
-- [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
+- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
-- [Regeneracja głowic i manipulatorów laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+- [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
 - [Wymiana i kalibracja diod laserowych](https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/)
 - [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
 - [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)

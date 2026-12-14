@@ -140,11 +140,11 @@ Assembly work on a laser handpiece diode module
 
 ## Service offerings
 
-- [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
 - [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Laser diode replacement and calibration](https://lasertechservice.pl/en/services/laser-diode-replacement-calibration/)
-- [Laser handpiece and applicator refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+- [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
 
 ## Related articles
 

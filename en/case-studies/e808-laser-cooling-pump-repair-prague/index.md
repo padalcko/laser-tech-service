@@ -86,7 +86,7 @@ Repairing the pump restored coolant circulation and the device is working again.
 
 ## Service offerings
 
-- [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
 - [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)

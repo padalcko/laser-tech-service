@@ -1,14 +1,14 @@
-# Aesthetic equipment repair and professional laser service in Poland
+# Cosmetic laser service and repair across Poland
 
-HTML source: [Aesthetic equipment repair and professional laser service in Poland](https://lasertechservice.pl/en/)
+HTML source: [Cosmetic laser service and repair across Poland](https://lasertechservice.pl/en/)
 
 Language: English
 
 Other language version: [Polski](https://lasertechservice.pl/), [Русский](https://lasertechservice.pl/ru/)
 
-> Professional laser and aesthetic equipment repair in Wrocław and across Poland. Diode laser, handpiece, IPL and Nd:YAG servicing. Contact our technical team.
+> Cosmetic and medical laser service: diagnostics, repair, calibration and technical inspections. Service centre in Wrocław, with on-site service across Poland.
 
-Specialist diode laser repair, laser handpiece repair, cooling systems and electronics. We also service IPL and Nd:YAG equipment. Based in Wrocław, serving clients across Poland.
+Laser Tech Service specialises in diagnostics, repair, refurbishment and maintenance of cosmetic lasers and professional equipment used in aesthetic medicine. We service, among others, diode, CO₂, Nd:YAG and picosecond lasers, as well as IPL devices. Our service centre is in Wrocław, with on-site repairs across Poland.
 
 [Contact us on WhatsApp](https://wa.me/48790402597)
 
@@ -197,11 +197,11 @@ Poland
 
 ## Service offerings
 
-- [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
 - [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
-- [Laser handpiece and applicator refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+- [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
 - [Laser diode replacement and calibration](https://lasertechservice.pl/en/services/laser-diode-replacement-calibration/)
 - [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
 - [Aesthetic equipment cleaning and maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)

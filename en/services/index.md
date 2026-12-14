@@ -1,12 +1,12 @@
-# Professional laser and aesthetic equipment servicing
+# Professional aesthetic and laser equipment servicing
 
-HTML source: [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
+HTML source: [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
 
 Language: English
 
 Other language version: [Polski](https://lasertechservice.pl/uslugi/), [Русский](https://lasertechservice.pl/ru/uslugi/)
 
-> Explore 15 laser and aesthetic equipment services, from diode laser diagnostics and handpiece repair to cooling systems, IPL and Nd:YAG. Indicative prices in EUR.
+> Diagnostics, repair and maintenance for cosmetic and laser equipment, including diode lasers, IPL, Nd:YAG, CO₂, RF, LPG and cryotherapy devices. Wrocław and Poland.
 
 Diagnostics, repair, refurbishment and maintenance for lasers and equipment used in beauty treatments and aesthetic medicine. Wrocław and across Poland.
 
@@ -136,7 +136,7 @@ Unit 320
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 - [Laser diode replacement and calibration](https://lasertechservice.pl/en/services/laser-diode-replacement-calibration/)
-- [Laser handpiece and applicator refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+- [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
 - [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
 - [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)
 - [Touchscreen and control panel repair](https://lasertechservice.pl/en/services/touchscreen-control-panel-repair/)

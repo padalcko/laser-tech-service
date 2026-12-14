@@ -1,12 +1,12 @@
-# Profesjonalny serwis urządzeń laserowych i kosmetologicznych
+# Profesjonalny serwis urządzeń kosmetycznych i laserowych
 
-Źródło HTML: [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
+Źródło HTML: [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
 
 Język: Polski
 
 Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/uslugi/), [English](https://lasertechservice.pl/en/services/)
 
-> Profesjonalny serwis urządzeń laserowych i kosmetologicznych. Naprawa laserów diodowych, IPL, ND:YAG, CO2, urządzeń RF, LPG i krioterapii. Wrocław i cała Polska.
+> Profesjonalny serwis urządzeń kosmetycznych i laserowych. Diagnostyka, naprawa i konserwacja laserów, IPL, RF, LPG oraz sprzętu kosmetologicznego. Wrocław i cała Polska.
 
 Diagnostyka, naprawa, regeneracja i konserwacja laserów oraz urządzeń wykorzystywanych w kosmetologii i medycynie estetycznej. Wrocław i cała Polska.
 
@@ -130,11 +130,11 @@ lok. 320
 
 ## Usługi serwisowe
 
-- [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
+- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 - [Wymiana i kalibracja diod laserowych](https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/)
-- [Regeneracja głowic i manipulatorów laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+- [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
 - [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
 - [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)
 - [Naprawa ekranów dotykowych i paneli sterowania](https://lasertechservice.pl/uslugi/naprawa-ekranow-dotykowych/)

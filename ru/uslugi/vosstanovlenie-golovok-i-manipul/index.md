@@ -1,12 +1,12 @@
-# Восстановление головок и манипул лазерных аппаратов
+# Ремонт и восстановление лазерных головок
 
-Источник HTML: [Восстановление головок и манипул лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+Источник HTML: [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
 
 Язык: Русский
 
 Версия на другом языке: [Polski](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/), [English](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
 
-> Ремонт головок и манипул лазерных аппаратов от 800 zł. Диоды, охлаждение, уплотнения. Диагностика бесплатно при заказе ремонта; выезд отдельно.
+> Ремонт головок и манипул лазерных аппаратов от 800 zł. Диагностика бесплатно при заказе ремонта; выезд и транспорт оплачиваются отдельно.
 
 Диагностируем, ремонтируем и восстанавливаем головки и манипулы лазерного оборудования. Подбираем работы по конструкции и техническому состоянию аппарата, чтобы восстановить его нормальную работу. Сервис во Вроцлаве и обслуживание клиентов по всей Польше.
 
@@ -316,8 +316,8 @@ ESTETECH · Познань, Польша
 
 ## Услуги сервиса
 
-- [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 - [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/)

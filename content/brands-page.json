@@ -4,11 +4,11 @@
   "localizations": {
     "pl": {
       "name": "Obsługiwane marki",
-      "title": "Serwis laserów wszystkich marek | Laser Tech Service",
+      "title": "Serwis laserów kosmetycznych wielu producentów | Laser Tech Service",
       "description": "Serwis laserów kosmetycznych i urządzeń wielu marek w Polsce. Diagnostyka, naprawa i konserwacja laserów, IPL i RF. Laser Tech Service Wrocław.",
-      "h1": "Serwis laserów kosmetycznych wszystkich marek",
-      "accent": "wszystkich marek",
-      "lead": "Laser Tech Service zapewnia diagnostykę, naprawę i konserwację laserów oraz urządzeń kosmetycznych niemal wszystkich producentów dostępnych na polskim rynku. Dobieramy zakres prac do technologii, konstrukcji i stanu technicznego urządzenia, niezależnie od jego marki, modelu czy wieku.",
+      "h1": "Serwis laserów kosmetycznych wielu producentów",
+      "accent": "wielu producentów",
+      "lead": "Laser Tech Service diagnozuje, naprawia i konserwuje lasery oraz urządzenia kosmetyczne wielu producentów. Możliwość i zakres naprawy potwierdzamy dla konkretnego modelu po ocenie jego konstrukcji, stanu technicznego i dostępności części.",
       "booking": "Umów serwis",
       "heroAlt": "Urządzenia laserowe i kosmetyczne do zabiegów medycyny estetycznej",
       "home": "Strona główna",
@@ -34,8 +34,8 @@
       "faqTitle": "Najczęściej zadawane pytania",
       "faq": [
         [
-          "Czy Laser Tech Service naprawia lasery wszystkich marek?",
-          "Laser Tech Service obsługuje urządzenia wielu producentów dostępnych na polskim rynku. Możliwość naprawy konkretnego aparatu zależy od jego konstrukcji, rodzaju usterki oraz dostępności części zamiennych."
+          "Czy Laser Tech Service naprawia lasery różnych marek?",
+          "Laser Tech Service obsługuje urządzenia wielu producentów. Możliwość naprawy konkretnego aparatu zależy od jego konstrukcji, rodzaju usterki oraz dostępności części zamiennych i jest potwierdzana indywidualnie."
         ],
         [
           "Czy serwisujecie urządzenia chińskich producentów?",
@@ -78,11 +78,11 @@
     },
     "ru": {
       "name": "Обслуживаемые бренды",
-      "title": "Ремонт лазеров всех брендов в Польше | Laser Tech Service",
+      "title": "Ремонт косметологических лазеров разных производителей | Laser Tech Service",
       "description": "Диагностика, ремонт и обслуживание косметологических лазеров и оборудования различных брендов по всей Польше. Laser Tech Service, Вроцлав.",
-      "h1": "Сервис косметологических лазеров всех брендов",
-      "accent": "всех брендов",
-      "lead": "Laser Tech Service выполняет диагностику, ремонт и техническое обслуживание лазеров и косметологического оборудования практически всех производителей, представленных на польском рынке. Объём работ определяется технологией, конструкцией и техническим состоянием аппарата независимо от его бренда, модели и возраста.",
+      "h1": "Сервис косметологических лазеров разных производителей",
+      "accent": "разных производителей",
+      "lead": "Laser Tech Service диагностирует, ремонтирует и обслуживает лазеры и косметологическое оборудование разных производителей. Возможность и объём ремонта подтверждаем для конкретной модели после оценки её конструкции, технического состояния и доступности деталей.",
       "booking": "Заказать обслуживание",
       "heroAlt": "Лазерное и косметологическое оборудование для эстетических процедур",
       "home": "Главная",
@@ -108,7 +108,7 @@
       "faqTitle": "Часто задаваемые вопросы",
       "faq": [
         [
-          "Ремонтирует ли Laser Tech Service лазеры всех брендов?",
+          "Ремонтирует ли Laser Tech Service лазеры разных брендов?",
           "Laser Tech Service обслуживает оборудование многих производителей, представленных на польском рынке. Возможность ремонта конкретного аппарата зависит от его конструкции, характера неисправности и доступности запасных частей."
         ],
         [
@@ -152,11 +152,11 @@
     },
     "en": {
       "name": "Supported brands",
-      "title": "Cosmetic Laser Service for All Brands | Laser Tech Service",
+      "title": "Cosmetic Laser Service for Multiple Manufacturers | Laser Tech Service",
       "description": "Independent cosmetic laser and aesthetic equipment servicing in Poland. Diagnostics, repairs and maintenance for multiple brands. Wrocław service centre.",
-      "h1": "Cosmetic laser servicing for all brands",
-      "accent": "all brands",
-      "lead": "Laser Tech Service provides diagnostics, repairs and maintenance for cosmetic lasers and aesthetic equipment from almost all manufacturers available on the Polish market. The scope of work is determined by the technology, design and technical condition of each device, regardless of its brand, model or age.",
+      "h1": "Cosmetic laser servicing for multiple manufacturers",
+      "accent": "multiple manufacturers",
+      "lead": "Laser Tech Service diagnoses, repairs and maintains cosmetic lasers and equipment from multiple manufacturers. We confirm whether a specific model can be repaired, and define the scope after assessing its design, condition and parts availability.",
       "booking": "Book a service",
       "heroAlt": "Cosmetic laser and aesthetic treatment equipment",
       "home": "Home",
@@ -182,7 +182,7 @@
       "faqTitle": "Frequently asked questions",
       "faq": [
         [
-          "Does Laser Tech Service repair lasers from all brands?",
+          "Does Laser Tech Service repair lasers from different manufacturers?",
           "Laser Tech Service services equipment from many manufacturers available on the Polish market. Repair feasibility depends on the device design, type of fault and availability of spare parts."
         ],
         [

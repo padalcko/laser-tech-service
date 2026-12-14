@@ -1,6 +1,6 @@
-# Cosmetic laser servicing for all brands
+# Cosmetic laser servicing for multiple manufacturers
 
-HTML source: [Cosmetic laser servicing for all brands](https://lasertechservice.pl/en/brands/)
+HTML source: [Cosmetic laser servicing for multiple manufacturers](https://lasertechservice.pl/en/brands/)
 
 Language: English
 
@@ -8,7 +8,7 @@ Other language version: [Polski](https://lasertechservice.pl/marki/), [Русс�
 
 > Independent cosmetic laser and aesthetic equipment servicing in Poland. Diagnostics, repairs and maintenance for multiple brands. Wrocław service centre.
 
-Laser Tech Service provides diagnostics, repairs and maintenance for cosmetic lasers and aesthetic equipment from almost all manufacturers available on the Polish market. The scope of work is determined by the technology, design and technical condition of each device, regardless of its brand, model or age.
+Laser Tech Service diagnoses, repairs and maintains cosmetic lasers and equipment from multiple manufacturers. We confirm whether a specific model can be repaired, and define the scope after assessing its design, condition and parts availability.
 
 ![Cosmetic laser and aesthetic treatment equipment](https://lasertechservice.pl/img/marki/laser-equipment-hero-1648.webp)
 
@@ -66,7 +66,7 @@ Laser Tech Service provides independent servicing. Brand names are used solely t
 
 ## Frequently asked questions
 
-### Does Laser Tech Service repair lasers from all brands?
+### Does Laser Tech Service repair lasers from different manufacturers?
 
 Laser Tech Service services equipment from many manufacturers available on the Polish market. Repair feasibility depends on the device design, type of fault and availability of spare parts.
 
@@ -100,7 +100,7 @@ No. Laser Tech Service provides independent servicing. A brand's inclusion on th
 
 ## Service offerings
 
-- [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
 - [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)

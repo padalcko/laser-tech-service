@@ -1,12 +1,12 @@
-# Профессиональный сервис лазерного и косметологического оборудования
+# Профессиональный сервис косметологического и лазерного оборудования
 
-Источник HTML: [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
+Источник HTML: [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
 
 Язык: Русский
 
 Версия на другом языке: [Polski](https://lasertechservice.pl/uslugi/), [English](https://lasertechservice.pl/en/services/)
 
-> Профессиональный сервис лазерного и косметологического оборудования. Ремонт диодных лазеров, IPL, ND:YAG, CO2, RF, LPG и оборудования для криотерапии. Вроцлав и вся Польша.
+> Диагностика, ремонт и обслуживание косметологического и лазерного оборудования: диодные лазеры, IPL, Nd:YAG, CO₂, RF, LPG и криотерапия. Вроцлав и Польша.
 
 Диагностика, ремонт, восстановление и техническое обслуживание оборудования для косметологии и эстетической медицины. Вроцлав и вся Польша.
 
@@ -130,11 +130,11 @@ lok. 320
 
 ## Услуги сервиса
 
-- [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 - [Замена и калибровка лазерных диодов](https://lasertechservice.pl/ru/uslugi/zamena-i-kalibrovka-lazernyh-diodov/)
-- [Восстановление головок и манипул лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+- [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
 - [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
 - [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/)
 - [Ремонт сенсорных экранов и панелей управления](https://lasertechservice.pl/ru/uslugi/remont-sensornyh-ekranov/)

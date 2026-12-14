@@ -1,14 +1,14 @@
-# Ремонт диодных лазеров и косметологического оборудования
+# Сервис и ремонт косметологических лазеров в Польше
 
-Источник HTML: [Ремонт диодных лазеров и косметологического оборудования](https://lasertechservice.pl/ru/)
+Источник HTML: [Сервис и ремонт косметологических лазеров в Польше](https://lasertechservice.pl/ru/)
 
 Язык: Русский
 
 Версия на другом языке: [Polski](https://lasertechservice.pl/), [English](https://lasertechservice.pl/en/)
 
-> Laser Tech Service – профессиональный ремонт диодных лазеров и косметологического оборудования. Замена диодов, ремонт головок, охлаждения и электроники. Вроцлав и вся Польша.
+> Сервис косметологических и медицинских лазеров: диагностика, ремонт, калибровка и технические осмотры. Сервисный центр во Вроцлаве, выезд по всей Польше.
 
-Комплексная диагностика, ремонт и восстановление диодных лазеров: замена диодов, ремонт систем охлаждения, электроники и головок. Вроцлав и вся Польша.
+Laser Tech Service специализируется на диагностике, ремонте, восстановлении и техническом обслуживании косметологических лазеров и профессионального оборудования для эстетической медицины. Обслуживаем, в частности, диодные, CO₂, Nd:YAG и пикосекундные лазеры, а также IPL. Сервисный центр находится во Вроцлаве; выезжаем к клиентам по всей Польше.
 
 [Связаться через WhatsApp](https://wa.me/48790402597)
 
@@ -197,11 +197,11 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 
 ## Услуги сервиса
 
-- [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
-- [Восстановление головок и манипул лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+- [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
 - [Замена и калибровка лазерных диодов](https://lasertechservice.pl/ru/uslugi/zamena-i-kalibrovka-lazernyh-diodov/)
 - [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
 - [Чистка и техническое обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)

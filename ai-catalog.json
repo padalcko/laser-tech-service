@@ -542,7 +542,7 @@
       "primary_url": "https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/",
       "localizations": {
         "en": {
-          "name": "Laser handpiece and applicator refurbishment",
+          "name": "Laser handpiece repair and refurbishment",
           "description": "Laser handpiece and applicator repair from EUR 220. Diodes, cooling and seals. Free diagnostics with a repair order; travel charged separately.",
           "url": "https://lasertechservice.pl/en/services/laser-handpiece-repair/",
           "starting_price": {
@@ -564,7 +564,7 @@
           ]
         },
         "pl": {
-          "name": "Regeneracja głowic i manipulatorów laserowych",
+          "name": "Naprawa i regeneracja głowic laserowych",
           "description": "Naprawa głowic i manipulatorów laserowych od 800 zł. Diody, chłodzenie, uszczelnienia. Diagnostyka bezpłatna przy zleceniu naprawy; dojazd osobno.",
           "url": "https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/",
           "starting_price": {
@@ -586,7 +586,7 @@
           ]
         },
         "ru": {
-          "name": "Восстановление головок и манипул лазерных аппаратов",
+          "name": "Ремонт и восстановление лазерных головок",
           "description": "Ремонт головок и манипул лазерных аппаратов от 800 zł. Диоды, охлаждение, уплотнения. Диагностика бесплатно при заказе ремонта; выезд отдельно.",
           "url": "https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/",
           "starting_price": {
@@ -11375,7 +11375,7 @@
       "markdown_url": "https://lasertechservice.pl/en/brands/index.md",
       "datePublished": "2026-12-09",
       "dateModified": "2026-12-09",
-      "service_description": "Laser Tech Service provides diagnostics, repairs and maintenance for cosmetic lasers and aesthetic equipment from almost all manufacturers available on the Polish market. The scope of work is determined by the technology, design and technical condition of each device, regardless of its brand, model or age.",
+      "service_description": "Laser Tech Service diagnoses, repairs and maintains cosmetic lasers and equipment from multiple manufacturers. We confirm whether a specific model can be repaired, and define the scope after assessing its design, condition and parts availability.",
       "brands": [
         "Lumenis",
         "Alma",
@@ -11403,7 +11403,7 @@
       "independent_service": "Laser Tech Service provides independent servicing. Brand names are used solely to identify equipment and do not imply manufacturer authorization or official partnerships.",
       "faq": [
         {
-          "question": "Does Laser Tech Service repair lasers from all brands?",
+          "question": "Does Laser Tech Service repair lasers from different manufacturers?",
           "answer": "Laser Tech Service services equipment from many manufacturers available on the Polish market. Repair feasibility depends on the device design, type of fault and availability of spare parts."
         },
         {
@@ -11446,7 +11446,7 @@
       "markdown_url": "https://lasertechservice.pl/marki/index.md",
       "datePublished": "2026-12-09",
       "dateModified": "2026-12-09",
-      "service_description": "Laser Tech Service zapewnia diagnostykę, naprawę i konserwację laserów oraz urządzeń kosmetycznych niemal wszystkich producentów dostępnych na polskim rynku. Dobieramy zakres prac do technologii, konstrukcji i stanu technicznego urządzenia, niezależnie od jego marki, modelu czy wieku.",
+      "service_description": "Laser Tech Service diagnozuje, naprawia i konserwuje lasery oraz urządzenia kosmetyczne wielu producentów. Możliwość i zakres naprawy potwierdzamy dla konkretnego modelu po ocenie jego konstrukcji, stanu technicznego i dostępności części.",
       "brands": [
         "Lumenis",
         "Alma",
@@ -11474,8 +11474,8 @@
       "independent_service": "Laser Tech Service świadczy niezależne usługi serwisowe. Nazwy marek służą wyłącznie identyfikacji urządzeń i nie oznaczają autoryzacji ani oficjalnego partnerstwa z ich producentami.",
       "faq": [
         {
-          "question": "Czy Laser Tech Service naprawia lasery wszystkich marek?",
-          "answer": "Laser Tech Service obsługuje urządzenia wielu producentów dostępnych na polskim rynku. Możliwość naprawy konkretnego aparatu zależy od jego konstrukcji, rodzaju usterki oraz dostępności części zamiennych."
+          "question": "Czy Laser Tech Service naprawia lasery różnych marek?",
+          "answer": "Laser Tech Service obsługuje urządzenia wielu producentów. Możliwość naprawy konkretnego aparatu zależy od jego konstrukcji, rodzaju usterki oraz dostępności części zamiennych i jest potwierdzana indywidualnie."
         },
         {
           "question": "Czy serwisujecie urządzenia chińskich producentów?",
@@ -11517,7 +11517,7 @@
       "markdown_url": "https://lasertechservice.pl/ru/marki/index.md",
       "datePublished": "2026-12-09",
       "dateModified": "2026-12-09",
-      "service_description": "Laser Tech Service выполняет диагностику, ремонт и техническое обслуживание лазеров и косметологического оборудования практически всех производителей, представленных на польском рынке. Объём работ определяется технологией, конструкцией и техническим состоянием аппарата независимо от его бренда, модели и возраста.",
+      "service_description": "Laser Tech Service диагностирует, ремонтирует и обслуживает лазеры и косметологическое оборудование разных производителей. Возможность и объём ремонта подтверждаем для конкретной модели после оценки её конструкции, технического состояния и доступности деталей.",
       "brands": [
         "Lumenis",
         "Alma",
@@ -11545,7 +11545,7 @@
       "independent_service": "Laser Tech Service предоставляет независимые сервисные услуги. Названия брендов используются исключительно для идентификации оборудования и не означают авторизацию или официальное партнёрство с производителями.",
       "faq": [
         {
-          "question": "Ремонтирует ли Laser Tech Service лазеры всех брендов?",
+          "question": "Ремонтирует ли Laser Tech Service лазеры разных брендов?",
           "answer": "Laser Tech Service обслуживает оборудование многих производителей, представленных на польском рынке. Возможность ремонта конкретного аппарата зависит от его конструкции, характера неисправности и доступности запасных частей."
         },
         {
@@ -12113,5 +12113,5 @@
       "https://lasertechservice.pl/warunki-gwarancji/": "https://lasertechservice.pl/warunki-gwarancji/index.md"
     }
   },
-  "generated_at": "2026-12-14T08:32:28Z"
+  "generated_at": "2026-12-14T09:48:23Z"
 }
