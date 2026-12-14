@@ -2976,7 +2976,7 @@ Engineer travel and transport costs are charged separately.
 
 ##### Circulation pump diagnostics and repair
 
-We check the pump, coolant circuit and system performance. We identify the cause of low flow and replace faulty components appropriate to the model.
+We check the pump, coolant circuit and system performance. We identify the cause of low flow and replace faulty components appropriate to the model. A related confirmed case: [pump and cooling system repair in Opole](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/).
 
 ##### Repairing cooling circuit leaks
 
@@ -3172,6 +3172,7 @@ Diagnostics are free when you commission repair or maintenance from Laser Tech S
 
 #### Related repairs
 
+- [ML Diode Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)
 - [ESTETECH and ARAGON PLUS diode laser repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
 - [Laser cooling fan replacement and device maintenance — Wrocław](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)
 
@@ -6815,7 +6816,7 @@ Laser Tech Service выполняет профессиональную диаг�
 
 ##### Диагностика и ремонт циркуляционных насосов
 
-Проверяем насос, циркуляцию жидкости и производительность системы. Устанавливаем причину слабого потока и заменяем неисправные компоненты с учётом модели.
+Проверяем насос, циркуляцию жидкости и производительность системы. Устанавливаем причину слабого потока и заменяем неисправные компоненты с учётом модели. A related confirmed case: [ремонт насоса и системы охлаждения в Ополе](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/).
 
 ##### Устранение протечек контура
 
@@ -7011,6 +7012,7 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 
 #### Связанные работы
 
+- [Ремонт системы охлаждения диодного лазера ML в Ополе](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/)
 - [Ремонт двух диодных лазеров ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
 - [Замена вентиляторов охлаждения лазерного аппарата и техническое обслуживание во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/)
 
@@ -9826,7 +9828,7 @@ Dojazd specjalisty i koszty transportu są płatne osobno.
 
 ##### Diagnostyka i naprawa pomp obiegowych
 
-Sprawdzamy pompę, obieg cieczy oraz wydajność układu. Ustalamy przyczynę słabego przepływu i wymieniamy niesprawne komponenty odpowiednie dla modelu.
+Sprawdzamy pompę, obieg cieczy oraz wydajność układu. Ustalamy przyczynę słabego przepływu i wymieniamy niesprawne komponenty odpowiednie dla modelu. A related confirmed case: [naprawa pompy i układu chłodzenia w Opolu](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/).
 
 ##### Usuwanie nieszczelności obiegu
 
@@ -10022,6 +10024,7 @@ Diagnostyka jest bezpłatna przy zleceniu naprawy lub obsługi przez specjalist�
 
 #### Powiązane realizacje
 
+- [Naprawa układu chłodzenia lasera diodowego ML w Opolu](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/)
 - [Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)
 - [Wymiana wentylatorów chłodzenia lasera i konserwacja urządzenia — Wrocław](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)
 
@@ -15478,7 +15481,7 @@ LEDVANCE DR P 200W
 
 #### Result
 
-Water circulation and equipment functionality were restored. The device returned to operation.
+Water circulation and equipment functionality were restored. The device returned to operation. For related work, see [laser cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/).
 
 #### Related article
 
@@ -15499,6 +15502,7 @@ Water circulation and equipment functionality were restored. The device returned
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
 - [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 
 #### Related articles
@@ -20895,7 +20899,7 @@ Podczas diagnostyki stwierdziliśmy brak napięcia zasilającego pompę obiegow�
 
 Zamontowaliśmy nowy, niezależny zasilacz, jednak pompa nadal nie uruchamiała się. Oznaczało to, że problem nie ograniczał się do układu zasilania.
 
-Po zamontowaniu nowej pompy przywrócono cyrkulację wody. Podczas uruchomienia układu doszło jednak do pęknięcia silnie zanieczyszczonego filtra.
+Po zamontowaniu nowej pompy przywrócono cyrkulację wody. Podczas uruchomienia układu doszło jednak do pęknięcia silnie zanieczyszczonego filtra. For related work, see [naprawa układu chłodzenia lasera](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/).
 
 Główną przyczyną awarii było zanieczyszczenie i ograniczenie drożności układu chłodzenia. Awaria objęła zarówno pompę obiegową, jak i jej zasilacz.
 
@@ -20980,6 +20984,7 @@ Urządzenie powróciło do pracy.
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
 - [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 
 #### Powiązane artykuły
@@ -27716,7 +27721,7 @@ LEDVANCE DR P 200W
 
 #### Результат
 
-Циркуляция охлаждающей жидкости восстановлена. Аппарат возвращён в рабочее состояние.
+Циркуляция охлаждающей жидкости восстановлена. Аппарат возвращён в рабочее состояние. For related work, see [ремонт системы охлаждения лазера](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/).
 
 #### Связанная статья
 
@@ -27737,6 +27742,7 @@ LEDVANCE DR P 200W
 - [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
 - [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 
 #### Связанные статьи
@@ -34054,7 +34060,7 @@ Prześlij model, numer seryjny, zdjęcia, lokalizację, historię prac i opis ob
 
 #### LTS Market – nowe i sprawdzone używane urządzenia kosmetyczne
 
-[LTS Market](https://ltsmarket.pl/) to miejsce z ofertami nowego i używanego wyposażenia kosmetologicznego. Serwis prezentuje używane urządzenia sprawdzane przed sprzedażą przez Laser Tech Service. Dla kupującego wartością jest możliwość rozmowy o konkretnym aparacie, wykonanych pracach i dalszym utrzymaniu, a nie wyłącznie porównania zdjęć oraz ceny.
+Oferty obejmują nowe urządzenia oraz [sprawdzone używane lasery](https://ltsmarket.pl/uzywane). Serwis prezentuje używane urządzenia sprawdzane przed sprzedażą przez Laser Tech Service. Dla kupującego wartością jest możliwość rozmowy o konkretnym aparacie, wykonanych pracach i dalszym utrzymaniu, a nie wyłącznie porównania zdjęć oraz ceny.
 
 Poproś o dostępną historię urządzenia, książkę serwisową i informacje o naprawach przypisane do numeru seryjnego. Ustal, jaki okres obejmują zapisy oraz czego nie udało się potwierdzić. Dokumentowana historia ułatwia ocenę, ale jej zakres może być różny dla poszczególnych ofert. Więcej o takim podejściu piszemy w materiale o [zakupie sprzętu z historią serwisową](https://lasertechservice.pl/blog/uzywany-laser-diodowy-z-historia-serwisowa/).
 
@@ -38721,7 +38727,7 @@ Głowica, nazywana również manipulatorem, jest jednym z najważniejszych i jed
 
 To właśnie ona jest wielokrotnie podnoszona, odkładana, przesuwana i wykorzystywana przez wiele godzin podczas pracy urządzenia. Z czasem może być narażona na uderzenia, naprężenia, zużycie obudowy oraz inne uszkodzenia mechaniczne.
 
-Nawet niewielka szczelina lub uszkodzenie elementu obudowy nie powinny być ignorowane. Jeżeli głowica traci swoją szczelność, do jej wnętrza mogą zacząć przedostawać się zanieczyszczenia.
+Nawet niewielka szczelina lub uszkodzenie elementu obudowy nie powinny być ignorowane. Jeżeli głowica traci swoją szczelność, do jej wnętrza mogą zacząć przedostawać się zanieczyszczenia. W zakresie takich prac pomagamy w ramach usługi [naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/).
 
 > Problem nie zawsze zaczyna się od uszkodzonej diody. Czasami zaczyna się od niewielkiej nieszczelności głowicy.
 
@@ -38769,7 +38775,7 @@ Laser może nadal wykonywać impulsy i nie wyświetlać żadnego błędu, ale je
 
 Dla operatora może to wyglądać jak zwykły spadek skuteczności urządzenia. Efekty zabiegów stają się słabsze, dlatego pojawia się pokusa zwiększania parametrów pracy lasera.
 
-Tymczasem rzeczywista przyczyna może znajdować się w głowicy. Dlatego w przypadku powtarzalnego spadku skuteczności warto najpierw wykonać [diagnostykę lasera diodowego](https://lasertechservice.pl/uslugi/), zamiast automatycznie zwiększać parametry urządzenia.
+Tymczasem rzeczywista przyczyna może znajdować się w głowicy. Dlatego w przypadku powtarzalnego spadku skuteczności warto najpierw wykonać [diagnostykę lasera diodowego](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/), zamiast automatycznie zwiększać parametry urządzenia.
 
 #### Czy zabrudzenie może wpływać na bezpieczeństwo zabiegu?
 
@@ -38906,6 +38912,8 @@ Częstotliwość zależy od konkretnego modelu, intensywności użytkowania oraz
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
 - [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Regeneracja głowic i manipulatorów laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+- [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 
 #### Powiązane artykuły
 
@@ -39530,7 +39538,7 @@ Nie zwiększaj ustawień, aby „nadrobić” niestabilne działanie. Przerwij u
 
 #### Kabel wygląda na cały — czy wewnątrz może być uszkodzony?
 
-Tak. Zewnętrzna osłona i metalowe żyły wewnątrz pełnią różne funkcje. Wielokrotne zginanie w jednym miejscu może uszkodzić przewodniki przy zachowaniu pozornie całej izolacji. Szczególnie obciążone bywają okolice wejścia kabla do wtyku lub manipuły.
+Tak. Zewnętrzna osłona i metalowe żyły wewnątrz pełnią różne funkcje. Wielokrotne zginanie w jednym miejscu może uszkodzić przewodniki przy zachowaniu pozornie całej izolacji. Szczególnie obciążone bywają okolice wejścia kabla do wtyku lub manipuły. If the cable is damaged, see [naprawa przewodu głowicy laserowej](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/).
 
 [LAPP opisuje rolę odciążenia przewodu](https://www.lapp.com/en_US/us/products/properties-technologies/mechanical-properties/strain-relief/e/000021): siły rozciągania i zginania mogą obciążać żyły oraz styki. Oględziny kabla są potrzebne, ale nie zastępują diagnostyki elektrycznej.
 
@@ -39581,6 +39589,7 @@ Zobacz zdjęcia i opis [naprawy urządzenia do masażu RSL w Warszawie](https://
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
 - [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Regeneracja głowic i manipulatorów laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
 
 #### Powiązane realizacje
 
@@ -40674,7 +40683,7 @@ Dokumentacja fotograficzna przedstawia pracę przy panelu sterowania i manipule.
 
 #### Co zapamiętać przed kolejnym dniem pracy?
 
-Sprawdzaj urządzenie w zakresie przewidzianym dla operatora, przestrzegaj terminów obsługi i nie ignoruj wycieków ani alarmów. W razie nieprawidłowości przerwij użytkowanie zgodnie z instrukcją i zgłoś problem. Do [serwisu laserów](https://lasertechservice.pl/uslugi/) przekaż model, opis objawu i historię obsługi. To lepszy punkt wyjścia niż samodzielne dobieranie płynu lub wymiana części na próbę.
+Sprawdzaj urządzenie w zakresie przewidzianym dla operatora, przestrzegaj terminów obsługi i nie ignoruj wycieków ani alarmów. W razie nieprawidłowości przerwij użytkowanie zgodnie z instrukcją i zgłoś problem. Do [serwisu układu chłodzenia lasera](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/) przekaż model, opis objawu i historię obsługi. To lepszy punkt wyjścia niż samodzielne dobieranie płynu lub wymiana części na próbę.
 
 Jeśli problem dotyczy powierzchni kontaktowej głowicy, przeczytaj również, [jak działa moduł Peltiera i dlaczego manipuła nie chłodzi](https://lasertechservice.pl/blog/modul-peltiera-chlodzenie-glowicy-lasera/). Niesprawność obiegu cieczy i uszkodzenie TEC wymagają rozróżnienia podczas diagnostyki.
 
@@ -40683,6 +40692,7 @@ Jeśli problem dotyczy powierzchni kontaktowej głowicy, przeczytaj również, [
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
 - [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
 
 #### Powiązane realizacje
 
@@ -42684,7 +42694,7 @@ Do not increase settings to compensate for instability. Stop use according to th
 
 #### Can a cable look intact yet be damaged inside?
 
-Yes. The outer sheath and internal metal conductors have different roles. Repeated bending at one point can damage conductors while insulation appears intact. Cable entries into plugs and handpieces are often particularly stressed.
+Yes. The outer sheath and internal metal conductors have different roles. Repeated bending at one point can damage conductors while insulation appears intact. Cable entries into plugs and handpieces are often particularly stressed. If the cable is damaged, see [laser handpiece cable repair](https://lasertechservice.pl/en/services/laser-handpiece-repair/).
 
 [LAPP explains cable strain relief](https://www.lapp.com/en_US/us/products/properties-technologies/mechanical-properties/strain-relief/e/000021): pulling and bending forces can load conductors and contacts. Visual inspection matters but does not replace electrical diagnostics.
 
@@ -42735,6 +42745,7 @@ See photographs and the description of the [RSL massage device repair in Warsaw]
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
 - [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Laser handpiece and applicator refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
 
 #### Related repairs
 
@@ -43223,7 +43234,7 @@ The laser may still pulse without displaying an error, while its actual performa
 
 To the operator, this may appear simply as declining effectiveness. Results weaken, creating a temptation to increase settings.
 
-The actual cause may be inside the handpiece. Repeated performance loss should therefore prompt [diode laser diagnostics](https://lasertechservice.pl/en/services/) rather than an automatic increase in device settings.
+The actual cause may be inside the handpiece. Repeated performance loss should therefore prompt [diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/) rather than an automatic increase in device settings.
 
 #### Can contamination affect treatment safety?
 
@@ -43265,7 +43276,7 @@ We thoroughly removed accumulated contamination and checked the internal compone
 
 On-site laser handpiece diagnostics and repair.
 
-After cleaning, the handpiece was correctly reassembled.
+After cleaning, the handpiece was correctly reassembled. For this work, see our [laser handpiece repair](https://lasertechservice.pl/en/services/laser-handpiece-repair/) service.
 
 We restored the housing seal and secured the joint with suitable sealing material to reduce the risk of renewed contamination ingress.
 
@@ -43360,6 +43371,8 @@ Frequency depends on the model, usage intensity and manufacturer guidance. Regar
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
 - [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
+- [Laser handpiece and applicator refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
 
 #### Related articles
 
@@ -44322,13 +44335,13 @@ The photograph documents work at the control panel and handpiece. Operating and 
 
 #### What should you remember before the next working day?
 
-Perform operator checks as instructed, observe maintenance dates and do not ignore leaks or alarms. If irregularities occur, stop use according to the instructions and report the problem. Give the [laser service team](https://lasertechservice.pl/en/services/) the model, symptoms and maintenance history. This is a better starting point than selecting fluid yourself or replacing parts experimentally.
+Perform operator checks as instructed, observe maintenance dates and do not ignore leaks or alarms. If irregularities occur, stop use according to the instructions and report the problem. Give the [laser cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/) the model, symptoms and maintenance history. This is a better starting point than selecting fluid yourself or replacing parts experimentally.
 
 If the problem concerns the handpiece contact surface, also read [how a Peltier module works and why a handpiece does not cool](https://lasertechservice.pl/en/blog/peltier-module-laser-handpiece-cooling/). Liquid circuit faults and TEC damage must be distinguished during diagnostics.
 
 #### Service offerings
 
-- [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
+- [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
 - [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 
@@ -46274,7 +46287,7 @@ Component manufacturer Same Sky explains general airflow and pressure principles
 
 - [Same Sky: Cooling Fans — Monitoring, Control & Protection](https://www.sameskydevices.com/blog/cooling-fans-monitoring-control-and-protection-enhance-system-performance)
 
-Our diagnostics and repairs are described on the [laser equipment servicing page](https://lasertechservice.pl/en/services/). Scheduled maintenance is discussed in the article on [diode laser maintenance](https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/). For liquid-cooled devices, see the article on [water in laser cooling systems](https://lasertechservice.pl/en/blog/hair-removal-laser-cooling-water-maintenance/); its recommendations apply only to the relevant design.
+Our diagnostics and repairs are described on the [laser cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/). Scheduled maintenance is discussed in the article on [diode laser maintenance](https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/). For liquid-cooled devices, see the article on [water in laser cooling systems](https://lasertechservice.pl/en/blog/hair-removal-laser-cooling-water-maintenance/); its recommendations apply only to the relevant design.
 
 #### Diode laser diagnostics
 
@@ -46287,6 +46300,7 @@ Diagnostics is free when a repair is commissioned. Specialist travel is charged 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
 - [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 
 #### Related repairs
@@ -56139,7 +56153,7 @@ Wrocław, 2026
 
 Во время работы её постоянно поднимают, перемещают и возвращают на держатель. Поэтому со временем корпус может подвергаться ударам, механическим нагрузкам и естественному износу.
 
-Даже небольшую трещину или повреждение корпуса нельзя игнорировать. Если головка теряет герметичность, внутрь начинают попадать загрязнения.
+Даже небольшую трещину или повреждение корпуса нельзя игнорировать. Если головка теряет герметичность, внутрь начинают попадать загрязнения. Такой ремонт манипулы выполняем в рамках услуги [ремонт лазерной манипулы](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/).
 
 > Проблема не всегда начинается с повреждённого диода. Иногда она начинается с небольшой негерметичности головки.
 
@@ -56187,7 +56201,7 @@ Wrocław, 2026
 
 Для оператора это может выглядеть как обычное снижение эффективности аппарата. Результаты процедур становятся слабее, поэтому возникает желание увеличить рабочие параметры.
 
-При этом настоящая причина может находиться внутри головки. Поэтому при повторяющемся снижении эффективности сначала лучше провести [диагностику диодного лазера](https://lasertechservice.pl/ru/uslugi/), а не просто повышать мощность.
+При этом настоящая причина может находиться внутри головки. Поэтому при повторяющемся снижении эффективности сначала лучше провести [диагностику диодного лазера](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/), а не просто повышать мощность.
 
 #### Может ли загрязнение влиять на безопасность процедуры?
 
@@ -56320,6 +56334,8 @@ Wrocław, 2026
 - [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
 - [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Восстановление головок и манипул лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+- [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 
 #### Связанные статьи
 
@@ -59303,7 +59319,7 @@ Laser Tech Service выполняет диагностику, ремонт, за
 
 #### Может ли кабель быть повреждён внутри при целой оболочке?
 
-Да. Наружная оболочка и металлические жилы внутри выполняют разные задачи. Многократные изгибы в одном месте могут повредить проводники, хотя изоляция выглядит целой. Особенно нагруженными бывают участки у входа кабеля в разъём или манипулу.
+Да. Наружная оболочка и металлические жилы внутри выполняют разные задачи. Многократные изгибы в одном месте могут повредить проводники, хотя изоляция выглядит целой. Особенно нагруженными бывают участки у входа кабеля в разъём или манипулу. If the cable is damaged, see [ремонт кабеля лазерной манипулы](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/).
 
 [LAPP объясняет назначение разгрузки натяжения](https://www.lapp.com/en_US/us/products/properties-technologies/mechanical-properties/strain-relief/e/000021): растяжение и изгиб способны нагружать жилы и контакты. Внешний осмотр нужен, но он не заменяет электрическую диагностику.
 
@@ -59354,6 +59370,7 @@ Laser Tech Service выполняет диагностику, ремонт, за
 - [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
 - [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Восстановление головок и манипул лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
 
 #### Связанные работы
 
@@ -62356,7 +62373,7 @@ Laser Tech Service выполнил [сервис лазера для эпиля
 
 #### Что помнить перед следующим рабочим днём?
 
-Проверяйте аппарат в пределах обязанностей оператора, соблюдайте сроки обслуживания и не игнорируйте утечки или сигналы ошибок. При отклонениях прекратите использование согласно инструкции и обратитесь в сервис. Для [обслуживания лазера](https://lasertechservice.pl/ru/uslugi/) подготовьте модель, описание симптома и историю работ. Это полезнее самостоятельного подбора жидкости или пробной замены деталей.
+Проверяйте аппарат в пределах обязанностей оператора, соблюдайте сроки обслуживания и не игнорируйте утечки или сигналы ошибок. При отклонениях прекратите использование согласно инструкции и обратитесь в сервис. Для [ремонта системы охлаждения лазера](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/) подготовьте модель, описание симптома и историю работ. Это полезнее самостоятельного подбора жидкости или пробной замены деталей.
 
 Если проблема касается контактной поверхности манипулы, прочитайте также, [как работает модуль Пельтье и почему манипула не охлаждается](https://lasertechservice.pl/ru/blog/modul-pelte-ohlazhdenie-manipuly-lazera/). Нарушение циркуляции жидкости и неисправность TEC необходимо различать при диагностике.
 
@@ -62365,6 +62382,7 @@ Laser Tech Service выполнил [сервис лазера для эпиля
 - [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
 - [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
 
 #### Связанные работы
 

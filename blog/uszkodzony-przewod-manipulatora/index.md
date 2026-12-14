@@ -50,7 +50,7 @@ Nie zwiększaj ustawień, aby „nadrobić” niestabilne działanie. Przerwij u
 
 ## Kabel wygląda na cały — czy wewnątrz może być uszkodzony?
 
-Tak. Zewnętrzna osłona i metalowe żyły wewnątrz pełnią różne funkcje. Wielokrotne zginanie w jednym miejscu może uszkodzić przewodniki przy zachowaniu pozornie całej izolacji. Szczególnie obciążone bywają okolice wejścia kabla do wtyku lub manipuły.
+Tak. Zewnętrzna osłona i metalowe żyły wewnątrz pełnią różne funkcje. Wielokrotne zginanie w jednym miejscu może uszkodzić przewodniki przy zachowaniu pozornie całej izolacji. Szczególnie obciążone bywają okolice wejścia kabla do wtyku lub manipuły. If the cable is damaged, see [naprawa przewodu głowicy laserowej](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/).
 
 [LAPP opisuje rolę odciążenia przewodu](https://www.lapp.com/en_US/us/products/properties-technologies/mechanical-properties/strain-relief/e/000021): siły rozciągania i zginania mogą obciążać żyły oraz styki. Oględziny kabla są potrzebne, ale nie zastępują diagnostyki elektrycznej.
 
@@ -101,6 +101,7 @@ Zobacz zdjęcia i opis [naprawy urządzenia do masażu RSL w Warszawie](https://
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
 - [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Regeneracja głowic i manipulatorów laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
 
 ## Powiązane realizacje
 

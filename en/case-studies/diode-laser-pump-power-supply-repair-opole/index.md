@@ -104,7 +104,7 @@ LEDVANCE DR P 200W
 
 ## Result
 
-Water circulation and equipment functionality were restored. The device returned to operation.
+Water circulation and equipment functionality were restored. The device returned to operation. For related work, see [laser cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/).
 
 ## Related article
 
@@ -125,6 +125,7 @@ Water circulation and equipment functionality were restored. The device returned
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
 - [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 
 ## Related articles

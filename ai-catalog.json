@@ -2089,6 +2089,7 @@
       "datePublished": "2026-09-11",
       "dateModified": "2026-09-11",
       "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
         "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
         "service:uslugi:regeneracja-glowic-i-manipulatorow"
       ]
@@ -2628,6 +2629,7 @@
       "datePublished": "2026-09-11",
       "dateModified": "2026-09-11",
       "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
         "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
         "service:uslugi:regeneracja-glowic-i-manipulatorow"
       ]
@@ -4060,6 +4062,7 @@
       "datePublished": "2026-09-11",
       "dateModified": "2026-09-11",
       "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
         "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
         "service:uslugi:regeneracja-glowic-i-manipulatorow"
       ]
@@ -5564,7 +5567,7 @@
         "Equipment restart and operational checks."
       ],
       "result": [
-        "Water circulation and equipment functionality were restored. The device returned to operation."
+        "Water circulation and equipment functionality were restored. The device returned to operation. For related work, see laser cooling system repair."
       ],
       "case_facts": {
         "country_code": "PL",
@@ -10404,7 +10407,7 @@
         "Запуск аппарата и проверка работоспособности."
       ],
       "result": [
-        "Циркуляция охлаждающей жидкости восстановлена. Аппарат возвращён в рабочее состояние."
+        "Циркуляция охлаждающей жидкости восстановлена. Аппарат возвращён в рабочее состояние. For related work, see ремонт системы охлаждения лазера."
       ],
       "case_facts": {
         "country_code": "PL",
@@ -12110,5 +12113,5 @@
       "https://lasertechservice.pl/warunki-gwarancji/": "https://lasertechservice.pl/warunki-gwarancji/index.md"
     }
   },
-  "generated_at": "2026-12-11T12:38:08Z"
+  "generated_at": "2026-12-14T08:32:28Z"
 }

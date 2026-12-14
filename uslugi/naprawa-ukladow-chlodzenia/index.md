@@ -22,7 +22,7 @@ Dojazd specjalisty i koszty transportu są płatne osobno.
 
 ### Diagnostyka i naprawa pomp obiegowych
 
-Sprawdzamy pompę, obieg cieczy oraz wydajność układu. Ustalamy przyczynę słabego przepływu i wymieniamy niesprawne komponenty odpowiednie dla modelu.
+Sprawdzamy pompę, obieg cieczy oraz wydajność układu. Ustalamy przyczynę słabego przepływu i wymieniamy niesprawne komponenty odpowiednie dla modelu. A related confirmed case: [naprawa pompy i układu chłodzenia w Opolu](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/).
 
 ### Usuwanie nieszczelności obiegu
 
@@ -218,5 +218,6 @@ Diagnostyka jest bezpłatna przy zleceniu naprawy lub obsługi przez specjalist�
 
 ## Powiązane realizacje
 
+- [Naprawa układu chłodzenia lasera diodowego ML w Opolu](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/)
 - [Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)
 - [Wymiana wentylatorów chłodzenia lasera i konserwacja urządzenia — Wrocław](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)

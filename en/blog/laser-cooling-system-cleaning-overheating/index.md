@@ -136,7 +136,7 @@ Component manufacturer Same Sky explains general airflow and pressure principles
 
 - [Same Sky: Cooling Fans — Monitoring, Control & Protection](https://www.sameskydevices.com/blog/cooling-fans-monitoring-control-and-protection-enhance-system-performance)
 
-Our diagnostics and repairs are described on the [laser equipment servicing page](https://lasertechservice.pl/en/services/). Scheduled maintenance is discussed in the article on [diode laser maintenance](https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/). For liquid-cooled devices, see the article on [water in laser cooling systems](https://lasertechservice.pl/en/blog/hair-removal-laser-cooling-water-maintenance/); its recommendations apply only to the relevant design.
+Our diagnostics and repairs are described on the [laser cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/). Scheduled maintenance is discussed in the article on [diode laser maintenance](https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/). For liquid-cooled devices, see the article on [water in laser cooling systems](https://lasertechservice.pl/en/blog/hair-removal-laser-cooling-water-maintenance/); its recommendations apply only to the relevant design.
 
 ## Diode laser diagnostics
 
@@ -149,6 +149,7 @@ Diagnostics is free when a repair is commissioned. Specialist travel is charged 
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
 - [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 
 ## Related repairs

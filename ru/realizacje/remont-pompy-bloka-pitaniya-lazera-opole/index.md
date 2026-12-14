@@ -104,7 +104,7 @@ LEDVANCE DR P 200W
 
 ## Результат
 
-Циркуляция охлаждающей жидкости восстановлена. Аппарат возвращён в рабочее состояние.
+Циркуляция охлаждающей жидкости восстановлена. Аппарат возвращён в рабочее состояние. For related work, see [ремонт системы охлаждения лазера](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/).
 
 ## Связанная статья
 
@@ -125,6 +125,7 @@ LEDVANCE DR P 200W
 - [Профессиональный сервис лазерного и косметологического оборудования](https://lasertechservice.pl/ru/uslugi/)
 - [Прайс-лист сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 
 ## Связанные статьи

@@ -22,7 +22,7 @@
 
 ### Диагностика и ремонт циркуляционных насосов
 
-Проверяем насос, циркуляцию жидкости и производительность системы. Устанавливаем причину слабого потока и заменяем неисправные компоненты с учётом модели.
+Проверяем насос, циркуляцию жидкости и производительность системы. Устанавливаем причину слабого потока и заменяем неисправные компоненты с учётом модели. A related confirmed case: [ремонт насоса и системы охлаждения в Ополе](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/).
 
 ### Устранение протечек контура
 
@@ -218,5 +218,6 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 
 ## Связанные работы
 
+- [Ремонт системы охлаждения диодного лазера ML в Ополе](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/)
 - [Ремонт двух диодных лазеров ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
 - [Замена вентиляторов охлаждения лазерного аппарата и техническое обслуживание во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/)

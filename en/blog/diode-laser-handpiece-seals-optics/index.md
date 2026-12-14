@@ -72,7 +72,7 @@ The laser may still pulse without displaying an error, while its actual performa
 
 To the operator, this may appear simply as declining effectiveness. Results weaken, creating a temptation to increase settings.
 
-The actual cause may be inside the handpiece. Repeated performance loss should therefore prompt [diode laser diagnostics](https://lasertechservice.pl/en/services/) rather than an automatic increase in device settings.
+The actual cause may be inside the handpiece. Repeated performance loss should therefore prompt [diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/) rather than an automatic increase in device settings.
 
 ## Can contamination affect treatment safety?
 
@@ -114,7 +114,7 @@ We thoroughly removed accumulated contamination and checked the internal compone
 
 On-site laser handpiece diagnostics and repair.
 
-After cleaning, the handpiece was correctly reassembled.
+After cleaning, the handpiece was correctly reassembled. For this work, see our [laser handpiece repair](https://lasertechservice.pl/en/services/laser-handpiece-repair/) service.
 
 We restored the housing seal and secured the joint with suitable sealing material to reduce the risk of renewed contamination ingress.
 
@@ -209,6 +209,8 @@ Frequency depends on the model, usage intensity and manufacturer guidance. Regar
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
 - [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
+- [Laser handpiece and applicator refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
 
 ## Related articles
 

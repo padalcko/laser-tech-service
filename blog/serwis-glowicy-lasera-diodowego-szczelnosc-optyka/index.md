@@ -24,7 +24,7 @@ Głowica, nazywana również manipulatorem, jest jednym z najważniejszych i jed
 
 To właśnie ona jest wielokrotnie podnoszona, odkładana, przesuwana i wykorzystywana przez wiele godzin podczas pracy urządzenia. Z czasem może być narażona na uderzenia, naprężenia, zużycie obudowy oraz inne uszkodzenia mechaniczne.
 
-Nawet niewielka szczelina lub uszkodzenie elementu obudowy nie powinny być ignorowane. Jeżeli głowica traci swoją szczelność, do jej wnętrza mogą zacząć przedostawać się zanieczyszczenia.
+Nawet niewielka szczelina lub uszkodzenie elementu obudowy nie powinny być ignorowane. Jeżeli głowica traci swoją szczelność, do jej wnętrza mogą zacząć przedostawać się zanieczyszczenia. W zakresie takich prac pomagamy w ramach usługi [naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/).
 
 > Problem nie zawsze zaczyna się od uszkodzonej diody. Czasami zaczyna się od niewielkiej nieszczelności głowicy.
 
@@ -72,7 +72,7 @@ Laser może nadal wykonywać impulsy i nie wyświetlać żadnego błędu, ale je
 
 Dla operatora może to wyglądać jak zwykły spadek skuteczności urządzenia. Efekty zabiegów stają się słabsze, dlatego pojawia się pokusa zwiększania parametrów pracy lasera.
 
-Tymczasem rzeczywista przyczyna może znajdować się w głowicy. Dlatego w przypadku powtarzalnego spadku skuteczności warto najpierw wykonać [diagnostykę lasera diodowego](https://lasertechservice.pl/uslugi/), zamiast automatycznie zwiększać parametry urządzenia.
+Tymczasem rzeczywista przyczyna może znajdować się w głowicy. Dlatego w przypadku powtarzalnego spadku skuteczności warto najpierw wykonać [diagnostykę lasera diodowego](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/), zamiast automatycznie zwiększać parametry urządzenia.
 
 ## Czy zabrudzenie może wpływać na bezpieczeństwo zabiegu?
 
@@ -209,6 +209,8 @@ Częstotliwość zależy od konkretnego modelu, intensywności użytkowania oraz
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
 - [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Regeneracja głowic i manipulatorów laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+- [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 
 ## Powiązane artykuły
 

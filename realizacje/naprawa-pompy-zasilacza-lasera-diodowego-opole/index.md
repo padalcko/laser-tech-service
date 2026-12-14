@@ -42,7 +42,7 @@ Podczas diagnostyki stwierdziliśmy brak napięcia zasilającego pompę obiegow�
 
 Zamontowaliśmy nowy, niezależny zasilacz, jednak pompa nadal nie uruchamiała się. Oznaczało to, że problem nie ograniczał się do układu zasilania.
 
-Po zamontowaniu nowej pompy przywrócono cyrkulację wody. Podczas uruchomienia układu doszło jednak do pęknięcia silnie zanieczyszczonego filtra.
+Po zamontowaniu nowej pompy przywrócono cyrkulację wody. Podczas uruchomienia układu doszło jednak do pęknięcia silnie zanieczyszczonego filtra. For related work, see [naprawa układu chłodzenia lasera](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/).
 
 Główną przyczyną awarii było zanieczyszczenie i ograniczenie drożności układu chłodzenia. Awaria objęła zarówno pompę obiegową, jak i jej zasilacz.
 
@@ -127,6 +127,7 @@ Urządzenie powróciło do pracy.
 - [Profesjonalny serwis urządzeń laserowych i kosmetologicznych](https://lasertechservice.pl/uslugi/)
 - [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 
 ## Powiązane artykuły

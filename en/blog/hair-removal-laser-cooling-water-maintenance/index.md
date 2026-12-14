@@ -86,13 +86,13 @@ The photograph documents work at the control panel and handpiece. Operating and 
 
 ## What should you remember before the next working day?
 
-Perform operator checks as instructed, observe maintenance dates and do not ignore leaks or alarms. If irregularities occur, stop use according to the instructions and report the problem. Give the [laser service team](https://lasertechservice.pl/en/services/) the model, symptoms and maintenance history. This is a better starting point than selecting fluid yourself or replacing parts experimentally.
+Perform operator checks as instructed, observe maintenance dates and do not ignore leaks or alarms. If irregularities occur, stop use according to the instructions and report the problem. Give the [laser cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/) the model, symptoms and maintenance history. This is a better starting point than selecting fluid yourself or replacing parts experimentally.
 
 If the problem concerns the handpiece contact surface, also read [how a Peltier module works and why a handpiece does not cool](https://lasertechservice.pl/en/blog/peltier-module-laser-handpiece-cooling/). Liquid circuit faults and TEC damage must be distinguished during diagnostics.
 
 ## Service offerings
 
-- [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
+- [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
 - [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 

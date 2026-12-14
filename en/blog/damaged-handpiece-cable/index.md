@@ -50,7 +50,7 @@ Do not increase settings to compensate for instability. Stop use according to th
 
 ## Can a cable look intact yet be damaged inside?
 
-Yes. The outer sheath and internal metal conductors have different roles. Repeated bending at one point can damage conductors while insulation appears intact. Cable entries into plugs and handpieces are often particularly stressed.
+Yes. The outer sheath and internal metal conductors have different roles. Repeated bending at one point can damage conductors while insulation appears intact. Cable entries into plugs and handpieces are often particularly stressed. If the cable is damaged, see [laser handpiece cable repair](https://lasertechservice.pl/en/services/laser-handpiece-repair/).
 
 [LAPP explains cable strain relief](https://www.lapp.com/en_US/us/products/properties-technologies/mechanical-properties/strain-relief/e/000021): pulling and bending forces can load conductors and contacts. Visual inspection matters but does not replace electrical diagnostics.
 
@@ -101,6 +101,7 @@ See photographs and the description of the [RSL massage device repair in Warsaw]
 - [Professional laser and aesthetic equipment servicing](https://lasertechservice.pl/en/services/)
 - [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Laser handpiece and applicator refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
 
 ## Related repairs
 

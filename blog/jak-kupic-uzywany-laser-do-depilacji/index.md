@@ -105,7 +105,7 @@ Prześlij model, numer seryjny, zdjęcia, lokalizację, historię prac i opis ob
 
 ## LTS Market – nowe i sprawdzone używane urządzenia kosmetyczne
 
-[LTS Market](https://ltsmarket.pl/) to miejsce z ofertami nowego i używanego wyposażenia kosmetologicznego. Serwis prezentuje używane urządzenia sprawdzane przed sprzedażą przez Laser Tech Service. Dla kupującego wartością jest możliwość rozmowy o konkretnym aparacie, wykonanych pracach i dalszym utrzymaniu, a nie wyłącznie porównania zdjęć oraz ceny.
+Oferty obejmują nowe urządzenia oraz [sprawdzone używane lasery](https://ltsmarket.pl/uzywane). Serwis prezentuje używane urządzenia sprawdzane przed sprzedażą przez Laser Tech Service. Dla kupującego wartością jest możliwość rozmowy o konkretnym aparacie, wykonanych pracach i dalszym utrzymaniu, a nie wyłącznie porównania zdjęć oraz ceny.
 
 Poproś o dostępną historię urządzenia, książkę serwisową i informacje o naprawach przypisane do numeru seryjnego. Ustal, jaki okres obejmują zapisy oraz czego nie udało się potwierdzić. Dokumentowana historia ułatwia ocenę, ale jej zakres może być różny dla poszczególnych ofert. Więcej o takim podejściu piszemy w materiale o [zakupie sprzętu z historią serwisową](https://lasertechservice.pl/blog/uzywany-laser-diodowy-z-historia-serwisowa/).
 

@@ -22,7 +22,7 @@ Engineer travel and transport costs are charged separately.
 
 ### Circulation pump diagnostics and repair
 
-We check the pump, coolant circuit and system performance. We identify the cause of low flow and replace faulty components appropriate to the model.
+We check the pump, coolant circuit and system performance. We identify the cause of low flow and replace faulty components appropriate to the model. A related confirmed case: [pump and cooling system repair in Opole](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/).
 
 ### Repairing cooling circuit leaks
 
@@ -218,5 +218,6 @@ Diagnostics are free when you commission repair or maintenance from Laser Tech S
 
 ## Related repairs
 
+- [ML Diode Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)
 - [ESTETECH and ARAGON PLUS diode laser repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
 - [Laser cooling fan replacement and device maintenance — Wrocław](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)
