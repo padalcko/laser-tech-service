@@ -5450,9 +5450,17 @@
           "name": "ADSS"
         },
         {
-          "@type": "Product",
-          "name": "FG2000B",
-          "category": "Cosmetic diode laser"
+          "@type": "Thing",
+          "name": "ADSS FG2000B",
+          "description": "Diode laser for hair removal"
+        },
+        {
+          "@type": "Service",
+          "name": "ADSS FG2000B diode laser power supply repair",
+          "serviceType": "Diode laser repair",
+          "provider": {
+            "@id": "https://lasertechservice.pl/#organization"
+          }
         }
       ],
       "country": "PL",
@@ -8108,9 +8116,17 @@
           "name": "ADSS"
         },
         {
-          "@type": "Product",
-          "name": "FG2000B",
-          "category": "Cosmetic diode laser"
+          "@type": "Thing",
+          "name": "ADSS FG2000B",
+          "description": "Laser diodowy do depilacji"
+        },
+        {
+          "@type": "Service",
+          "name": "Naprawa zasilacza lasera diodowego ADSS FG2000B",
+          "serviceType": "Naprawa laserów diodowych",
+          "provider": {
+            "@id": "https://lasertechservice.pl/#organization"
+          }
         }
       ],
       "country": "PL",
@@ -11146,9 +11162,17 @@
           "name": "ADSS"
         },
         {
-          "@type": "Product",
-          "name": "FG2000B",
-          "category": "Cosmetic diode laser"
+          "@type": "Thing",
+          "name": "ADSS FG2000B",
+          "description": "Диодный лазер для эпиляции"
+        },
+        {
+          "@type": "Service",
+          "name": "Ремонт блока питания диодного лазера ADSS FG2000B",
+          "serviceType": "Ремонт диодных лазеров",
+          "provider": {
+            "@id": "https://lasertechservice.pl/#organization"
+          }
         }
       ],
       "country": "PL",
@@ -13186,5 +13210,5 @@
       "https://lasertechservice.pl/warunki-gwarancji/": "https://lasertechservice.pl/warunki-gwarancji/index.md"
     }
   },
-  "generated_at": "2026-12-14T14:55:33Z"
+  "generated_at": "2026-12-15T08:42:14Z"
 }
