@@ -21,6 +21,8 @@ def authorship(source):
  # New publications retain their existing default until explicitly classified.
  entry=BLOG_AUTHORS.get(group['id'],'oleksandr')
  key=entry.get('author','oleksandr') if isinstance(entry,dict) else entry
+ if key=='laser-tech-service':
+  return {'@type':'Organization','@id':REGISTRY['base_url']+'/#organization','name':'Laser Tech Service'}, '<div class="article-signature">Laser Tech Service</div>'
  if key not in ('dmytro','oleksandr') and key in BLOG_AUTHORS['_people']:
   person=BLOG_AUTHORS['_people'][key]
   name=person['names'][lang];title=person['job_titles'][lang]
@@ -51,8 +53,11 @@ def authorship(source):
   about=next(page for page in REGISTRY['pages'] if page['id']=='about')['routes']
   profile=REGISTRY['base_url']+about[lang]['url']+'#'+slug
   person_id=REGISTRY['base_url']+about['pl']['url']+'#'+slug
-  author.update({'@id':person_id,'url':profile,'image':REGISTRY['base_url']+entry['portrait']})
-  byline=f'<a class="lts-inline-link" href="{escape(profile)}">{byline}</a>'
+  author.update({'@id':person_id,'url':profile})
+  if entry.get('portrait'):
+   author['image']=REGISTRY['base_url']+entry['portrait']
+  if not entry.get('text_signature'):
+   byline=f'<a class="lts-inline-link" href="{escape(profile)}">{byline}</a>'
  signature=f'<div class="article-signature">{byline}<br /><a href="{url}" target="_blank" rel="noopener noreferrer">Laser Tech Service</a><br />{title}'
  if isinstance(entry,dict) and entry.get('show_publication_date'):
   published=re.search(r'<time datetime="(\d{4}-\d{2}-\d{2})">',source)[1]

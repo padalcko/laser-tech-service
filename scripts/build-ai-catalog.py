@@ -107,12 +107,14 @@ def price(page):
     if len(values) != 1:
         return None
     currency = 'PLN'
-    match = re.fullmatch(r'(?:od|от|from)\s+([\d\s]+(?:[.,]\d{1,2})?)\s*(?:zł|PLN)', values[0], re.I)
+    fixed = not re.match(r'^(?:od|от|from)\s', values[0], re.I)
+    value = ('from ' if values[0].startswith('EUR ') else 'od ') + values[0] if fixed else values[0]
+    match = re.fullmatch(r'(?:od|от|from)\s+([\d\s]+(?:[.,]\d{1,2})?)\s*(?:zł|PLN)', value, re.I)
     if match:
         amount = Decimal(re.sub(r'\s+', '', match[1]).replace(',', '.'))
     else:
         # British English uses the currency before the amount and commas for thousands.
-        match = re.fullmatch(r'from\s+(PLN|EUR)\s+(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d{1,2}))?', values[0], re.I)
+        match = re.fullmatch(r'from\s+(PLN|EUR)\s+(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d{1,2}))?', value, re.I)
         if not match:
             return None
         currency = match[1]
@@ -120,7 +122,7 @@ def price(page):
     # Preserve nearby qualifications: starting amount is not a complete repair quote.
     hero = next(n for n in body_nodes(page) if n.tag == 'header')
     return {'amount': int(amount) if amount == amount.to_integral_value() else float(amount), 'currency': currency,
-            'type': 'starting_from', 'source_text': values[0],
+            'type': 'fixed' if fixed else 'starting_from', 'source_text': values[0],
             'conditions': [terminology(n.text()) for n in hero.all('p') if n.has('price-note')],
             'source_url': page['canonical']}
 
@@ -209,7 +211,7 @@ def build(pages):
             if facts := p['route_group'].get('case_facts'):
                 record['case_facts'] = facts
             if declared := p['route_group'].get('related_services'):
-                record['related_services'] = sorted(set(declared) & set(service_ids.values()))
+                record['related_services'] = sorted({x if x.startswith('service:') else f'service:{x}' for x in declared} & set(service_ids.values()))
             if record.get('service_case_id'):
                 image = meta.get('image')
                 if isinstance(image, dict) and image.get('url'):

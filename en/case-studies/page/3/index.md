@@ -16,6 +16,62 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![Technician working on the wiring of an open laser handpiece](https://lasertechservice.pl/img/realizacje/lubin-przewody-diody/serwis-lasera-lubin-naprawa-manipuly.webp)
+
+On-site serviceRepair completed
+
+Laser hair removal device · Lubin, Poland
+
+### [Lubin — overheated handpiece wiring repair](https://lasertechservice.pl/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/)
+
+Laser Tech Service received a service request from Lubin, Poland, concerning an overheating laser hair removal handpiece.
+
+Publication date
+
+29.10.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+1 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
+![Emergency diode laser 808 nm service in Gliwice](https://lasertechservice.pl/img/realizacje/gliwice-filtr-wody/serwis-lasera-diodowego-gliwice-808nm.webp)
+
+On-site serviceRepair completed
+
+808 nm diode laser · Gliwice, Poland
+
+### [Gliwice — overheating and water filter replacement](https://lasertechservice.pl/en/case-studies/diode-laser-overheating-gliwice-water-filter/)
+
+An urgent on-site visit to Gliwice for an overheating diode laser. A cracked fitting near the water filter was leaking coolant. We replaced the filter and refilled the system with fresh coolant.
+
+Publication date
+
+28.10.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+1 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-overheating-gliwice-water-filter/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![Sapphire laser before service work](https://lasertechservice.pl/img/realizacje/sapphire-serwis/sapphire-serwis-lasera.webp)
 
 On-site serviceMaintenance completed
@@ -296,62 +352,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
-![Damaged diode module with traces of liquid and deposits](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
-
-ServiceRepair completed
-
-Diode laser · Poznań, Poland
-
-### [Flooded diode module — replacement](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)
-
-An incorrectly fitted seal allowed liquid into the module. See the damage and the repair work carried out in Poznań.
-
-Publication date
-
-05.10.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-12 months
-
-Estimated service cost
-
-1 200 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
-![GME ExSys 308 control panel displaying EPL IS ACTIVE](https://lasertechservice.pl/img/realizacje/gme-exsys-308/gme-exsys-308-panel-sterowania.webp)
-
-ServiceRepair completed
-
-GME ExSys 308 · Wrocław, Poland
-
-### [GME ExSys 308 — handpiece wiring repair](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)
-
-The device handpiece was not functioning. Device and handpiece diagnostics, followed by replacement of the internal handpiece wiring.
-
-Publication date
-
-01.10.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-6 months
-
-Estimated service cost
-
-1 300 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
 ## We repair equipment rather than replace it unnecessarily
 
 Every repair begins with technical diagnostics to identify the cause precisely and establish the necessary work.
@@ -374,6 +374,8 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [Overheating Laser Handpiece Repair in Lubin — Diode Wiring Correction](https://lasertechservice.pl/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/)
+- [Diode laser overheating in Gliwice — emergency water filter replacement](https://lasertechservice.pl/en/case-studies/diode-laser-overheating-gliwice-water-filter/)
 - [Sapphire Laser Service — Coolant Replacement and Equipment Maintenance](https://lasertechservice.pl/en/case-studies/sapphire-coolant-replacement-maintenance/)
 - [Lumenis LightSheer DESIRE Cooling System Repair – Tubing Replacement and Coolant Circulation Restoration](https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/)
 - [Burned-Out Laser Diode Replacement — Laser Handpiece Repair](https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/)
@@ -384,5 +386,3 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [Urgent RSL massage device repair in Warsaw — cable repair and connector replacement](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)
 - [Hair removal laser power supply repair and maintenance in Warsaw](https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/)
 - [Urgent CO₂ laser repair in Poznań — on-site service](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)
-- [Flood-damaged laser diode module replacement – Poznań](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)
-- [GME ExSys 308 — handpiece wiring repair](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)

@@ -10,6 +10,18 @@ Other language version: [Polski](https://lasertechservice.pl/blog/), [Русск
 
 Practical knowledge about servicing, diagnostics, repairs and operation of laser and aesthetic equipment.
 
+Diagnostics and repair17.12.2026
+
+## [Laser handpiece cooling failure: downtime costs](https://lasertechservice.pl/en/blog/laser-handpiece-wiring-failure-downtime-cost/)
+
+Discover how wiring faults affect laser handpiece cooling, salon schedules, shipping risks and equipment downtime costs.
+
+Diagnostics and repair16.12.2026
+
+## [Biofilm in Aesthetic Equipment Cooling Systems](https://lasertechservice.pl/en/blog/biofilm-in-cooling-systems/)
+
+Deposits in a liquid circuit can restrict flow and affect equipment operation. HM-IPL-B3 IPL diagnostics and cleaning scope.
+
 Diagnostics and repair14.12.2026
 
 ## [Improper CO₂ laser repair](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/)
@@ -384,6 +396,8 @@ Warranty, work documentation, service history, prompt on-site visits and respons
 
 ## Related articles
 
+- [Diode Laser Handpiece Not Cooling? How One Broken Wire Can Shut Down a Salon](https://lasertechservice.pl/en/blog/laser-handpiece-wiring-failure-downtime-cost/)
+- [Biofilm and deposits in aesthetic equipment cooling systems](https://lasertechservice.pl/en/blog/biofilm-in-cooling-systems/)
 - [How Improper CO₂ Laser Repair Can Injure an Operator: A Real Service Case](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/)
 - [Diode laser stops emitting pulses during treatment: causes and diagnostics](https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/)
 - [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)

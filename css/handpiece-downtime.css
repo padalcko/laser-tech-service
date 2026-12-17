@@ -1,0 +1,59 @@
+[data-downtime-calculator] fieldset {
+  min-width: 0;
+  margin-block: 24px;
+  padding: 0;
+  border: 0;
+}
+[data-downtime-calculator] legend {
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+[data-downtime-calculator] .downtime-field {
+  display: grid;
+  min-width: 0;
+  grid-template-rows: 1fr auto;
+  gap: 8px;
+}
+[data-downtime-calculator] .downtime-field input {
+  height: 48px;
+}
+[data-downtime-calculator] .downtime-field small {
+  min-height: 2lh;
+}
+[data-downtime-results] {
+  display: grid;
+  gap: 12px;
+  margin-block: 16px;
+}
+[data-downtime-results] > div {
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+[data-downtime-results] dt {
+  margin: 0;
+}
+[data-downtime-results] dd {
+  margin: 6px 0 0;
+  color: var(--gold-light);
+  font-weight: 700;
+  font-size: 20px;
+}
+.case-page [data-downtime-calculator] {
+  background: var(--white);
+  color: var(--text);
+  border-color: var(--gold-dark);
+}
+.case-page [data-downtime-calculator] input {
+  background: var(--white);
+  color: var(--text);
+  border-color: var(--gold-dark);
+}
+.case-page [data-downtime-results] dd {
+  color: var(--text);
+}
+@media (min-width: 650px) {
+  [data-downtime-results] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

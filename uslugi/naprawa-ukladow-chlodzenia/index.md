@@ -99,6 +99,38 @@ Kontrola przepływu, szczelności i temperatury po naprawie.
 
 ## Przykład wykonanych prac
 
+![Regeneracja głowicy lasera w Białymstoku](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+Quattro 3D · Białystok, Polska
+
+### Regeneracja głowicy lasera w Białymstoku
+
+**Objaw:** Brak chłodzenia kontaktowego głowicy lasera diodowego.
+
+**Przyczyna:** Przerwany przewód zasilający moduł Peltiera.
+
+**Rezultat:** Połączenie przywrócono, a chłodzenie odzyskano podczas godzinnej naprawy.
+
+Data interwencji
+
+16.12.2026
+
+Szacowany czas
+
+1 godzina
+
+Gwarancja
+
+3 miesiące na prace
+
+Szacowany koszt prac
+
+od 800 zł
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Naprawa ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
 Serwis stacjonarnyNaprawa zakończona
@@ -205,6 +237,8 @@ To cena początkowa serwisu chłodzenia. Końcowy zakres pracy i koszt części 
 
 Diagnostyka jest bezpłatna przy zleceniu naprawy lub obsługi przez specjalistów Laser Tech Service. Dojazd specjalisty i koszty transportu są płatne osobno. [+48 790 402 597](tel:+48790402597) · [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
+- [Kompleksowe czyszczenie układu chłodzenia wodnego](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -215,9 +249,11 @@ Diagnostyka jest bezpłatna przy zleceniu naprawy lub obsługi przez specjalist�
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 - [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)
 - [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+- [Kompleksowe czyszczenie układu chłodzenia wodnego](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
 
 ## Powiązane realizacje
 
 - [Naprawa układu chłodzenia lasera diodowego ML w Opolu](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/)
+- [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
 - [Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)
 - [Wymiana wentylatorów chłodzenia lasera i konserwacja urządzenia — Wrocław](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)

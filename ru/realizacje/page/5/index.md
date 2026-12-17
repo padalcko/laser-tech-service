@@ -16,6 +16,62 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Ремонт аппарата Multipolar RF в Люблине](https://lasertechservice.pl/img/realizacje/multipolar-rf-lublin.webp)
+
+Выездной сервисРемонт завершён
+
+Multipolar RF · Люблин, Польша
+
+### [Ремонт Multipolar RF — вакуум и RF](https://lasertechservice.pl/ru/realizacje/naprawa-multipolar-rf-lublin/)
+
+Аппарат слабо создавал вакуум, а RF-элемент не нагревался. Диагностика выявила негерметичность повреждённого насоса и проблему с контактом в RF-разъёме.
+
+Дата публикации
+
+07.09.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+3 месяца
+
+Расчётная стоимость работ
+
+1 500 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-multipolar-rf-lublin/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
+![Ремонт аппарата NUBWAY NBW-VSIII 5D во Вроцлаве](https://lasertechservice.pl/img/realizacje/naprawa-nubway-nbw-vsiii-wroclaw.webp)
+
+СервисРемонт завершён
+
+NUBWAY NBW-VSIII · Вроцлав, Польша
+
+### [NUBWAY NBW-VSIII — сервис RF и вакуумной системы](https://lasertechservice.pl/ru/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)
+
+Комплексное обслуживание NUBWAY NBW-VSIII 5D в реабилитационной студии во Вроцлаве. Замена шлангов вакуумной системы, ремонт RF-системы и элемента, создающего вакуум, а также очистка аппарата.
+
+Дата публикации
+
+27.08.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+6 месяцев
+
+Расчётная стоимость работ
+
+1 500 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Обслуживание лазера для удаления татуировок — замена фильтра](https://lasertechservice.pl/img/realizacje/serwis-lasera-tatuaz.webp)
 
 СервисРемонт завершён
@@ -66,4 +122,6 @@ ML-ND YAG LASER A1 · Легница, Польша
 
 ## Связанные работы
 
+- [Ремонт аппарата Multipolar RF в Люблине](https://lasertechservice.pl/ru/realizacje/naprawa-multipolar-rf-lublin/)
+- [Ремонт NUBWAY NBW-VSIII — обслуживание RF и вакуумной системы](https://lasertechservice.pl/ru/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)
 - [Ремонт лазера Nd:YAG — замена кристалла и технический осмотр](https://lasertechservice.pl/ru/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)

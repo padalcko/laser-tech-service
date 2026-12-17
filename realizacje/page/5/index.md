@@ -16,6 +16,62 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Naprawa urządzenia Multipolar RF w Lublinie](https://lasertechservice.pl/img/realizacje/multipolar-rf-lublin.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+Multipolar RF · Lublin, Polska
+
+### [Naprawa Multipolar RF – podciśnienie i RF](https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/)
+
+Urządzenie słabo wytwarzało podciśnienie, a element RF nie nagrzewał się. Diagnostyka wykazała nieszczelność uszkodzonej pompy oraz problem ze stykiem w złączu RF.
+
+Data publikacji
+
+07.09.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+3 miesiące
+
+Szacowany koszt prac
+
+1 500 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
+![Naprawa urządzenia NUBWAY NBW-VSIII 5D we Wrocławiu](https://lasertechservice.pl/img/realizacje/naprawa-nubway-nbw-vsiii-wroclaw.webp)
+
+SerwisNaprawa zakończona
+
+NUBWAY NBW-VSIII · Wrocław, Polska
+
+### [Naprawa NUBWAY NBW-VSIII – serwis RF i układu podciśnienia](https://lasertechservice.pl/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)
+
+Kompleksowy serwis urządzenia NUBWAY NBW-VSIII 5D w studiu rehabilitacji we Wrocławiu. Wymiana przewodów układu podciśnienia, naprawa systemu RF, naprawa elementu odpowiedzialnego za wytwarzanie podciśnienia oraz czyszczenie urządzenia.
+
+Data publikacji
+
+27.08.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+6 miesięcy
+
+Szacowany koszt prac
+
+1 500 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Serwis lasera do usuwania tatuażu – wymiana filtra](https://lasertechservice.pl/img/realizacje/serwis-lasera-tatuaz.webp)
 
 SerwisNaprawa zakończona
@@ -66,4 +122,6 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Naprawa urządzenia Multipolar RF w Lublinie](https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/)
+- [Naprawa NUBWAY NBW-VSIII – serwis RF i układu podciśnienia](https://lasertechservice.pl/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)
 - [Naprawa lasera Nd:YAG — wymiana kryształu i przegląd](https://lasertechservice.pl/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)

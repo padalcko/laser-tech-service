@@ -183,6 +183,8 @@
 
 - [Связаться с сервисом](https://lasertechservice.pl/ru/kontakt/)
 
+[Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -192,6 +194,7 @@
 - [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
 - [Чистка и техническое обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)
 - [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+- [Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
 
 ## Связанные работы
 

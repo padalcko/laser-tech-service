@@ -208,6 +208,14 @@ lok. 320
 
 [Sprawdź, ile kosztuje naprawa głowicy lasera i kiedy regeneracja jest opłacalna.](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
 
+### [Kompleksowe czyszczenie układu chłodzenia wodnego](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
+
+Zakres prac serwisowych
+
+1 300 zł
+
+Cena dotyczy czyszczenia; wymianę uszkodzonych części wyceniamy osobno.
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -224,6 +232,7 @@ lok. 320
 - [Serwis i naprawa urządzeń LPG do endermologii](https://lasertechservice.pl/uslugi/naprawa-urzadzen-lpg/)
 - [Serwis i naprawa urządzeń RF](https://lasertechservice.pl/uslugi/naprawa-urzadzen-rf/)
 - [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
+- [Kompleksowe czyszczenie układu chłodzenia wodnego](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
 
 ## Powiązane artykuły
 

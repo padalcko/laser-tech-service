@@ -8,6 +8,182 @@
   },
   "pages": [
     {
+      "id": "case:bialystok-handpiece",
+      "type": "case-study",
+      "x_default": "/realizacje/regeneracja-glowicy-lasera-bialystok/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/regeneracja-glowicy-lasera-bialystok/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/laser-handpiece-refurbishment-bialystok/",
+          "status": "published"
+        }
+      },
+      "related_services": [
+        "uslugi:regeneracja-glowic-i-manipulatorow",
+        "uslugi:cennik"
+      ],
+      "include_publication_metadata": true,
+      "case_facts": {
+        "status": "repair",
+        "duration_display": {
+          "pl": "1 godzina",
+          "ru": "1 час",
+          "en": "1 hour"
+        },
+        "warranty_display": {
+          "pl": "3 miesiące na prace",
+          "ru": "3 месяца на работы",
+          "en": "3 months on labour"
+        },
+        "price_basis": "estimated",
+        "price_display": {
+          "pl": "od 800 zł",
+          "ru": "от 800 PLN",
+          "en": "from €220*"
+        },
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": "Quattro 3D",
+        "equipment_type": "diode laser",
+        "country_code": "PL",
+        "service_city": "Białystok",
+        "service_type": "onsite",
+        "duration_basis": "actual",
+        "duration_minutes": 60,
+        "warranty_status": "confirmed",
+        "warranty_months": 3,
+        "price_pln": 800,
+        "service_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "blog:handpiece-wiring-downtime",
+      "type": "article",
+      "x_default": "/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/",
+      "routes": {
+        "pl": {
+          "url": "/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/laser-handpiece-wiring-failure-downtime-cost/",
+          "status": "published"
+        }
+      },
+      "related_services": [
+        "uslugi:regeneracja-glowic-i-manipulatorow",
+        "uslugi:cennik"
+      ],
+      "include_publication_metadata": true
+    },
+    {
+      "id": "realizacje:hm-ipl-b3-cooling",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/",
+          "status": "published"
+        }
+      },
+      "include_publication_metadata": true,
+      "related_services": [
+        "uslugi:deep-cooling-cleaning",
+        "uslugi:naprawa-ukladow-chlodzenia",
+        "uslugi:cennik"
+      ],
+      "card_equipment": {
+        "pl": "IPL",
+        "ru": "IPL",
+        "en": "IPL"
+      },
+      "case_facts": {
+        "country_code": "PL",
+        "service_city": "Wrocław",
+        "service_type": "workshop",
+        "status": "repair",
+        "duration_basis": "unknown",
+        "price_basis": "actual",
+        "model": "HM-IPL-B3",
+        "equipment_type": "IPL",
+        "warranty_status": "confirmed",
+        "warranty_months": 6,
+        "duration_minutes": null,
+        "price_pln": 1500,
+        "price_display": {
+          "pl": "1 500 PLN*",
+          "ru": "1 500 PLN*",
+          "en": "EUR 413*"
+        },
+        "parts_included": false,
+        "travel_included": false,
+        "duration_display": {
+          "pl": "Nie określono",
+          "ru": "Не указана",
+          "en": "Not documented"
+        }
+      }
+    },
+    {
+      "id": "blog:biofilm-cooling",
+      "type": "article",
+      "x_default": "/blog/biofilm-w-ukladzie-chlodzenia/",
+      "routes": {
+        "pl": {
+          "url": "/blog/biofilm-w-ukladzie-chlodzenia/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/biofilm-in-cooling-systems/",
+          "status": "published"
+        }
+      },
+      "include_publication_metadata": true
+    },
+    {
+      "id": "uslugi:deep-cooling-cleaning",
+      "type": "service-detail",
+      "x_default": "/uslugi/cennik/czyszczenie-ukladu-chlodzenia/",
+      "routes": {
+        "pl": {
+          "url": "/uslugi/cennik/czyszczenie-ukladu-chlodzenia/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/pricing/cooling-system-deep-cleaning/",
+          "status": "published"
+        }
+      }
+    },
+    {
       "id": "realizacje:naprawa-lasera-co2-adss-fg900-wroclaw",
       "type": "case-study",
       "x_default": "/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/",

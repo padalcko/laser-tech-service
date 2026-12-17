@@ -16,6 +16,62 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![Białystok laser service](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+On-site serviceRepair completed
+
+Quattro 3D · Białystok, Poland
+
+### [Urgent laser handpiece refurbishment in Białystok](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
+
+Handpiece cooling restored after a wiring break. The repair took one hour.
+
+Service date
+
+16.12.2026
+
+Estimated duration
+
+1 hour
+
+Warranty
+
+3 months on labour
+
+Estimated service cost
+
+from €220*
+
+[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
+![Deposits in hoses](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-deposits.webp)
+
+Workshop serviceRepair completed
+
+HM-IPL-B3 · Wrocław, Poland
+
+### [HM-IPL-B3 IPL repair in Wrocław: cooling system cleaning and flow sensor replacement](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)
+
+The IPL machine started, emitted several pulses and then stopped working. The repair took place at the Laser Tech Service workshop in Wrocław.
+
+Publication date
+
+16.12.2026
+
+Estimated duration
+
+Not documented
+
+Warranty
+
+6 months
+
+Service cost
+
+EUR 413*
+
+[View case study](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![On-site diagnostics of an ADSS FG2000B laser in Katowice](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
 
 On-site serviceRepair completed
@@ -296,62 +352,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
-![E-Light 10 IPL RF device control panel](https://lasertechservice.pl/img/realizacje/elight-10/elight-10-panel-sterowania.webp)
-
-ServiceRepair completed
-
-E-Light 10 / HW-IPL-B3 · Wrocław, Poland
-
-### [E-Light 10 IPL Repair in Wrocław](https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/)
-
-Mainboard and IPL handpiece repair for the E-Light 10 HW-IPL-B3 at the Laser Tech Service headquarters in Wrocław, Poland.
-
-Publication date
-
-02.12.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-3 months
-
-Estimated service cost
-
-2 200 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
-![Poznan](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
-
-On-site serviceRepair completed
-
-Diode hair removal laser · marked 1200 W · Poznań, Poland
-
-### [Diode laser repair in Poznan](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
-
-On-site diode laser handpiece repair in Poznan. Power cable replacement, button repair and laser energy testing in 2.5 hours.
-
-Publication date
-
-30.11.2026
-
-Service duration
-
-2.5 hours
-
-Warranty
-
-6 months
-
-Estimated service cost
-
-1 600 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
 ## Frequently asked questions
 
 ### How much does cosmetic laser repair cost?
@@ -398,6 +398,8 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
+- [HM-IPL-B3 IPL repair in Wrocław: cooling system cleaning and flow sensor replacement](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)
 - [ADSS FG2000B diode laser repair in Katowice: power supply diagnostics](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
 - [ADSS FG900B-S Fractional CO₂ Laser Repair After Incorrect Optical Component Replacement – Wrocław](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
 - [Technical inspection of aesthetic equipment: why we declined the repair](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
@@ -408,5 +410,3 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic](https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/)
 - [Adonyss FG2000B Diode Laser Repair in Bielsko-Biała](https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/)
 - [NBio B Class Autoclave Repair in Wrocław: Error 8 and Limescale Removal](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)
-- [E-Light 10 IPL Mainboard and Handpiece Repair in Wrocław](https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/)
-- [1200 W Diode Laser Handpiece Repair in Poznan](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)

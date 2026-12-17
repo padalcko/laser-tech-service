@@ -156,6 +156,62 @@ Wyjaśniamy zakres prac, możliwe rozwiązania i warunki gwarancji.
 
 Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczne. Zobacz wybrane realizacje Laser Tech Service.
 
+![Białystok laser service](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+Quattro 3D · Białystok, Polska
+
+### [Pilna regeneracja głowicy lasera w Białymstoku](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
+
+Odtworzono chłodzenie głowicy po przerwaniu przewodu. Naprawa trwała godzinę.
+
+Data interwencji
+
+16.12.2026
+
+Szacowany czas
+
+1 godzina
+
+Gwarancja
+
+3 miesiące na prace
+
+Szacowany koszt prac
+
+od 800 zł
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
+![Osady w przewodach](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-deposits.webp)
+
+Serwis stacjonarnyNaprawa zakończona
+
+HM-IPL-B3 · Wrocław, Polska
+
+### [Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)
+
+Urządzenie IPL uruchamiało się, wykonywało kilka impulsów, a następnie przestawało działać. Naprawę wykonano w centrum Laser Tech Service we Wrocławiu.
+
+Data publikacji
+
+16.12.2026
+
+Szacowany czas
+
+Nie określono
+
+Gwarancja
+
+6 miesięcy
+
+Koszt prac
+
+1 500 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Wyjazdowa diagnostyka lasera ADSS FG2000B w Katowicach](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
 
 Serwis mobilnyNaprawa zakończona
@@ -183,62 +239,6 @@ Koszt prac
 2 000 zł
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
-![Naprawa lasera CO₂ ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
-
-Serwis stacjonarnyNaprawa zakończona
-
-ADSS FG900B-S · Wrocław, Polska
-
-### [Naprawa CO₂ ADSS FG900B-S](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
-
-Wymiana niewłaściwego elementu optycznego, regulacja toru optycznego i kalibracja lasera CO₂ po niebezpiecznej awarii spowodowanej wcześniejszą naprawą.
-
-Data zakończenia
-
-11.12.2026
-
-Czas realizacji
-
-4 godziny
-
-Gwarancja
-
-6 miesięcy
-
-Koszt prac
-
-2200 zł
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Oczekiwanie na część: około 14 dniCena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
-![Wnętrze urządzenia kosmetycznego podczas oceny stanu technicznego](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
-
-Serwis mobilnyOdmowa naprawy
-
-Urządzenie z głowicą IPL · Wrocław, Polska
-
-### [Przegląd urządzenia – odmowa naprawy](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)
-
-Wyjazdowy przegląd urządzenia kosmetycznego w salonie klienta we Wrocławiu. Zużycie, zabrudzone głowice i chłodzenie — dlaczego odmówiliśmy naprawy?
-
-Data publikacji
-
-10.12.2026
-
-Szacowany czas
-
-1 dzień
-
-Gwarancja
-
-Nie dotyczy
-
-Szacowany koszt prac
-
-600 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
@@ -289,6 +289,6 @@ Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gw
 
 ## Powiązane realizacje
 
+- [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
+- [Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)
 - [Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
-- [Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
-- [Przegląd techniczny urządzenia kosmetycznego – dlaczego odmówiliśmy naprawy?](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)

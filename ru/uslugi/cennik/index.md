@@ -32,6 +32,14 @@
 
 Ставка ориентировочная. Итоговую стоимость поездки и количество расчётных километров согласовываем с клиентом до визита.
 
+### Комплексная глубокая очистка системы водяного охлаждения
+
+[Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
+
+1 300 zł
+
+Отдельная услуга; стоимость запасных частей рассчитывается отдельно.
+
 ## Стоимость ремонта по типам оборудования
 
 Выберите категорию аппарата. Объём ремонта и стоимость запчастей подтверждаем индивидуально.
@@ -206,11 +214,20 @@ lok. 320
 
 [Узнайте, сколько стоит ремонт лазерной манипулы и когда регенерация оправдана.](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
 
+### [Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
+
+Объём сервисных работ
+
+1 300 zł
+
+Цена относится к очистке; замена повреждённых деталей оценивается отдельно.
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
+- [Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
 - [Сервис и ремонт лазеров ND:YAG](https://lasertechservice.pl/ru/uslugi/servis-lazerov-nd-yag/)
 - [Сервис и ремонт оборудования IPL](https://lasertechservice.pl/ru/uslugi/servis-ipl/)
 - [Замена и калибровка лазерных диодов](https://lasertechservice.pl/ru/uslugi/zamena-i-kalibrovka-lazernyh-diodov/)

@@ -10,6 +10,18 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/), [
 
 Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń laserowych oraz kosmetycznych.
 
+Diagnostyka i naprawa17.12.2026
+
+## [Głowica lasera nie chłodzi – koszt przestoju](https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/)
+
+Jak uszkodzony przewód może zatrzymać pracę salonu? Przyczyny awarii chłodzenia, regeneracja głowicy, ryzyko wysyłki i kalkulator kosztów przestoju.
+
+Diagnostyka i naprawa16.12.2026
+
+## [Biofilm w układzie chłodzenia urządzeń kosmetycznych](https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/)
+
+Osady w obiegu cieczy mogą ograniczać przepływ i zakłócać działanie urządzeń. Przykład diagnostyki IPL HM-IPL-B3 oraz zakres czyszczenia.
+
 Diagnostyka i naprawa14.12.2026
 
 ## [Nieprawidłowa naprawa lasera CO₂](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/)
@@ -384,6 +396,8 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [Głowica lasera diodowego nie chłodzi? Jak jeden uszkodzony przewód może zatrzymać pracę salonu](https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/)
+- [Biofilm i osady w układzie chłodzenia urządzeń kosmetologicznych](https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/)
 - [Nieprawidłowa naprawa lasera CO₂ może doprowadzić do urazu operatora. Prawdziwy przypadek z serwisu](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/)
 - [Laser diodowy przestaje emitować impulsy podczas zabiegu – przyczyny i diagnostyka](https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/)
 - [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)

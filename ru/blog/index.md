@@ -10,6 +10,18 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Диагностика и ремонт17.12.2026
+
+## [Манипула не охлаждается: цена простоя](https://lasertechservice.pl/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/)
+
+Причины неисправности охлаждения манипулы, регенерация, риски пересылки, перенос записей и калькулятор стоимости простоя салона.
+
+Диагностика и ремонт16.12.2026
+
+## [Биоплёнка в системе охлаждения аппаратов](https://lasertechservice.pl/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/)
+
+Отложения в жидкостном контуре могут ограничивать поток и влиять на работу оборудования. Диагностика IPL HM-IPL-B3 и объём очистки.
+
 Диагностика и ремонт14.12.2026
 
 ## [Неправильный ремонт CO₂-лазера](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/)
@@ -384,6 +396,8 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Манипула диодного лазера не охлаждается: как один повреждённый провод может остановить работу салона](https://lasertechservice.pl/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/)
+- [Биоплёнка и отложения в системе охлаждения косметологического оборудования](https://lasertechservice.pl/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/)
 - [Как неправильный ремонт CO₂-лазера может привести к травме оператора: реальный случай из практики сервиса](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/)
 - [Диодный лазер перестаёт излучать импульсы во время процедуры: причины и диагностика](https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/)
 - [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)

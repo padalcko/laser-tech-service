@@ -16,6 +16,62 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Панель управления аппарата IPL RF E-Light 10](https://lasertechservice.pl/img/realizacje/elight-10/elight-10-panel-sterowania.webp)
+
+СервисРемонт завершён
+
+E-Light 10 / HW-IPL-B3 · Вроцлав, Польша
+
+### [Ремонт E-Light 10 IPL во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/)
+
+Ремонт основной платы управления и манипулы IPL аппарата E-Light 10 HW-IPL-B3 в центральном сервисе Laser Tech Service во Вроцлаве.
+
+Дата публикации
+
+02.12.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+3 месяца
+
+Расчётная стоимость работ
+
+2 200 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
+![Познань](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
+
+Выездной сервисРемонт завершён
+
+Диодный лазер для эпиляции · маркировка 1200 Вт · Познань, Польша
+
+### [Ремонт манипулы лазера в Познани](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)
+
+Ремонт манипулы диодного лазера в Познани. Замена силового кабеля, восстановление кнопки и измерение энергии за 2,5 часа.
+
+Дата публикации
+
+30.11.2026
+
+Время выполнения
+
+2,5 часа
+
+Гарантия
+
+6 месяцев
+
+Расчётная стоимость работ
+
+1 600 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Лазерный гравер CNC LONGER во время калибровки в Laser Tech Service](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-engraver-calibration.webp)
 
 СервисОбслуживание завершено
@@ -296,62 +352,6 @@ Unique Light System E808 · Прага, Чехия
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-pompy-lazera-e808-praga/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
-![Мастер работает с проводами открытой лазерной манипулы](https://lasertechservice.pl/img/realizacje/lubin-przewody-diody/serwis-lasera-lubin-naprawa-manipuly.webp)
-
-Выездной сервисРемонт завершён
-
-Лазер для эпиляции · Любин, Польша
-
-### [Любин — перегрев манипулы и ремонт проводов](https://lasertechservice.pl/ru/realizacje/peregrev-lazernoy-manipuly-lyubin-remont-provodov/)
-
-В Laser Tech Service поступила заявка из города Любин. Во время работы перегревалась головка лазера для эпиляции.
-
-Дата публикации
-
-29.10.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-6 месяцев
-
-Расчётная стоимость работ
-
-1 200 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/peregrev-lazernoy-manipuly-lyubin-remont-provodov/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
-![Срочный ремонт диодного лазера 808 нм в Гливице](https://lasertechservice.pl/img/realizacje/gliwice-filtr-wody/serwis-lasera-diodowego-gliwice-808nm.webp)
-
-Выездной сервисРемонт завершён
-
-Диодный лазер 808 нм · Гливице, Польша
-
-### [Гливице — перегрев лазера и замена фильтра](https://lasertechservice.pl/ru/realizacje/peregrev-diodnogo-lazera-glivitse-zamena-filtra/)
-
-Срочный выезд в Гливице из-за перегрева диодного лазера. Причиной стало треснувшее крепление возле водяного фильтра, через которое вытекала охлаждающая жидкость. Мы заменили фильтр и залили новую жидкость.
-
-Дата публикации
-
-28.10.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-6 месяцев
-
-Расчётная стоимость работ
-
-1 200 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/peregrev-diodnogo-lazera-glivitse-zamena-filtra/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
 ## Ремонтируем оборудование, не заменяя его без необходимости
 
 Каждый ремонт начинаем с технической диагностики. Она позволяет точно определить причину неисправности и объём необходимых работ.
@@ -374,6 +374,8 @@ Unique Light System E808 · Прага, Чехия
 
 ## Связанные работы
 
+- [Ремонт платы управления и манипулы IPL E-Light 10 во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/)
+- [Ремонт манипулы диодного лазера 1200 Вт в Познани](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)
 - [Калибровка лазерного гравера LONGER для резки и гравировки](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/)
 - [Ремонт вентилятора Primelase HR Excellence и замена подшипника во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ventilyatora-primelase-hr-excellence-wroclaw/)
 - [Техническое обслуживание диодного лазера Aragon во Вроцлаве. Замена фильтра и охлаждающей жидкости](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-lasera-aragon-vrotslav/)
@@ -384,5 +386,3 @@ Unique Light System E808 · Прага, Чехия
 - [Ремонт клапана сброса вакуума NUBWAY NBW-VSIII во Вроцлаве](https://lasertechservice.pl/ru/realizacje/nubway-nbw-vsiii-remont-klapana-vakuuma-vrotslav/)
 - [Ремонт протечки охлаждения лазерной манипулы — клиент из Праги](https://lasertechservice.pl/ru/realizacje/remont-protechki-ohlazhdeniya-manipuly-klient-praga/)
 - [Ремонт помпы охлаждения лазера Unique Light System E808 в Праге](https://lasertechservice.pl/ru/realizacje/remont-pompy-lazera-e808-praga/)
-- [Перегрев лазерной манипулы в Любине — ремонт подключения лазерного диода](https://lasertechservice.pl/ru/realizacje/peregrev-lazernoy-manipuly-lyubin-remont-provodov/)
-- [Перегрев диодного лазера в Гливице — срочная замена водяного фильтра](https://lasertechservice.pl/ru/realizacje/peregrev-diodnogo-lazera-glivitse-zamena-filtra/)

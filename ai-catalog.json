@@ -47,6 +47,64 @@
   ],
   "services": [
     {
+      "id": "service:uslugi:cennik:czyszczenie-ukladu-chlodzenia",
+      "equipment_category": "cooling_systems",
+      "primary_url": "https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/",
+      "localizations": {
+        "en": {
+          "name": "Comprehensive Water Cooling System Deep Cleaning",
+          "description": "Cleaning the cooling circuit of equipment with liquid cooling. Scope depends on the design and condition of components.",
+          "url": "https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/",
+          "starting_price": {
+            "amount": 358,
+            "currency": "EUR",
+            "type": "fixed",
+            "source_text": "EUR 358",
+            "conditions": [
+              "Price for the separate cleaning service; replacement parts are quoted separately."
+            ],
+            "source_url": "https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/"
+          },
+          "available_work": []
+        },
+        "pl": {
+          "name": "Kompleksowe czyszczenie układu chłodzenia wodnego",
+          "description": "Czyszczenie układu chłodzenia urządzeń z obiegiem cieczy. Zakres zależy od konstrukcji i stanu podzespołów.",
+          "url": "https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/",
+          "starting_price": {
+            "amount": 1300,
+            "currency": "PLN",
+            "type": "fixed",
+            "source_text": "1 300 zł",
+            "conditions": [
+              "Cena oddzielnej usługi czyszczenia; części zamienne wyceniamy osobno."
+            ],
+            "source_url": "https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/"
+          },
+          "available_work": [
+            "Czyszczenie i kontrola obiegu",
+            "Obsługiwane urządzenia"
+          ]
+        },
+        "ru": {
+          "name": "Комплексная глубокая очистка системы водяного охлаждения",
+          "description": "Очистка системы охлаждения оборудования с жидкостным контуром. Объём зависит от конструкции и состояния узлов.",
+          "url": "https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/",
+          "starting_price": {
+            "amount": 1300,
+            "currency": "PLN",
+            "type": "fixed",
+            "source_text": "1 300 zł",
+            "conditions": [
+              "Стоимость отдельной услуги очистки; запасные части оцениваются отдельно."
+            ],
+            "source_url": "https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/"
+          },
+          "available_work": []
+        }
+      }
+    },
+    {
       "id": "service:uslugi:diagnostyka-laserow-diodowych",
       "equipment_category": "diode_laser",
       "primary_url": "https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/",
@@ -1219,6 +1277,36 @@
       ]
     },
     {
+      "id": "article:blog:biofilm-w-ukladzie-chlodzenia",
+      "title": "Biofilm i osady w układzie chłodzenia urządzeń kosmetologicznych",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/",
+      "description": "Osady w przewodach mogą ograniczać przepływ, obciążać pompę i zakłócać odczyt czujnika. Zabrudzony wymiennik może gorzej odprowadzać ciepło. Zabezpieczenia urządzenia mogą wtedy zatrzymać emisję impulsów.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "topics": [
+        "Diagnostyka i naprawa"
+      ],
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
       "id": "article:blog:chlodzenie-lasera-a-skutecznosc-depilacji",
       "title": "Chłodzenie lasera a skuteczność depilacji. Dlaczego sprawny układ chłodzenia jest tak ważny?",
       "language": "pl",
@@ -1827,6 +1915,7 @@
       "datePublished": "2026-11-20",
       "dateModified": "2026-11-20",
       "related_services": [
+        "service:uslugi:cennik:czyszczenie-ukladu-chlodzenia",
         "service:uslugi:diagnostyka-laserow-diodowych",
         "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
         "service:uslugi:naprawa-ukladow-chlodzenia",
@@ -2356,6 +2445,35 @@
       ]
     },
     {
+      "id": "article:blog:uszkodzony-przewod-glowicy-lasera-koszt-przestoju",
+      "title": "Głowica lasera diodowego nie chłodzi? Jak jeden uszkodzony przewód może zatrzymać pracę salonu",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/",
+      "description": "Przyczyny awarii przewodów głowicy lasera diodowego, regeneracja układu chłodzenia Peltiera, ryzyko wysyłki i kalkulator kosztów przestoju salonu.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev"
+      },
+      "topics": [
+        "Diagnostyka i naprawa"
+      ],
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "related_services": [
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
       "id": "article:blog:uszkodzony-przewod-manipulatora",
       "title": "Mały przewód, duży problem. Dlaczego połączenie manipulatora z urządzeniem jest tak ważne?",
       "language": "pl",
@@ -2618,6 +2736,36 @@
       ]
     },
     {
+      "id": "article:en:blog:biofilm-in-cooling-systems",
+      "title": "Biofilm and deposits in aesthetic equipment cooling systems",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/biofilm-in-cooling-systems/",
+      "description": "Deposits can restrict circulation, increase pump load and interfere with sensor readings. A contaminated heat exchanger may dissipate heat less effectively. Protective systems may then interrupt pulse emission.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "topics": [
+        "Diagnostics and repair"
+      ],
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
       "id": "article:en:blog:burned-out-laser-diode-handpiece-repair",
       "title": "Burned-Out Laser Diode: Do You Need to Replace the Entire Handpiece?",
       "language": "en",
@@ -2861,6 +3009,7 @@
       "datePublished": "2026-11-20",
       "dateModified": "2026-11-20",
       "related_services": [
+        "service:uslugi:cennik:czyszczenie-ukladu-chlodzenia",
         "service:uslugi:diagnostyka-laserow-diodowych",
         "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
         "service:uslugi:naprawa-ukladow-chlodzenia",
@@ -3423,6 +3572,35 @@
         "service:uslugi:serwis-laserow-co2",
         "service:uslugi:serwis-laserow-nd-yag",
         "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ]
+    },
+    {
+      "id": "article:en:blog:laser-handpiece-wiring-failure-downtime-cost",
+      "title": "Diode Laser Handpiece Not Cooling? How One Broken Wire Can Shut Down a Salon",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/laser-handpiece-wiring-failure-downtime-cost/",
+      "description": "Learn about diode laser handpiece wiring failures, Peltier cooling refurbishment, shipping risks and the real operational cost of salon equipment downtime.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaitsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev"
+      },
+      "topics": [
+        "Diagnostics and repair"
+      ],
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "related_services": [
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
       ]
     },
     {
@@ -4025,6 +4203,36 @@
       ]
     },
     {
+      "id": "article:ru:blog:bioplenka-v-sisteme-ohlazhdeniya",
+      "title": "Биоплёнка и отложения в системе охлаждения косметологического оборудования",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/",
+      "description": "Отложения могут ограничивать циркуляцию, увеличивать нагрузку на помпу и нарушать показания датчика. Загрязнённый теплообменник может хуже отводить тепло. Защита аппарата при этом может остановить генерацию импульсов.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "topics": [
+        "Диагностика и ремонт"
+      ],
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
       "id": "article:ru:blog:chek-list-obsluzhivaniya-diodnogo-lasera",
       "title": "Чек-лист технического обслуживания диодного лазера. Проверка системы охлаждения",
       "language": "ru",
@@ -4324,6 +4532,7 @@
       "datePublished": "2026-11-20",
       "dateModified": "2026-11-20",
       "related_services": [
+        "service:uslugi:cennik:czyszczenie-ukladu-chlodzenia",
         "service:uslugi:diagnostyka-laserow-diodowych",
         "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
         "service:uslugi:naprawa-ukladow-chlodzenia",
@@ -4483,6 +4692,35 @@
         "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
         "service:uslugi:naprawa-urzadzen-lpg",
         "service:uslugi:naprawa-urzadzen-rf"
+      ]
+    },
+    {
+      "id": "article:ru:blog:obryv-provoda-manipuly-lazera-stoimost-prostoya",
+      "title": "Манипула диодного лазера не охлаждается: как один повреждённый провод может остановить работу салона",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/",
+      "description": "Причины повреждения проводки манипулы, регенерация охлаждения Пельтье, риски пересылки и калькулятор стоимости простоя косметологического лазера.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev"
+      },
+      "topics": [
+        "Диагностика и ремонт"
+      ],
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "related_services": [
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
       ]
     },
     {
@@ -5604,7 +5842,9 @@
         "equipment_type": "Fractional CO2 laser",
         "parts_waiting_days_approx": 14
       },
-      "related_services": []
+      "related_services": [
+        "service:uslugi:serwis-laserow-co2"
+      ]
     },
     {
       "id": "case:en:case-studies:aesthetic-equipment-inspection-repair-declined",
@@ -6867,6 +7107,78 @@
       }
     },
     {
+      "id": "case:en:case-studies:hm-ipl-b3-cooling-repair-wroclaw",
+      "title": "HM-IPL-B3 IPL repair in Wrocław: cooling system cleaning and flow sensor replacement",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/",
+      "description": "The IPL machine started, emitted several pulses and then stopped working. The repair took place at the Laser Tech Service workshop in Wrocław.",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://lasertechservice.pl/#organization",
+        "name": "Laser Tech Service"
+      },
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "city": "Wrocław",
+      "equipment_type": "HM-IPL-B3 · IPL",
+      "equipment": {
+        "@type": "Service",
+        "@id": "https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/#repair-service",
+        "name": "Repair of the HM-IPL-B3 IPL treatment system",
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "Actual cost of the completed repair",
+            "value": "EUR 413"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Repair warranty period",
+            "value": 6,
+            "unitText": "months"
+          }
+        ]
+      },
+      "fault": [
+        "Diagnostics revealed substantial contamination inside the hoses.",
+        "Deposits had reached the pump, flow sensor and radiator.",
+        "Their appearance suggests possible biological contamination; no laboratory identification was performed."
+      ],
+      "performed_work": [
+        "The cooling circuit was cleaned and the water flow sensor replaced."
+      ],
+      "result": [],
+      "case_facts": {
+        "country_code": "PL",
+        "service_city": "Wrocław",
+        "service_type": "workshop",
+        "status": "repair",
+        "duration_basis": "unknown",
+        "price_basis": "actual",
+        "model": "HM-IPL-B3",
+        "equipment_type": "IPL",
+        "warranty_status": "confirmed",
+        "warranty_months": 6,
+        "duration_minutes": null,
+        "price_pln": 1500,
+        "price_display": {
+          "pl": "1 500 PLN*",
+          "ru": "1 500 PLN*",
+          "en": "EUR 413*"
+        },
+        "parts_included": false,
+        "travel_included": false,
+        "duration_display": {
+          "pl": "Nie określono",
+          "ru": "Не указана",
+          "en": "Not documented"
+        }
+      },
+      "related_services": [
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
       "id": "case:en:case-studies:laser-cooling-fan-replacement-wroclaw",
       "title": "Laser cooling fan replacement and device maintenance — Wrocław",
       "language": "en",
@@ -6904,6 +7216,78 @@
         "model": null,
         "equipment_type": "Laser equipment"
       }
+    },
+    {
+      "id": "case:en:case-studies:laser-handpiece-refurbishment-bialystok",
+      "title": "Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/",
+      "description": "Urgent diode laser handpiece refurbishment in Białystok, Poland. Broken Peltier power wire repaired and contact cooling restored within one hour.",
+      "author": {
+        "@id": "https://lasertechservice.pl/#organization"
+      },
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "city": "Białystok",
+      "equipment_type": "Diode laser",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Quattro 3D",
+        "additionalProperty": {
+          "@type": "PropertyValue",
+          "name": "Factory marking",
+          "value": "MNLT"
+        }
+      },
+      "country": "PL",
+      "service_date": "2026-12-16",
+      "region": "Podlaskie",
+      "model": "Quattro 3D",
+      "fault": [
+        "Broken wire supplying power to the Peltier module inside the handpiece."
+      ],
+      "performed_work": [
+        "Power supply and Peltier circuit diagnostics, handpiece disassembly and restoration of the electrical connection."
+      ],
+      "result": [
+        "Contact cooling of the handpiece restored in one hour."
+      ],
+      "case_facts": {
+        "status": "repair",
+        "duration_display": {
+          "pl": "1 godzina",
+          "ru": "1 час",
+          "en": "1 hour"
+        },
+        "warranty_display": {
+          "pl": "3 miesiące na prace",
+          "ru": "3 месяца на работы",
+          "en": "3 months on labour"
+        },
+        "price_basis": "estimated",
+        "price_display": {
+          "pl": "od 800 zł",
+          "ru": "от 800 PLN",
+          "en": "from €220*"
+        },
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": "Quattro 3D",
+        "equipment_type": "diode laser",
+        "country_code": "PL",
+        "service_city": "Białystok",
+        "service_type": "onsite",
+        "duration_basis": "actual",
+        "duration_minutes": 60,
+        "warranty_status": "confirmed",
+        "warranty_months": 3,
+        "price_pln": 800,
+        "service_date": "2026-12-16"
+      },
+      "related_services": [
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
     },
     {
       "id": "case:en:case-studies:lightsheer-desire-cooling-tubing-repair-wroclaw",
@@ -8101,6 +8485,80 @@
       }
     },
     {
+      "id": "case:realizacje:naprawa-ipl-hm-ipl-b3-wroclaw",
+      "title": "Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/",
+      "description": "Urządzenie IPL uruchamiało się, wykonywało kilka impulsów, a następnie przestawało działać. Naprawę wykonano w centrum Laser Tech Service we Wrocławiu.",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://lasertechservice.pl/#organization",
+        "name": "Laser Tech Service"
+      },
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "city": "Wrocław",
+      "equipment_type": "HM-IPL-B3 · IPL",
+      "equipment": {
+        "@type": "Service",
+        "@id": "https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/#repair-service",
+        "name": "Naprawa systemu zabiegowego IPL HM-IPL-B3",
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "Rzeczywisty koszt wykonanej naprawy",
+            "value": "1 500 PLN"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Okres gwarancji na naprawę",
+            "value": 6,
+            "unitText": "months"
+          }
+        ]
+      },
+      "fault": [
+        "Podczas diagnostyki stwierdzono silne zabrudzenie wnętrza przewodów.",
+        "Zanieczyszczenia dotarły do pompy, czujnika przepływu i chłodnicy.",
+        "Wygląd osadów wskazuje na możliwe zanieczyszczenie biologiczne; nie wykonano identyfikacji laboratoryjnej."
+      ],
+      "performed_work": [
+        "Oczyszczono układ chłodzenia i wymieniono czujnik przepływu wody."
+      ],
+      "result": [
+        "Po zakończeniu prac urządzenie odzyskało sprawność."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_city": "Wrocław",
+        "service_type": "workshop",
+        "status": "repair",
+        "duration_basis": "unknown",
+        "price_basis": "actual",
+        "model": "HM-IPL-B3",
+        "equipment_type": "IPL",
+        "warranty_status": "confirmed",
+        "warranty_months": 6,
+        "duration_minutes": null,
+        "price_pln": 1500,
+        "price_display": {
+          "pl": "1 500 PLN*",
+          "ru": "1 500 PLN*",
+          "en": "EUR 413*"
+        },
+        "parts_included": false,
+        "travel_included": false,
+        "duration_display": {
+          "pl": "Nie określono",
+          "ru": "Не указана",
+          "en": "Not documented"
+        }
+      },
+      "related_services": [
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
       "id": "case:realizacje:naprawa-lasera-adss-fg2000b-katowice",
       "title": "Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza",
       "language": "pl",
@@ -8269,7 +8727,9 @@
         "equipment_type": "Fractional CO2 laser",
         "parts_waiting_days_approx": 14
       },
-      "related_services": []
+      "related_services": [
+        "service:uslugi:serwis-laserow-co2"
+      ]
     },
     {
       "id": "case:realizacje:naprawa-lasera-diodowego-zielona-gora",
@@ -9161,6 +9621,78 @@
         "model": null,
         "equipment_type": "Diode laser"
       }
+    },
+    {
+      "id": "case:realizacje:regeneracja-glowicy-lasera-bialystok",
+      "title": "Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/",
+      "description": "Pilna regeneracja głowicy lasera diodowego w Białymstoku. Naprawa przewodu zasilającego moduł Peltiera i przywrócenie chłodzenia w ciągu jednej godziny.",
+      "author": {
+        "@id": "https://lasertechservice.pl/#organization"
+      },
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "city": "Białystok",
+      "equipment_type": "Laser diodowy",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Quattro 3D",
+        "additionalProperty": {
+          "@type": "PropertyValue",
+          "name": "Oznaczenie fabryczne",
+          "value": "MNLT"
+        }
+      },
+      "country": "PL",
+      "service_date": "2026-12-16",
+      "region": "Podlaskie",
+      "model": "Quattro 3D",
+      "fault": [
+        "Przerwany przewód zasilający moduł Peltiera w głowicy lasera."
+      ],
+      "performed_work": [
+        "Diagnostyka zasilania i obwodu modułu Peltiera, demontaż głowicy oraz przywrócenie połączenia elektrycznego."
+      ],
+      "result": [
+        "Przywrócono chłodzenie kontaktowe głowicy w ciągu jednej godziny."
+      ],
+      "case_facts": {
+        "status": "repair",
+        "duration_display": {
+          "pl": "1 godzina",
+          "ru": "1 час",
+          "en": "1 hour"
+        },
+        "warranty_display": {
+          "pl": "3 miesiące na prace",
+          "ru": "3 месяца на работы",
+          "en": "3 months on labour"
+        },
+        "price_basis": "estimated",
+        "price_display": {
+          "pl": "od 800 zł",
+          "ru": "от 800 PLN",
+          "en": "from €220*"
+        },
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": "Quattro 3D",
+        "equipment_type": "diode laser",
+        "country_code": "PL",
+        "service_city": "Białystok",
+        "service_type": "onsite",
+        "duration_basis": "actual",
+        "duration_minutes": 60,
+        "warranty_status": "confirmed",
+        "warranty_months": 3,
+        "price_pln": 800,
+        "service_date": "2026-12-16"
+      },
+      "related_services": [
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
     },
     {
       "id": "case:realizacje:serwis-cavi-shape-advanced-wroclaw",
@@ -10317,7 +10849,9 @@
         "equipment_type": "Fractional CO2 laser",
         "parts_waiting_days_approx": 14
       },
-      "related_services": []
+      "related_services": [
+        "service:uslugi:serwis-laserow-co2"
+      ]
     },
     {
       "id": "case:ru:realizacje:naprawa-multipolar-rf-lublin",
@@ -10866,6 +11400,78 @@
       }
     },
     {
+      "id": "case:ru:realizacje:regeneraciya-manipuly-lazera-bialystok",
+      "title": "Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/",
+      "description": "Срочная регенерация манипулы диодного лазера в Белостоке. Устранение обрыва провода питания элемента Пельтье и восстановление охлаждения за один час.",
+      "author": {
+        "@id": "https://lasertechservice.pl/#organization"
+      },
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "city": "Белосток",
+      "equipment_type": "Диодный лазер",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Quattro 3D",
+        "additionalProperty": {
+          "@type": "PropertyValue",
+          "name": "Заводская маркировка",
+          "value": "MNLT"
+        }
+      },
+      "country": "PL",
+      "service_date": "2026-12-16",
+      "region": "Podlaskie",
+      "model": "Quattro 3D",
+      "fault": [
+        "Обрыв провода питания элемента Пельтье внутри манипулы."
+      ],
+      "performed_work": [
+        "Диагностика питания и цепи элемента Пельтье, разборка манипулы и восстановление электрического соединения."
+      ],
+      "result": [
+        "Контактное охлаждение манипулы восстановлено за один час."
+      ],
+      "case_facts": {
+        "status": "repair",
+        "duration_display": {
+          "pl": "1 godzina",
+          "ru": "1 час",
+          "en": "1 hour"
+        },
+        "warranty_display": {
+          "pl": "3 miesiące na prace",
+          "ru": "3 месяца на работы",
+          "en": "3 months on labour"
+        },
+        "price_basis": "estimated",
+        "price_display": {
+          "pl": "od 800 zł",
+          "ru": "от 800 PLN",
+          "en": "from €220*"
+        },
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": "Quattro 3D",
+        "equipment_type": "diode laser",
+        "country_code": "PL",
+        "service_city": "Białystok",
+        "service_type": "onsite",
+        "duration_basis": "actual",
+        "duration_minutes": 60,
+        "warranty_status": "confirmed",
+        "warranty_months": 3,
+        "price_pln": 800,
+        "service_date": "2026-12-16"
+      },
+      "related_services": [
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
       "id": "case:ru:realizacje:remont-avtoklava-klassa-b-wroclaw",
       "title": "Ремонт автоклава NBio B Class во Вроцлаве: ошибка № 8 и удаление накипи",
       "language": "ru",
@@ -11101,6 +11707,80 @@
         "model": "E-Light 10 / HW-IPL-B3",
         "equipment_type": "IPL / E-Light equipment"
       }
+    },
+    {
+      "id": "case:ru:realizacje:remont-ipl-hm-ipl-b3-wroclaw",
+      "title": "Ремонт IPL HM-IPL-B3 во Вроцлаве: очистка охлаждения и замена датчика потока",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/",
+      "description": "IPL-аппарат запускался, выполнял несколько импульсов и прекращал работу. Ремонт выполнен в сервисном центре Laser Tech Service во Вроцлаве.",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://lasertechservice.pl/#organization",
+        "name": "Laser Tech Service"
+      },
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "city": "Вроцлав",
+      "equipment_type": null,
+      "equipment": {
+        "@type": "Service",
+        "@id": "https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/#repair-service",
+        "name": "Ремонт системы IPL HM-IPL-B3",
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "Фактическая стоимость выполненного ремонта",
+            "value": "1 500 PLN"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Срок гарантии на ремонт",
+            "value": 6,
+            "unitText": "months"
+          }
+        ]
+      },
+      "fault": [
+        "При диагностике обнаружено сильное загрязнение внутри шлангов.",
+        "Загрязнения попали в помпу, датчик потока и радиатор.",
+        "Внешний вид отложений указывает на возможное биологическое загрязнение; лабораторная идентификация не проводилась."
+      ],
+      "performed_work": [
+        "Система охлаждения очищена, датчик потока воды заменён."
+      ],
+      "result": [
+        "После завершения работ аппарат восстановил работоспособность."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_city": "Wrocław",
+        "service_type": "workshop",
+        "status": "repair",
+        "duration_basis": "unknown",
+        "price_basis": "actual",
+        "model": "HM-IPL-B3",
+        "equipment_type": "IPL",
+        "warranty_status": "confirmed",
+        "warranty_months": 6,
+        "duration_minutes": null,
+        "price_pln": 1500,
+        "price_display": {
+          "pl": "1 500 PLN*",
+          "ru": "1 500 PLN*",
+          "en": "EUR 413*"
+        },
+        "parts_included": false,
+        "travel_included": false,
+        "duration_display": {
+          "pl": "Nie określono",
+          "ru": "Не указана",
+          "en": "Not documented"
+        }
+      },
+      "related_services": [
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
     },
     {
       "id": "case:ru:realizacje:remont-lazera-adonyss-fg2000b-bielsko-biala",
@@ -12762,6 +13442,7 @@
       }
     },
     "related_services": [
+      "service:uslugi:cennik:czyszczenie-ukladu-chlodzenia",
       "service:uslugi:diagnostyka-laserow-diodowych",
       "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
       "service:uslugi:naprawa-ekranow-dotykowych",
@@ -12791,6 +13472,7 @@
       "https://lasertechservice.pl/blog/5-oznak-wymiany-diody-w-laserze/": "https://lasertechservice.pl/blog/5-oznak-wymiany-diody-w-laserze/index.md",
       "https://lasertechservice.pl/blog/beauty-planet-3d-contour-mozliwosci-serwis/": "https://lasertechservice.pl/blog/beauty-planet-3d-contour-mozliwosci-serwis/index.md",
       "https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/": "https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/index.md",
+      "https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/": "https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/index.md",
       "https://lasertechservice.pl/blog/chlodzenie-lasera-a-skutecznosc-depilacji/": "https://lasertechservice.pl/blog/chlodzenie-lasera-a-skutecznosc-depilacji/index.md",
       "https://lasertechservice.pl/blog/czyszczenie-glowicy-lasera/": "https://lasertechservice.pl/blog/czyszczenie-glowicy-lasera/index.md",
       "https://lasertechservice.pl/blog/czyszczenie-ukladu-chlodzenia-lasera-wentylatory-przegrzanie/": "https://lasertechservice.pl/blog/czyszczenie-ukladu-chlodzenia-lasera-wentylatory-przegrzanie/index.md",
@@ -12841,6 +13523,7 @@
       "https://lasertechservice.pl/blog/smartpuls-ipl-linux-30000-impulsow/": "https://lasertechservice.pl/blog/smartpuls-ipl-linux-30000-impulsow/index.md",
       "https://lasertechservice.pl/blog/spalona-dioda-laserowa-naprawa-glowicy/": "https://lasertechservice.pl/blog/spalona-dioda-laserowa-naprawa-glowicy/index.md",
       "https://lasertechservice.pl/blog/system-chlodzenia-primelase-hr-excellence/": "https://lasertechservice.pl/blog/system-chlodzenia-primelase-hr-excellence/index.md",
+      "https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/": "https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/index.md",
       "https://lasertechservice.pl/blog/uszkodzony-przewod-manipulatora/": "https://lasertechservice.pl/blog/uszkodzony-przewod-manipulatora/index.md",
       "https://lasertechservice.pl/blog/uzywany-laser-diodowy-z-historia-serwisowa/": "https://lasertechservice.pl/blog/uzywany-laser-diodowy-z-historia-serwisowa/index.md",
       "https://lasertechservice.pl/blog/water-flow-error-laser-pompa-obiegowa/": "https://lasertechservice.pl/blog/water-flow-error-laser-pompa-obiegowa/index.md",
@@ -12855,6 +13538,7 @@
       "https://lasertechservice.pl/en/blog/aesthetic-laser-maintenance/": "https://lasertechservice.pl/en/blog/aesthetic-laser-maintenance/index.md",
       "https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/": "https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/index.md",
       "https://lasertechservice.pl/en/blog/beauty-planet-3d-contour-features-service/": "https://lasertechservice.pl/en/blog/beauty-planet-3d-contour-features-service/index.md",
+      "https://lasertechservice.pl/en/blog/biofilm-in-cooling-systems/": "https://lasertechservice.pl/en/blog/biofilm-in-cooling-systems/index.md",
       "https://lasertechservice.pl/en/blog/burned-out-laser-diode-handpiece-repair/": "https://lasertechservice.pl/en/blog/burned-out-laser-diode-handpiece-repair/index.md",
       "https://lasertechservice.pl/en/blog/choosing-compatible-diode-laser-handpiece-module/": "https://lasertechservice.pl/en/blog/choosing-compatible-diode-laser-handpiece-module/index.md",
       "https://lasertechservice.pl/en/blog/clogged-filter-diode-laser-pump-failure/": "https://lasertechservice.pl/en/blog/clogged-filter-diode-laser-pump-failure/index.md",
@@ -12886,6 +13570,7 @@
       "https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/": "https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/index.md",
       "https://lasertechservice.pl/en/blog/laser-handpiece-overheating-long-wires/": "https://lasertechservice.pl/en/blog/laser-handpiece-overheating-long-wires/index.md",
       "https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/": "https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/index.md",
+      "https://lasertechservice.pl/en/blog/laser-handpiece-wiring-failure-downtime-cost/": "https://lasertechservice.pl/en/blog/laser-handpiece-wiring-failure-downtime-cost/index.md",
       "https://lasertechservice.pl/en/blog/laser-power-measurement-laserpoint/": "https://lasertechservice.pl/en/blog/laser-power-measurement-laserpoint/index.md",
       "https://lasertechservice.pl/en/blog/laser-tech-service-zlota-firma-2026/": "https://lasertechservice.pl/en/blog/laser-tech-service-zlota-firma-2026/index.md",
       "https://lasertechservice.pl/en/blog/laser-unused-for-a-year-cooling-system/": "https://lasertechservice.pl/en/blog/laser-unused-for-a-year-cooling-system/index.md",
@@ -12945,7 +13630,9 @@
       "https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/": "https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/index.md",
       "https://lasertechservice.pl/en/case-studies/handpiece-cooling-leak-repair-prague-customer/": "https://lasertechservice.pl/en/case-studies/handpiece-cooling-leak-repair-prague-customer/index.md",
       "https://lasertechservice.pl/en/case-studies/hifu-kimed-k1-w1601-service-gorlitz/": "https://lasertechservice.pl/en/case-studies/hifu-kimed-k1-w1601-service-gorlitz/index.md",
+      "https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/": "https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/index.md",
+      "https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/": "https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/index.md",
       "https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/longer-laser-engraver-calibration/": "https://lasertechservice.pl/en/case-studies/longer-laser-engraver-calibration/index.md",
       "https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/": "https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/index.md",
@@ -12971,6 +13658,7 @@
       "https://lasertechservice.pl/en/error-codes/": "https://lasertechservice.pl/en/error-codes/index.md",
       "https://lasertechservice.pl/en/partners/": "https://lasertechservice.pl/en/partners/index.md",
       "https://lasertechservice.pl/en/pricing/": "https://lasertechservice.pl/en/pricing/index.md",
+      "https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/": "https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/index.md",
       "https://lasertechservice.pl/en/services/": "https://lasertechservice.pl/en/services/index.md",
       "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/": "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/index.md",
       "https://lasertechservice.pl/en/services/co2-laser-service/": "https://lasertechservice.pl/en/services/co2-laser-service/index.md",
@@ -13004,6 +13692,7 @@
       "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/": "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/index.md",
+      "https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/": "https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/": "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/index.md",
@@ -13029,6 +13718,7 @@
       "https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/": "https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/index.md",
       "https://lasertechservice.pl/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/": "https://lasertechservice.pl/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/index.md",
       "https://lasertechservice.pl/realizacje/przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra/": "https://lasertechservice.pl/realizacje/przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra/index.md",
+      "https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/": "https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/index.md",
       "https://lasertechservice.pl/realizacje/serwis-cavi-shape-advanced-wroclaw/": "https://lasertechservice.pl/realizacje/serwis-cavi-shape-advanced-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/": "https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/index.md",
       "https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/": "https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/index.md",
@@ -13054,6 +13744,7 @@
       "https://lasertechservice.pl/ru/blog/5-priznakov-zameny-dioda-v-lazere/": "https://lasertechservice.pl/ru/blog/5-priznakov-zameny-dioda-v-lazere/index.md",
       "https://lasertechservice.pl/ru/blog/beauty-planet-3d-contour-vozmozhnosti-servis/": "https://lasertechservice.pl/ru/blog/beauty-planet-3d-contour-vozmozhnosti-servis/index.md",
       "https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/": "https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/index.md",
+      "https://lasertechservice.pl/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/": "https://lasertechservice.pl/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/index.md",
       "https://lasertechservice.pl/ru/blog/chek-list-obsluzhivaniya-diodnogo-lasera/": "https://lasertechservice.pl/ru/blog/chek-list-obsluzhivaniya-diodnogo-lasera/index.md",
       "https://lasertechservice.pl/ru/blog/chistka-manipuly-lazera/": "https://lasertechservice.pl/ru/blog/chistka-manipuly-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/": "https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/index.md",
@@ -13076,6 +13767,7 @@
       "https://lasertechservice.pl/ru/blog/modul-pelte-ohlazhdenie-manipuly-lazera/": "https://lasertechservice.pl/ru/blog/modul-pelte-ohlazhdenie-manipuly-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/": "https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/index.md",
       "https://lasertechservice.pl/ru/blog/nubway-nbw-vsiii-harakteristiki-obsluzhivanie/": "https://lasertechservice.pl/ru/blog/nubway-nbw-vsiii-harakteristiki-obsluzhivanie/index.md",
+      "https://lasertechservice.pl/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/": "https://lasertechservice.pl/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/index.md",
       "https://lasertechservice.pl/ru/blog/obsluzhivanie-kosmetologicheskih-lazerov/": "https://lasertechservice.pl/ru/blog/obsluzhivanie-kosmetologicheskih-lazerov/index.md",
       "https://lasertechservice.pl/ru/blog/obsluzhivanie-manipuly-lazera-germetichnost-optika/": "https://lasertechservice.pl/ru/blog/obsluzhivanie-manipuly-lazera-germetichnost-optika/index.md",
       "https://lasertechservice.pl/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/": "https://lasertechservice.pl/ru/blog/obychnaya-voda-kosmetologicheskoe-oborudovanie/index.md",
@@ -13140,10 +13832,12 @@
       "https://lasertechservice.pl/ru/realizacje/przeglad-estelase-power-p808l/": "https://lasertechservice.pl/ru/realizacje/przeglad-estelase-power-p808l/index.md",
       "https://lasertechservice.pl/ru/realizacje/przeglad-serwis-pharaon-1470-wroclaw/": "https://lasertechservice.pl/ru/realizacje/przeglad-serwis-pharaon-1470-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/": "https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/index.md",
+      "https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/": "https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/": "https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/index.md",
+      "https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/index.md",
@@ -13172,6 +13866,7 @@
       "https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/": "https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/index.md",
       "https://lasertechservice.pl/ru/uslugi/": "https://lasertechservice.pl/ru/uslugi/index.md",
       "https://lasertechservice.pl/ru/uslugi/cennik/": "https://lasertechservice.pl/ru/uslugi/cennik/index.md",
+      "https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/": "https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/index.md",
       "https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/": "https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/index.md",
       "https://lasertechservice.pl/ru/uslugi/poslegarantiynoe-obsluzhivanie/": "https://lasertechservice.pl/ru/uslugi/poslegarantiynoe-obsluzhivanie/index.md",
       "https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/": "https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/index.md",
@@ -13191,6 +13886,7 @@
       "https://lasertechservice.pl/ru/warunki-gwarancji/": "https://lasertechservice.pl/ru/warunki-gwarancji/index.md",
       "https://lasertechservice.pl/uslugi/": "https://lasertechservice.pl/uslugi/index.md",
       "https://lasertechservice.pl/uslugi/cennik/": "https://lasertechservice.pl/uslugi/cennik/index.md",
+      "https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/": "https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/index.md",
       "https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/": "https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/index.md",
       "https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/": "https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/index.md",
       "https://lasertechservice.pl/uslugi/naprawa-ekranow-dotykowych/": "https://lasertechservice.pl/uslugi/naprawa-ekranow-dotykowych/index.md",
@@ -13210,5 +13906,5 @@
       "https://lasertechservice.pl/warunki-gwarancji/": "https://lasertechservice.pl/warunki-gwarancji/index.md"
     }
   },
-  "generated_at": "2026-12-15T08:42:14Z"
+  "generated_at": "2026-12-17T10:50:21Z"
 }

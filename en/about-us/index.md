@@ -156,6 +156,62 @@ We explain the proposed work, available solutions and applicable warranty condit
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![Białystok laser service](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+On-site serviceRepair completed
+
+Quattro 3D · Białystok, Poland
+
+### [Urgent laser handpiece refurbishment in Białystok](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
+
+Handpiece cooling restored after a wiring break. The repair took one hour.
+
+Service date
+
+16.12.2026
+
+Estimated duration
+
+1 hour
+
+Warranty
+
+3 months on labour
+
+Estimated service cost
+
+from €220*
+
+[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
+![Deposits in hoses](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-deposits.webp)
+
+Workshop serviceRepair completed
+
+HM-IPL-B3 · Wrocław, Poland
+
+### [HM-IPL-B3 IPL repair in Wrocław: cooling system cleaning and flow sensor replacement](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)
+
+The IPL machine started, emitted several pulses and then stopped working. The repair took place at the Laser Tech Service workshop in Wrocław.
+
+Publication date
+
+16.12.2026
+
+Estimated duration
+
+Not documented
+
+Warranty
+
+6 months
+
+Service cost
+
+EUR 413*
+
+[View case study](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![On-site diagnostics of an ADSS FG2000B laser in Katowice](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
 
 On-site serviceRepair completed
@@ -183,62 +239,6 @@ Service cost
 2,000 PLN
 
 [View case study](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
-![ADSS FG900B-S CO₂ laser repair](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
-
-Workshop serviceRepair completed
-
-ADSS FG900B-S · Wrocław, Poland
-
-### [ADSS FG900B-S CO₂ repair](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
-
-Replacement of an incompatible optical component, optical path adjustment and calibration following a hazardous fault caused by a previous repair.
-
-Completion date
-
-11.12.2026
-
-Service duration
-
-4 hours
-
-Warranty
-
-6 months
-
-Service cost
-
-PLN 2,200
-
-[View case study](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)Parts delivery: approximately 14 daysThe price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
-![Internal aesthetic equipment components during condition assessment](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
-
-On-site serviceRepair declined
-
-Equipment with IPL handpiece · Wrocław, Poland
-
-### [Equipment inspection – repair declined](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
-
-On-site aesthetic equipment inspection at a customer salon in Wrocław, Poland. Extensive wear and contamination led Laser Tech Service to decline repair.
-
-Publication date
-
-10.12.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-Not applicable
-
-Estimated service cost
-
-600 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
@@ -289,6 +289,6 @@ Warranty terms depend on the work and parts involved. [Warranty Terms](https://l
 
 ## Related repairs
 
+- [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
+- [HM-IPL-B3 IPL repair in Wrocław: cooling system cleaning and flow sensor replacement](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)
 - [ADSS FG2000B diode laser repair in Katowice: power supply diagnostics](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
-- [ADSS FG900B-S Fractional CO₂ Laser Repair After Incorrect Optical Component Replacement – Wrocław](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
-- [Technical inspection of aesthetic equipment: why we declined the repair](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)

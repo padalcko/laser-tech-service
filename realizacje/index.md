@@ -16,6 +16,62 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Białystok laser service](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+Quattro 3D · Białystok, Polska
+
+### [Pilna regeneracja głowicy lasera w Białymstoku](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
+
+Odtworzono chłodzenie głowicy po przerwaniu przewodu. Naprawa trwała godzinę.
+
+Data interwencji
+
+16.12.2026
+
+Szacowany czas
+
+1 godzina
+
+Gwarancja
+
+3 miesiące na prace
+
+Szacowany koszt prac
+
+od 800 zł
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
+![Osady w przewodach](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-deposits.webp)
+
+Serwis stacjonarnyNaprawa zakończona
+
+HM-IPL-B3 · Wrocław, Polska
+
+### [Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)
+
+Urządzenie IPL uruchamiało się, wykonywało kilka impulsów, a następnie przestawało działać. Naprawę wykonano w centrum Laser Tech Service we Wrocławiu.
+
+Data publikacji
+
+16.12.2026
+
+Szacowany czas
+
+Nie określono
+
+Gwarancja
+
+6 miesięcy
+
+Koszt prac
+
+1 500 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Wyjazdowa diagnostyka lasera ADSS FG2000B w Katowicach](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
 
 Serwis mobilnyNaprawa zakończona
@@ -296,62 +352,6 @@ Szacowany koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
-![Panel sterowania urządzenia IPL RF E-Light 10](https://lasertechservice.pl/img/realizacje/elight-10/elight-10-panel-sterowania.webp)
-
-SerwisNaprawa zakończona
-
-E-Light 10 / HW-IPL-B3 · Wrocław, Polska
-
-### [Naprawa E-Light 10 IPL we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/)
-
-Naprawa płyty głównej i głowicy IPL urządzenia E-Light 10 HW-IPL-B3 w centralnym serwisie Laser Tech Service we Wrocławiu.
-
-Data publikacji
-
-02.12.2026
-
-Szacowany czas
-
-1 dzień
-
-Gwarancja
-
-3 miesiące
-
-Szacowany koszt prac
-
-2 200 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
-![Poznań](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
-
-Serwis mobilnyNaprawa zakończona
-
-Laser diodowy do depilacji · oznaczenie 1200 W · Poznań, Polska
-
-### [Naprawa głowicy lasera w Poznaniu](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/)
-
-Naprawa głowicy lasera diodowego w Poznaniu. Wymiana przewodu zasilającego, regeneracja przycisku i pomiar energii laserowej w 2,5 godziny.
-
-Data publikacji
-
-30.11.2026
-
-Czas realizacji
-
-2,5 godz.
-
-Gwarancja
-
-6 miesięcy
-
-Szacowany koszt prac
-
-1 600 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
 ## Najczęściej zadawane pytania
 
 ### Ile kosztuje naprawa lasera kosmetycznego?
@@ -398,6 +398,8 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
+- [Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)
 - [Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
 - [Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
 - [Przegląd techniczny urządzenia kosmetycznego – dlaczego odmówiliśmy naprawy?](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)
@@ -408,5 +410,3 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 - [Gwarancyjny przegląd lasera diodowego LUMOS – Mladá Boleslav, Czechy](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/)
 - [Serwis lasera diodowego Adonyss FG2000B w Bielsku-Białej](https://lasertechservice.pl/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/)
 - [Naprawa autoklawu NBio B Class we Wrocławiu – błąd nr 8 i usuwanie kamienia](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/)
-- [Naprawa płyty głównej i głowicy IPL E-Light 10 we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/)
-- [Naprawa głowicy lasera diodowego 1200 W w Poznaniu](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/)

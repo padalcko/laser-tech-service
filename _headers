@@ -31,6 +31,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/blog/biofilm-w-ukladzie-chlodzenia/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /blog/chlodzenie-lasera-a-skutecznosc-depilacji/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -281,6 +286,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/blog/system-chlodzenia-primelase-hr-excellence/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /blog/uszkodzony-przewod-manipulatora/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -350,6 +360,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/blog/beauty-planet-3d-contour-features-service/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/en/blog/biofilm-in-cooling-systems/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/blog/biofilm-in-cooling-systems/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /en/blog/burned-out-laser-diode-handpiece-repair/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -505,6 +520,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/en/blog/laser-handpiece-wiring-failure-downtime-cost/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/blog/laser-handpiece-wiring-failure-downtime-cost/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /en/blog/laser-power-measurement-laserpoint/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -801,10 +821,20 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/case-studies/hifu-kimed-k1-w1601-service-gorlitz/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /en/case-studies/laser-cooling-fan-replacement-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/en/case-studies/laser-handpiece-refurbishment-bialystok/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -930,6 +960,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/pricing/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/en/pricing/cooling-system-deep-cleaning/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /en/services/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -1096,6 +1131,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /realizacje/naprawa-lasera-adss-fg2000b-katowice/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -1220,6 +1260,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/realizacje/przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/realizacje/regeneracja-glowicy-lasera-bialystok/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /realizacje/serwis-cavi-shape-advanced-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -1346,6 +1391,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /ru/blog/chek-list-obsluzhivaniya-diodnogo-lasera/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -1455,6 +1505,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/ru/blog/nubway-nbw-vsiii-harakteristiki-obsluzhivanie/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /ru/blog/obsluzhivanie-kosmetologicheskih-lazerov/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -1776,6 +1831,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /ru/realizacje/remont-avtoklava-klassa-b-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -1795,6 +1855,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -1936,6 +2001,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/ru/uslugi/cennik/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /ru/uslugi/diagnostika-diodnyh-lazerov/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -2030,6 +2100,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/uslugi/cennik/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/uslugi/cennik/czyszczenie-ukladu-chlodzenia/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /uslugi/diagnostyka-laserow-diodowych/index.md
   Content-Type: text/markdown; charset=utf-8

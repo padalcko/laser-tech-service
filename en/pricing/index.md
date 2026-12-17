@@ -206,6 +206,14 @@ Unit 320
 
 [See laser handpiece repair costs and when refurbishment makes financial sense.](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
 
+### [Comprehensive water cooling system deep cleaning](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
+
+Scope of service
+
+EUR 358
+
+The price covers cleaning; replacement of damaged parts is quoted separately.
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -220,6 +228,7 @@ Unit 320
 - [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)
 - [LPG endermology equipment servicing and repair](https://lasertechservice.pl/en/services/lpg-endermology-equipment-repair/)
 - [RF equipment servicing and repair](https://lasertechservice.pl/en/services/rf-equipment-repair/)
+- [Comprehensive Water Cooling System Deep Cleaning](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
 
 ## Related articles
 

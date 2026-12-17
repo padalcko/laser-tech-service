@@ -145,6 +145,38 @@
     "cases": [
       {
         "pages": {
+          "pl": "/realizacje/regeneracja-glowicy-lasera-bialystok/",
+          "ru": "/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/",
+          "en": "/en/case-studies/laser-handpiece-refurbishment-bialystok/"
+        },
+        "image": {
+          "src": "/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp",
+          "width": "900",
+          "height": "1600"
+        },
+        "content": {
+          "pl": {
+            "title": "Regeneracja głowicy lasera w Białymstoku",
+            "symptom": "Brak chłodzenia kontaktowego głowicy lasera diodowego.",
+            "cause": "Przerwany przewód zasilający moduł Peltiera.",
+            "result": "Połączenie przywrócono, a chłodzenie odzyskano podczas godzinnej naprawy."
+          },
+          "ru": {
+            "title": "Регенерация манипулы лазера в Белостоке",
+            "symptom": "Отсутствие контактного охлаждения манипулы диодного лазера.",
+            "cause": "Обрыв провода питания элемента Пельтье.",
+            "result": "Соединение восстановлено, охлаждение заработало после часового ремонта."
+          },
+          "en": {
+            "title": "Laser handpiece refurbishment in Białystok",
+            "symptom": "No contact cooling in the diode laser handpiece.",
+            "cause": "Broken wire supplying the Peltier module.",
+            "result": "The connection and cooling were restored during a one-hour repair."
+          }
+        }
+      },
+      {
+        "pages": {
           "pl": "/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/",
           "ru": "/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/",
           "en": "/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/"
@@ -506,6 +538,38 @@
       "ru": "/ru/uslugi/remont-sistem-ohlazhdeniya/"
     },
     "cases": [
+      {
+        "pages": {
+          "pl": "/realizacje/regeneracja-glowicy-lasera-bialystok/",
+          "ru": "/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/",
+          "en": "/en/case-studies/laser-handpiece-refurbishment-bialystok/"
+        },
+        "image": {
+          "src": "/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp",
+          "width": "900",
+          "height": "1600"
+        },
+        "content": {
+          "pl": {
+            "title": "Regeneracja głowicy lasera w Białymstoku",
+            "symptom": "Brak chłodzenia kontaktowego głowicy lasera diodowego.",
+            "cause": "Przerwany przewód zasilający moduł Peltiera.",
+            "result": "Połączenie przywrócono, a chłodzenie odzyskano podczas godzinnej naprawy."
+          },
+          "ru": {
+            "title": "Регенерация манипулы лазера в Белостоке",
+            "symptom": "Отсутствие контактного охлаждения манипулы диодного лазера.",
+            "cause": "Обрыв провода питания элемента Пельтье.",
+            "result": "Соединение восстановлено, охлаждение заработало после часового ремонта."
+          },
+          "en": {
+            "title": "Laser handpiece refurbishment in Białystok",
+            "symptom": "No contact cooling in the diode laser handpiece.",
+            "cause": "Broken wire supplying the Peltier module.",
+            "result": "The connection and cooling were restored during a one-hour repair."
+          }
+        }
+      },
       {
         "pages": {
           "pl": "/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/",

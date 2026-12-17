@@ -16,6 +16,62 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![E-Light 10 IPL RF device control panel](https://lasertechservice.pl/img/realizacje/elight-10/elight-10-panel-sterowania.webp)
+
+ServiceRepair completed
+
+E-Light 10 / HW-IPL-B3 · Wrocław, Poland
+
+### [E-Light 10 IPL Repair in Wrocław](https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/)
+
+Mainboard and IPL handpiece repair for the E-Light 10 HW-IPL-B3 at the Laser Tech Service headquarters in Wrocław, Poland.
+
+Publication date
+
+02.12.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+3 months
+
+Estimated service cost
+
+2 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
+![Poznan](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
+
+On-site serviceRepair completed
+
+Diode hair removal laser · marked 1200 W · Poznań, Poland
+
+### [Diode laser repair in Poznan](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
+
+On-site diode laser handpiece repair in Poznan. Power cable replacement, button repair and laser energy testing in 2.5 hours.
+
+Publication date
+
+30.11.2026
+
+Service duration
+
+2.5 hours
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+1 600 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![LONGER CNC laser engraver during calibration at Laser Tech Service](https://lasertechservice.pl/img/realizacje/longer-laser-calibration/longer-laser-engraver-calibration.webp)
 
 ServiceMaintenance completed
@@ -296,62 +352,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/e808-laser-cooling-pump-repair-prague/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
-![Technician working on the wiring of an open laser handpiece](https://lasertechservice.pl/img/realizacje/lubin-przewody-diody/serwis-lasera-lubin-naprawa-manipuly.webp)
-
-On-site serviceRepair completed
-
-Laser hair removal device · Lubin, Poland
-
-### [Lubin — overheated handpiece wiring repair](https://lasertechservice.pl/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/)
-
-Laser Tech Service received a service request from Lubin, Poland, concerning an overheating laser hair removal handpiece.
-
-Publication date
-
-29.10.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-6 months
-
-Estimated service cost
-
-1 200 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
-![Emergency diode laser 808 nm service in Gliwice](https://lasertechservice.pl/img/realizacje/gliwice-filtr-wody/serwis-lasera-diodowego-gliwice-808nm.webp)
-
-On-site serviceRepair completed
-
-808 nm diode laser · Gliwice, Poland
-
-### [Gliwice — overheating and water filter replacement](https://lasertechservice.pl/en/case-studies/diode-laser-overheating-gliwice-water-filter/)
-
-An urgent on-site visit to Gliwice for an overheating diode laser. A cracked fitting near the water filter was leaking coolant. We replaced the filter and refilled the system with fresh coolant.
-
-Publication date
-
-28.10.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-6 months
-
-Estimated service cost
-
-1 200 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-overheating-gliwice-water-filter/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
 ## We repair equipment rather than replace it unnecessarily
 
 Every repair begins with technical diagnostics to identify the cause precisely and establish the necessary work.
@@ -374,6 +374,8 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [E-Light 10 IPL Mainboard and Handpiece Repair in Wrocław](https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/)
+- [1200 W Diode Laser Handpiece Repair in Poznan](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
 - [LONGER Laser Engraver Calibration for Cutting and Engraving](https://lasertechservice.pl/en/case-studies/longer-laser-engraver-calibration/)
 - [Primelase HR Excellence Cooling Fan Bearing Replacement in Wrocław](https://lasertechservice.pl/en/case-studies/primelase-hr-excellence-fan-repair-wroclaw/)
 - [Aragon Diode Laser Maintenance in Wrocław — Cooling Filter and Water Replacement](https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/)
@@ -384,5 +386,3 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [NUBWAY NBW-VSIII Vacuum Release Valve Repair in Wrocław](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-vacuum-release-valve-repair-wroclaw/)
 - [Laser Handpiece Cooling Leak Repair — Customer from Prague](https://lasertechservice.pl/en/case-studies/handpiece-cooling-leak-repair-prague-customer/)
 - [Laser Cooling Pump Repair — Unique Light System E808 in Prague](https://lasertechservice.pl/en/case-studies/e808-laser-cooling-pump-repair-prague/)
-- [Overheating Laser Handpiece Repair in Lubin — Diode Wiring Correction](https://lasertechservice.pl/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/)
-- [Diode laser overheating in Gliwice — emergency water filter replacement](https://lasertechservice.pl/en/case-studies/diode-laser-overheating-gliwice-water-filter/)

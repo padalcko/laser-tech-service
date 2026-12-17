@@ -138,6 +138,38 @@ Weryfikujemy działanie naprawionych układów przed przekazaniem sprzętu.
 
 [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/) — warunki naprawy od 600 zł.
 
+![Regeneracja głowicy lasera w Białymstoku](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+Quattro 3D · Białystok, Polska
+
+### Regeneracja głowicy lasera w Białymstoku
+
+**Objaw:** Brak chłodzenia kontaktowego głowicy lasera diodowego.
+
+**Przyczyna:** Przerwany przewód zasilający moduł Peltiera.
+
+**Rezultat:** Połączenie przywrócono, a chłodzenie odzyskano podczas godzinnej naprawy.
+
+Data interwencji
+
+16.12.2026
+
+Szacowany czas
+
+1 godzina
+
+Gwarancja
+
+3 miesiące na prace
+
+Szacowany koszt prac
+
+od 800 zł
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Wymiana modułu diodowego – Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
 Serwis stacjonarnyNaprawa zakończona
@@ -326,6 +358,7 @@ Od wyniku diagnostyki, zakresu uszkodzeń, dostępności kompatybilnych części
 
 ## Powiązane realizacje
 
+- [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
 - [Wymiana spalonego modułu diodowego w głowicy lasera – Wrocław](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)
 - [Wymiana modułu diodowego lasera po zalaniu – Poznań](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
 - [Serwis głowicy lasera diodowego – czyszczenie i przywrócenie szczelności](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)

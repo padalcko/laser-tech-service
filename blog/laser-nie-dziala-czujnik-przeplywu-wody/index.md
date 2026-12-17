@@ -167,6 +167,8 @@ Telefon i WhatsApp: [+48 790 402 597](tel:+48790402597)
 
 - [Skontaktuj się z serwisem](https://lasertechservice.pl/kontakt/)
 
+[Kompleksowe czyszczenie układu chłodzenia wodnego](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -176,6 +178,7 @@ Telefon i WhatsApp: [+48 790 402 597](tel:+48790402597)
 - [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
 - [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
 - [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+- [Kompleksowe czyszczenie układu chłodzenia wodnego](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
 
 ## Powiązane realizacje
 

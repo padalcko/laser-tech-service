@@ -99,6 +99,38 @@
 
 ## Пример выполненных работ
 
+![Регенерация манипулы лазера в Белостоке](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+Выездной сервисРемонт завершён
+
+Quattro 3D · Białystok, Польша
+
+### Регенерация манипулы лазера в Белостоке
+
+**Симптом:** Отсутствие контактного охлаждения манипулы диодного лазера.
+
+**Причина:** Обрыв провода питания элемента Пельтье.
+
+**Результат:** Соединение восстановлено, охлаждение заработало после часового ремонта.
+
+Дата выезда
+
+16.12.2026
+
+Ориентировочное время
+
+1 час
+
+Гарантия
+
+3 месяца на работы
+
+Расчётная стоимость работ
+
+от 800 PLN
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Ремонт ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
 Ремонт в сервисеРемонт завершён
@@ -205,6 +237,8 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 
 Диагностика бесплатна при заказе ремонта или обслуживания специалистами Laser Tech Service. Выезд специалиста и транспортные расходы оплачиваются отдельно. [+48 790 402 597](tel:+48790402597) · [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
+- [Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -215,9 +249,11 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 - [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/)
 - [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+- [Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
 
 ## Связанные работы
 
 - [Ремонт системы охлаждения диодного лазера ML в Ополе](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/)
+- [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
 - [Ремонт двух диодных лазеров ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
 - [Замена вентиляторов охлаждения лазерного аппарата и техническое обслуживание во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/)

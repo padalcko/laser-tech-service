@@ -138,6 +138,38 @@ We check the repaired systems before returning the equipment.
 
 [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/) — repair terms from EUR 165.
 
+![Laser handpiece refurbishment in Białystok](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+On-site serviceRepair completed
+
+Quattro 3D · Białystok, Poland
+
+### Laser handpiece refurbishment in Białystok
+
+**Symptom:** No contact cooling in the diode laser handpiece.
+
+**Cause:** Broken wire supplying the Peltier module.
+
+**Result:** The connection and cooling were restored during a one-hour repair.
+
+Service date
+
+16.12.2026
+
+Estimated duration
+
+1 hour
+
+Warranty
+
+3 months on labour
+
+Estimated service cost
+
+from €220*
+
+[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![Diode module replacement – Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
 Workshop serviceRepair completed
@@ -326,6 +358,7 @@ Diagnostic findings, the extent of damage, compatible parts availability and req
 
 ## Related repairs
 
+- [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
 - [Replacement of a burned diode laser module in a handpiece in Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
 - [Flood-damaged laser diode module replacement – Poznań](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)
 - [Diode laser handpiece servicing — cleaning and resealing](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)

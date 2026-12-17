@@ -16,6 +16,62 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Uszkodzony moduł diodowy ze śladami cieczy i osadów](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
+
+SerwisNaprawa zakończona
+
+Laser diodowy · Poznań, Polska
+
+### [Wymiana modułu diodowego lasera po zalaniu – Poznań](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
+
+Nieprawidłowo założona uszczelka doprowadziła do zalania modułu. Zobacz uszkodzenia i zakres naprawy wykonanej w Poznaniu.
+
+Data publikacji
+
+05.10.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+12 miesięcy
+
+Szacowany koszt prac
+
+1 200 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
+![Panel sterowania GME ExSys 308 z komunikatem EPL IS ACTIVE](https://lasertechservice.pl/img/realizacje/gme-exsys-308/gme-exsys-308-panel-sterowania.webp)
+
+SerwisNaprawa zakończona
+
+GME ExSys 308 · Wrocław, Polska
+
+### [GME ExSys 308 — naprawa okablowania manipuły](https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/)
+
+Manipuła urządzenia nie działała prawidłowo. Przeprowadzono diagnostykę urządzenia i manipuły oraz wymieniono przewody wewnątrz manipuły.
+
+Data publikacji
+
+01.10.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+6 miesięcy
+
+Szacowany koszt prac
+
+1 300 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Pharaon 1470 z włączonym panelem sterowania w klinice Denica](https://lasertechservice.pl/img/realizacje/pharaon-1470/pharaon-1470-panel-sterowania.webp)
 
 SerwisPrzegląd zakończony
@@ -296,62 +352,6 @@ Szacowany koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
-![Naprawa urządzenia Multipolar RF w Lublinie](https://lasertechservice.pl/img/realizacje/multipolar-rf-lublin.webp)
-
-Serwis mobilnyNaprawa zakończona
-
-Multipolar RF · Lublin, Polska
-
-### [Naprawa Multipolar RF – podciśnienie i RF](https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/)
-
-Urządzenie słabo wytwarzało podciśnienie, a element RF nie nagrzewał się. Diagnostyka wykazała nieszczelność uszkodzonej pompy oraz problem ze stykiem w złączu RF.
-
-Data publikacji
-
-07.09.2026
-
-Szacowany czas
-
-1 dzień
-
-Gwarancja
-
-3 miesiące
-
-Szacowany koszt prac
-
-1 500 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
-![Naprawa urządzenia NUBWAY NBW-VSIII 5D we Wrocławiu](https://lasertechservice.pl/img/realizacje/naprawa-nubway-nbw-vsiii-wroclaw.webp)
-
-SerwisNaprawa zakończona
-
-NUBWAY NBW-VSIII · Wrocław, Polska
-
-### [Naprawa NUBWAY NBW-VSIII – serwis RF i układu podciśnienia](https://lasertechservice.pl/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)
-
-Kompleksowy serwis urządzenia NUBWAY NBW-VSIII 5D w studiu rehabilitacji we Wrocławiu. Wymiana przewodów układu podciśnienia, naprawa systemu RF, naprawa elementu odpowiedzialnego za wytwarzanie podciśnienia oraz czyszczenie urządzenia.
-
-Data publikacji
-
-27.08.2026
-
-Szacowany czas
-
-1 dzień
-
-Gwarancja
-
-6 miesięcy
-
-Szacowany koszt prac
-
-1 500 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
 ## Naprawiamy urządzenia, zamiast wymieniać je bez potrzeby
 
 Każdą naprawę rozpoczynamy od diagnostyki technicznej. Pozwala nam to dokładnie określić przyczynę problemu oraz zakres niezbędnych prac.
@@ -374,6 +374,8 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Wymiana modułu diodowego lasera po zalaniu – Poznań](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
+- [GME ExSys 308 — naprawa okablowania manipuły](https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/)
 - [Przegląd i serwis Pharaon 1470 — Wrocław](https://lasertechservice.pl/realizacje/przeglad-serwis-pharaon-1470-wroclaw/)
 - [Beauty Planet 3D Contour — wymiana przewodu zasilającego manipułę we Wrocławiu](https://lasertechservice.pl/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/)
 - [3000 NAIN — diagnostyka i naprawa bloku zasilania](https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/)
@@ -384,5 +386,3 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 - [Serwis Cavi Shape Advanced – naprawa RF, podczerwieni i ultradźwięków](https://lasertechservice.pl/realizacje/serwis-cavi-shape-advanced-wroclaw/)
 - [Serwis lasera diodowego — naprawa okablowania głowicy](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
 - [Serwis HIFU KIMED K1-W1601 – naprawa głowicy i obsługa techniczna](https://lasertechservice.pl/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/)
-- [Naprawa urządzenia Multipolar RF w Lublinie](https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/)
-- [Naprawa NUBWAY NBW-VSIII – serwis RF i układu podciśnienia](https://lasertechservice.pl/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)

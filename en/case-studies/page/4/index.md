@@ -16,6 +16,62 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![Damaged diode module with traces of liquid and deposits](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
+
+ServiceRepair completed
+
+Diode laser · Poznań, Poland
+
+### [Flooded diode module — replacement](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)
+
+An incorrectly fitted seal allowed liquid into the module. See the damage and the repair work carried out in Poznań.
+
+Publication date
+
+05.10.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+12 months
+
+Estimated service cost
+
+1 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
+![GME ExSys 308 control panel displaying EPL IS ACTIVE](https://lasertechservice.pl/img/realizacje/gme-exsys-308/gme-exsys-308-panel-sterowania.webp)
+
+ServiceRepair completed
+
+GME ExSys 308 · Wrocław, Poland
+
+### [GME ExSys 308 — handpiece wiring repair](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)
+
+The device handpiece was not functioning. Device and handpiece diagnostics, followed by replacement of the internal handpiece wiring.
+
+Publication date
+
+01.10.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+1 300 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![Pharaon 1470 with its control panel switched on at Denica clinic](https://lasertechservice.pl/img/realizacje/pharaon-1470/pharaon-1470-panel-sterowania.webp)
 
 ServiceMaintenance completed
@@ -296,62 +352,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/hifu-kimed-k1-w1601-service-gorlitz/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
-![Multipolar RF equipment repair in Lublin](https://lasertechservice.pl/img/realizacje/multipolar-rf-lublin.webp)
-
-On-site serviceRepair completed
-
-Multipolar RF · Lublin, Poland
-
-### [Multipolar RF repair – vacuum and RF](https://lasertechservice.pl/en/case-studies/multipolar-rf-repair-lublin/)
-
-The device produced weak vacuum and the RF element did not heat. Diagnostics identified a leak in the damaged pump and an RF connector contact problem.
-
-Publication date
-
-07.09.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-3 months
-
-Estimated service cost
-
-1 500 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/multipolar-rf-repair-lublin/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
-![NUBWAY NBW-VSIII 5D equipment repair in Wrocław](https://lasertechservice.pl/img/realizacje/naprawa-nubway-nbw-vsiii-wroclaw.webp)
-
-ServiceRepair completed
-
-NUBWAY NBW-VSIII · Wrocław, Poland
-
-### [NUBWAY NBW-VSIII — RF and vacuum repair](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-repair-wroclaw/)
-
-Comprehensive NUBWAY NBW-VSIII 5D servicing at a rehabilitation studio in Wrocław. Vacuum hose replacement, RF repair, repair of the vacuum-generating component and device cleaning.
-
-Publication date
-
-27.08.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-6 months
-
-Estimated service cost
-
-1 500 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
 ## We repair equipment rather than replace it unnecessarily
 
 Every repair begins with technical diagnostics to identify the cause precisely and establish the necessary work.
@@ -374,6 +374,8 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [Flood-damaged laser diode module replacement – Poznań](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)
+- [GME ExSys 308 — handpiece wiring repair](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)
 - [Pharaon 1470 maintenance and servicing — Wrocław](https://lasertechservice.pl/en/case-studies/pharaon-1470-maintenance-wroclaw/)
 - [Beauty Planet 3D Contour — handpiece power cable replacement in Wrocław](https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/)
 - [3000 NAIN — power supply diagnostics and repair](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)
@@ -384,5 +386,3 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [Cavi Shape Advanced servicing — RF, infrared and ultrasound repair](https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/)
 - [Diode laser servicing — handpiece wiring repair](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/)
 - [HIFU KIMED K1-W1601 servicing — handpiece repair and maintenance](https://lasertechservice.pl/en/case-studies/hifu-kimed-k1-w1601-service-gorlitz/)
-- [Multipolar RF equipment repair in Lublin](https://lasertechservice.pl/en/case-studies/multipolar-rf-repair-lublin/)
-- [NUBWAY NBW-VSIII repair — RF and vacuum system servicing](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-repair-wroclaw/)

@@ -1,5 +1,13 @@
 {
-  "blog:nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo": {"author": "dmytro", "names": {"pl": "Dmitry Zaytsev", "ru": "Дмитрий Зайцев", "en": "Dmitry Zaytsev"}, "show_publication_date": true},
+  "blog:nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo": {
+    "author": "dmytro",
+    "names": {
+      "pl": "Dmitry Zaytsev",
+      "ru": "Дмитрий Зайцев",
+      "en": "Dmitry Zaytsev"
+    },
+    "show_publication_date": true
+  },
   "blog:3000-nain-laser-historia-konstrukcja-serwis": "dmytro",
   "blog:5-oznak-wymiany-diody-w-laserze": "dmytro",
   "blog:beauty-planet-3d-contour-mozliwosci-serwis": "oleksandr",
@@ -220,5 +228,26 @@
     "profile_slug": "dmytro-zaitsev",
     "portrait": "/img/team/dmytro-zaitsev-640w.webp",
     "show_publication_date": false
+  },
+  "blog:biofilm-cooling": {
+    "author": "dmytro",
+    "names": {
+      "pl": "Dmitry Zaytsev",
+      "ru": "Дмитрий Зайцев",
+      "en": "Dmitry Zaytsev"
+    },
+    "show_publication_date": true,
+    "profile_slug": "dmytro-zaitsev",
+    "portrait": "/img/team/dmytro-zaitsev-640w.webp"
+  },
+  "blog:handpiece-wiring-downtime": {
+    "author": "dmytro",
+    "names": {
+      "pl": "Dmitrij Zajcew",
+      "ru": "Дмитрий Зайцев",
+      "en": "Dmitry Zaitsev"
+    },
+    "profile_slug": "dmytro-zaitsev",
+    "text_signature": true
   }
 }

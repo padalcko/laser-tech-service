@@ -16,6 +16,62 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Białystok laser service](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+Выездной сервисРемонт завершён
+
+Quattro 3D · Białystok, Польша
+
+### [Срочная регенерация манипулы лазера в Белостоке](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
+
+Восстановлено охлаждение манипулы после обрыва провода. Ремонт занял один час.
+
+Дата выезда
+
+16.12.2026
+
+Ориентировочное время
+
+1 час
+
+Гарантия
+
+3 месяца на работы
+
+Расчётная стоимость работ
+
+от 800 PLN
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
+![Отложения в шлангах](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-deposits.webp)
+
+Ремонт в сервисеРемонт завершён
+
+HM-IPL-B3 · Wrocław, Польша
+
+### [Ремонт IPL HM-IPL-B3 во Вроцлаве: очистка охлаждения и замена датчика потока](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)
+
+IPL-аппарат запускался, выполнял несколько импульсов и прекращал работу. Ремонт выполнен в сервисном центре Laser Tech Service во Вроцлаве.
+
+Дата публикации
+
+16.12.2026
+
+Ориентировочное время
+
+Не указана
+
+Гарантия
+
+6 месяцев
+
+Стоимость работ
+
+1 500 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Выездная диагностика ADSS FG2000B в Катовице](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
 
 Выездной сервисРемонт завершён
@@ -296,62 +352,6 @@ NBio NBio B Class · Вроцлав, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
-![Панель управления аппарата IPL RF E-Light 10](https://lasertechservice.pl/img/realizacje/elight-10/elight-10-panel-sterowania.webp)
-
-СервисРемонт завершён
-
-E-Light 10 / HW-IPL-B3 · Вроцлав, Польша
-
-### [Ремонт E-Light 10 IPL во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/)
-
-Ремонт основной платы управления и манипулы IPL аппарата E-Light 10 HW-IPL-B3 в центральном сервисе Laser Tech Service во Вроцлаве.
-
-Дата публикации
-
-02.12.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-3 месяца
-
-Расчётная стоимость работ
-
-2 200 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
-![Познань](https://lasertechservice.pl/img/realizacje/poznan-naprawa-glowicy-1200w/laser-diodowy-poznan.webp)
-
-Выездной сервисРемонт завершён
-
-Диодный лазер для эпиляции · маркировка 1200 Вт · Познань, Польша
-
-### [Ремонт манипулы лазера в Познани](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)
-
-Ремонт манипулы диодного лазера в Познани. Замена силового кабеля, восстановление кнопки и измерение энергии за 2,5 часа.
-
-Дата публикации
-
-30.11.2026
-
-Время выполнения
-
-2,5 часа
-
-Гарантия
-
-6 месяцев
-
-Расчётная стоимость работ
-
-1 600 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
 ## Частые вопросы
 
 ### Сколько стоит ремонт косметологического лазера?
@@ -398,6 +398,8 @@ E-Light 10 / HW-IPL-B3 · Вроцлав, Польша
 
 ## Связанные работы
 
+- [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
+- [Ремонт IPL HM-IPL-B3 во Вроцлаве: очистка охлаждения и замена датчика потока](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)
 - [Ремонт диодного лазера ADSS FG2000B в Катовице — диагностика блока питания](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)
 - [Ремонт фракционного CO₂-лазера ADSS FG900B-S после неправильной замены оптики — Вроцлав](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
 - [Технический осмотр косметологического аппарата — почему мы отказались от ремонта?](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
@@ -408,5 +410,3 @@ E-Light 10 / HW-IPL-B3 · Вроцлав, Польша
 - [Гарантийное обслуживание диодного лазера LUMOS – Млада-Болеслав, Чехия](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/)
 - [Ремонт диодного лазера Adonyss FG2000B в Бельско-Бяле](https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/)
 - [Ремонт автоклава NBio B Class во Вроцлаве: ошибка № 8 и удаление накипи](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)
-- [Ремонт платы управления и манипулы IPL E-Light 10 во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/)
-- [Ремонт манипулы диодного лазера 1200 Вт в Познани](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)

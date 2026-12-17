@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/" />
@@ -47,6 +47,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/biofilm-in-cooling-systems/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/blog/chlodzenie-lasera-a-skutecznosc-depilacji/</loc>
@@ -449,6 +457,14 @@
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/system-chlodzenia-primelase-hr-excellence/" />
   </url>
   <url>
+    <loc>https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/laser-handpiece-wiring-failure-downtime-cost/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/" />
+  </url>
+  <url>
     <loc>https://lasertechservice.pl/blog/uszkodzony-przewod-manipulatora/</loc>
     <lastmod>2026-10-09</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/uszkodzony-przewod-manipulatora/" />
@@ -522,7 +538,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/" />
@@ -559,6 +575,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/beauty-planet-3d-contour-vozmozhnosti-servis/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/beauty-planet-3d-contour-features-service/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/beauty-planet-3d-contour-mozliwosci-serwis/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/en/blog/biofilm-in-cooling-systems/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/biofilm-in-cooling-systems/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/blog/burned-out-laser-diode-handpiece-repair/</loc>
@@ -809,6 +833,14 @@
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/" />
   </url>
   <url>
+    <loc>https://lasertechservice.pl/en/blog/laser-handpiece-wiring-failure-downtime-cost/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/laser-handpiece-wiring-failure-downtime-cost/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/" />
+  </url>
+  <url>
     <loc>https://lasertechservice.pl/en/blog/laser-power-measurement-laserpoint/</loc>
     <lastmod>2026-11-09</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/pomiar-mocy-lasera-laserpoint/" />
@@ -1026,7 +1058,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/" />
@@ -1281,12 +1313,28 @@
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/" />
   </url>
   <url>
+    <loc>https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/" />
+  </url>
+  <url>
     <loc>https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/</loc>
     <lastmod>2026-10-12</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/</loc>
@@ -1370,7 +1418,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/2/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/2/" />
@@ -1378,7 +1426,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/3/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/3/" />
@@ -1386,7 +1434,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/4/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/4/" />
@@ -1394,7 +1442,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/5/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/5/" />
@@ -1487,6 +1535,13 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/uslugi/cennik/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/pricing/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/uslugi/cennik/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/</loc>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/services/</loc>
@@ -1674,7 +1729,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/" />
@@ -1751,6 +1806,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/</loc>
@@ -1866,7 +1929,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/2/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/2/" />
@@ -1874,7 +1937,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/3/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/3/" />
@@ -1882,7 +1945,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/4/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/4/" />
@@ -1890,7 +1953,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/5/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/5/" />
@@ -1951,6 +2014,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/peregrev-diodnogo-lazera-glivitse-zamena-filtra/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/diode-laser-overheating-gliwice-water-filter/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/serwis-cavi-shape-advanced-wroclaw/</loc>
@@ -2114,7 +2185,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/" />
@@ -2151,6 +2222,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/biofilm-in-cooling-systems/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/blog/chek-list-obsluzhivaniya-diodnogo-lasera/</loc>
@@ -2327,6 +2406,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/nubway-nbw-vsiii-harakteristiki-obsluzhivanie/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/nubway-nbw-vsiii-features-maintenance/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/nubway-nbw-vsiii-dzialanie-serwis/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/laser-handpiece-wiring-failure-downtime-cost/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/blog/obsluzhivanie-kosmetologicheskih-lazerov/</loc>
@@ -2650,7 +2737,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/" />
@@ -2762,7 +2849,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/2/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/2/" />
@@ -2770,7 +2857,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/3/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/3/" />
@@ -2778,7 +2865,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/4/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/4/" />
@@ -2786,7 +2873,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/5/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/5/" />
@@ -2841,6 +2928,14 @@
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/" />
   </url>
   <url>
+    <loc>https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/" />
+  </url>
+  <url>
     <loc>https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/</loc>
     <lastmod>2026-12-07</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/" />
@@ -2871,6 +2966,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/</loc>
@@ -3097,6 +3200,13 @@
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/uslugi/cennik/" />
   </url>
   <url>
+    <loc>https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/</loc>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/" />
+  </url>
+  <url>
     <loc>https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/</loc>
     <lastmod>2026-12-07</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/" />
@@ -3247,6 +3357,13 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/uslugi/cennik/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/pricing/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/uslugi/cennik/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/</loc>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/</loc>

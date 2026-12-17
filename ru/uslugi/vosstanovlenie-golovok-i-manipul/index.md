@@ -138,6 +138,38 @@
 
 [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/) — условия ремонта от 600 zł.
 
+![Регенерация манипулы лазера в Белостоке](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+Выездной сервисРемонт завершён
+
+Quattro 3D · Białystok, Польша
+
+### Регенерация манипулы лазера в Белостоке
+
+**Симптом:** Отсутствие контактного охлаждения манипулы диодного лазера.
+
+**Причина:** Обрыв провода питания элемента Пельтье.
+
+**Результат:** Соединение восстановлено, охлаждение заработало после часового ремонта.
+
+Дата выезда
+
+16.12.2026
+
+Ориентировочное время
+
+1 час
+
+Гарантия
+
+3 месяца на работы
+
+Расчётная стоимость работ
+
+от 800 PLN
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Замена диодного модуля — Вроцлав](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
 Ремонт в сервисеРемонт завершён
@@ -326,6 +358,7 @@ ESTETECH · Познань, Польша
 
 ## Связанные работы
 
+- [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
 - [Замена сгоревшего диодного модуля в манипуле лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
 - [Замена диодного модуля лазера после залития — Познань](https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
 - [Обслуживание манипулы диодного лазера — очистка и восстановление герметичности](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/)

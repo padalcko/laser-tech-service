@@ -156,6 +156,62 @@ Frontend Developer & SEO Engineer
 
 Каждый ремонт — отдельная техническая задача. Посмотрите реальные примеры неисправностей и выполненных работ.
 
+![Białystok laser service](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+Выездной сервисРемонт завершён
+
+Quattro 3D · Białystok, Польша
+
+### [Срочная регенерация манипулы лазера в Белостоке](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
+
+Восстановлено охлаждение манипулы после обрыва провода. Ремонт занял один час.
+
+Дата выезда
+
+16.12.2026
+
+Ориентировочное время
+
+1 час
+
+Гарантия
+
+3 месяца на работы
+
+Расчётная стоимость работ
+
+от 800 PLN
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
+![Отложения в шлангах](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-deposits.webp)
+
+Ремонт в сервисеРемонт завершён
+
+HM-IPL-B3 · Wrocław, Польша
+
+### [Ремонт IPL HM-IPL-B3 во Вроцлаве: очистка охлаждения и замена датчика потока](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)
+
+IPL-аппарат запускался, выполнял несколько импульсов и прекращал работу. Ремонт выполнен в сервисном центре Laser Tech Service во Вроцлаве.
+
+Дата публикации
+
+16.12.2026
+
+Ориентировочное время
+
+Не указана
+
+Гарантия
+
+6 месяцев
+
+Стоимость работ
+
+1 500 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Выездная диагностика ADSS FG2000B в Катовице](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
 
 Выездной сервисРемонт завершён
@@ -183,62 +239,6 @@ ADSS FG2000B · Katowice, Польша
 2 000 zł
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
-![Ремонт CO₂-лазера ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
-
-Ремонт в сервисеРемонт завершён
-
-ADSS FG900B-S · Wrocław, Польша
-
-### [Ремонт CO₂ ADSS FG900B-S](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
-
-Замена неподходящего оптического компонента, регулировка оптического тракта и калибровка CO₂-лазера после опасной неисправности, возникшей при предыдущем ремонте.
-
-Дата завершения
-
-11.12.2026
-
-Время выполнения
-
-4 часа
-
-Гарантия
-
-6 месяцев
-
-Стоимость работ
-
-2200 PLN
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Ожидание запчасти: около 14 днейВ стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
-![Внутренние компоненты косметологического аппарата при оценке состояния](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
-
-Выездной сервисОтказ от ремонта
-
-Аппарат с IPL-манипулой · Вроцлав, Польша
-
-### [Осмотр аппарата — отказ от ремонта](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
-
-Выездной осмотр аппарата в салоне клиента во Вроцлаве, Польша. Загрязнение, изношенные манипулы и неудовлетворительное состояние: причины отказа от ремонта.
-
-Дата публикации
-
-10.12.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-Не применяется
-
-Расчётная стоимость работ
-
-600 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
@@ -289,6 +289,6 @@ Polska
 
 ## Связанные работы
 
+- [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
+- [Ремонт IPL HM-IPL-B3 во Вроцлаве: очистка охлаждения и замена датчика потока](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)
 - [Ремонт диодного лазера ADSS FG2000B в Катовице — диагностика блока питания](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)
-- [Ремонт фракционного CO₂-лазера ADSS FG900B-S после неправильной замены оптики — Вроцлав](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
-- [Технический осмотр косметологического аппарата — почему мы отказались от ремонта?](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)

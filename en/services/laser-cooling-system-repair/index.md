@@ -99,6 +99,38 @@ Flow, leak and temperature checks after repair.
 
 ## An example of our work
 
+![Laser handpiece refurbishment in Białystok](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+On-site serviceRepair completed
+
+Quattro 3D · Białystok, Poland
+
+### Laser handpiece refurbishment in Białystok
+
+**Symptom:** No contact cooling in the diode laser handpiece.
+
+**Cause:** Broken wire supplying the Peltier module.
+
+**Result:** The connection and cooling were restored during a one-hour repair.
+
+Service date
+
+16.12.2026
+
+Estimated duration
+
+1 hour
+
+Warranty
+
+3 months on labour
+
+Estimated service cost
+
+from €220*
+
+[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![ESTETECH and ARAGON PLUS Repair in Wrocław](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
 Workshop serviceRepair completed
@@ -205,6 +237,8 @@ This is the starting cooling service price. The final scope and parts cost are a
 
 Diagnostics are free when you commission repair or maintenance from Laser Tech Service. Engineer travel and transport costs are charged separately. [+48 790 402 597](tel:+48790402597) · [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
+- [Comprehensive water cooling system deep cleaning](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -215,9 +249,11 @@ Diagnostics are free when you commission repair or maintenance from Laser Tech S
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 - [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)
 - [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+- [Comprehensive Water Cooling System Deep Cleaning](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
 
 ## Related repairs
 
 - [ML Diode Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)
+- [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
 - [ESTETECH and ARAGON PLUS diode laser repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
 - [Laser cooling fan replacement and device maintenance — Wrocław](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)

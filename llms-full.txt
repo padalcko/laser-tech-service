@@ -596,6 +596,62 @@ We explain the proposed work, available solutions and applicable warranty condit
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![Białystok laser service](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+On-site serviceRepair completed
+
+Quattro 3D · Białystok, Poland
+
+##### [Urgent laser handpiece refurbishment in Białystok](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
+
+Handpiece cooling restored after a wiring break. The repair took one hour.
+
+Service date
+
+16.12.2026
+
+Estimated duration
+
+1 hour
+
+Warranty
+
+3 months on labour
+
+Estimated service cost
+
+from €220*
+
+[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
+![Deposits in hoses](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-deposits.webp)
+
+Workshop serviceRepair completed
+
+HM-IPL-B3 · Wrocław, Poland
+
+##### [HM-IPL-B3 IPL repair in Wrocław: cooling system cleaning and flow sensor replacement](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)
+
+The IPL machine started, emitted several pulses and then stopped working. The repair took place at the Laser Tech Service workshop in Wrocław.
+
+Publication date
+
+16.12.2026
+
+Estimated duration
+
+Not documented
+
+Warranty
+
+6 months
+
+Service cost
+
+EUR 413*
+
+[View case study](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![On-site diagnostics of an ADSS FG2000B laser in Katowice](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
 
 On-site serviceRepair completed
@@ -623,62 +679,6 @@ Service cost
 2,000 PLN
 
 [View case study](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
-![ADSS FG900B-S CO₂ laser repair](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
-
-Workshop serviceRepair completed
-
-ADSS FG900B-S · Wrocław, Poland
-
-##### [ADSS FG900B-S CO₂ repair](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
-
-Replacement of an incompatible optical component, optical path adjustment and calibration following a hazardous fault caused by a previous repair.
-
-Completion date
-
-11.12.2026
-
-Service duration
-
-4 hours
-
-Warranty
-
-6 months
-
-Service cost
-
-PLN 2,200
-
-[View case study](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)Parts delivery: approximately 14 daysThe price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
-![Internal aesthetic equipment components during condition assessment](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
-
-On-site serviceRepair declined
-
-Equipment with IPL handpiece · Wrocław, Poland
-
-##### [Equipment inspection – repair declined](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
-
-On-site aesthetic equipment inspection at a customer salon in Wrocław, Poland. Extensive wear and contamination led Laser Tech Service to decline repair.
-
-Publication date
-
-10.12.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-Not applicable
-
-Estimated service cost
-
-600 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
@@ -729,9 +729,9 @@ Warranty terms depend on the work and parts involved. [Warranty Terms](https://l
 
 #### Related repairs
 
+- [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
+- [HM-IPL-B3 IPL repair in Wrocław: cooling system cleaning and flow sensor replacement](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)
 - [ADSS FG2000B diode laser repair in Katowice: power supply diagnostics](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
-- [ADSS FG900B-S Fractional CO₂ Laser Repair After Incorrect Optical Component Replacement – Wrocław](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
-- [Technical inspection of aesthetic equipment: why we declined the repair](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
 
 ### Poznaj Laser Tech Service
 
@@ -891,6 +891,62 @@ Wyjaśniamy zakres prac, możliwe rozwiązania i warunki gwarancji.
 
 Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczne. Zobacz wybrane realizacje Laser Tech Service.
 
+![Białystok laser service](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+Quattro 3D · Białystok, Polska
+
+##### [Pilna regeneracja głowicy lasera w Białymstoku](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
+
+Odtworzono chłodzenie głowicy po przerwaniu przewodu. Naprawa trwała godzinę.
+
+Data interwencji
+
+16.12.2026
+
+Szacowany czas
+
+1 godzina
+
+Gwarancja
+
+3 miesiące na prace
+
+Szacowany koszt prac
+
+od 800 zł
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
+![Osady w przewodach](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-deposits.webp)
+
+Serwis stacjonarnyNaprawa zakończona
+
+HM-IPL-B3 · Wrocław, Polska
+
+##### [Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)
+
+Urządzenie IPL uruchamiało się, wykonywało kilka impulsów, a następnie przestawało działać. Naprawę wykonano w centrum Laser Tech Service we Wrocławiu.
+
+Data publikacji
+
+16.12.2026
+
+Szacowany czas
+
+Nie określono
+
+Gwarancja
+
+6 miesięcy
+
+Koszt prac
+
+1 500 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Wyjazdowa diagnostyka lasera ADSS FG2000B w Katowicach](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
 
 Serwis mobilnyNaprawa zakończona
@@ -918,62 +974,6 @@ Koszt prac
 2 000 zł
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
-![Naprawa lasera CO₂ ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
-
-Serwis stacjonarnyNaprawa zakończona
-
-ADSS FG900B-S · Wrocław, Polska
-
-##### [Naprawa CO₂ ADSS FG900B-S](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
-
-Wymiana niewłaściwego elementu optycznego, regulacja toru optycznego i kalibracja lasera CO₂ po niebezpiecznej awarii spowodowanej wcześniejszą naprawą.
-
-Data zakończenia
-
-11.12.2026
-
-Czas realizacji
-
-4 godziny
-
-Gwarancja
-
-6 miesięcy
-
-Koszt prac
-
-2200 zł
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Oczekiwanie na część: około 14 dniCena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
-![Wnętrze urządzenia kosmetycznego podczas oceny stanu technicznego](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
-
-Serwis mobilnyOdmowa naprawy
-
-Urządzenie z głowicą IPL · Wrocław, Polska
-
-##### [Przegląd urządzenia – odmowa naprawy](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)
-
-Wyjazdowy przegląd urządzenia kosmetycznego w salonie klienta we Wrocławiu. Zużycie, zabrudzone głowice i chłodzenie — dlaczego odmówiliśmy naprawy?
-
-Data publikacji
-
-10.12.2026
-
-Szacowany czas
-
-1 dzień
-
-Gwarancja
-
-Nie dotyczy
-
-Szacowany koszt prac
-
-600 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
@@ -1024,9 +1024,9 @@ Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gw
 
 #### Powiązane realizacje
 
+- [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
+- [Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)
 - [Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
-- [Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
-- [Przegląd techniczny urządzenia kosmetycznego – dlaczego odmówiliśmy naprawy?](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)
 
 ### Сервис и ремонт косметологических лазеров в Польше
 
@@ -1403,6 +1403,62 @@ Frontend Developer & SEO Engineer
 
 Каждый ремонт — отдельная техническая задача. Посмотрите реальные примеры неисправностей и выполненных работ.
 
+![Białystok laser service](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+Выездной сервисРемонт завершён
+
+Quattro 3D · Białystok, Польша
+
+##### [Срочная регенерация манипулы лазера в Белостоке](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
+
+Восстановлено охлаждение манипулы после обрыва провода. Ремонт занял один час.
+
+Дата выезда
+
+16.12.2026
+
+Ориентировочное время
+
+1 час
+
+Гарантия
+
+3 месяца на работы
+
+Расчётная стоимость работ
+
+от 800 PLN
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
+![Отложения в шлангах](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-deposits.webp)
+
+Ремонт в сервисеРемонт завершён
+
+HM-IPL-B3 · Wrocław, Польша
+
+##### [Ремонт IPL HM-IPL-B3 во Вроцлаве: очистка охлаждения и замена датчика потока](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)
+
+IPL-аппарат запускался, выполнял несколько импульсов и прекращал работу. Ремонт выполнен в сервисном центре Laser Tech Service во Вроцлаве.
+
+Дата публикации
+
+16.12.2026
+
+Ориентировочное время
+
+Не указана
+
+Гарантия
+
+6 месяцев
+
+Стоимость работ
+
+1 500 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Выездная диагностика ADSS FG2000B в Катовице](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
 
 Выездной сервисРемонт завершён
@@ -1430,62 +1486,6 @@ ADSS FG2000B · Katowice, Польша
 2 000 zł
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
-![Ремонт CO₂-лазера ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
-
-Ремонт в сервисеРемонт завершён
-
-ADSS FG900B-S · Wrocław, Польша
-
-##### [Ремонт CO₂ ADSS FG900B-S](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
-
-Замена неподходящего оптического компонента, регулировка оптического тракта и калибровка CO₂-лазера после опасной неисправности, возникшей при предыдущем ремонте.
-
-Дата завершения
-
-11.12.2026
-
-Время выполнения
-
-4 часа
-
-Гарантия
-
-6 месяцев
-
-Стоимость работ
-
-2200 PLN
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Ожидание запчасти: около 14 днейВ стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
-![Внутренние компоненты косметологического аппарата при оценке состояния](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
-
-Выездной сервисОтказ от ремонта
-
-Аппарат с IPL-манипулой · Вроцлав, Польша
-
-##### [Осмотр аппарата — отказ от ремонта](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
-
-Выездной осмотр аппарата в салоне клиента во Вроцлаве, Польша. Загрязнение, изношенные манипулы и неудовлетворительное состояние: причины отказа от ремонта.
-
-Дата публикации
-
-10.12.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-Не применяется
-
-Расчётная стоимость работ
-
-600 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
@@ -1536,9 +1536,9 @@ Polska
 
 #### Связанные работы
 
+- [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
+- [Ремонт IPL HM-IPL-B3 во Вроцлаве: очистка охлаждения и замена датчика потока](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)
 - [Ремонт диодного лазера ADSS FG2000B в Катовице — диагностика блока питания](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)
-- [Ремонт фракционного CO₂-лазера ADSS FG900B-S после неправильной замены оптики — Вроцлав](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
-- [Технический осмотр косметологического аппарата — почему мы отказались от ремонта?](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
 
 ## Services
 
@@ -1750,6 +1750,14 @@ Unit 320
 
 [See laser handpiece repair costs and when refurbishment makes financial sense.](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
 
+##### [Comprehensive water cooling system deep cleaning](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
+
+Scope of service
+
+EUR 358
+
+The price covers cleaning; replacement of damaged parts is quoted separately.
+
 #### Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -1764,10 +1772,83 @@ Unit 320
 - [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)
 - [LPG endermology equipment servicing and repair](https://lasertechservice.pl/en/services/lpg-endermology-equipment-repair/)
 - [RF equipment servicing and repair](https://lasertechservice.pl/en/services/rf-equipment-repair/)
+- [Comprehensive Water Cooling System Deep Cleaning](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
 
 #### Related articles
 
 - [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
+### Comprehensive Water Cooling System Deep Cleaning
+
+HTML source: [Comprehensive Water Cooling System Deep Cleaning](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/), [Русский](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
+
+> The service covers equipment with liquid cooling circuits, including lasers, IPL, RF, cryolipolysis and massage machines where such a circuit is fitted. The scope depends on the design and condition of components.
+
+Cleaning the cooling circuit of equipment with liquid cooling. Scope depends on the design and condition of components.
+
+EUR 358
+
+Price for the separate cleaning service; replacement parts are quoted separately.
+
+[Contact the service team](https://lasertechservice.pl/en/contact/)
+
+#### Work included
+
+##### Circuit cleaning and checks
+
+Circuit assessment and cleaning of hoses, reservoir, pump, flow sensor and heat exchanger where accessible for the model. We check for leaks and flow after the work. Damaged parts are quoted separately.
+
+EUR 358
+
+##### Equipment covered
+
+Lasers, IPL, RF, cryolipolysis and massage equipment where a suitable liquid circuit is fitted.
+
+#### Warranty and terms
+
+Warranty terms depend on the work performed and parts used and follow the current warranty policy.
+
+#### Frequently asked questions
+
+##### Is every deposit biofilm?
+
+No. Appearance alone cannot establish the composition without testing.
+
+##### Does the price include sensor replacement?
+
+The price covers cleaning; replacement of damaged parts is quoted separately.
+
+##### Which equipment is covered by the service?
+
+Equipment with a liquid circuit, including lasers, IPL, RF, cryolipolysis and massage machines, subject to design.
+
+##### Is flushing suitable for every device?
+
+No. The suitable cleaning method depends on the design, materials and documentation for the specific model.
+
+#### Related resources
+
+- [Biofilm in Aesthetic Equipment Cooling Systems](https://lasertechservice.pl/en/blog/biofilm-in-cooling-systems/)
+
+- [HM-IPL-B3 IPL repair in Wrocław](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)
+
+#### Service offerings
+
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
+- [Service pricing](https://lasertechservice.pl/en/pricing/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+
+#### Related articles
+
+- [Biofilm and deposits in aesthetic equipment cooling systems](https://lasertechservice.pl/en/blog/biofilm-in-cooling-systems/)
+
+#### Related repairs
+
+- [HM-IPL-B3 IPL repair in Wrocław: cooling system cleaning and flow sensor replacement](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)
 
 ### Professional aesthetic and laser equipment servicing
 
@@ -3108,6 +3189,38 @@ Flow, leak and temperature checks after repair.
 
 #### An example of our work
 
+![Laser handpiece refurbishment in Białystok](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+On-site serviceRepair completed
+
+Quattro 3D · Białystok, Poland
+
+##### Laser handpiece refurbishment in Białystok
+
+**Symptom:** No contact cooling in the diode laser handpiece.
+
+**Cause:** Broken wire supplying the Peltier module.
+
+**Result:** The connection and cooling were restored during a one-hour repair.
+
+Service date
+
+16.12.2026
+
+Estimated duration
+
+1 hour
+
+Warranty
+
+3 months on labour
+
+Estimated service cost
+
+from €220*
+
+[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![ESTETECH and ARAGON PLUS Repair in Wrocław](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
 Workshop serviceRepair completed
@@ -3214,6 +3327,8 @@ This is the starting cooling service price. The final scope and parts cost are a
 
 Diagnostics are free when you commission repair or maintenance from Laser Tech Service. Engineer travel and transport costs are charged separately. [+48 790 402 597](tel:+48790402597) · [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
+- [Comprehensive water cooling system deep cleaning](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
+
 #### Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -3224,10 +3339,12 @@ Diagnostics are free when you commission repair or maintenance from Laser Tech S
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 - [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)
 - [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+- [Comprehensive Water Cooling System Deep Cleaning](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
 
 #### Related repairs
 
 - [ML Diode Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)
+- [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
 - [ESTETECH and ARAGON PLUS diode laser repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
 - [Laser cooling fan replacement and device maintenance — Wrocław](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)
 
@@ -3618,6 +3735,38 @@ We check the repaired systems before returning the equipment.
 
 [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/) — repair terms from EUR 165.
 
+![Laser handpiece refurbishment in Białystok](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+On-site serviceRepair completed
+
+Quattro 3D · Białystok, Poland
+
+##### Laser handpiece refurbishment in Białystok
+
+**Symptom:** No contact cooling in the diode laser handpiece.
+
+**Cause:** Broken wire supplying the Peltier module.
+
+**Result:** The connection and cooling were restored during a one-hour repair.
+
+Service date
+
+16.12.2026
+
+Estimated duration
+
+1 hour
+
+Warranty
+
+3 months on labour
+
+Estimated service cost
+
+from €220*
+
+[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![Diode module replacement – Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
 Workshop serviceRepair completed
@@ -3806,6 +3955,7 @@ Diagnostic findings, the extent of damage, compatible parts availability and req
 
 #### Related repairs
 
+- [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
 - [Replacement of a burned diode laser module in a handpiece in Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
 - [Flood-damaged laser diode module replacement – Poznań](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)
 - [Diode laser handpiece servicing — cleaning and resealing](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)
@@ -5434,6 +5584,14 @@ lok. 320
 
 Ставка ориентировочная. Итоговую стоимость поездки и количество расчётных километров согласовываем с клиентом до визита.
 
+##### Комплексная глубокая очистка системы водяного охлаждения
+
+[Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
+
+1 300 zł
+
+Отдельная услуга; стоимость запасных частей рассчитывается отдельно.
+
 #### Стоимость ремонта по типам оборудования
 
 Выберите категорию аппарата. Объём ремонта и стоимость запчастей подтверждаем индивидуально.
@@ -5608,11 +5766,20 @@ lok. 320
 
 [Узнайте, сколько стоит ремонт лазерной манипулы и когда регенерация оправдана.](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
 
+##### [Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
+
+Объём сервисных работ
+
+1 300 zł
+
+Цена относится к очистке; замена повреждённых деталей оценивается отдельно.
+
 #### Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
+- [Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
 - [Сервис и ремонт лазеров ND:YAG](https://lasertechservice.pl/ru/uslugi/servis-lazerov-nd-yag/)
 - [Сервис и ремонт оборудования IPL](https://lasertechservice.pl/ru/uslugi/servis-ipl/)
 - [Замена и калибровка лазерных диодов](https://lasertechservice.pl/ru/uslugi/zamena-i-kalibrovka-lazernyh-diodov/)
@@ -5626,6 +5793,78 @@ lok. 320
 #### Связанные статьи
 
 - [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
+### Комплексная глубокая очистка системы водяного охлаждения
+
+Источник HTML: [Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/), [English](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
+
+> Услуга предназначена для оборудования с жидкостным контуром: лазеров, IPL, RF, криолиполиза и массажных аппаратов при наличии такого контура. Объём работ зависит от конструкции и состояния узлов.
+
+Очистка системы охлаждения оборудования с жидкостным контуром. Объём зависит от конструкции и состояния узлов.
+
+1 300 zł
+
+Стоимость отдельной услуги очистки; запасные части оцениваются отдельно.
+
+[Связаться с сервисом](https://lasertechservice.pl/ru/kontakt/)
+
+#### Объём работ
+
+##### Очистка и проверка контура
+
+Оценка контура и очистка шлангов, резервуара, помпы, датчика потока и теплообменника в доступном для модели объёме. После работ проверяем герметичность и поток. Повреждённые детали оцениваются отдельно.
+
+1 300 zł
+
+##### Оборудование
+
+Лазеры, IPL, RF, криолиполиз и массажные аппараты при наличии соответствующего жидкостного контура.
+
+#### Гарантия и условия
+
+Условия гарантии зависят от вида работ и использованных деталей и определяются действующей гарантийной политикой.
+
+#### Часто задаваемые вопросы
+
+##### Любые отложения являются биоплёнкой?
+
+Нет. По внешнему виду нельзя определить состав без исследования.
+
+##### Входит ли замена датчика в стоимость?
+
+Цена включает очистку; замену повреждённых деталей оцениваем отдельно.
+
+##### Для какого оборудования подходит услуга?
+
+Для оборудования с жидкостным контуром, включая лазеры, IPL, RF, криолиполиз и массажные аппараты, в зависимости от конструкции.
+
+##### Подходит ли промывка для любого аппарата?
+
+Нет. Допустимый способ очистки зависит от конструкции, материалов и документации конкретной модели.
+
+#### Связанные материалы
+
+- [Биоплёнка в системе охлаждения косметологического оборудования](https://lasertechservice.pl/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/)
+
+- [Ремонт IPL HM-IPL-B3 во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)
+
+#### Услуги сервиса
+
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+
+#### Связанные статьи
+
+- [Биоплёнка и отложения в системе охлаждения косметологического оборудования](https://lasertechservice.pl/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/)
+
+#### Связанные работы
+
+- [Ремонт IPL HM-IPL-B3 во Вроцлаве: очистка охлаждения и замена датчика потока](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)
 
 ### Диагностика диодных лазеров
 
@@ -6968,6 +7207,38 @@ Laser Tech Service выполняет профессиональную диаг�
 
 #### Пример выполненных работ
 
+![Регенерация манипулы лазера в Белостоке](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+Выездной сервисРемонт завершён
+
+Quattro 3D · Białystok, Польша
+
+##### Регенерация манипулы лазера в Белостоке
+
+**Симптом:** Отсутствие контактного охлаждения манипулы диодного лазера.
+
+**Причина:** Обрыв провода питания элемента Пельтье.
+
+**Результат:** Соединение восстановлено, охлаждение заработало после часового ремонта.
+
+Дата выезда
+
+16.12.2026
+
+Ориентировочное время
+
+1 час
+
+Гарантия
+
+3 месяца на работы
+
+Расчётная стоимость работ
+
+от 800 PLN
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Ремонт ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
 Ремонт в сервисеРемонт завершён
@@ -7074,6 +7345,8 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 
 Диагностика бесплатна при заказе ремонта или обслуживания специалистами Laser Tech Service. Выезд специалиста и транспортные расходы оплачиваются отдельно. [+48 790 402 597](tel:+48790402597) · [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
+- [Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
+
 #### Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -7084,10 +7357,12 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 - [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/)
 - [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+- [Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
 
 #### Связанные работы
 
 - [Ремонт системы охлаждения диодного лазера ML в Ополе](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/)
+- [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
 - [Ремонт двух диодных лазеров ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
 - [Замена вентиляторов охлаждения лазерного аппарата и техническое обслуживание во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/)
 
@@ -8503,6 +8778,38 @@ Nd:YAG-лазер · Вроцлав, Польша
 
 [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/) — условия ремонта от 600 zł.
 
+![Регенерация манипулы лазера в Белостоке](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+Выездной сервисРемонт завершён
+
+Quattro 3D · Białystok, Польша
+
+##### Регенерация манипулы лазера в Белостоке
+
+**Симптом:** Отсутствие контактного охлаждения манипулы диодного лазера.
+
+**Причина:** Обрыв провода питания элемента Пельтье.
+
+**Результат:** Соединение восстановлено, охлаждение заработало после часового ремонта.
+
+Дата выезда
+
+16.12.2026
+
+Ориентировочное время
+
+1 час
+
+Гарантия
+
+3 месяца на работы
+
+Расчётная стоимость работ
+
+от 800 PLN
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Замена диодного модуля — Вроцлав](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
 Ремонт в сервисеРемонт завершён
@@ -8691,6 +8998,7 @@ ESTETECH · Познань, Польша
 
 #### Связанные работы
 
+- [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
 - [Замена сгоревшего диодного модуля в манипуле лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
 - [Замена диодного модуля лазера после залития — Познань](https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
 - [Обслуживание манипулы диодного лазера — очистка и восстановление герметичности](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
@@ -9316,6 +9624,14 @@ lok. 320
 
 [Sprawdź, ile kosztuje naprawa głowicy lasera i kiedy regeneracja jest opłacalna.](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
 
+##### [Kompleksowe czyszczenie układu chłodzenia wodnego](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
+
+Zakres prac serwisowych
+
+1 300 zł
+
+Cena dotyczy czyszczenia; wymianę uszkodzonych części wyceniamy osobno.
+
 #### Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -9332,10 +9648,83 @@ lok. 320
 - [Serwis i naprawa urządzeń LPG do endermologii](https://lasertechservice.pl/uslugi/naprawa-urzadzen-lpg/)
 - [Serwis i naprawa urządzeń RF](https://lasertechservice.pl/uslugi/naprawa-urzadzen-rf/)
 - [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
+- [Kompleksowe czyszczenie układu chłodzenia wodnego](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
 
 #### Powiązane artykuły
 
 - [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
+### Kompleksowe czyszczenie układu chłodzenia wodnego
+
+Źródło HTML: [Kompleksowe czyszczenie układu chłodzenia wodnego](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/), [English](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
+
+> Usługa jest przeznaczona dla urządzeń z obiegiem cieczy: laserów, IPL, RF, kriolipolizy oraz urządzeń do masażu, jeśli mają taki układ. Zakres zależy od konstrukcji i stanu podzespołów.
+
+Czyszczenie układu chłodzenia urządzeń z obiegiem cieczy. Zakres zależy od konstrukcji i stanu podzespołów.
+
+1 300 zł
+
+Cena oddzielnej usługi czyszczenia; części zamienne wyceniamy osobno.
+
+[Skontaktuj się z serwisem](https://lasertechservice.pl/kontakt/)
+
+#### Zakres prac
+
+##### Czyszczenie i kontrola obiegu
+
+Ocena obiegu oraz czyszczenie przewodów, zbiornika, pompy, czujnika przepływu i wymiennika w zakresie dostępnym dla danego modelu. Po pracach kontrolujemy szczelność i przepływ. Uszkodzone części wymagają odrębnej wyceny.
+
+1 300 zł
+
+##### Obsługiwane urządzenia
+
+Lasery, IPL, RF, kriolipoliza oraz urządzenia do masażu, jeśli mają odpowiedni obieg cieczy.
+
+#### Gwarancja i warunki
+
+Warunki gwarancji zależą od rodzaju wykonanych prac oraz zastosowanych części i są ustalane zgodnie z aktualną polityką gwarancyjną.
+
+#### Najczęstsze pytania
+
+##### Czy każdy osad to biofilm?
+
+Nie. Wygląd osadu nie pozwala określić jego składu bez badania.
+
+##### Czy cena obejmuje wymianę czujnika?
+
+Cena dotyczy czyszczenia; wymianę uszkodzonych części wyceniamy osobno.
+
+##### Jakie urządzenia obejmuje usługa?
+
+Urządzenia z obiegiem cieczy, w tym lasery, IPL, RF, kriolipoliza i urządzenia do masażu, zależnie od konstrukcji.
+
+##### Czy płukanie jest odpowiednie dla każdego urządzenia?
+
+Nie. Dopuszczalny sposób czyszczenia zależy od konstrukcji, materiałów i dokumentacji konkretnego modelu.
+
+#### Powiązane materiały
+
+- [Biofilm w układzie chłodzenia urządzeń kosmetycznych](https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/)
+
+- [Naprawa IPL HM-IPL-B3 we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
+- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+
+#### Powiązane artykuły
+
+- [Biofilm i osady w układzie chłodzenia urządzeń kosmetologicznych](https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/)
+
+#### Powiązane realizacje
+
+- [Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)
 
 ### Diagnostyka laserów diodowych
 
@@ -10042,6 +10431,38 @@ Kontrola przepływu, szczelności i temperatury po naprawie.
 
 #### Przykład wykonanych prac
 
+![Regeneracja głowicy lasera w Białymstoku](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+Quattro 3D · Białystok, Polska
+
+##### Regeneracja głowicy lasera w Białymstoku
+
+**Objaw:** Brak chłodzenia kontaktowego głowicy lasera diodowego.
+
+**Przyczyna:** Przerwany przewód zasilający moduł Peltiera.
+
+**Rezultat:** Połączenie przywrócono, a chłodzenie odzyskano podczas godzinnej naprawy.
+
+Data interwencji
+
+16.12.2026
+
+Szacowany czas
+
+1 godzina
+
+Gwarancja
+
+3 miesiące na prace
+
+Szacowany koszt prac
+
+od 800 zł
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Naprawa ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
 Serwis stacjonarnyNaprawa zakończona
@@ -10148,6 +10569,8 @@ To cena początkowa serwisu chłodzenia. Końcowy zakres pracy i koszt części 
 
 Diagnostyka jest bezpłatna przy zleceniu naprawy lub obsługi przez specjalistów Laser Tech Service. Dojazd specjalisty i koszty transportu są płatne osobno. [+48 790 402 597](tel:+48790402597) · [service@lasertechservice.pl](mailto:service@lasertechservice.pl)
 
+- [Kompleksowe czyszczenie układu chłodzenia wodnego](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
+
 #### Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -10158,10 +10581,12 @@ Diagnostyka jest bezpłatna przy zleceniu naprawy lub obsługi przez specjalist�
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 - [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)
 - [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+- [Kompleksowe czyszczenie układu chłodzenia wodnego](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
 
 #### Powiązane realizacje
 
 - [Naprawa układu chłodzenia lasera diodowego ML w Opolu](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/)
+- [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
 - [Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)
 - [Wymiana wentylatorów chłodzenia lasera i konserwacja urządzenia — Wrocław](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)
 
@@ -10915,6 +11340,38 @@ Weryfikujemy działanie naprawionych układów przed przekazaniem sprzętu.
 
 [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/) — warunki naprawy od 600 zł.
 
+![Regeneracja głowicy lasera w Białymstoku](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+Quattro 3D · Białystok, Polska
+
+##### Regeneracja głowicy lasera w Białymstoku
+
+**Objaw:** Brak chłodzenia kontaktowego głowicy lasera diodowego.
+
+**Przyczyna:** Przerwany przewód zasilający moduł Peltiera.
+
+**Rezultat:** Połączenie przywrócono, a chłodzenie odzyskano podczas godzinnej naprawy.
+
+Data interwencji
+
+16.12.2026
+
+Szacowany czas
+
+1 godzina
+
+Gwarancja
+
+3 miesiące na prace
+
+Szacowany koszt prac
+
+od 800 zł
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Wymiana modułu diodowego – Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
 Serwis stacjonarnyNaprawa zakończona
@@ -11103,6 +11560,7 @@ Od wyniku diagnostyki, zakresu uszkodzeń, dostępności kompatybilnych części
 
 #### Powiązane realizacje
 
+- [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
 - [Wymiana spalonego modułu diodowego w głowicy lasera – Wrocław](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)
 - [Wymiana modułu diodowego lasera po zalaniu – Poznań](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
 - [Serwis głowicy lasera diodowego – czyszczenie i przywrócenie szczelności](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
@@ -12670,6 +13128,12 @@ Dojazd specjalisty płatny osobno. [+48 790 402 597](tel:+48790402597) · [servi
 
 ### English
 
+- HM-IPL-B3 IPL repair in Wrocław
+
+[HTML](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
+
+### English
+
 - Diode laser diagnostics — from EUR 165
 - Laser diode replacement and calibration — from EUR 220
 - IPL equipment servicing — from EUR 220
@@ -12808,6 +13272,12 @@ Dojazd specjalisty płatny osobno. [+48 790 402 597](tel:+48790402597) · [servi
 
 ### Русский
 
+- Ремонт IPL HM-IPL-B3 во Вроцлаве
+
+[HTML](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
+
+### Русский
+
 
 [HTML](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 
@@ -12932,6 +13402,12 @@ Dojazd specjalisty płatny osobno. [+48 790 402 597](tel:+48790402597) · [servi
 
 
 [HTML](https://lasertechservice.pl/uslugi/cennik/)
+
+### Polski
+
+- Naprawa IPL HM-IPL-B3 we Wrocławiu
+
+[HTML](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
 
 ### Polski
 
@@ -17420,6 +17896,110 @@ Yes, where the equipment and work scope allow on-site servicing. This KIMED serv
 - [HIFU KIMED K1-W1601 servicing — handpiece repair in Görlitz](https://www.youtube.com/embed/6g0db6SSGpM)
 - [HIFU KIMED K1-W1601 maintenance in Görlitz](https://www.youtube.com/embed/AQ36MlSWRb0)
 
+### HM-IPL-B3 IPL repair in Wrocław: cooling system cleaning and flow sensor replacement
+
+HTML source: [HM-IPL-B3 IPL repair in Wrocław: cooling system cleaning and flow sensor replacement](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/), [Русский](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)
+
+> The IPL machine started, emitted several pulses and then stopped working. The repair took place at the Laser Tech Service workshop in Wrocław.
+
+Author: Laser Tech Service
+
+Publication date: 2026-12-16
+
+Case facts: {"country_code": "PL", "service_city": "Wrocław", "service_type": "workshop", "status": "repair", "duration_basis": "unknown", "price_basis": "actual", "model": "HM-IPL-B3", "equipment_type": "IPL", "warranty_status": "confirmed", "warranty_months": 6, "duration_minutes": null, "price_pln": 1500, "price_display": {"pl": "1 500 PLN*", "ru": "1 500 PLN*", "en": "EUR 413*"}, "parts_included": false, "travel_included": false, "duration_display": {"pl": "Nie określono", "ru": "Не указана", "en": "Not documented"}}
+
+HM-IPL-B3 · IPL · Wrocław
+
+The IPL machine started, emitted several pulses and then stopped working. The repair took place at the Laser Tech Service workshop in Wrocław.
+
+![Deposits in hoses](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-deposits.webp)
+
+- Equipment: HM-IPL-B3 · IPL
+
+- Location: Laser Tech Service workshop · Wrocław, Poland
+
+- Repair warranty: 6 months
+
+- Actual repair cost: EUR 413
+
+![Hose interior](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-interior-closeup.webp)
+
+#### Symptoms and diagnostics
+
+Diagnostics revealed substantial contamination inside the hoses. Deposits had reached the pump, flow sensor and radiator. Their appearance suggests possible biological contamination; no laboratory identification was performed.
+
+![Flow sensor](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/flow-sensor.webp)
+
+#### Work performed
+
+The cooling circuit was cleaned and the water flow sensor replaced. The equipment was operational again after the work.
+
+#### Repair result
+
+The cooling circuit was cleaned and the water flow sensor replaced. The equipment was operational again after the work.
+
+#### Why are deposits dangerous?
+
+Deposits can restrict circulation, increase pump load and interfere with sensor readings. A contaminated heat exchanger may dissipate heat less effectively. Protective systems may then interrupt pulse emission.
+
+Replacing coolant alone does not remove deposits attached to hose walls. Replacing a sensor without addressing contamination may leave the cause of a subsequent failure in place.
+
+#### Cost of completed repair
+
+EUR 413
+
+#### Related resources
+
+![Contaminated hoses](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hoses-contamination.webp)
+
+Contaminated hoses
+
+Deposits in hoses
+
+Hose interior
+
+![Cooling components](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/cooling-components.webp)
+
+Cooling components
+
+![Internal connections](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/internal-connections.webp)
+
+Internal connections
+
+![Water level indicator](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/water-level-indicator.webp)
+
+Water level indicator
+
+![HM-IPL-B3 label](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/equipment-label.webp)
+
+HM-IPL-B3 label
+
+![Equipment in workshop](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/equipment-workshop.webp)
+
+Equipment in workshop
+
+Flow sensor
+
+![Cooling hoses](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/cooling-hoses.webp)
+
+Cooling hoses
+
+#### Related materials
+
+- [Biofilm in the cooling circuit](https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/)
+
+- [Comprehensive cooling system cleaning](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
+
+#### Service offerings
+
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
+- [Service pricing](https://lasertechservice.pl/en/pricing/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+
 ### Laser cooling fan replacement and device maintenance — Wrocław
 
 HTML source: [Laser cooling fan replacement and device maintenance — Wrocław](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)
@@ -17515,6 +18095,246 @@ Our diagnostics, cooling repairs and maintenance are described on the [laser and
 
 - [Why is regular laser cooling system cleaning so important? Dust, fan failures and overheating risks](https://lasertechservice.pl/en/blog/laser-cooling-system-cleaning-overheating/)
 - [Scheduled diode laser maintenance – why does it matter and what does it cover?](https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/)
+
+### Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour
+
+HTML source: [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/), [Русский](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
+
+> Urgent diode laser handpiece refurbishment in Białystok, Poland. Broken Peltier power wire repaired and contact cooling restored within one hour.
+
+Publication date: 2026-12-17
+
+Case facts: {"status": "repair", "duration_display": {"pl": "1 godzina", "ru": "1 час", "en": "1 hour"}, "warranty_display": {"pl": "3 miesiące na prace", "ru": "3 месяца на работы", "en": "3 months on labour"}, "price_basis": "estimated", "price_display": {"pl": "od 800 zł", "ru": "от 800 PLN", "en": "from €220*"}, "parts_included": false, "travel_included": false, "brand": null, "model": "Quattro 3D", "equipment_type": "diode laser", "country_code": "PL", "service_city": "Białystok", "service_type": "onsite", "duration_basis": "actual", "duration_minutes": 60, "warranty_status": "confirmed", "warranty_months": 3, "price_pln": 800, "service_date": "2026-12-16"}
+
+Quattro 3D · MNLT · In Shine · Białystok
+
+On 16 December 2026, at approximately 2 p.m., Laser Tech Service received an urgent service request from the In Shine laser hair removal salon in Białystok, Poland.
+
+![Technician beside the diode laser in Białystok](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+- Equipment: Diode laser · Quattro 3D · MNLT
+
+- Location: Białystok · In Shine
+
+- Repair duration: 1 h
+
+- Warranty: 3 months on labour
+
+Technician beside the diode laser in Białystok
+
+#### Urgent service visit from Wrocław to Białystok
+
+A Laser Tech Service technician departed at approximately 2 p.m. and arrived at the customer's premises at around 9 p.m. on the same day.
+
+The repair itself took approximately one hour.
+
+The work was completed on-site without shipping the handpiece to a service centre.
+
+![Power supplies inside the laser](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-power-supplies.webp)
+
+Power supplies inside the laser
+
+#### Handpiece cooling system diagnostics
+
+The initial diagnostic procedure focused on the power supplies and electrical circuit responsible for powering the thermoelectric Peltier cooling module.
+
+The cooling element was not receiving electrical power.
+
+However, this did not automatically indicate a defective power supply or Peltier module.
+
+Further diagnostics identified an electrical discontinuity inside the handpiece.
+
+![Internal handpiece module](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-handpiece-module.webp)
+
+Internal handpiece module
+
+#### Root cause
+
+After opening the handpiece housing, the technician located a physically broken wire supplying power to the contact cooling system.
+
+The interrupted electrical connection prevented the Peltier module from operating.
+
+Complete handpiece replacement was not required.
+
+#### Refurbishment work performed
+
+- Power supply diagnostics.
+
+- Peltier power circuit inspection.
+
+- Handpiece housing disassembly.
+
+- Identification of damaged internal wiring.
+
+- Restoration of the electrical connection.
+
+- Handpiece reassembly.
+
+- Restoration of contact cooling.
+
+#### Repair outcome
+
+The handpiece cooling system was restored at the customer's premises.
+
+The direct repair time was approximately one hour.
+
+No replacement of the power supply, Peltier module or complete handpiece was required.
+
+The completed work is covered by the applicable Laser Tech Service warranty policy.
+
+#### Refurbishment and travel costs
+
+The estimated handpiece refurbishment price under the selected service tariff starts at PLN 800.
+
+Based on an estimated round-trip distance of 1,100 kilometres and a travel rate of PLN 1.40 per kilometre, the estimated travel cost is PLN 1,540.
+
+The total estimated service cost starts at PLN 2,340.
+
+Actual travel costs depend on the route and applicable service tariffs.
+
+These figures are tariff-based estimates, not confirmation of the final invoiced amount.
+
+#### Why did the customer choose urgent on-site service?
+
+During the holiday season, the consequences of laser equipment failure extend beyond the repair price.
+
+A salon may need to contact customers, reschedule appointments and find available time in an already fully booked calendar.
+
+Customers also have work commitments and holiday preparations. Not everyone can accept a replacement appointment.
+
+Salon staff may need to work late into the evening to accommodate postponed treatments.
+
+On-site repair reduced these operational risks.
+
+#### Potential cost of four days of downtime
+
+At an average treatment price of PLN 300 and four appointments per day, potential revenue at risk during four days of downtime would amount to PLN 4,800.
+
+With five appointments per day, this figure would increase to PLN 6,000.
+
+These figures represent potential revenue at risk, not confirmed financial losses or lost net profit.
+
+#### Repair photographs
+
+Technician beside the diode laser in Białystok
+
+![Front view of the diode laser](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-front-view.webp)
+
+Front view of the diode laser
+
+![Rear equipment nameplate](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-rear-nameplate.webp)
+
+Rear equipment nameplate
+
+Power supplies inside the laser
+
+![Internal connection inspection](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-internal-wiring-inspection.webp)
+
+Internal connection inspection
+
+![Wiring diagnostics](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-wiring-diagnostics.webp)
+
+Wiring diagnostics
+
+![Opened laser handpiece](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-opened-handpiece.webp)
+
+Opened laser handpiece
+
+Internal handpiece module
+
+![Side view of the laser](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-laser-side-view.webp)
+
+Side view of the laser
+
+![Restoration of the wire connection](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-wire-soldering.webp)
+
+Restoration of the wire connection
+
+![Wiring inside the handpiece](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-handpiece-wiring.webp)
+
+Wiring inside the handpiece
+
+![Powered-on laser control panel](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-control-panel-ready.webp)
+
+Powered-on laser control panel
+
+#### Scenario comparison
+
+4 clients per day5 clients per dayDaily turnover1 200 PLN1 500 PLNDowntime44Revenue at risk4 800 PLN6 000 PLNAppointments at risk1620Additional hours1215Refurbishment fromfrom 800 PLNfrom 800 PLNEstimated travel1 540 PLN1 540 PLNEstimated totalfrom 2 340 PLNfrom 2 340 PLN
+
+This is revenue at risk, not a confirmed loss. Refurbishment is payable in either logistics scenario.
+
+#### Related resources
+
+- [Diode Laser Handpiece Not Cooling? How One Broken Wire Can Shut Down a Salon](https://lasertechservice.pl/en/blog/laser-handpiece-wiring-failure-downtime-cost/)
+
+- [Handpiece repair](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+
+- [Cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
+
+- [Pricing](https://lasertechservice.pl/en/pricing/)
+
+- [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
+
+- [Handpiece repair costs](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
+#### Frequently asked questions
+
+##### How long did the handpiece refurbishment take?
+
+Approximately one hour of direct repair work. Travel time is separate.
+
+##### Why did the handpiece stop cooling?
+
+A broken electrical wire interrupted the power supply to the Peltier cooling module.
+
+##### Was complete handpiece replacement necessary?
+
+No. Restoring the damaged electrical connection resolved the problem.
+
+##### How much does diode laser handpiece refurbishment cost?
+
+The price depends on the diagnosed fault. This case uses a tariff-based refurbishment estimate starting at PLN 800, excluding travel.
+
+##### Do you provide urgent laser repairs in Białystok?
+
+Yes. Urgent service availability is arranged individually.
+
+##### Can laser treatments continue without contact cooling?
+
+Treatments should not continue when the contact cooling system is malfunctioning.
+
+##### Why can on-site repair be preferable to shipping a handpiece?
+
+It may reduce equipment downtime, appointment disruption and transportation-related risks.
+
+#### Confirmed repair facts
+
+**Repair location:** Białystok
+
+**Fault:** Broken wire supplying power to the Peltier module inside the handpiece.
+
+**Work performed:** Power supply and Peltier circuit diagnostics, handpiece disassembly and restoration of the electrical connection.
+
+**Result:** Contact cooling of the handpiece restored in one hour.
+
+#### Service offerings
+
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
+- [Service pricing](https://lasertechservice.pl/en/pricing/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+- [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
+- [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
+
+#### Related articles
+
+- [Diode Laser Handpiece Not Cooling? How One Broken Wire Can Shut Down a Salon](https://lasertechservice.pl/en/blog/laser-handpiece-wiring-failure-downtime-cost/)
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
 
 ### Lumenis LightSheer DESIRE Cooling System Repair – Tubing Replacement and Coolant Circulation Restoration
 
@@ -20462,6 +21282,115 @@ Więcej informacji na temat opłacalności napraw starszych urządzeń przedstaw
 - [Naprawiać stare urządzenie kosmetyczne czy kupić nowe?](https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/)
 - [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
 
+### Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu
+
+Źródło HTML: [Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/), [English](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)
+
+> Urządzenie IPL uruchamiało się, wykonywało kilka impulsów, a następnie przestawało działać. Naprawę wykonano w centrum Laser Tech Service we Wrocławiu.
+
+Autor: Laser Tech Service
+
+Data publikacji: 2026-12-16
+
+Dane realizacji: {"country_code": "PL", "service_city": "Wrocław", "service_type": "workshop", "status": "repair", "duration_basis": "unknown", "price_basis": "actual", "model": "HM-IPL-B3", "equipment_type": "IPL", "warranty_status": "confirmed", "warranty_months": 6, "duration_minutes": null, "price_pln": 1500, "price_display": {"pl": "1 500 PLN*", "ru": "1 500 PLN*", "en": "EUR 413*"}, "parts_included": false, "travel_included": false, "duration_display": {"pl": "Nie określono", "ru": "Не указана", "en": "Not documented"}}
+
+HM-IPL-B3 · IPL · Wrocław
+
+Urządzenie IPL uruchamiało się, wykonywało kilka impulsów, a następnie przestawało działać. Naprawę wykonano w centrum Laser Tech Service we Wrocławiu.
+
+![Osady w przewodach](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-deposits.webp)
+
+- Urządzenie: HM-IPL-B3 · IPL
+
+- Miejsce: Centrum serwisowe Laser Tech Service · Wrocław, Polska
+
+- Gwarancja na naprawę: 6 miesięcy
+
+- Koszt wykonanej naprawy: 1 500 zł
+
+![Wnętrze przewodu](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-interior-closeup.webp)
+
+#### Objawy i diagnostyka
+
+Podczas diagnostyki stwierdzono silne zabrudzenie wnętrza przewodów. Zanieczyszczenia dotarły do pompy, czujnika przepływu i chłodnicy. Wygląd osadów wskazuje na możliwe zanieczyszczenie biologiczne; nie wykonano identyfikacji laboratoryjnej.
+
+![Czujnik przepływu](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/flow-sensor.webp)
+
+#### Wykonane prace
+
+Oczyszczono układ chłodzenia i wymieniono czujnik przepływu wody. Po zakończeniu prac urządzenie odzyskało sprawność.
+
+#### Rezultat naprawy
+
+Oczyszczono układ chłodzenia i wymieniono czujnik przepływu wody. Po zakończeniu prac urządzenie odzyskało sprawność.
+
+#### Dlaczego osady są niebezpieczne?
+
+Osady w przewodach mogą ograniczać przepływ, obciążać pompę i zakłócać odczyt czujnika. Zabrudzony wymiennik może gorzej odprowadzać ciepło. Zabezpieczenia urządzenia mogą wtedy zatrzymać emisję impulsów.
+
+Sama wymiana płynu nie usuwa osadów przytwierdzonych do ścian przewodów. Wymiana czujnika bez usunięcia zanieczyszczeń może pozostawić przyczynę kolejnej awarii.
+
+#### Koszt wykonanej naprawy
+
+1 500 zł
+
+#### Powiązane materiały
+
+- [Biofilm w układzie chłodzenia urządzeń kosmetycznych](https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/)
+
+- [Kompleksowe czyszczenie układu chłodzenia wodnego](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
+
+#### Galeria zdjęć naprawy
+
+![Przewody zanieczyszczone osadem](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hoses-contamination.webp)
+
+Przewody zanieczyszczone osadem
+
+Osady w przewodach
+
+Wnętrze przewodu
+
+![Elementy układu chłodzenia](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/cooling-components.webp)
+
+Elementy układu chłodzenia
+
+![Połączenia wewnętrzne](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/internal-connections.webp)
+
+Połączenia wewnętrzne
+
+![Wskaźnik poziomu wody](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/water-level-indicator.webp)
+
+Wskaźnik poziomu wody
+
+![Tabliczka urządzenia](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/equipment-label.webp)
+
+Tabliczka urządzenia
+
+![Urządzenie w serwisie](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/equipment-workshop.webp)
+
+Urządzenie w serwisie
+
+Czujnik przepływu
+
+![Przewody układu chłodzenia](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/cooling-hoses.webp)
+
+Przewody układu chłodzenia
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
+- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Kompleksowe czyszczenie układu chłodzenia wodnego](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
+
+#### Powiązane artykuły
+
+- [Biofilm i osady w układzie chłodzenia urządzeń kosmetologicznych](https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/)
+
 ### Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza
 
 Źródło HTML: [Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
@@ -22994,6 +23923,246 @@ Laser Tech Service wykonuje serwis laserów, regenerację laserów oraz naprawę
 #### Powiązane artykuły
 
 - [Dlaczego warto regularnie wymieniać filtr wody w laserze diodowym?](https://lasertechservice.pl/blog/filtr-wody-laser-diodowy-kiedy-wymieniac/)
+
+### Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę
+
+Źródło HTML: [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/), [English](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
+
+> Pilna regeneracja głowicy lasera diodowego w Białymstoku. Naprawa przewodu zasilającego moduł Peltiera i przywrócenie chłodzenia w ciągu jednej godziny.
+
+Data publikacji: 2026-12-17
+
+Dane realizacji: {"status": "repair", "duration_display": {"pl": "1 godzina", "ru": "1 час", "en": "1 hour"}, "warranty_display": {"pl": "3 miesiące na prace", "ru": "3 месяца на работы", "en": "3 months on labour"}, "price_basis": "estimated", "price_display": {"pl": "od 800 zł", "ru": "от 800 PLN", "en": "from €220*"}, "parts_included": false, "travel_included": false, "brand": null, "model": "Quattro 3D", "equipment_type": "diode laser", "country_code": "PL", "service_city": "Białystok", "service_type": "onsite", "duration_basis": "actual", "duration_minutes": 60, "warranty_status": "confirmed", "warranty_months": 3, "price_pln": 800, "service_date": "2026-12-16"}
+
+Quattro 3D · MNLT · In Shine · Białystok
+
+16 grudnia 2026 roku około godziny 14:00 otrzymaliśmy pilne zgłoszenie od salonu In Shine w Białymstoku.
+
+![Serwisant przy laserze diodowym w Białymstoku](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+- Urządzenie: Laser diodowy · Quattro 3D · MNLT
+
+- Miejsce: Białystok · In Shine
+
+- Czas naprawy: 1 h
+
+- Gwarancja: 3 miesiące na prace
+
+Serwisant przy laserze diodowym w Białymstoku
+
+#### Pilny wyjazd serwisowy z Wrocławia do Białegostoku
+
+Serwisant Laser Tech Service wyruszył około godziny 14:00. Około godziny 21:00 tego samego dnia rozpoczął diagnostykę urządzenia bezpośrednio w salonie.
+
+Naprawa została zakończona po około jednej godzinie pracy.
+
+Dzięki interwencji na miejscu nie było konieczności demontażu głowicy w celu wysłania jej do centrum serwisowego ani oczekiwania na przesyłkę zwrotną.
+
+![Zasilacze wewnątrz lasera](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-power-supplies.webp)
+
+Zasilacze wewnątrz lasera
+
+#### Diagnostyka zasilania układu chłodzenia głowicy
+
+Pierwszym etapem była diagnostyka zasilaczy urządzenia oraz obwodu odpowiedzialnego za dostarczanie energii do modułu termoelektrycznego Peltiera.
+
+Stwierdzono brak zasilania elementu chłodzącego.
+
+Nie oznaczało to jednak automatycznie uszkodzenia zasilacza ani konieczności wymiany modułu Peltiera.
+
+Dalsza diagnostyka wykazała przerwę w obwodzie elektrycznym wewnątrz głowicy laserowej.
+
+![Wewnętrzny moduł głowicy](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-handpiece-module.webp)
+
+Wewnętrzny moduł głowicy
+
+#### Przyczyna awarii
+
+Po demontażu obudowy głowicy zlokalizowano fizycznie przerwany przewód odpowiedzialny za zasilanie układu chłodzenia kontaktowego.
+
+Uszkodzenie uniemożliwiało dostarczanie energii elektrycznej do modułu Peltiera.
+
+Przyczyną problemu nie była konieczność wymiany całej głowicy, lecz uszkodzenie jej wewnętrznego połączenia elektrycznego.
+
+#### Zakres regeneracji głowicy
+
+- Diagnostyka zasilaczy.
+
+- Diagnostyka obwodu zasilania modułu Peltiera.
+
+- Demontaż obudowy głowicy.
+
+- Lokalizacja uszkodzonego przewodu.
+
+- Przywrócenie połączenia elektrycznego.
+
+- Ponowny montaż głowicy.
+
+- Przywrócenie działania układu chłodzenia.
+
+#### Rezultat
+
+Układ chłodzenia głowicy został przywrócony do działania podczas jednej wizyty serwisowej.
+
+Czas bezpośredniej naprawy wyniósł około jednej godziny.
+
+Nie było konieczności wymiany modułu Peltiera, zasilacza ani całej głowicy.
+
+Na wykonane prace obowiązuje gwarancja zgodna z aktualną polityką Laser Tech Service.
+
+#### Koszt regeneracji i dojazdu
+
+Koszt regeneracji głowicy według aktualnego cennika wynosi od 800 zł.
+
+Szacunkowy koszt dojazdu z Wrocławia do Białegostoku i powrotu, przy założeniu 1100 km oraz stawce 1,40 zł/km, wynosi 1540 zł.
+
+Łączna szacunkowa wartość usługi wynosi od 2340 zł.
+
+Ostateczne koszty dojazdu zależą od rzeczywistej trasy i aktualnego cennika.
+
+Podane kwoty stanowią kalkulację według cennika, a nie potwierdzenie wartości wystawionej faktury.
+
+#### Dlaczego klient zdecydował się na pilny wyjazd?
+
+W okresie przedświątecznym koszt awarii urządzenia nie ogranicza się do ceny naprawy.
+
+Salon musi uwzględnić również możliwość odwołania wizyt, konieczność kontaktowania się z klientami oraz znalezienia nowych terminów w już wypełnionym harmonogramie.
+
+Przeniesienie nawet kilku zabiegów może oznaczać konieczność wydłużenia godzin pracy personelu do późnego wieczora.
+
+Klienci również pracują i przygotowują się do świąt. Nie każdy będzie mógł zaakceptować nowy termin.
+
+Pilna naprawa na miejscu pozwoliła ograniczyć te ryzyka.
+
+#### Ile kosztowałby czterodniowy przestój?
+
+Przy średniej wartości zabiegu 300 zł oraz czterech klientach dziennie potencjalny przychód zagrożony czterodniowym przestojem wynosi 4800 zł.
+
+Przy pięciu klientach dziennie kwota ta wzrasta do 6000 zł.
+
+Są to wartości szacunkowe. Nie oznaczają potwierdzonych strat ani utraconego zysku netto.
+
+#### Zdjęcia z naprawy
+
+Serwisant przy laserze diodowym w Białymstoku
+
+![Widok lasera diodowego](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-front-view.webp)
+
+Widok lasera diodowego
+
+![Tylna tabliczka znamionowa urządzenia](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-rear-nameplate.webp)
+
+Tylna tabliczka znamionowa urządzenia
+
+Zasilacze wewnątrz lasera
+
+![Kontrola wewnętrznych połączeń](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-internal-wiring-inspection.webp)
+
+Kontrola wewnętrznych połączeń
+
+![Diagnostyka przewodów](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-wiring-diagnostics.webp)
+
+Diagnostyka przewodów
+
+![Otwarta głowica lasera](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-opened-handpiece.webp)
+
+Otwarta głowica lasera
+
+Wewnętrzny moduł głowicy
+
+![Boczny widok lasera](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-laser-side-view.webp)
+
+Boczny widok lasera
+
+![Przywracanie połączenia przewodu](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-wire-soldering.webp)
+
+Przywracanie połączenia przewodu
+
+![Przewody wewnątrz głowicy](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-handpiece-wiring.webp)
+
+Przewody wewnątrz głowicy
+
+![Włączony panel sterowania lasera](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-control-panel-ready.webp)
+
+Włączony panel sterowania lasera
+
+#### Porównanie scenariuszy
+
+4 klientów dziennie5 klientów dziennieDzienny obrót1 200 PLN1 500 PLNPrzestój44Obrót pod ryzykiem4 800 PLN6 000 PLNWizyty pod ryzykiem1620Dodatkowe godziny1215Regeneracja odod 800 PLNod 800 PLNSzacunkowy dojazd1 540 PLN1 540 PLNSzacunkowa sumaod 2 340 PLNod 2 340 PLN
+
+To przykład obrotu pod ryzykiem, a nie potwierdzona strata. Regeneracja jest kosztem w obu wariantach logistycznych.
+
+#### Powiązane materiały
+
+- [Głowica lasera diodowego nie chłodzi? Jak jeden uszkodzony przewód może zatrzymać pracę salonu](https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/)
+
+- [Regeneracja głowic](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+
+- [Naprawa układów chłodzenia](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
+
+- [Cennik](https://lasertechservice.pl/uslugi/cennik/)
+
+- [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
+
+- [Koszt naprawy głowicy](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
+#### Najczęściej zadawane pytania
+
+##### Ile trwała regeneracja głowicy lasera w Białymstoku?
+
+Bezpośrednia naprawa trwała około jednej godziny. Czas dojazdu rozliczany jest oddzielnie.
+
+##### Dlaczego głowica lasera nie chłodziła?
+
+Przyczyną był przerwany przewód zasilający moduł Peltiera.
+
+##### Czy konieczna była wymiana głowicy?
+
+Nie. Przywrócenie połączenia elektrycznego umożliwiło przywrócenie działania chłodzenia.
+
+##### Ile kosztuje regeneracja głowicy lasera diodowego?
+
+Cena zależy od zakresu uszkodzenia. W tym przypadku zastosowano kalkulację opartą na stawce od 800 zł za regenerację, z oddzielnym kosztem dojazdu.
+
+##### Czy wykonujecie pilne naprawy laserów w Białymstoku?
+
+Tak. Możliwość pilnego wyjazdu ustalana jest indywidualnie.
+
+##### Czy można wykonywać zabiegi bez sprawnego chłodzenia głowicy?
+
+Nie należy kontynuować zabiegów przy niesprawnym układzie chłodzenia kontaktowego.
+
+##### Czy naprawa z dojazdem może być korzystniejsza niż wysyłka głowicy?
+
+Tak, szczególnie przy pełnym harmonogramie salonu, wysokiej wartości zaplanowanych zabiegów oraz ryzyku opóźnień transportowych.
+
+#### Potwierdzone fakty naprawy
+
+**Miejsce prac:** Białystok
+
+**Usterka:** Przerwany przewód zasilający moduł Peltiera w głowicy lasera.
+
+**Wykonane prace:** Diagnostyka zasilania i obwodu modułu Peltiera, demontaż głowicy oraz przywrócenie połączenia elektrycznego.
+
+**Wynik:** Przywrócono chłodzenie kontaktowe głowicy w ciągu jednej godziny.
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
+- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+- [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
+- [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
+
+#### Powiązane artykuły
+
+- [Głowica lasera diodowego nie chłodzi? Jak jeden uszkodzony przewód może zatrzymać pracę salonu](https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/)
+- [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
 
 ### Serwis Cavi Shape Advanced – naprawa RF, podczerwieni i ultradźwięków
 
@@ -27590,6 +28759,246 @@ Pharaon 1470 · LSO Medical · Denica · Wrocław
 
 - [Вода в лазере для эпиляции: почему её необходимо менять и вовремя проводить обслуживание?](https://lasertechservice.pl/ru/blog/zamena-vody-v-lazere-dlya-epilyacii/)
 
+### Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час
+
+Источник HTML: [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/), [English](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
+
+> Срочная регенерация манипулы диодного лазера в Белостоке. Устранение обрыва провода питания элемента Пельтье и восстановление охлаждения за один час.
+
+Дата публикации: 2026-12-17
+
+Данные реализации: {"status": "repair", "duration_display": {"pl": "1 godzina", "ru": "1 час", "en": "1 hour"}, "warranty_display": {"pl": "3 miesiące na prace", "ru": "3 месяца на работы", "en": "3 months on labour"}, "price_basis": "estimated", "price_display": {"pl": "od 800 zł", "ru": "от 800 PLN", "en": "from €220*"}, "parts_included": false, "travel_included": false, "brand": null, "model": "Quattro 3D", "equipment_type": "diode laser", "country_code": "PL", "service_city": "Białystok", "service_type": "onsite", "duration_basis": "actual", "duration_minutes": 60, "warranty_status": "confirmed", "warranty_months": 3, "price_pln": 800, "service_date": "2026-12-16"}
+
+Quattro 3D · MNLT · In Shine · Białystok
+
+16 декабря 2026 года около 14:00 в Laser Tech Service поступило срочное обращение от салона In Shine в Белостоке.
+
+![Специалист у диодного лазера в Белостоке](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+- Аппарат: Диодный лазер · Quattro 3D · MNLT
+
+- Место: Białystok · In Shine
+
+- Время ремонта: 1 h
+
+- Гарантия: 3 месяца на работы
+
+Специалист у диодного лазера в Белостоке
+
+#### Срочный выезд из Вроцлава в Белосток
+
+Мастер Laser Tech Service выехал около 14:00 и прибыл к клиенту около 21:00 того же дня.
+
+Непосредственный ремонт занял около одного часа.
+
+Работы были завершены на месте, без необходимости отправки манипулы в сервисный центр.
+
+![Блоки питания внутри лазера](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-power-supplies.webp)
+
+Блоки питания внутри лазера
+
+#### Диагностика системы охлаждения
+
+На первом этапе были проверены блоки питания и электрическая цепь, обеспечивающая питание термоэлектрического элемента Пельтье.
+
+Было установлено отсутствие питания на охлаждающем элементе.
+
+Однако это не означало, что необходимо заменить блок питания или сам элемент Пельтье.
+
+Дальнейшая диагностика выявила обрыв электрической цепи внутри манипулы.
+
+![Внутренний модуль манипулы](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-handpiece-module.webp)
+
+Внутренний модуль манипулы
+
+#### Причина неисправности
+
+После разборки манипулы был обнаружен физически повреждённый провод, отвечающий за питание системы контактного охлаждения.
+
+Из-за обрыва питание не поступало на элемент Пельтье.
+
+Для восстановления работоспособности не потребовалась замена всей манипулы.
+
+#### Выполненные работы
+
+- Диагностика блоков питания.
+
+- Проверка цепи питания элемента Пельтье.
+
+- Разборка манипулы.
+
+- Локализация повреждённого провода.
+
+- Восстановление электрического соединения.
+
+- Сборка манипулы.
+
+- Восстановление работы системы охлаждения.
+
+#### Результат регенерации
+
+Работоспособность системы охлаждения восстановлена непосредственно у клиента.
+
+Продолжительность ремонта составила около одного часа.
+
+Замена блока питания, элемента Пельтье или всей манипулы не потребовалась.
+
+На выполненные работы распространяется действующая гарантийная политика Laser Tech Service.
+
+#### Стоимость регенерации и выезда
+
+Расчётная стоимость регенерации манипулы по выбранному тарифу начинается от 800 PLN.
+
+При ориентировочном расстоянии 1100 км в обе стороны и ставке 1,40 PLN/км расчётная стоимость выезда составляет 1540 PLN.
+
+Общая расчётная стоимость услуги начинается от 2340 PLN.
+
+Фактическая стоимость выезда зависит от маршрута и действующего прайс-листа.
+
+Указанные суммы являются расчётом по тарифам, а не подтверждённой стоимостью оплаченного счёта.
+
+#### Почему клиент выбрал срочный выезд?
+
+Перед праздниками последствия поломки лазера не ограничиваются стоимостью ремонта.
+
+Салону пришлось бы связываться с клиентами, переносить записи и искать свободное время в уже заполненном графике.
+
+Не каждый клиент сможет изменить свои планы. Многие работают, готовятся к праздникам и имеют ограниченное количество свободного времени.
+
+Для мастеров салона перенос процедур может означать сверхурочную работу до позднего вечера.
+
+Ремонт непосредственно у клиента позволил сократить эти риски.
+
+#### Потенциальная стоимость четырёхдневного простоя
+
+При средней стоимости процедуры 300 PLN и четырёх клиентах в день потенциальная выручка под риском за четыре дня составляет 4800 PLN.
+
+При пяти клиентах в день эта сумма достигает 6000 PLN.
+
+Это расчёт потенциальной выручки под риском, а не подтверждённые финансовые потери или чистая прибыль.
+
+#### Фотографии ремонта
+
+Специалист у диодного лазера в Белостоке
+
+![Общий вид диодного лазера](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-front-view.webp)
+
+Общий вид диодного лазера
+
+![Задняя маркировочная табличка аппарата](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-rear-nameplate.webp)
+
+Задняя маркировочная табличка аппарата
+
+Блоки питания внутри лазера
+
+![Проверка внутренних соединений](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-internal-wiring-inspection.webp)
+
+Проверка внутренних соединений
+
+![Диагностика проводки](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-wiring-diagnostics.webp)
+
+Диагностика проводки
+
+![Открытая манипула лазера](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-opened-handpiece.webp)
+
+Открытая манипула лазера
+
+Внутренний модуль манипулы
+
+![Боковой вид лазера](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-laser-side-view.webp)
+
+Боковой вид лазера
+
+![Восстановление соединения провода](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-wire-soldering.webp)
+
+Восстановление соединения провода
+
+![Проводка внутри манипулы](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-handpiece-wiring.webp)
+
+Проводка внутри манипулы
+
+![Включённая панель управления лазера](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-control-panel-ready.webp)
+
+Включённая панель управления лазера
+
+#### Сравнение сценариев
+
+4 клиента в день5 клиентов в деньДневная выручка1 200 PLN1 500 PLNПростой44Выручка под риском4 800 PLN6 000 PLNЗаписей под риском1620Дополнительные часы1215Регенерация отот 800 PLNот 800 PLNРасчётный выезд1 540 PLN1 540 PLNРасчётная суммаот 2 340 PLNот 2 340 PLN
+
+Это пример выручки под риском, а не подтверждённые убытки. Регенерация оплачивается при обоих способах доставки.
+
+#### Связанные материалы
+
+- [Манипула диодного лазера не охлаждается: как один повреждённый провод может остановить работу салона](https://lasertechservice.pl/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/)
+
+- [Регенерация манипул](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+
+- [Ремонт систем охлаждения](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
+
+- [Прайс-лист](https://lasertechservice.pl/ru/uslugi/cennik/)
+
+- [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
+
+- [Стоимость ремонта манипулы](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
+#### Частые вопросы
+
+##### Сколько времени заняла регенерация манипулы?
+
+Около одного часа непосредственно на месте. Время дороги учитывается отдельно.
+
+##### Почему манипула перестала охлаждаться?
+
+Причиной стал обрыв провода питания элемента Пельтье.
+
+##### Потребовалась ли замена манипулы?
+
+Нет. Работоспособность восстановлена ремонтом электрического соединения.
+
+##### Сколько стоит регенерация манипулы?
+
+Стоимость зависит от характера неисправности. В данном случае расчёт основан на тарифе от 800 PLN за регенерацию с отдельной оплатой выезда.
+
+##### Можно ли заказать срочный ремонт в Белостоке?
+
+Да. Возможность срочного выезда согласовывается индивидуально.
+
+##### Можно ли продолжать процедуры без охлаждения?
+
+Продолжать использование аппарата при неисправном контактном охлаждении не следует.
+
+##### Почему выездной ремонт может быть выгоднее пересылки?
+
+Он может сократить время простоя, количество переносимых записей и риски, связанные с транспортировкой оборудования.
+
+#### Подтверждённые факты ремонта
+
+**Место ремонта:** Белосток
+
+**Неисправность:** Обрыв провода питания элемента Пельтье внутри манипулы.
+
+**Выполненные работы:** Диагностика питания и цепи элемента Пельтье, разборка манипулы и восстановление электрического соединения.
+
+**Результат:** Контактное охлаждение манипулы восстановлено за один час.
+
+#### Услуги сервиса
+
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+- [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
+- [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
+
+#### Связанные статьи
+
+- [Манипула диодного лазера не охлаждается: как один повреждённый провод может остановить работу салона](https://lasertechservice.pl/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/)
+- [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
 ### Ремонт автоклава NBio B Class во Вроцлаве: ошибка № 8 и удаление накипи
 
 Источник HTML: [Ремонт автоклава NBio B Class во Вроцлаве: ошибка № 8 и удаление накипи](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)
@@ -28150,6 +29559,115 @@ E-Light 10 · HW-IPL-B3 · IPL + RF · Wrocław
 
 - [Ремонтировать старый косметологический аппарат или купить новый?](https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/)
 - [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
+### Ремонт IPL HM-IPL-B3 во Вроцлаве: очистка охлаждения и замена датчика потока
+
+Источник HTML: [Ремонт IPL HM-IPL-B3 во Вроцлаве: очистка охлаждения и замена датчика потока](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/), [English](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)
+
+> IPL-аппарат запускался, выполнял несколько импульсов и прекращал работу. Ремонт выполнен в сервисном центре Laser Tech Service во Вроцлаве.
+
+Автор: Laser Tech Service
+
+Дата публикации: 2026-12-16
+
+Данные реализации: {"country_code": "PL", "service_city": "Wrocław", "service_type": "workshop", "status": "repair", "duration_basis": "unknown", "price_basis": "actual", "model": "HM-IPL-B3", "equipment_type": "IPL", "warranty_status": "confirmed", "warranty_months": 6, "duration_minutes": null, "price_pln": 1500, "price_display": {"pl": "1 500 PLN*", "ru": "1 500 PLN*", "en": "EUR 413*"}, "parts_included": false, "travel_included": false, "duration_display": {"pl": "Nie określono", "ru": "Не указана", "en": "Not documented"}}
+
+HM-IPL-B3 · IPL · Wrocław
+
+IPL-аппарат запускался, выполнял несколько импульсов и прекращал работу. Ремонт выполнен в сервисном центре Laser Tech Service во Вроцлаве.
+
+![Отложения в шлангах](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-deposits.webp)
+
+- Аппарат: HM-IPL-B3 · IPL
+
+- Место: Сервисный центр Laser Tech Service · Вроцлав, Польша
+
+- Гарантия на ремонт: 6 месяцев
+
+- Стоимость выполненного ремонта: 1 500 PLN
+
+![Внутренняя поверхность шланга](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-interior-closeup.webp)
+
+#### Симптомы и диагностика
+
+При диагностике обнаружено сильное загрязнение внутри шлангов. Загрязнения попали в помпу, датчик потока и радиатор. Внешний вид отложений указывает на возможное биологическое загрязнение; лабораторная идентификация не проводилась.
+
+![Датчик потока](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/flow-sensor.webp)
+
+#### Выполненные работы
+
+Система охлаждения очищена, датчик потока воды заменён. После завершения работ аппарат восстановил работоспособность.
+
+#### Результат ремонта
+
+Система охлаждения очищена, датчик потока воды заменён. После завершения работ аппарат восстановил работоспособность.
+
+#### Чем опасны отложения?
+
+Отложения могут ограничивать циркуляцию, увеличивать нагрузку на помпу и нарушать показания датчика. Загрязнённый теплообменник может хуже отводить тепло. Защита аппарата при этом может остановить генерацию импульсов.
+
+Обычная замена жидкости не удаляет отложения, закрепившиеся на стенках шлангов. Замена датчика без очистки контура может оставить причину повторной неисправности.
+
+#### Стоимость выполненного ремонта
+
+1 500 zł
+
+#### Связанные материалы
+
+- [Биоплёнка в системе охлаждения косметологического оборудования](https://lasertechservice.pl/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/)
+
+- [Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
+
+#### Фотографии ремонта
+
+![Загрязнённые отложениями шланги](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hoses-contamination.webp)
+
+Загрязнённые отложениями шланги
+
+Отложения в шлангах
+
+Внутренняя поверхность шланга
+
+![Элементы системы охлаждения](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/cooling-components.webp)
+
+Элементы системы охлаждения
+
+![Внутренние соединения](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/internal-connections.webp)
+
+Внутренние соединения
+
+![Индикатор уровня воды](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/water-level-indicator.webp)
+
+Индикатор уровня воды
+
+![Маркировочная табличка аппарата](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/equipment-label.webp)
+
+Маркировочная табличка аппарата
+
+![Аппарат в сервисном центре](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/equipment-workshop.webp)
+
+Аппарат в сервисном центре
+
+Датчик потока
+
+![Шланги системы охлаждения](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/cooling-hoses.webp)
+
+Шланги системы охлаждения
+
+#### Услуги сервиса
+
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
+
+#### Связанные статьи
+
+- [Биоплёнка и отложения в системе охлаждения косметологического оборудования](https://lasertechservice.pl/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/)
 
 ### Ремонт диодного лазера Adonyss FG2000B в Бельско-Бяле
 
@@ -32218,6 +33736,93 @@ Katalog ARAGON PLUS służy identyfikacji modelu; jego aktualnych parametrów ni
 
 - [Jaka woda do lasera diodowego? Woda destylowana, dejonizowana i przewodność elektryczna](https://lasertechservice.pl/blog/jaka-woda-do-lasera-diodowego/)
 - [Filtr układu chłodzenia lasera diodowego. Dlaczego jego regularna wymiana jest tak ważna?](https://lasertechservice.pl/blog/filtr-chlodzenia-lasera-diodowego/)
+
+### Biofilm i osady w układzie chłodzenia urządzeń kosmetologicznych
+
+Źródło HTML: [Biofilm i osady w układzie chłodzenia urządzeń kosmetologicznych](https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/), [English](https://lasertechservice.pl/en/blog/biofilm-in-cooling-systems/)
+
+> Osady w przewodach mogą ograniczać przepływ, obciążać pompę i zakłócać odczyt czujnika. Zabrudzony wymiennik może gorzej odprowadzać ciepło. Zabezpieczenia urządzenia mogą wtedy zatrzymać emisję impulsów.
+
+Autor: Dmitry Zaytsev
+
+Data publikacji: 2026-12-16
+
+Osady w przewodach mogą ograniczać przepływ, obciążać pompę i zakłócać odczyt czujnika. Zabrudzony wymiennik może gorzej odprowadzać ciepło. Zabezpieczenia urządzenia mogą wtedy zatrzymać emisję impulsów.
+
+#### Dlaczego osady są niebezpieczne?
+
+Osady w przewodach mogą ograniczać przepływ, obciążać pompę i zakłócać odczyt czujnika. Zabrudzony wymiennik może gorzej odprowadzać ciepło. Zabezpieczenia urządzenia mogą wtedy zatrzymać emisję impulsów.
+
+![Wnętrze przewodu](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-interior-closeup.webp)
+
+Wnętrze przewodu
+
+#### Dlaczego wymiana płynu nie wystarcza?
+
+Sama wymiana płynu nie usuwa osadów przytwierdzonych do ścian przewodów. Wymiana czujnika bez usunięcia zanieczyszczeń może pozostawić przyczynę kolejnej awarii.
+
+#### Objawy i diagnostyka
+
+Urządzenie IPL uruchamiało się, wykonywało kilka impulsów, a następnie przestawało działać. Naprawę wykonano w centrum Laser Tech Service we Wrocławiu.
+
+Podczas diagnostyki stwierdzono silne zabrudzenie wnętrza przewodów. Zanieczyszczenia dotarły do pompy, czujnika przepływu i chłodnicy. Wygląd osadów wskazuje na możliwe zanieczyszczenie biologiczne; nie wykonano identyfikacji laboratoryjnej.
+
+Oczyszczono układ chłodzenia i wymieniono czujnik przepływu wody. Po zakończeniu prac urządzenie odzyskało sprawność.
+
+#### Jakie urządzenia obsługujemy?
+
+Usługa jest przeznaczona dla urządzeń z obiegiem cieczy: laserów, IPL, RF, kriolipolizy oraz urządzeń do masażu, jeśli mają taki układ. Zakres zależy od konstrukcji i stanu podzespołów.
+
+#### Zakres prac serwisowych
+
+Ocena obiegu; czyszczenie przewodów, zbiornika, pompy, czujnika i wymiennika w zakresie dostępnym dla danego modelu; kontrola szczelności i przepływu po pracach. Uszkodzone części wymagają odrębnej wyceny.
+
+##### Zamów serwis
+
+Czy każdy osad to biofilm?
+
+##### Nie. Wygląd osadu nie pozwala określić jego składu bez badania.
+
+Czy cena obejmuje wymianę czujnika?
+
+#### Najczęstsze pytania
+
+##### Czy każdy osad to biofilm?
+
+Nie. Wygląd osadu nie pozwala określić jego składu bez badania.
+
+##### Czy cena obejmuje wymianę czujnika?
+
+Cena dotyczy czyszczenia; wymianę uszkodzonych części wyceniamy osobno.
+
+##### Jakie urządzenia obejmuje usługa?
+
+Urządzenia z obiegiem cieczy, w tym lasery, IPL, RF, kriolipoliza i urządzenia do masażu, zależnie od konstrukcji.
+
+#### Koszt oddzielnej usługi czyszczenia
+
+1 300 zł
+
+#### Powiązane materiały
+
+- [Realizacja naprawy IPL HM-IPL-B3 we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)
+
+- [Kompleksowe czyszczenie układu chłodzenia wodnego](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
+- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Kompleksowe czyszczenie układu chłodzenia wodnego](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
+
+#### Powiązane realizacje
+
+- [Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)
 
 ### Chłodzenie lasera a skuteczność depilacji. Dlaczego sprawny układ chłodzenia jest tak ważny?
 
@@ -37126,6 +38731,8 @@ Telefon i WhatsApp: [+48 790 402 597](tel:+48790402597)
 
 - [Skontaktuj się z serwisem](https://lasertechservice.pl/kontakt/)
 
+[Kompleksowe czyszczenie układu chłodzenia wodnego](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
+
 #### Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -37135,6 +38742,7 @@ Telefon i WhatsApp: [+48 790 402 597](tel:+48790402597)
 - [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
 - [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
 - [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+- [Kompleksowe czyszczenie układu chłodzenia wodnego](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
 
 #### Powiązane realizacje
 
@@ -41479,6 +43087,429 @@ service@lasertechservice.pl
 
 - [Naprawa wentylatora Primelase HR Excellence i wymiana łożyska we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-wentylatora-primelase-hr-excellence-wroclaw/)
 
+### Głowica lasera diodowego nie chłodzi? Jak jeden uszkodzony przewód może zatrzymać pracę salonu
+
+Źródło HTML: [Głowica lasera diodowego nie chłodzi? Jak jeden uszkodzony przewód może zatrzymać pracę salonu](https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/), [English](https://lasertechservice.pl/en/blog/laser-handpiece-wiring-failure-downtime-cost/)
+
+> Przyczyny awarii przewodów głowicy lasera diodowego, regeneracja układu chłodzenia Peltiera, ryzyko wysyłki i kalkulator kosztów przestoju salonu.
+
+Autor: Dmitrij Zajcew
+
+Data publikacji: 2026-12-17
+
+#### Wprowadzenie
+
+Awaria głowicy lasera diodowego nie zawsze oznacza konieczność zakupu nowej głowicy lub wymiany modułu laserowego.
+
+Czasami przyczyną problemu jest pojedynczy uszkodzony przewód elektryczny, którego awaria uniemożliwia bezpieczne korzystanie z całego urządzenia.
+
+Dla właściciela salonu koszt takiej awarii nie ogranicza się jednak do ceny naprawy. Znacznie większym problemem może okazać się przestój urządzenia, konieczność przekładania wizyt oraz reorganizacja pracy całego zespołu.
+
+Szczególnie dotkliwe są awarie w okresie przedświątecznym, kiedy harmonogramy salonów są wypełnione, a klienci mają ograniczoną możliwość zmiany terminów.
+
+#### Dlaczego głowica lasera diodowego nie chłodzi?
+
+W wielu laserach diodowych za chłodzenie kontaktowe odpowiada moduł termoelektryczny Peltiera współpracujący z układem odprowadzania ciepła.
+
+Jego prawidłowe działanie zależy od sprawnego zasilania, przewodów elektrycznych, sterowania oraz układu chłodzenia urządzenia.
+
+Możliwe przyczyny awarii obejmują:
+
+- Uszkodzony przewód zasilający.
+
+- Przerwę w połączeniu elektrycznym.
+
+- Awarię zasilacza.
+
+- Uszkodzenie modułu Peltiera.
+
+- Nieprawidłową pracę sterowania.
+
+- Problemy z odprowadzaniem ciepła.
+
+- Nieprawidłowy przepływ cieczy chłodzącej.
+
+Podobne objawy mogą mieć różne przyczyny. Profesjonalna diagnostyka pozwala ustalić rzeczywiste źródło problemu i uniknąć wymiany sprawnych podzespołów.
+
+![Otwarta głowica lasera](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-opened-handpiece.webp)
+
+Otwarta głowica lasera
+
+#### Dlaczego przewody głowicy laserowej ulegają uszkodzeniom?
+
+Podczas wykonywania zabiegów depilacji laserowej operator wielokrotnie zmienia położenie głowicy.
+
+Przewody są narażone na zginanie, skręcanie i powtarzające się obciążenia mechaniczne.
+
+Z czasem może dojść do zmęczenia materiału, uszkodzenia wewnętrznych żył przewodów lub pogorszenia jakości połączeń elektrycznych.
+
+Uszkodzenie może wystąpić wewnątrz głowicy, w wiązce przewodów lub w obszarze połączenia z urządzeniem.
+
+Przewód może wyglądać prawidłowo z zewnątrz, mimo że jego wewnętrzny przewodnik jest uszkodzony.
+
+#### Objawy uszkodzenia przewodu głowicy
+
+Do możliwych objawów należą:
+
+- Brak chłodzenia kontaktowego.
+
+- Okresowe zanikanie chłodzenia.
+
+- Zmiana zachowania urządzenia podczas poruszania głowicą.
+
+- Przerywanie pracy głowicy.
+
+- Problemy z komunikacją lub sterowaniem.
+
+Wystąpienie tych objawów nie potwierdza automatycznie uszkodzenia przewodu.
+
+Urządzenie powinno zostać poddane profesjonalnej diagnostyce.
+
+![Zasilacze wewnątrz lasera](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-power-supplies.webp)
+
+Zasilacze wewnątrz lasera
+
+#### Czy brak chłodzenia oznacza konieczność wymiany modułu Peltiera?
+
+Nie.
+
+Sprawny moduł Peltiera nie będzie działał, jeżeli nie otrzymuje odpowiedniego zasilania.
+
+W takim przypadku wymiana modułu chłodzącego nie usunie rzeczywistej przyczyny awarii.
+
+Diagnostyka powinna pozwolić rozróżnić uszkodzenie zasilacza, przewodu, sterowania oraz samego elementu termoelektrycznego.
+
+Regeneracja głowicy laserowej może w określonych przypadkach przywrócić jej działanie bez konieczności zakupu nowej głowicy.
+
+#### Przykład z praktyki: regeneracja głowicy w Białymstoku
+
+16 grudnia 2026 roku około godziny 14:00 salon In Shine w Białymstoku zgłosił brak chłodzenia głowicy lasera diodowego.
+
+Ze względu na pełny harmonogram na kolejne dni klient zdecydował się na pilny serwis z dojazdem.
+
+Serwisant Laser Tech Service wyruszył z Wrocławia około godziny 14:00. Około godziny 21:00 rozpoczął diagnostykę urządzenia na miejscu.
+
+Przyczyną awarii okazał się przerwany przewód zasilający moduł Peltiera.
+
+Po przywróceniu połączenia elektrycznego układ chłodzenia ponownie działał.
+
+Bezpośrednia regeneracja głowicy zajęła około jednej godziny.
+
+Nie było konieczności wymiany całej głowicy, modułu Peltiera ani zasilacza.
+
+![Przywracanie połączenia przewodu](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-wire-soldering.webp)
+
+Przywracanie połączenia przewodu
+
+#### Ile trwałby przestój przy wysyłce głowicy do serwisu?
+
+Nawet jeżeli sama naprawa trwa tylko godzinę, całkowity czas niedostępności urządzenia może być znacznie dłuższy.
+
+Przykładowy scenariusz logistyczny:
+
+DzieńEtap1Awaria, przygotowanie i wysyłka głowicy2Dostarczenie do serwisu i naprawa3Nadanie przesyłki zwrotnej4Dostarczenie głowicy do salonu
+
+W tym scenariuszu przywrócenie dostępności urządzenia następuje dopiero czwartego dnia.
+
+Cztery dni stanowią założenie kalkulacyjne. Rzeczywista liczba utraconych godzin pracy zależy od momentu awarii, dostawy i możliwości ponownego uruchomienia urządzenia.
+
+W okresie świątecznym czas transportu może być dłuższy.
+
+#### Ile kosztuje przestój lasera diodowego?
+
+Przy średniej wartości zabiegu wynoszącej 300 zł potencjalny przychód zagrożony przestojem przedstawia się następująco:
+
+Klienci dziennie1 dzień2 dni4 dni6 dni2600 zł1200 zł2400 zł3600 zł41200 zł2400 zł4800 zł7200 zł51500 zł3000 zł6000 zł9000 zł61800 zł3600 zł7200 zł10 800 zł82400 zł4800 zł9600 zł14 400 zł
+
+Przy czterech klientach dziennie czterodniowy przestój oznacza 16 wizyt zagrożonych odwołaniem lub przełożeniem.
+
+Przy pięciu klientach dziennie jest to już 20 wizyt.
+
+Nie wszystkie przełożone wizyty muszą oznaczać utratę przychodu. Część zabiegów można wykonać w późniejszym terminie.
+
+Jednak możliwość przełożenia wizyt zależy od dostępności klientów oraz wolnych terminów salonu.
+
+#### Pełny grafik przed świętami – gdzie znaleźć miejsce dla przełożonych klientów?
+
+Grudzień może być szczególnie wymagającym okresem dla salonów kosmetycznych.
+
+Klienci przygotowują się do świąt, wyjazdów i spotkań rodzinnych. Jednocześnie mają obowiązki zawodowe i ograniczoną ilość wolnego czasu.
+
+Jeżeli salon ma już wypełniony grafik, przełożenie dziesięciu lub kilkunastu wizyt nie jest prostym przesunięciem terminów w kalendarzu.
+
+Trzeba:
+
+- Skontaktować się z każdym klientem.
+
+- Uzgodnić nowy termin.
+
+- Znaleźć wolne miejsce w harmonogramie.
+
+- Uniknąć kolizji z innymi rezerwacjami.
+
+- Uwzględnić dostępność pracowników.
+
+- Zarządzać ewentualnymi rezygnacjami.
+
+Nie każdy klient zaakceptuje nowy termin.
+
+Niektórzy mogą skorzystać z usług innego salonu, szczególnie gdy zależy im na wykonaniu zabiegu przed wyjazdem lub świętami.
+
+![Serwisant przy laserze diodowym w Białymstoku](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+Serwisant przy laserze diodowym w Białymstoku
+
+#### Koszt przestoju to również dodatkowe godziny pracy
+
+Przeniesienie zabiegów na późniejszy termin nie zawsze oznacza, że salon uniknął wszystkich konsekwencji awarii.
+
+Jeżeli standardowy grafik jest pełny, dodatkowe wizyty trzeba wykonać poza normalnymi godzinami pracy.
+
+Może to oznaczać pracę do godziny 22:00, a w skrajnych sytuacjach nawet do północy.
+
+Przy założeniu, że jedna wizyta zajmuje średnio 45 minut:
+
+- 10 przełożonych wizyt to 7,5 godziny dodatkowej pracy.
+
+- 16 przełożonych wizyt to 12 godzin dodatkowej pracy.
+
+- 20 przełożonych wizyt to 15 godzin dodatkowej pracy.
+
+Do tego należy doliczyć czas przygotowania stanowiska, sprzątania i komunikacji z klientami, jeśli nie jest uwzględniony w długości wizyty.
+
+Dodatkowe godziny pracy mogą powodować zmęczenie personelu, zwiększać koszty zatrudnienia oraz ograniczać czas odpoczynku.
+
+Wartość zachowanego przychodu nie oznacza zatem, że przestój nie wygenerował żadnych kosztów.
+
+#### Wysyłka głowicy laserowej również kosztuje
+
+Wysyłając głowicę do centrum serwisowego, właściciel salonu musi uwzględnić koszty logistyczne.
+
+Obejmują one między innymi:
+
+- Przygotowanie odpowiedniego opakowania.
+
+- Zabezpieczenie głowicy przed uszkodzeniami.
+
+- Koszt przesyłki do serwisu.
+
+- Koszt przesyłki zwrotnej.
+
+- Ewentualne dodatkowe ubezpieczenie.
+
+- Czas potrzebny na przygotowanie i odbiór przesyłki.
+
+Koszt transportu nie zastępuje kosztu naprawy. Regeneracja głowicy nadal będzie konieczna.
+
+#### Ryzyko uszkodzenia głowicy podczas transportu
+
+Głowica lasera diodowego jest precyzyjnym podzespołem zawierającym elementy optyczne, elektroniczne, elektryczne oraz układ chłodzenia.
+
+Podczas transportu przesyłka może być narażona na wstrząsy, uderzenia, nacisk oraz nieprawidłowe obchodzenie się z opakowaniem.
+
+Potencjalne konsekwencje obejmują:
+
+- Uszkodzenie obudowy.
+
+- Uszkodzenie złącza.
+
+- Uszkodzenie przewodów.
+
+- Uszkodzenie elementów optycznych.
+
+- Dodatkowe problemy z układem chłodzenia.
+
+Prawidłowe pakowanie ogranicza ryzyko, ale nie eliminuje go całkowicie.
+
+Nie oznacza to, że każda przesyłka zostanie uszkodzona. Transport jest uzasadnioną formą dostarczenia urządzenia do serwisu, szczególnie przy bardziej złożonych naprawach.
+
+Należy jednak uwzględnić ryzyko logistyczne przy wyborze sposobu naprawy.
+
+#### Opóźnienia dostaw w okresie świątecznym
+
+Przewidywany termin dostawy nie zawsze jest terminem gwarantowanym.
+
+Zwiększona liczba przesyłek, warunki pogodowe, dni wolne oraz problemy logistyczne mogą wydłużyć czas transportu.
+
+Jeżeli przesyłka do serwisu lub przesyłka zwrotna opóźni się o dwa dni, czterodniowy scenariusz przestoju może wydłużyć się do sześciu dni.
+
+Przy czterech klientach dziennie i średniej cenie zabiegu 300 zł potencjalny przychód zagrożony sześciodniowym przestojem wynosi 7200 zł.
+
+Przy pięciu klientach dziennie jest to 9000 zł.
+
+To scenariusze ryzyka, a nie prognoza konkretnej dostawy.
+
+#### Porównanie naprawy z dojazdem i wysyłki głowicy
+
+KryteriumNaprawa z dojazdemWysyłka do serwisuKoszt regeneracjiZależny od awariiZależny od awariiKoszty logistyczneDojazd serwisantaPrzesyłka w obie stronyCzas transportu głowicyBrakZależny od przewoźnikaRyzyko uszkodzenia w przesyłceBrak wysyłki głowicyWystępujeDostęp do całego urządzeniaNa miejscuZależny od zakresu wysyłkiPrzekładanie wizytPotencjalnie ograniczoneZależne od czasu przestojuDodatkowe godziny pracyPotencjalnie ograniczoneMogą być konieczneNaprawy wymagające specjalistycznego stanowiskaNie zawsze możliweMożliwe w centrum serwisowym
+
+Nie każdą awarię można usunąć podczas jednej wizyty.
+
+Niektóre naprawy wymagają specjalistycznego wyposażenia, dodatkowych części lub dłuższej regeneracji.
+
+Wybór formy serwisu powinien zależeć od charakteru usterki oraz sytuacji biznesowej klienta.
+
+#### Kalkulator kosztów przestoju lasera
+
+##### Kalkulator kosztów przestoju lasera
+
+Kalkulator przedstawia scenariusz szacunkowy. Przychód zagrożony przestojem nie jest równoznaczny z utraconym zyskiem.
+
+Praca salonu
+
+Średnia cena zabiegu (PLN)
+
+Liczba klientów dziennie (os./dzień)
+
+Liczba dni przestoju (dni)
+
+Średni czas wizyty (min)
+
+Naprawa i logistyka
+
+Koszt regeneracji głowicy (PLN)
+
+Koszt dojazdu serwisanta (PLN)
+
+Koszt wysyłki w obie strony (PLN)Opcjonalne. Podaj kwotę, aby uwzględnić ją w obliczeniach.
+
+Przekładanie wizyt
+
+Odsetek wizyt możliwych do przełożenia (%)
+
+Dodatkowe godziny pracy dziennie (godz./dzień)
+
+Koszt dodatkowej godziny pracy (PLN/godz.)Opcjonalne. Podaj kwotę, aby uwzględnić ją w obliczeniach.
+
+###### Wyniki scenariusza
+
+Przychód dzienny
+
+1 200 PLN
+
+Przychód pod ryzykiem
+
+4 800 PLN
+
+Wizyty pod ryzykiem
+
+16
+
+Szacunkowy utracony przychód
+
+0 PLN
+
+Wizyty do przełożenia
+
+16
+
+Dodatkowe godziny pracy
+
+12
+
+Dni na odrobienie wizyt
+
+6
+
+Naprawa z dojazdem
+
+2 340 PLN
+
+#### Czy można wykonywać zabiegi bez chłodzenia głowicy?
+
+Nie należy kontynuować zabiegów przy niesprawnym układzie chłodzenia kontaktowego.
+
+Może to zwiększać ryzyko przegrzania, dyskomfortu klienta, uszkodzenia sprzętu oraz niepożądanych skutków zabiegu.
+
+Należy przerwać użytkowanie urządzenia i skontaktować się z serwisem.
+
+#### Regeneracja głowic laserowych i pilny serwis w Polsce
+
+Laser Tech Service wykonuje diagnostykę i regenerację głowic laserów diodowych, naprawy przewodów, układów chłodzenia, zasilaczy oraz elektroniki urządzeń kosmetycznych.
+
+Naprawy realizujemy w centrum serwisowym we Wrocławiu oraz podczas wyjazdów do klientów w różnych regionach Polski, w tym w Białymstoku.
+
+Jeżeli głowica lasera nie chłodzi, działa niestabilnie lub urządzenie zgłasza problemy z chłodzeniem, skontaktuj się z nami.
+
+Pomożemy ustalić zakres diagnostyki oraz odpowiednią formę naprawy, uwzględniając sytuację techniczną urządzenia i harmonogram salonu.
+
+#### Powiązane materiały
+
+- [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
+
+- [Regeneracja głowic](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+
+- [Naprawa układów chłodzenia](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
+
+- [Cennik](https://lasertechservice.pl/uslugi/cennik/)
+
+- [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
+
+- [Koszt naprawy głowicy](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
+#### Najczęściej zadawane pytania
+
+##### Dlaczego głowica lasera diodowego nie chłodzi?
+
+Możliwą przyczyną jest uszkodzenie przewodu, zasilacza, modułu Peltiera, sterowania lub układu odprowadzania ciepła.
+
+##### Czy uszkodzony przewód może unieruchomić laser?
+
+Tak. Uszkodzenie obwodu chłodzenia może uniemożliwić bezpieczne wykonywanie zabiegów.
+
+##### Czy zawsze trzeba wymieniać całą głowicę?
+
+Nie. W wielu przypadkach decyzja o regeneracji lub wymianie zależy od wyników diagnostyki.
+
+##### Ile kosztuje regeneracja głowicy?
+
+Cena zależy od rodzaju awarii i zakresu prac. Aktualne stawki dostępne są w cenniku Laser Tech Service.
+
+##### Ile może kosztować czterodniowy przestój?
+
+Przy czterech klientach dziennie i cenie zabiegu 300 zł potencjalny przychód zagrożony przestojem wynosi 4800 zł.
+
+##### Czy przełożenie wizyt eliminuje koszt przestoju?
+
+Nie zawsze. Może wymagać dodatkowych godzin pracy i reorganizacji harmonogramu.
+
+##### Czy wysyłka głowicy wiąże się z ryzykiem?
+
+Tak. Należy uwzględnić możliwość opóźnienia dostawy oraz uszkodzenia przesyłki.
+
+##### Czy przed świętami przestój może być szczególnie problematyczny?
+
+Tak. Pełne harmonogramy salonów i ograniczona dostępność klientów mogą utrudniać przekładanie wizyt.
+
+##### Czy wykonujecie pilny serwis z dojazdem?
+
+Tak. Możliwość pilnego wyjazdu ustalana jest indywidualnie.
+
+##### Czy każdą głowicę można naprawić na miejscu?
+
+Nie. Niektóre awarie wymagają specjalistycznego stanowiska serwisowego lub dodatkowych części.
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
+- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+- [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
+- [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
+
+#### Powiązane realizacje
+
+- [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
+
+#### Powiązane artykuły
+
+- [Ile kosztuje naprawa głowicy lasera? Regeneracja czy wymiana?](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
+
 ### Mały przewód, duży problem. Dlaczego połączenie manipulatora z urządzeniem jest tak ważne?
 
 Źródło HTML: [Mały przewód, duży problem. Dlaczego połączenie manipulatora z urządzeniem jest tak ważne?](https://lasertechservice.pl/blog/uszkodzony-przewod-manipulatora/)
@@ -43810,6 +45841,93 @@ Sometimes the best first step is **calling a technician to diagnose the problem 
 
 - [Beauty Planet 3D Contour repair — vacuum and RF](https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/)
 
+### Biofilm and deposits in aesthetic equipment cooling systems
+
+HTML source: [Biofilm and deposits in aesthetic equipment cooling systems](https://lasertechservice.pl/en/blog/biofilm-in-cooling-systems/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/), [Русский](https://lasertechservice.pl/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/)
+
+> Deposits can restrict circulation, increase pump load and interfere with sensor readings. A contaminated heat exchanger may dissipate heat less effectively. Protective systems may then interrupt pulse emission.
+
+Author: Dmitry Zaytsev
+
+Publication date: 2026-12-16
+
+Deposits can restrict circulation, increase pump load and interfere with sensor readings. A contaminated heat exchanger may dissipate heat less effectively. Protective systems may then interrupt pulse emission.
+
+#### Why are deposits dangerous?
+
+Deposits can restrict circulation, increase pump load and interfere with sensor readings. A contaminated heat exchanger may dissipate heat less effectively. Protective systems may then interrupt pulse emission.
+
+![Hose interior](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-interior-closeup.webp)
+
+Hose interior
+
+#### Why is changing coolant not enough?
+
+Replacing coolant alone does not remove deposits attached to hose walls. Replacing a sensor without addressing contamination may leave the cause of a subsequent failure in place.
+
+#### Symptoms and diagnostics
+
+The IPL machine started, emitted several pulses and then stopped working. The repair took place at the Laser Tech Service workshop in Wrocław.
+
+Diagnostics revealed substantial contamination inside the hoses. Deposits had reached the pump, flow sensor and radiator. Their appearance suggests possible biological contamination; no laboratory identification was performed.
+
+The cooling circuit was cleaned and the water flow sensor replaced. The equipment was operational again after the work.
+
+#### Which equipment is covered?
+
+The service covers equipment with liquid cooling circuits, including lasers, IPL, RF, cryolipolysis and massage machines where such a circuit is fitted. The scope depends on the design and condition of components.
+
+#### Scope of service
+
+Circuit assessment; cleaning of hoses, reservoir, pump, sensor and heat exchanger where accessible for the model; leak and flow checks after work. Damaged parts require a separate quotation.
+
+##### Request service
+
+Is every deposit biofilm?
+
+##### No. Appearance alone cannot establish the composition without testing.
+
+Does the price include sensor replacement?
+
+#### Frequently asked questions
+
+##### Is every deposit biofilm?
+
+No. Appearance alone cannot establish the composition without testing.
+
+##### Does the price include sensor replacement?
+
+The price covers cleaning; replacement of damaged parts is quoted separately.
+
+##### Which equipment is covered by the service?
+
+Equipment with a liquid circuit, including lasers, IPL, RF, cryolipolysis and massage machines, subject to design.
+
+#### Price of the separate cleaning service
+
+EUR 358
+
+#### Related materials
+
+- [HM-IPL-B3 IPL repair in Wrocław](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)
+
+- [Comprehensive water cooling system deep cleaning](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
+
+#### Service offerings
+
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
+- [Service pricing](https://lasertechservice.pl/en/pricing/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Comprehensive Water Cooling System Deep Cleaning](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
+
+#### Related repairs
+
+- [HM-IPL-B3 IPL repair in Wrocław: cooling system cleaning and flow sensor replacement](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)
+
 ### Burned-Out Laser Diode: Do You Need to Replace the Entire Handpiece?
 
 HTML source: [Burned-Out Laser Diode: Do You Need to Replace the Entire Handpiece?](https://lasertechservice.pl/en/blog/burned-out-laser-diode-handpiece-repair/)
@@ -45716,6 +47834,8 @@ Phone and WhatsApp: [+48 790 402 597](tel:+48790402597)
 
 - [Contact the service team](https://lasertechservice.pl/en/contact/)
 
+[Comprehensive water cooling system deep cleaning](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
+
 #### Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -45725,6 +47845,7 @@ Phone and WhatsApp: [+48 790 402 597](tel:+48790402597)
 - [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
 - [Aesthetic equipment cleaning and maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
 - [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+- [Comprehensive Water Cooling System Deep Cleaning](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
 
 #### Related repairs
 
@@ -49810,6 +51931,409 @@ Laser Tech Service Service centre: ul. Rybacka 7, Wrocław, Poland Telephone: +4
 - [Lumenis LightSheer DESIRE Cooling System Repair – Tubing Replacement and Coolant Circulation Restoration](https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/)
 - [Lumenis LightSheer DESIRE repair in Oleśnica — coolant leak and cooling system failure](https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/)
 - [Technical inspection of aesthetic equipment: why we declined the repair](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
+
+### Diode Laser Handpiece Not Cooling? How One Broken Wire Can Shut Down a Salon
+
+HTML source: [Diode Laser Handpiece Not Cooling? How One Broken Wire Can Shut Down a Salon](https://lasertechservice.pl/en/blog/laser-handpiece-wiring-failure-downtime-cost/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/), [Русский](https://lasertechservice.pl/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/)
+
+> Learn about diode laser handpiece wiring failures, Peltier cooling refurbishment, shipping risks and the real operational cost of salon equipment downtime.
+
+Author: Dmitry Zaitsev
+
+Publication date: 2026-12-17
+
+#### Introduction
+
+A diode laser handpiece malfunction does not necessarily mean that the laser diode module has failed or that the entire handpiece needs replacement.
+
+Sometimes a single damaged electrical wire can prevent professional laser hair removal equipment from operating safely.
+
+For salon owners, the consequences extend beyond the repair price.
+
+Equipment downtime can lead to appointment rescheduling, additional staff workload, operational disruption and potential revenue losses.
+
+These problems can become particularly significant during the Christmas and New Year holiday season, when salon calendars are full and customers have limited availability.
+
+#### Why is a diode laser handpiece not cooling?
+
+Many diode laser handpieces use thermoelectric Peltier modules for contact cooling, supported by a heat dissipation system.
+
+Reliable cooling depends on functional power supplies, electrical wiring, control electronics and coolant circulation.
+
+Possible causes include:
+
+- Broken handpiece power wires.
+
+- Damaged electrical connections.
+
+- Power supply failure.
+
+- Peltier module failure.
+
+- Cooling control faults.
+
+- Inadequate heat dissipation.
+
+- Coolant circulation problems.
+
+Different faults can produce similar symptoms. Professional diagnostics are essential to identify the actual cause.
+
+![Opened laser handpiece](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-opened-handpiece.webp)
+
+Opened laser handpiece
+
+#### Why does laser handpiece wiring fail?
+
+During laser hair removal treatments, operators repeatedly move and reposition the handpiece.
+
+The connecting cable is exposed to bending, twisting and repeated mechanical stress.
+
+Over time, material fatigue can damage internal conductors or electrical connections.
+
+A wiring fault can occur inside the handpiece, within the cable assembly or near the equipment connection.
+
+A cable may appear undamaged externally while containing a broken internal conductor.
+
+#### Symptoms of potential handpiece wiring damage
+
+- Loss of contact cooling.
+
+- Intermittent cooling.
+
+- Changes in operation when the handpiece is moved.
+
+- Interrupted handpiece operation.
+
+- Communication or control problems.
+
+These symptoms alone do not establish the root cause of a malfunction.
+
+![Power supplies inside the laser](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-power-supplies.webp)
+
+Power supplies inside the laser
+
+#### Does cooling failure always indicate a defective Peltier module?
+
+No.
+
+A functional Peltier module cannot operate without an appropriate electrical power supply.
+
+Diagnostics should distinguish between power supply faults, damaged wiring, control circuit problems and actual thermoelectric module failure.
+
+Identifying the root cause helps avoid unnecessary replacement of functional components.
+
+In suitable cases, handpiece refurbishment can restore functionality without purchasing a new handpiece.
+
+#### Real service case: urgent handpiece refurbishment in Białystok
+
+On 16 December 2026, at approximately 2 p.m., the In Shine salon contacted Laser Tech Service because its diode laser handpiece had stopped cooling.
+
+The salon had a full appointment schedule for the following days.
+
+A technician departed from Wrocław at approximately 2 p.m. and began on-site diagnostics at around 9 p.m. on the same day.
+
+The cause of the malfunction was a physically broken wire supplying power to the Peltier module.
+
+Restoring the electrical connection restored the cooling function.
+
+The direct refurbishment work took approximately one hour.
+
+Complete handpiece, power supply and Peltier module replacement were not required.
+
+![Restoration of the wire connection](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-wire-soldering.webp)
+
+Restoration of the wire connection
+
+#### How long can equipment remain unavailable when a handpiece is shipped?
+
+Even when the actual repair takes only one hour, total equipment downtime may extend over several days.
+
+An illustrative logistics scenario:
+
+DayStage1Equipment failure, packaging and handpiece dispatch2Delivery to the service centre and repair3Return shipment4Delivery back to the salon
+
+In this scenario, equipment availability is restored on the fourth day.
+
+Four days is an illustrative calculation assumption, not a guaranteed shipping schedule or a confirmed number of lost working days.
+
+Holiday shipping delays may extend the overall process.
+
+#### How much can diode laser downtime cost?
+
+At an average treatment price of PLN 300, potential revenue at risk may reach:
+
+Daily appointments1 day2 days4 days6 days2PLN 600PLN 1,200PLN 2,400PLN 3,6004PLN 1,200PLN 2,400PLN 4,800PLN 7,2005PLN 1,500PLN 3,000PLN 6,000PLN 9,0006PLN 1,800PLN 3,600PLN 7,200PLN 10,8008PLN 2,400PLN 4,800PLN 9,600PLN 14,400
+
+With four appointments per day, four days of downtime place 16 appointments at risk of cancellation or rescheduling.
+
+With five appointments per day, this increases to 20 appointments.
+
+Not every rescheduled appointment represents lost revenue. Some treatments can be completed later.
+
+However, this depends on customer availability and the salon's remaining appointment capacity.
+
+#### Rescheduling customers when the salon is already fully booked
+
+During the holiday season, customers often schedule treatments around work commitments, travel arrangements and family celebrations.
+
+A fully booked salon cannot simply move ten or twenty appointments without creating additional scheduling problems.
+
+Staff may need to contact each customer, agree on replacement appointments, find available time slots and avoid conflicts with existing bookings.
+
+Not every customer will be able to accept a new appointment.
+
+Some may cancel their treatment or choose another salon if they need the procedure completed before the holidays.
+
+![Technician beside the diode laser in Białystok](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+Technician beside the diode laser in Białystok
+
+#### Equipment downtime also creates additional staff workload
+
+Even when every customer agrees to reschedule, the operational consequences of equipment downtime remain.
+
+If the regular appointment calendar is already full, postponed treatments may need to be completed outside normal working hours.
+
+Salon staff may have to work until 10 p.m. or, in exceptional situations, even midnight.
+
+Assuming an average appointment duration of 45 minutes:
+
+- 10 postponed appointments require 7.5 additional working hours.
+
+- 16 postponed appointments require 12 additional working hours.
+
+- 20 postponed appointments require 15 additional working hours.
+
+Additional preparation, cleaning and customer communication may further increase the workload if they are not included in the appointment duration.
+
+Extended working hours can create additional staffing costs, fatigue and reduced recovery time.
+
+Recovering postponed revenue does not mean that equipment downtime has created no additional costs.
+
+#### Shipping a laser handpiece also has a cost
+
+Sending a handpiece to a service centre involves logistics expenses.
+
+These may include:
+
+- Suitable protective packaging.
+
+- Outbound shipping.
+
+- Return shipping.
+
+- Optional additional insurance.
+
+- Staff time spent preparing and receiving the shipment.
+
+Shipping expenses are additional to the actual handpiece refurbishment cost.
+
+#### Risks of transporting a laser handpiece
+
+A diode laser handpiece is a precision component containing optical, electronic, electrical and cooling system elements.
+
+During transportation, a shipment may be exposed to impacts, vibration, compression or unsuitable handling.
+
+Potential consequences include:
+
+- Housing damage.
+
+- Connector damage.
+
+- Wiring damage.
+
+- Optical component damage.
+
+- Additional cooling system faults.
+
+Appropriate packaging reduces these risks but cannot eliminate them completely.
+
+This does not mean that every shipment will be damaged. Shipping remains an appropriate service option, especially for complex workshop repairs.
+
+However, transportation-related risks should be considered when choosing a repair method.
+
+#### Holiday shipping delays
+
+An estimated delivery date is not always guaranteed.
+
+Increased parcel volumes, weather conditions, public holidays and logistical disruptions may extend transportation times.
+
+If outbound or return shipping is delayed by two days, an illustrative four-day downtime scenario may increase to six days.
+
+With four daily appointments at PLN 300 each, potential revenue at risk would increase to PLN 7,200.
+
+With five daily appointments, the figure would reach PLN 9,000.
+
+These are illustrative risk scenarios, not predictions of a specific shipment.
+
+#### On-site repair versus shipping the handpiece
+
+FactorOn-site repairShipping to a service centreRefurbishment costDepends on the faultDepends on the faultLogistics expensesTechnician travelOutbound and return shippingHandpiece transportationNot requiredRequiredShipping damage riskNo handpiece shipmentPresentAccess to complete equipmentAt customer premisesDepends on equipment shippedAppointment disruptionPotentially reducedDepends on downtimeAdditional staff hoursPotentially reducedMay be requiredComplex workshop repairsNot always possibleAvailable at service centre
+
+Not every malfunction can be resolved during a single visit.
+
+Some repairs require specialised workshop equipment, replacement components or extended refurbishment work.
+
+The appropriate repair method depends on the diagnosed fault and the customer's business circumstances.
+
+#### Laser equipment downtime cost calculator
+
+##### Laser Equipment Downtime Cost Calculator
+
+This calculator provides an illustrative scenario. Revenue at risk is not equivalent to lost net profit.
+
+Salon operations
+
+Average treatment price (PLN)
+
+Daily appointments (clients/day)
+
+Equipment downtime in days (days)
+
+Average appointment duration (min)
+
+Repair and logistics
+
+Handpiece refurbishment cost (PLN)
+
+Technician travel cost (PLN)
+
+Round-trip shipping cost (PLN)Optional. Enter an amount to include it in the calculation.
+
+Rescheduling
+
+Percentage of appointments that can be rescheduled (%)
+
+Additional working hours per day (h/day)
+
+Additional hourly staffing cost (PLN/h)Optional. Enter an amount to include it in the calculation.
+
+###### Scenario results
+
+Daily revenue
+
+1 200 PLN
+
+Revenue at risk
+
+4 800 PLN
+
+Appointments at risk
+
+16
+
+Estimated lost revenue
+
+0 PLN
+
+Appointments to reschedule
+
+16
+
+Additional working hours
+
+12
+
+Days needed to recover the schedule
+
+6
+
+On-site repair
+
+2 340 PLN
+
+#### Can treatments continue without contact cooling?
+
+Laser treatments should not continue when the contact cooling system is malfunctioning.
+
+Continued operation may increase the risk of overheating, equipment damage, client discomfort and adverse treatment outcomes.
+
+Stop using the equipment and arrange professional service diagnostics.
+
+#### Laser handpiece refurbishment and urgent repair services in Poland
+
+Laser Tech Service provides diode laser handpiece diagnostics, refurbishment, wiring repairs, cooling system repairs, power supply diagnostics and cosmetic equipment electronics repair.
+
+Services are available at our Wrocław service centre and through on-site visits across Poland, including Białystok.
+
+If your laser handpiece is not cooling, operates intermittently or reports cooling system faults, contact our service team for professional diagnostics.
+
+#### Related resources
+
+- [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
+
+- [Handpiece repair](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+
+- [Cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
+
+- [Pricing](https://lasertechservice.pl/en/pricing/)
+
+- [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
+
+- [Handpiece repair costs](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
+#### Frequently asked questions
+
+##### Why is my diode laser handpiece not cooling?
+
+Possible causes include damaged wiring, power supply faults, Peltier module failure, control faults or heat dissipation problems.
+
+##### Can a single broken wire stop a diode laser from operating?
+
+Yes. Damage to the cooling circuit may prevent safe equipment operation.
+
+##### Does a faulty handpiece always require replacement?
+
+No. The appropriate repair depends on the diagnosed fault.
+
+##### How much does laser handpiece refurbishment cost?
+
+The price depends on the malfunction and required work. Current service tariffs are available in the Laser Tech Service price list.
+
+##### How much revenue can be at risk during four days of downtime?
+
+With four appointments per day at PLN 300 each, potential revenue at risk is PLN 4,800.
+
+##### Does rescheduling appointments eliminate downtime costs?
+
+Not necessarily. It may create additional staff hours and operational expenses.
+
+##### Can a laser handpiece be damaged during shipping?
+
+Transportation-related damage is possible. Appropriate packaging helps reduce the risk.
+
+##### Why is equipment downtime particularly challenging before holidays?
+
+Full appointment calendars, limited customer availability and potential shipping delays can make recovery more difficult.
+
+##### Can I request urgent on-site laser repair?
+
+Yes. Urgent service availability is arranged individually.
+
+##### Can every laser handpiece be repaired on-site?
+
+No. Some repairs require specialised workshop equipment.
+
+#### Service offerings
+
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
+- [Service pricing](https://lasertechservice.pl/en/pricing/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+- [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
+- [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
+
+#### Related repairs
+
+- [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
+
+#### Related articles
+
+- [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
 
 ### How Much Power Does Your Laser Really Deliver? Laser Tech Service Expands Its Diagnostic Capabilities
 
@@ -55100,6 +57624,93 @@ Laser Tech Service выполняет диагностику, ремонт и т
 - [Какую воду заливать в диодный лазер? Дистиллированная, деионизированная и электропроводность](https://lasertechservice.pl/ru/blog/kakuyu-vodu-zalivat-v-diodnyy-lazer/)
 - [Фильтр охлаждения диодного лазера. Почему его необходимо своевременно менять?](https://lasertechservice.pl/ru/blog/filtr-ohlazhdeniya-diodnogo-lasera/)
 
+### Биоплёнка и отложения в системе охлаждения косметологического оборудования
+
+Источник HTML: [Биоплёнка и отложения в системе охлаждения косметологического оборудования](https://lasertechservice.pl/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/), [English](https://lasertechservice.pl/en/blog/biofilm-in-cooling-systems/)
+
+> Отложения могут ограничивать циркуляцию, увеличивать нагрузку на помпу и нарушать показания датчика. Загрязнённый теплообменник может хуже отводить тепло. Защита аппарата при этом может остановить генерацию импульсов.
+
+Автор: Дмитрий Зайцев
+
+Дата публикации: 2026-12-16
+
+Отложения могут ограничивать циркуляцию, увеличивать нагрузку на помпу и нарушать показания датчика. Загрязнённый теплообменник может хуже отводить тепло. Защита аппарата при этом может остановить генерацию импульсов.
+
+#### Чем опасны отложения?
+
+Отложения могут ограничивать циркуляцию, увеличивать нагрузку на помпу и нарушать показания датчика. Загрязнённый теплообменник может хуже отводить тепло. Защита аппарата при этом может остановить генерацию импульсов.
+
+![Внутренняя поверхность шланга](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-interior-closeup.webp)
+
+Внутренняя поверхность шланга
+
+#### Почему замены жидкости недостаточно?
+
+Обычная замена жидкости не удаляет отложения, закрепившиеся на стенках шлангов. Замена датчика без очистки контура может оставить причину повторной неисправности.
+
+#### Симптомы и диагностика
+
+IPL-аппарат запускался, выполнял несколько импульсов и прекращал работу. Ремонт выполнен в сервисном центре Laser Tech Service во Вроцлаве.
+
+При диагностике обнаружено сильное загрязнение внутри шлангов. Загрязнения попали в помпу, датчик потока и радиатор. Внешний вид отложений указывает на возможное биологическое загрязнение; лабораторная идентификация не проводилась.
+
+Система охлаждения очищена, датчик потока воды заменён. После завершения работ аппарат восстановил работоспособность.
+
+#### Какое оборудование обслуживаем?
+
+Услуга предназначена для оборудования с жидкостным контуром: лазеров, IPL, RF, криолиполиза и массажных аппаратов при наличии такого контура. Объём работ зависит от конструкции и состояния узлов.
+
+#### Объём сервисных работ
+
+Оценка контура; очистка шлангов, резервуара, помпы, датчика и теплообменника в доступном для модели объёме; контроль герметичности и потока после работ. Повреждённые детали оцениваются отдельно.
+
+##### Заказать сервис
+
+Любые отложения являются биоплёнкой?
+
+##### Нет. По внешнему виду нельзя определить состав без исследования.
+
+Входит ли замена датчика в стоимость?
+
+#### Часто задаваемые вопросы
+
+##### Любые отложения являются биоплёнкой?
+
+Нет. По внешнему виду нельзя определить состав без исследования.
+
+##### Входит ли замена датчика в стоимость?
+
+Цена включает очистку; замену повреждённых деталей оцениваем отдельно.
+
+##### Для какого оборудования подходит услуга?
+
+Для оборудования с жидкостным контуром, включая лазеры, IPL, RF, криолиполиз и массажные аппараты, в зависимости от конструкции.
+
+#### Стоимость отдельной услуги очистки
+
+1 300 zł
+
+#### Связанные материалы
+
+- [Ремонт IPL HM-IPL-B3 во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)
+
+- [Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
+
+#### Услуги сервиса
+
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
+
+#### Связанные работы
+
+- [Ремонт IPL HM-IPL-B3 во Вроцлаве: очистка охлаждения и замена датчика потока](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)
+
 ### Чек-лист технического обслуживания диодного лазера. Проверка системы охлаждения
 
 Источник HTML: [Чек-лист технического обслуживания диодного лазера. Проверка системы охлаждения](https://lasertechservice.pl/ru/blog/chek-list-obsluzhivaniya-diodnogo-lasera/)
@@ -57827,6 +60438,8 @@ Oleksandr Padalko с наградой Złota Firma 2026 для Laser Tech Servic
 
 - [Связаться с сервисом](https://lasertechservice.pl/ru/kontakt/)
 
+[Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
+
 #### Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -57836,6 +60449,7 @@ Oleksandr Padalko с наградой Złota Firma 2026 для Laser Tech Servic
 - [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
 - [Чистка и техническое обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)
 - [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+- [Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
 
 #### Связанные работы
 
@@ -58841,6 +61455,407 @@ E-mail: service@lasertechservice.pl
 #### Связанные работы
 
 - [Ремонт клапана сброса вакуума NUBWAY NBW-VSIII во Вроцлаве](https://lasertechservice.pl/ru/realizacje/nubway-nbw-vsiii-remont-klapana-vakuuma-vrotslav/)
+
+### Манипула диодного лазера не охлаждается: как один повреждённый провод может остановить работу салона
+
+Источник HTML: [Манипула диодного лазера не охлаждается: как один повреждённый провод может остановить работу салона](https://lasertechservice.pl/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/), [English](https://lasertechservice.pl/en/blog/laser-handpiece-wiring-failure-downtime-cost/)
+
+> Причины повреждения проводки манипулы, регенерация охлаждения Пельтье, риски пересылки и калькулятор стоимости простоя косметологического лазера.
+
+Автор: Дмитрий Зайцев
+
+Дата публикации: 2026-12-17
+
+#### Введение
+
+Неисправность манипулы диодного лазера не всегда означает повреждение диодного модуля или необходимость покупки новой манипулы.
+
+Иногда причиной становится один повреждённый электрический провод, из-за которого невозможно безопасно использовать оборудование.
+
+Для владельца салона последствия такой неисправности не ограничиваются стоимостью ремонта.
+
+Простой оборудования приводит к переносу процедур, изменению расписания, дополнительной нагрузке на персонал и потенциальной потере выручки.
+
+Особенно серьёзной проблемой поломка становится перед рождественскими и новогодними праздниками, когда графики салонов заполнены, а клиенты ограничены во времени.
+
+#### Почему манипула диодного лазера не охлаждается?
+
+Во многих диодных лазерах контактное охлаждение обеспечивается термоэлектрическим элементом Пельтье совместно с системой отвода тепла.
+
+Для его работы необходимы исправное электропитание, проводка, управление и циркуляция охлаждающей жидкости.
+
+Возможные причины неисправности:
+
+- Обрыв провода питания.
+
+- Повреждение электрического соединения.
+
+- Неисправность блока питания.
+
+- Повреждение элемента Пельтье.
+
+- Неисправность системы управления.
+
+- Нарушение отвода тепла.
+
+- Недостаточная циркуляция охлаждающей жидкости.
+
+Одинаковые симптомы могут иметь разные причины. Поэтому профессиональная диагностика важнее необоснованной замены комплектующих.
+
+![Открытая манипула лазера](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-opened-handpiece.webp)
+
+Открытая манипула лазера
+
+#### Почему повреждаются провода манипулы?
+
+Во время процедур оператор постоянно перемещает манипулу.
+
+Соединительный кабель подвергается изгибам, скручиванию и повторяющимся механическим нагрузкам.
+
+Со временем возможны усталость материала, повреждение токопроводящих жил и нарушение электрических соединений.
+
+Обрыв может возникнуть внутри манипулы, в соединительном кабеле или в области подключения к аппарату.
+
+Внешне исправный кабель не гарантирует целостность внутренних проводников.
+
+#### Признаки возможного повреждения проводки
+
+- Отсутствие контактного охлаждения.
+
+- Периодическое исчезновение охлаждения.
+
+- Изменение работы при перемещении манипулы.
+
+- Прерывание работы манипулы.
+
+- Нарушения управления или связи с аппаратом.
+
+Наличие таких симптомов не является окончательным диагнозом.
+
+![Блоки питания внутри лазера](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-power-supplies.webp)
+
+Блоки питания внутри лазера
+
+#### Всегда ли виноват элемент Пельтье?
+
+Нет.
+
+Исправный элемент Пельтье не сможет работать при отсутствии электропитания.
+
+Поэтому необходимо определить, связана ли неисправность с блоком питания, проводкой, управлением или самим охлаждающим элементом.
+
+Профессиональная диагностика помогает избежать ненужной замены исправных компонентов.
+
+В определённых случаях регенерация манипулы позволяет восстановить её работоспособность без покупки новой.
+
+#### Реальный пример: срочная регенерация манипулы в Белостоке
+
+16 декабря 2026 года около 14:00 салон In Shine обратился в Laser Tech Service с проблемой отсутствия охлаждения манипулы диодного лазера.
+
+На следующие дни у клиента был заполнен график процедур.
+
+Мастер выехал из Вроцлава около 14:00 и около 21:00 того же дня приступил к диагностике непосредственно у клиента.
+
+Причиной неисправности оказался физически повреждённый провод питания элемента Пельтье.
+
+После восстановления электрического соединения охлаждение манипулы было восстановлено.
+
+Непосредственный ремонт занял около одного часа.
+
+Замена всей манипулы, блока питания или элемента Пельтье не потребовалась.
+
+![Восстановление соединения провода](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-wire-soldering.webp)
+
+Восстановление соединения провода
+
+#### Сколько времени занимает ремонт с пересылкой манипулы?
+
+Даже если сама регенерация занимает всего один час, общий период недоступности оборудования может составлять несколько дней.
+
+Пример логистического сценария:
+
+ДеньЭтап1Поломка, подготовка и отправка манипулы2Получение манипулы сервисом и ремонт3Обратная отправка4Получение манипулы салоном
+
+В этом сценарии оборудование становится доступным только на четвёртый день.
+
+Четыре дня являются расчётным предположением, а не гарантированным сроком доставки или подтверждённым количеством потерянных рабочих дней.
+
+В праздничный период транспортировка может занять больше времени.
+
+#### Сколько стоит простой диодного лазера?
+
+При средней стоимости процедуры 300 PLN потенциальная выручка под риском составляет:
+
+Клиентов в день1 день2 дня4 дня6 дней2600 PLN1200 PLN2400 PLN3600 PLN41200 PLN2400 PLN4800 PLN7200 PLN51500 PLN3000 PLN6000 PLN9000 PLN61800 PLN3600 PLN7200 PLN10 800 PLN82400 PLN4800 PLN9600 PLN14 400 PLN
+
+При четырёх клиентах в день четырёхдневный простой означает 16 записей под риском отмены или переноса.
+
+При пяти клиентах в день это уже 20 записей.
+
+Не каждая перенесённая процедура означает потерю выручки. Однако возможность выполнить её позже зависит от свободного времени салона и самого клиента.
+
+#### Куда переносить клиентов, если график уже заполнен?
+
+Перед Рождеством и Новым годом многие клиенты планируют процедуры заранее.
+
+Одновременно они работают, готовятся к праздникам, организуют поездки и семейные встречи.
+
+Когда график салона уже заполнен, перенос десяти или двадцати процедур становится отдельной организационной задачей.
+
+Необходимо связаться с каждым клиентом, согласовать новое время, найти свободные окна и избежать конфликтов с существующими записями.
+
+Не все клиенты смогут принять предложенное время.
+
+Некоторые могут отказаться от процедуры или обратиться в другой салон, если им важно выполнить её до праздников.
+
+![Специалист у диодного лазера в Белостоке](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
+
+Специалист у диодного лазера в Белостоке
+
+#### Дополнительная нагрузка на мастеров салона
+
+Даже если все клиенты согласились перенести процедуры, последствия простоя оборудования не исчезают.
+
+При полном графике перенесённые процедуры часто приходится выполнять за пределами обычного рабочего времени.
+
+Мастеру может потребоваться оставаться на работе до 22:00, а в отдельных случаях и до полуночи.
+
+При средней продолжительности записи 45 минут:
+
+- 10 перенесённых процедур требуют 7,5 часа дополнительной работы.
+
+- 16 процедур требуют 12 часов.
+
+- 20 процедур требуют 15 часов.
+
+Это дополнительная нагрузка, возможные расходы на сверхурочную работу и сокращение времени отдыха сотрудников.
+
+Сохранение выручки благодаря переносу записей не означает отсутствие экономических и организационных последствий.
+
+#### Пересылка манипулы тоже требует расходов
+
+Отправка манипулы в сервисный центр предполагает дополнительные расходы:
+
+- Подготовка упаковки.
+
+- Защита оборудования от повреждений.
+
+- Оплата доставки в сервис.
+
+- Оплата обратной доставки.
+
+- Возможное дополнительное страхование.
+
+- Время на подготовку и получение посылки.
+
+При этом стоимость регенерации манипулы всё равно необходимо оплатить.
+
+#### Что может произойти с манипулой при транспортировке?
+
+Манипула диодного лазера представляет собой сложный узел, содержащий оптические, электронные и электрические компоненты, а также элементы системы охлаждения.
+
+При транспортировке посылка может подвергаться ударам, вибрациям и механическим нагрузкам.
+
+Возможные последствия:
+
+- Повреждение корпуса.
+
+- Повреждение разъёмов.
+
+- Повреждение проводки.
+
+- Повреждение оптических компонентов.
+
+- Дополнительные неисправности системы охлаждения.
+
+Правильная упаковка снижает риск, но не исключает его полностью.
+
+Это не означает, что каждая транспортная компания повреждает оборудование. Пересылка остаётся обоснованным вариантом для сложных ремонтов.
+
+Однако логистические риски следует учитывать при принятии решения.
+
+#### Задержки доставки перед праздниками
+
+Ориентировочная дата доставки не всегда является гарантированной.
+
+Повышенная нагрузка на транспортные компании, погодные условия, выходные и праздничные дни могут увеличивать время транспортировки.
+
+Если доставка в сервис или обратно задержится на два дня, предполагаемый четырёхдневный простой может увеличиться до шести дней.
+
+При четырёх клиентах в день и стоимости процедуры 300 PLN потенциальная выручка под риском составит 7200 PLN.
+
+При пяти клиентах в день — 9000 PLN.
+
+Это расчёт возможного сценария, а не прогноз конкретной доставки.
+
+#### Выездной ремонт или отправка манипулы?
+
+КритерийВыездной ремонтПересылкаСтоимость регенерацииЗависит от неисправностиЗависит от неисправностиЛогистикаОплата выездаДоставка в обе стороныТранспортировка манипулыНе требуетсяТребуетсяРиск повреждения при пересылкеОтсутствует пересылкаПрисутствуетДоступ к аппаратуНа местеЗависит от отправленного оборудованияПеренос записейМожет быть минимизированЗависит от длительности простояСверхурочная работаМожет быть минимизированаМожет потребоватьсяСложные ремонтыНе всегда возможны на местеВозможны в сервисном центре
+
+Не каждую неисправность можно устранить за один выезд.
+
+Некоторые ремонты требуют специализированного оборудования, дополнительных комплектующих и более продолжительной регенерации.
+
+Поэтому способ ремонта необходимо выбирать с учётом технического состояния аппарата и ситуации бизнеса.
+
+#### Калькулятор стоимости простоя лазера
+
+##### Калькулятор стоимости простоя лазера
+
+Калькулятор представляет расчётный сценарий. Выручка под риском не равна потерянной чистой прибыли.
+
+Работа салона
+
+Средняя стоимость процедуры (PLN)
+
+Количество клиентов в день (чел./день)
+
+Количество дней простоя (дни)
+
+Средняя продолжительность записи (мин)
+
+Ремонт и логистика
+
+Стоимость регенерации манипулы (PLN)
+
+Стоимость выезда мастера (PLN)
+
+Стоимость пересылки в обе стороны (PLN)Необязательно. Укажите сумму, чтобы учесть её в расчёте.
+
+Перенос записей
+
+Доля записей, которые можно перенести (%)
+
+Дополнительные рабочие часы в день (ч/день)
+
+Стоимость дополнительного часа работы (PLN/ч)Необязательно. Укажите сумму, чтобы учесть её в расчёте.
+
+###### Результаты сценария
+
+Дневная выручка
+
+1 200 PLN
+
+Выручка под риском
+
+4 800 PLN
+
+Записи под риском
+
+16
+
+Расчётная недополученная выручка
+
+0 PLN
+
+Записи для переноса
+
+16
+
+Дополнительные рабочие часы
+
+12
+
+Дни для восстановления графика
+
+6
+
+Выездной ремонт
+
+2 340 PLN
+
+#### Можно ли работать лазером без охлаждения манипулы?
+
+Продолжать процедуры при неисправном контактном охлаждении не следует.
+
+Это может повысить риск перегрева, повреждения оборудования, дискомфорта клиента и нежелательных последствий процедуры.
+
+При обнаружении неисправности необходимо прекратить использование оборудования и обратиться в сервис.
+
+#### Регенерация манипул и срочный ремонт лазеров в Польше
+
+Laser Tech Service выполняет диагностику и регенерацию манипул диодных лазеров, ремонт соединительных кабелей, систем охлаждения, блоков питания и электроники косметологического оборудования.
+
+Мы выполняем ремонт в сервисном центре во Вроцлаве и выезжаем к клиентам в другие города Польши, включая Белосток.
+
+При отсутствии охлаждения, нестабильной работе манипулы или ошибках системы охлаждения обратитесь в сервис для профессиональной диагностики.
+
+#### Связанные материалы
+
+- [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
+
+- [Регенерация манипул](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+
+- [Ремонт систем охлаждения](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
+
+- [Прайс-лист](https://lasertechservice.pl/ru/uslugi/cennik/)
+
+- [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
+
+- [Стоимость ремонта манипулы](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
+
+#### Частые вопросы
+
+##### Почему манипула диодного лазера не охлаждается?
+
+Причиной может быть повреждение проводки, блока питания, элемента Пельтье, управления или системы отвода тепла.
+
+##### Может ли обрыв одного провода остановить работу лазера?
+
+Да. Неисправность цепи охлаждения может сделать дальнейшую эксплуатацию небезопасной.
+
+##### Нужно ли менять всю манипулу?
+
+Не всегда. Решение принимается по результатам диагностики.
+
+##### Сколько стоит регенерация манипулы?
+
+Стоимость зависит от характера неисправности и объёма работ. Актуальные тарифы представлены в прайс-листе Laser Tech Service.
+
+##### Сколько салон может потерять за четыре дня простоя?
+
+При четырёх клиентах в день и стоимости процедуры 300 PLN потенциальная выручка под риском составляет 4800 PLN.
+
+##### Устраняет ли перенос записей последствия простоя?
+
+Не полностью. Перенос может потребовать сверхурочной работы и дополнительных организационных расходов.
+
+##### Может ли манипула пострадать при пересылке?
+
+Такой риск существует. Правильная упаковка помогает его уменьшить.
+
+##### Почему простой особенно проблематичен перед праздниками?
+
+Из-за заполненных графиков салонов, ограниченной доступности клиентов и возможных задержек доставки.
+
+##### Можно ли заказать срочный выезд мастера?
+
+Да. Возможность выезда согласовывается индивидуально.
+
+##### Все ли неисправности можно устранить на месте?
+
+Нет. Некоторые ремонты требуют специализированного сервисного оборудования.
+
+#### Услуги сервиса
+
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+- [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
+- [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
+
+#### Связанные работы
+
+- [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
+
+#### Связанные статьи
+
+- [Сколько стоит ремонт манипулы лазера? Регенерация или замена?](https://lasertechservice.pl/ru/blog/skolko-stoit-remont-manipuly-lasera/)
 
 ### Техническое обслуживание косметологических лазеров: полное руководство и интерактивный чек-лист
 
@@ -89993,6 +93008,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Naprawa układu chłodzenia Lumenis LightSheer DESIRE – wymiana przewodów i przywrócenie cyrkulacji](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/): MiastoWrocław
 - [Naprawa głowicy lasera diodowego 1200 W w Poznaniu](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/): LokalizacjaPoznań
 - [Naprawa płyty głównej i głowicy IPL E-Light 10 we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/): Wrocław
+- [Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/): Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu
 - [Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/): Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław
 - [Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/): Wrocław
 - [Naprawa lasera diodowego LUMENIX PRO Very Beauty we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/): LokalizacjaWarsztat Laser Tech Service, Wrocław
@@ -90009,6 +93025,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Przegląd techniczny urządzenia kosmetycznego – dlaczego odmówiliśmy naprawy?](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/): Wrocław
 - [Przegrzewanie głowicy lasera w Lubinie — naprawa przewodów diody laserowej](https://lasertechservice.pl/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/): MiastoLubin
 - [Przegrzewanie lasera diodowego w Gliwicach — pilna wymiana filtra wody](https://lasertechservice.pl/realizacje/przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra/): Gliwice
+- [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/): Białystok
 - [Serwis Cavi Shape Advanced – naprawa RF, podczerwieni i ultradźwięków](https://lasertechservice.pl/realizacje/serwis-cavi-shape-advanced-wroclaw/): Lokalizacja Wrocław
 - [Serwis głowicy lasera diodowego – czyszczenie i przywrócenie szczelności](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/): Lokalizacja Poznań
 - [GME ExSys 308 — naprawa okablowania manipuły](https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/): Wrocław
@@ -90034,6 +93051,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Polski: 5 oznak, że dioda w laserze do depilacji wymaga sprawdzenia lub wymiany](https://lasertechservice.pl/blog/5-oznak-wymiany-diody-w-laserze/) — [Русский](https://lasertechservice.pl/ru/blog/5-priznakov-zameny-dioda-v-lazere/) — [English](https://lasertechservice.pl/en/blog/five-signs-laser-diode-needs-inspection/)
 - [Polski: Beauty Planet 3D Contour – co potrafi, jak działa i czy warto mieć go w gabinecie?](https://lasertechservice.pl/blog/beauty-planet-3d-contour-mozliwosci-serwis/) — [Русский](https://lasertechservice.pl/ru/blog/beauty-planet-3d-contour-vozmozhnosti-servis/) — [English](https://lasertechservice.pl/en/blog/beauty-planet-3d-contour-features-service/)
 - [Polski: Dlaczego laser diodowy traci przepływ wody? Biofilm, zanieczyszczone filtry i awarie pomp](https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/) — [Русский](https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/) — [English](https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/)
+- [Polski: Biofilm i osady w układzie chłodzenia urządzeń kosmetologicznych](https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/) — [Русский](https://lasertechservice.pl/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/) — [English](https://lasertechservice.pl/en/blog/biofilm-in-cooling-systems/)
 - [Polski: Chłodzenie lasera a skuteczność depilacji. Dlaczego sprawny układ chłodzenia jest tak ważny?](https://lasertechservice.pl/blog/chlodzenie-lasera-a-skutecznosc-depilacji/) — [Русский](https://lasertechservice.pl/ru/blog/ohlazhdenie-lazera-i-effektivnost-epilyatsii/) — [English](https://lasertechservice.pl/en/blog/laser-cooling-system-and-hair-removal-performance/)
 - [Polski: Profesjonalne czyszczenie głowicy lasera do depilacji. Dlaczego sama dezynfekcja nie wystarcza?](https://lasertechservice.pl/blog/czyszczenie-glowicy-lasera/) — [Русский](https://lasertechservice.pl/ru/blog/chistka-manipuly-lazera/) — [English](https://lasertechservice.pl/en/blog/laser-handpiece-cleaning/)
 - [Polski: Dlaczego regularne czyszczenie układu chłodzenia lasera jest tak ważne? Kurz, awarie wentylatorów i ryzyko przegrzania](https://lasertechservice.pl/blog/czyszczenie-ukladu-chlodzenia-lasera-wentylatory-przegrzanie/) — [Русский](https://lasertechservice.pl/ru/blog/ochistka-sistemy-ohlazhdeniya-lazera-ventilyatory-peregrev/) — [English](https://lasertechservice.pl/en/blog/laser-cooling-system-cleaning-overheating/)
@@ -90084,6 +93102,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Polski: smartPULS – niemiecki IPL z systemem Linux. Dlaczego sprawna lampa przestała działać po 30 000 impulsów?](https://lasertechservice.pl/blog/smartpuls-ipl-linux-30000-impulsow/) — [Русский](https://lasertechservice.pl/ru/blog/smartpuls-ipl-linux-30000-vspyshek/) — [English](https://lasertechservice.pl/en/blog/smartpuls-ipl-linux-30000-pulses/)
 - [Polski: Spalona dioda laserowa — czy trzeba wymieniać całą głowicę?](https://lasertechservice.pl/blog/spalona-dioda-laserowa-naprawa-glowicy/) — [Русский](https://lasertechservice.pl/ru/blog/sgorel-lazernyy-diod-remont-manipuly/) — [English](https://lasertechservice.pl/en/blog/burned-out-laser-diode-handpiece-repair/)
 - [Polski: Układ chłodzenia Primelase HR Excellence. Dlaczego stan wentylatora ma znaczenie dla całego urządzenia?](https://lasertechservice.pl/blog/system-chlodzenia-primelase-hr-excellence/) — [Русский](https://lasertechservice.pl/ru/blog/sistema-ohlazhdeniya-primelase-hr-excellence/) — [English](https://lasertechservice.pl/en/blog/primelase-hr-excellence-cooling-system/)
+- [Polski: Głowica lasera diodowego nie chłodzi? Jak jeden uszkodzony przewód może zatrzymać pracę salonu](https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/) — [Русский](https://lasertechservice.pl/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/) — [English](https://lasertechservice.pl/en/blog/laser-handpiece-wiring-failure-downtime-cost/)
 - [Polski: Mały przewód, duży problem. Dlaczego połączenie manipulatora z urządzeniem jest tak ważne?](https://lasertechservice.pl/blog/uszkodzony-przewod-manipulatora/) — [Русский](https://lasertechservice.pl/ru/blog/povrezhdennyj-kabel-manipuly/) — [English](https://lasertechservice.pl/en/blog/damaged-handpiece-cable/)
 - [Polski: Używany laser diodowy – dlaczego warto kupować urządzenie z historią serwisową?](https://lasertechservice.pl/blog/uzywany-laser-diodowy-z-historia-serwisowa/) — [Русский](https://lasertechservice.pl/ru/blog/pochemu-vazhno-pokupat-lazer-s-istoriey-servisa/) — [English](https://lasertechservice.pl/en/blog/used-diode-laser-service-history/)
 - [Polski: Woda w laserze jest, ale chłodzenie nie działa. Dlaczego pompa obiegowa może się zatrzymać?](https://lasertechservice.pl/blog/water-flow-error-laser-pompa-obiegowa/) — [Русский](https://lasertechservice.pl/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/) — [English](https://lasertechservice.pl/en/blog/laser-water-flow-error-circulation-pump/)
@@ -90106,6 +93125,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Polski: Naprawa układu chłodzenia Lumenis LightSheer DESIRE – wymiana przewodów i przywrócenie cyrkulacji](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/) — [English](https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/)
 - [Polski: Naprawa głowicy lasera diodowego 1200 W w Poznaniu](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/) — [English](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
 - [Polski: Naprawa płyty głównej i głowicy IPL E-Light 10 we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/)
+- [Polski: Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)
 - [Polski: Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/) — [English](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
 - [Polski: Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
 - [Polski: Naprawa lasera diodowego w Zielonej Górze. Wymiana czujnika przepływu wody](https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/) — [English](https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/)
@@ -90131,6 +93151,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Polski: Przegląd techniczny urządzenia kosmetycznego – dlaczego odmówiliśmy naprawy?](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/) — [Русский](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/) — [English](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
 - [Polski: Przegrzewanie głowicy lasera w Lubinie — naprawa przewodów diody laserowej](https://lasertechservice.pl/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/) — [Русский](https://lasertechservice.pl/ru/realizacje/peregrev-lazernoy-manipuly-lyubin-remont-provodov/) — [English](https://lasertechservice.pl/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/)
 - [Polski: Przegrzewanie lasera diodowego w Gliwicach — pilna wymiana filtra wody](https://lasertechservice.pl/realizacje/przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra/) — [Русский](https://lasertechservice.pl/ru/realizacje/peregrev-diodnogo-lazera-glivitse-zamena-filtra/) — [English](https://lasertechservice.pl/en/case-studies/diode-laser-overheating-gliwice-water-filter/)
+- [Polski: Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/) — [Русский](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/) — [English](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
 - [Polski: Serwis Cavi Shape Advanced – naprawa RF, podczerwieni i ultradźwięków](https://lasertechservice.pl/realizacje/serwis-cavi-shape-advanced-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/serwis-cavi-shape-advanced-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/)
 - [Polski: Serwis głowicy lasera diodowego – czyszczenie i przywrócenie szczelności](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/) — [Русский](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/) — [English](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)
 - [Polski: GME ExSys 308 — naprawa okablowania manipuły](https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/) — [Русский](https://lasertechservice.pl/ru/realizacje/serwis-gme-exsys-308/) — [English](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)
@@ -90152,6 +93173,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Polski: Wymiana wentylatorów chłodzenia lasera i konserwacja urządzenia — Wrocław](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/) — [English](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)
 - [Polski: Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/) — [Русский](https://lasertechservice.pl/ru/uslugi/) — [English](https://lasertechservice.pl/en/services/)
 - [Polski: Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/) — [Русский](https://lasertechservice.pl/ru/uslugi/cennik/) — [English](https://lasertechservice.pl/en/pricing/)
+- [Polski: Kompleksowe czyszczenie układu chłodzenia wodnego](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/) — [Русский](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/) — [English](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
 - [Polski: Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/) — [Русский](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/) — [English](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 - [Polski: Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/) — [Русский](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/) — [English](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
 - [Polski: Naprawa ekranów dotykowych i paneli sterowania](https://lasertechservice.pl/uslugi/naprawa-ekranow-dotykowych/) — [Русский](https://lasertechservice.pl/ru/uslugi/remont-sensornyh-ekranov/) — [English](https://lasertechservice.pl/en/services/touchscreen-control-panel-repair/)

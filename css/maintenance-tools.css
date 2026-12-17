@@ -225,3 +225,13 @@
     font-weight: 600;
   }
 }
+
+/* Comparison tables share the maintenance component in both publication themes. */
+.lts-maintenance-table th[scope="col"] {
+  border-bottom-width: 2px;
+}
+.lts-maintenance-table .maintenance-number {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}

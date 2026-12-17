@@ -282,6 +282,13 @@
           "token": 2,
           "endpoint": 1
         }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 21,
+          "endpoint": 1
+        }
       ]
     ],
     "en/services/diode-laser-diagnostics/index.html": [
@@ -1292,6 +1299,45 @@
           "endpoint": 1
         }
       ]
+    ],
+    "en/pricing/cooling-system-deep-cleaning/index.html": [
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 21,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 21,
+          "endpoint": 1
+        }
+      ]
+    ],
+    "en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/index.html": [
+      [
+        {
+          "file": "realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/index.html",
+          "token": 0,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/index.html",
+          "token": 0,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/index.html",
+          "token": 0,
+          "endpoint": 1
+        }
+      ]
     ]
   },
   "travel_tariff": {
@@ -1315,6 +1361,8 @@
     "en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/index.html",
     "en/case-studies/class-b-autoclave-repair-wroclaw/index.html",
     "en/case-studies/diode-laser-handpiece-repair-poznan/index.html",
-    "en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/index.html"
+    "en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/index.html",
+    "en/case-studies/laser-handpiece-refurbishment-bialystok/index.html",
+    "en/blog/laser-handpiece-wiring-failure-downtime-cost/index.html"
   ]
 }

@@ -183,6 +183,8 @@ Phone and WhatsApp: [+48 790 402 597](tel:+48790402597)
 
 - [Contact the service team](https://lasertechservice.pl/en/contact/)
 
+[Comprehensive water cooling system deep cleaning](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -192,6 +194,7 @@ Phone and WhatsApp: [+48 790 402 597](tel:+48790402597)
 - [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
 - [Aesthetic equipment cleaning and maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
 - [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+- [Comprehensive Water Cooling System Deep Cleaning](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
 
 ## Related repairs
 
