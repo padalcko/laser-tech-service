@@ -16,6 +16,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Техник у задней панели диодного лазера](https://lasertechservice.pl/img/realizacje/serwis-lasera-diodowego-wymiana-glowicy-3.webp)
+
+СервисРемонт завершён
+
+Диодный лазер · Вроцлав, Польша
+
+### [Ремонт проводки манипулы во Вроцлаве](https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
+
+Манипула диодного лазера не работала. Заменены провода внутри манипулы и выполнено техническое обслуживание оборудования.
+
+Дата публикации
+
+03.09.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+6 месяцев
+
+Расчётная стоимость работ
+
+1 300 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Обслуживание HIFU KIMED K1-W1601 в Гёрлице](https://lasertechservice.pl/img/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz.webp)
 
 Выездной сервисРемонт завершён
@@ -150,6 +178,7 @@ ML-ND YAG LASER A1 · Легница, Польша
 
 ## Связанные работы
 
+- [Обслуживание диодного лазера — ремонт проводки манипулы](https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
 - [Обслуживание HIFU KIMED K1-W1601 — ремонт манипулы и техническое обслуживание](https://lasertechservice.pl/ru/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/)
 - [Ремонт аппарата Multipolar RF в Люблине](https://lasertechservice.pl/ru/realizacje/naprawa-multipolar-rf-lublin/)
 - [Ремонт NUBWAY NBW-VSIII — обслуживание RF и вакуумной системы](https://lasertechservice.pl/ru/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)

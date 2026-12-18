@@ -12,6 +12,12 @@ Practical knowledge about servicing, diagnostics, repairs and operation of laser
 
 Diagnostics and repair18.12.2026
 
+## [Why Won't a Diode Laser Increase Its Power Setting?](https://lasertechservice.pl/en/blog/diode-laser-power-setting-handpiece-repair/)
+
+Common causes of diode laser power setting problems, electronic diagnostics and handpiece repair based on a real Apolo HS-810N service case.
+
+Diagnostics and repair18.12.2026
+
 ## [geneO+ Pollogen Handpiece Repair](https://lasertechservice.pl/en/blog/geneo-plus-pollogen-handpiece-repair/)
 
 Common geneO+ handpiece faults, professional motor diagnostics and a real cosmetic equipment repair completed for PLN 600.
@@ -402,6 +408,7 @@ Warranty, work documentation, service history, prompt on-site visits and respons
 
 ## Related articles
 
+- [Why Won't a Diode Laser Increase Its Power Setting? Handpiece Diagnostics and Repair](https://lasertechservice.pl/en/blog/diode-laser-power-setting-handpiece-repair/)
 - [geneO+ Pollogen Handpiece Repair: Motor Failure, Diagnostics and Repair Costs](https://lasertechservice.pl/en/blog/geneo-plus-pollogen-handpiece-repair/)
 - [Diode Laser Handpiece Not Cooling? How One Broken Wire Can Shut Down a Salon](https://lasertechservice.pl/en/blog/laser-handpiece-wiring-failure-downtime-cost/)
 - [Biofilm and deposits in aesthetic equipment cooling systems](https://lasertechservice.pl/en/blog/biofilm-in-cooling-systems/)

@@ -172,6 +172,14 @@ def build(pages):
         include_metadata = p['route_group'].get('include_publication_metadata')
         if include_metadata and meta.get('author'):
             record['author'] = meta['author']
+        if p['group_id'] in {
+            'blog:laser-handpiece-repair-cost',
+            'blog:dlaczego-laser-diodowy-nie-pozwala-zwiekszyc-mocy',
+            'realizacje:naprawa-glowicy-lasera-apolo-hs-810n-myslenice',
+        }:
+            faq = schema(p, {'FAQPage'})
+            record['faq'] = [{'question': entry['name'], 'answer': entry['acceptedAnswer']['text']}
+                             for entry in faq.get('mainEntity', [])]
         if p['kind'] == 'article':
             answer = next((n for n in p['tags'] if 'data-article-answer' in n.attrs), None)
             if answer is not None:
@@ -182,9 +190,6 @@ def build(pages):
                 record['topics'] = [record['topics']]
             record['topics'] = [terminology(value) for value in record['topics']]
             if p['group_id'] == 'blog:laser-handpiece-repair-cost':
-                faq = schema(p, {'FAQPage'})
-                record['faq'] = [{'question': entry['name'], 'answer': entry['acceptedAnswer']['text']}
-                                 for entry in faq.get('mainEntity', [])]
                 pricing = []
                 for table in (node for node in p['tags'] if node.tag == 'table' and 'data-ai-pricing' in node.attrs):
                     rows = [node for node in table.all() if node.tag == 'tr']

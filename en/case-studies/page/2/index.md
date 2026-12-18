@@ -16,6 +16,34 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![Adonyss FG2000B diode laser](https://lasertechservice.pl/img/realizacje/adonyss-fg2000b-bielsko-biala/adonyss-fg2000b-front.webp)
+
+On-site serviceRepair completed
+
+Adonyss Adonyss FG2000B · Bielsko-Biała, Poland
+
+### [Adonyss FG2000B in Bielsko-Biała](https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/)
+
+On-site Adonyss FG2000B diode laser repair in Bielsko-Biała. Coolant leak repair, hose clamp replacement, filter and coolant renewal.
+
+Publication date
+
+07.12.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+1 300 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![NBio B Class autoclave at Laser Tech Service in Wrocław](https://lasertechservice.pl/img/realizacje/autoklaw-klasy-b-wroclaw/04-class-b-autoclave.webp)
 
 Workshop serviceRepair completed
@@ -324,34 +352,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-vacuum-release-valve-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
-![Device with display and emergency stop button](https://lasertechservice.pl/img/realizacje/praga-wyciek-chlodzenia/laser-kosmetyczny-panel-sterowania.webp)
-
-Workshop serviceRepair completed
-
-Aesthetic laser · Wrocław, Poland
-
-### [Laser Handpiece Cooling Leak Repair — Customer from Prague](https://lasertechservice.pl/en/case-studies/handpiece-cooling-leak-repair-prague-customer/)
-
-A new customer from Prague brought a cosmetic laser device to Laser Tech Service after discovering a coolant leak in the handpiece hose assembly.
-
-Publication date
-
-02.11.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-6 months
-
-Estimated service cost
-
-1 300 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/handpiece-cooling-leak-repair-prague-customer/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
 ## We repair equipment rather than replace it unnecessarily
 
 Every repair begins with technical diagnostics to identify the cause precisely and establish the necessary work.
@@ -374,6 +374,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [Adonyss FG2000B Diode Laser Repair in Bielsko-Biała](https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/)
 - [NBio B Class Autoclave Repair in Wrocław: Error 8 and Limescale Removal](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)
 - [E-Light 10 IPL Mainboard and Handpiece Repair in Wrocław](https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/)
 - [1200 W Diode Laser Handpiece Repair in Poznan](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/)
@@ -385,4 +386,3 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [smartPULS IPL Handpiece Repair in Świdnica](https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/)
 - [Complete 808 nm Diode Laser Maintenance in Warsaw – Cooling System Service and Handpiece Sealing](https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/)
 - [NUBWAY NBW-VSIII Vacuum Release Valve Repair in Wrocław](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-vacuum-release-valve-repair-wroclaw/)
-- [Laser Handpiece Cooling Leak Repair — Customer from Prague](https://lasertechservice.pl/en/case-studies/handpiece-cooling-leak-repair-prague-customer/)

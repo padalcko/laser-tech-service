@@ -16,6 +16,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Специалист у панели управления лазера для эпиляции с манипулой в руке](https://lasertechservice.pl/img/realizacje/serwis-lasera-do-depilacji/laser-do-depilacji-panel-i-manipula.webp)
+
+Выездной сервисРемонт завершён
+
+Лазер для эпиляции · Варшава, Польша
+
+### [Ремонт питания лазера в Варшаве](https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/)
+
+Аппарат не включался. Проведена диагностика системы питания, заменены предохранители и автоматический выключатель. Дополнительно выполнено регулярное техническое обслуживание аппарата.
+
+Дата публикации
+
+09.10.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+6 месяцев
+
+Расчётная стоимость работ
+
+1 600 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Лазерный аппарат с закрытым корпусом в кабинете в Познани](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/aparat-laserowy-poznan.webp)
 
 Выездной сервисРемонт завершён
@@ -324,34 +352,6 @@ Cavi Shape Advanced · Вроцлав, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-cavi-shape-advanced-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
-![Техник у задней панели диодного лазера](https://lasertechservice.pl/img/realizacje/serwis-lasera-diodowego-wymiana-glowicy-3.webp)
-
-СервисРемонт завершён
-
-Диодный лазер · Вроцлав, Польша
-
-### [Ремонт проводки манипулы во Вроцлаве](https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
-
-Манипула диодного лазера не работала. Заменены провода внутри манипулы и выполнено техническое обслуживание оборудования.
-
-Дата публикации
-
-03.09.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-6 месяцев
-
-Расчётная стоимость работ
-
-1 300 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
 ## Ремонтируем оборудование, не заменяя его без необходимости
 
 Каждый ремонт начинаем с технической диагностики. Она позволяет точно определить причину неисправности и объём необходимых работ.
@@ -374,6 +374,7 @@ Cavi Shape Advanced · Вроцлав, Польша
 
 ## Связанные работы
 
+- [Ремонт питания и техническое обслуживание лазера для эпиляции в Варшаве](https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/)
 - [Срочный ремонт CO₂-аппарата в Познани с выездом к клиенту](https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/)
 - [Замена диодного модуля лазера после залития — Познань](https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
 - [GME ExSys 308 — ремонт проводки манипулы](https://lasertechservice.pl/ru/realizacje/serwis-gme-exsys-308/)
@@ -385,4 +386,3 @@ Cavi Shape Advanced · Вроцлав, Польша
 - [Ремонт Alma Accent — замена шланга системы охлаждения RF-манипулы](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/)
 - [Обслуживание манипулы диодного лазера — очистка и восстановление герметичности](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
 - [Обслуживание Cavi Shape Advanced — ремонт RF, инфракрасного излучения и ультразвука](https://lasertechservice.pl/ru/realizacje/serwis-cavi-shape-advanced-wroclaw/)
-- [Обслуживание диодного лазера — ремонт проводки манипулы](https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)

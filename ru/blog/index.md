@@ -12,6 +12,12 @@
 
 Диагностика и ремонт18.12.2026
 
+## [Почему диодный лазер не позволяет увеличить мощность?](https://lasertechservice.pl/ru/blog/pochemu-diodnyy-lazer-ne-pozvolyaet-uvelichit-moshchnost/)
+
+Причины проблем с регулировкой мощности, диагностика электроники и ремонт манипулы диодного лазера на примере Apolo HS-810N.
+
+Диагностика и ремонт18.12.2026
+
 ## [Ремонт манипулы geneO+ Pollogen: признаки неисправности, диагностика и стоимость](https://lasertechservice.pl/ru/blog/remont-manipuly-geneo-plus-pollogen/)
 
 Почему перестаёт работать манипула geneO+? Диагностика моторчика, восстановление косметологического оборудования и реальный пример ремонта за 600 PLN.
@@ -402,6 +408,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Почему диодный лазер не позволяет увеличить мощность? Диагностика и ремонт манипулы](https://lasertechservice.pl/ru/blog/pochemu-diodnyy-lazer-ne-pozvolyaet-uvelichit-moshchnost/)
 - [Ремонт манипулы geneO+ Pollogen: признаки неисправности, диагностика и стоимость](https://lasertechservice.pl/ru/blog/remont-manipuly-geneo-plus-pollogen/)
 - [Манипула диодного лазера не охлаждается: как один повреждённый провод может остановить работу салона](https://lasertechservice.pl/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/)
 - [Биоплёнка и отложения в системе охлаждения косметологического оборудования](https://lasertechservice.pl/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/)

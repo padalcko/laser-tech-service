@@ -156,6 +156,34 @@ Frontend Developer & SEO Engineer
 
 Каждый ремонт — отдельная техническая задача. Посмотрите реальные примеры неисправностей и выполненных работ.
 
+![Apolo HS-810N — Вид спереди](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
+
+Ремонт в сервисеРемонт завершён
+
+Apolo HS-810N · Мысленице (Myślenice), Польша
+
+### [Ремонт манипулы Apolo HS-810N — Мысленице](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)
+
+Восстановление электрических соединений манипулы диодного лазера Apolo HS-810N. Диагностика в Мысленице, ремонт во Вроцлаве.
+
+Дата публикации
+
+18.12.2026
+
+Время выполнения
+
+4 часа
+
+Гарантия
+
+3 месяца
+
+Стоимость работ
+
+1500 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Аппарат geneO+ Pollogen в сервисном центре во Вроцлаве.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
 
 Ремонт в сервисеРемонт завершён
@@ -212,34 +240,6 @@ Quattro 3D · Białystok, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
-![Отложения в шлангах](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-deposits.webp)
-
-Ремонт в сервисеРемонт завершён
-
-HM-IPL-B3 · Wrocław, Польша
-
-### [Ремонт IPL HM-IPL-B3 во Вроцлаве: очистка охлаждения и замена датчика потока](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)
-
-IPL-аппарат запускался, выполнял несколько импульсов и прекращал работу. Ремонт выполнен в сервисном центре Laser Tech Service во Вроцлаве.
-
-Дата публикации
-
-16.12.2026
-
-Ориентировочное время
-
-Не указана
-
-Гарантия
-
-6 месяцев
-
-Стоимость работ
-
-1 500 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
 ![Награда Laser Tech Service — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -289,6 +289,6 @@ Polska
 
 ## Связанные работы
 
+- [Ремонт манипулы диодного лазера Apolo HS-810N — Мысленице](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)
 - [Ремонт манипулы geneO+ Pollogen – замена моторчика во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/)
 - [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
-- [Ремонт IPL HM-IPL-B3 во Вроцлаве: очистка охлаждения и замена датчика потока](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)

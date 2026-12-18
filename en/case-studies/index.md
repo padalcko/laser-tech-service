@@ -16,6 +16,34 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![Apolo HS-810N — Front view](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
+
+Workshop serviceRepair completed
+
+Apolo HS-810N · Myślenice, Poland
+
+### [Apolo HS-810N Handpiece Repair – Myślenice](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)
+
+Restoration of electrical connections inside an Apolo HS-810N diode laser handpiece. On-site diagnostics in Myślenice and workshop repair in Wrocław.
+
+Publication date
+
+18.12.2026
+
+Service duration
+
+4 hours
+
+Warranty
+
+3 months
+
+Service cost
+
+1500 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![geneO+ Pollogen cosmetic device at the Wroclaw repair centre.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
 
 Workshop serviceRepair completed
@@ -324,34 +352,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
-![Adonyss FG2000B diode laser](https://lasertechservice.pl/img/realizacje/adonyss-fg2000b-bielsko-biala/adonyss-fg2000b-front.webp)
-
-On-site serviceRepair completed
-
-Adonyss Adonyss FG2000B · Bielsko-Biała, Poland
-
-### [Adonyss FG2000B in Bielsko-Biała](https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/)
-
-On-site Adonyss FG2000B diode laser repair in Bielsko-Biała. Coolant leak repair, hose clamp replacement, filter and coolant renewal.
-
-Publication date
-
-07.12.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-6 months
-
-Estimated service cost
-
-1 300 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
 ## Frequently asked questions
 
 ### How much does cosmetic laser repair cost?
@@ -398,6 +398,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [Apolo HS-810N Diode Laser Handpiece Repair in Myślenice](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)
 - [geneO+ Pollogen Handpiece Repair – Motor Replacement in Wroclaw](https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/)
 - [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
 - [HM-IPL-B3 IPL repair in Wrocław: cooling system cleaning and flow sensor replacement](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)
@@ -409,4 +410,3 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)
 - [ML Diode Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)
 - [LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic](https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/)
-- [Adonyss FG2000B Diode Laser Repair in Bielsko-Biała](https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/)

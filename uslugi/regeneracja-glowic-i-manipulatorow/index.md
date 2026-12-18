@@ -138,6 +138,38 @@ Weryfikujemy działanie naprawionych układów przed przekazaniem sprzętu.
 
 [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/) — warunki naprawy od 600 zł.
 
+![Naprawa głowicy lasera Apolo HS-810N – Myślenice](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
+
+Serwis stacjonarnyNaprawa zakończona
+
+Apolo HS-810N · Myślenice, Polska
+
+### Naprawa głowicy lasera Apolo HS-810N – Myślenice
+
+**Objaw:** Klient zgłosił problem z regulacją mocy lasera. Urządzenie nie pozwalało zwiększyć ustawień do wymaganego poziomu, co uniemożliwiało jego normalne użytkowanie.
+
+**Przyczyna:** Diagnostyka wykazała, że po wcześniejszej ingerencji serwisowej część połączeń elektrycznych wewnątrz głowicy została wykonana nieprawidłowo. Stwierdzono również niedokładny montaż elementów.
+
+**Rezultat:** Przywrócono prawidłowe działanie urządzenia oraz możliwość normalnego korzystania z jego funkcji.
+
+Data publikacji
+
+18.12.2026
+
+Czas realizacji
+
+4 godziny
+
+Gwarancja
+
+3 miesiące
+
+Koszt prac
+
+1500 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Regeneracja głowicy lasera w Białymstoku](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
 
 Serwis mobilnyNaprawa zakończona
@@ -358,6 +390,7 @@ Od wyniku diagnostyki, zakresu uszkodzeń, dostępności kompatybilnych części
 
 ## Powiązane realizacje
 
+- [Naprawa głowicy lasera diodowego Apolo HS-810N – Myślenice](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)
 - [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
 - [Wymiana spalonego modułu diodowego w głowicy lasera – Wrocław](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)
 - [Wymiana modułu diodowego lasera po zalaniu – Poznań](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)

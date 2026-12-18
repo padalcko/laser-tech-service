@@ -16,6 +16,34 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Serwisant przy panelu lasera do depilacji z manipułą w dłoni](https://lasertechservice.pl/img/realizacje/serwis-lasera-do-depilacji/laser-do-depilacji-panel-i-manipula.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+Laser do depilacji · Warszawa, Polska
+
+### [Naprawa zasilania lasera w Warszawie](https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/)
+
+Urządzenie nie uruchamiało się. Przeprowadzono diagnostykę układu zasilania, wymieniono bezpieczniki oraz wyłącznik automatyczny. Wykonano również okresowy przegląd techniczny urządzenia.
+
+Data publikacji
+
+09.10.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+6 miesięcy
+
+Szacowany koszt prac
+
+1 600 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Aparat laserowy z zamkniętą obudową w gabinecie w Poznaniu](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/aparat-laserowy-poznan.webp)
 
 Serwis mobilnyNaprawa zakończona
@@ -324,34 +352,6 @@ Szacowany koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-cavi-shape-advanced-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
-![Technik przy tylnej ściance lasera diodowego](https://lasertechservice.pl/img/realizacje/serwis-lasera-diodowego-wymiana-glowicy-3.webp)
-
-SerwisNaprawa zakończona
-
-Laser diodowy · Wrocław, Polska
-
-### [Naprawa okablowania głowicy we Wrocławiu](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
-
-Manipuła lasera diodowego nie działała. Wymieniono przewody wewnątrz manipuły oraz przeprowadzono czynności serwisowe urządzenia.
-
-Data publikacji
-
-03.09.2026
-
-Szacowany czas
-
-1 dzień
-
-Gwarancja
-
-6 miesięcy
-
-Szacowany koszt prac
-
-1 300 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
 ## Naprawiamy urządzenia, zamiast wymieniać je bez potrzeby
 
 Każdą naprawę rozpoczynamy od diagnostyki technicznej. Pozwala nam to dokładnie określić przyczynę problemu oraz zakres niezbędnych prac.
@@ -374,6 +374,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Naprawa zasilania i przegląd lasera do depilacji w Warszawie](https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/)
 - [Pilna naprawa lasera CO₂ w Poznaniu — serwis u klienta](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)
 - [Wymiana modułu diodowego lasera po zalaniu – Poznań](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
 - [GME ExSys 308 — naprawa okablowania manipuły](https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/)
@@ -385,4 +386,3 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 - [Naprawa Alma Accent – wymiana przewodu układu chłodzenia głowicy RF](https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/)
 - [Serwis głowicy lasera diodowego – czyszczenie i przywrócenie szczelności](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
 - [Serwis Cavi Shape Advanced – naprawa RF, podczerwieni i ultradźwięków](https://lasertechservice.pl/realizacje/serwis-cavi-shape-advanced-wroclaw/)
-- [Serwis lasera diodowego — naprawa okablowania głowicy](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)

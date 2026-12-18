@@ -296,6 +296,8 @@ Laser Tech Service Сервисный центр: ul. Rybacka 7, Wrocław Тел
 
 - [Технический осмотр косметологического аппарата — почему мы отказались от ремонта?](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
 
+- [Ремонт манипулы Apolo HS-810N — Мысленице](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)
+
 - [Ремонт манипул косметологических аппаратов – пример geneO+ Pollogen.](https://lasertechservice.pl/ru/blog/remont-manipuly-geneo-plus-pollogen/)
 
 ## Услуги сервиса
@@ -339,3 +341,4 @@ Laser Tech Service Сервисный центр: ul. Rybacka 7, Wrocław Тел
 - [Ремонт системы охлаждения Lumenis LightSheer DESIRE — замена трубок и восстановление циркуляции](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/)
 - [Ремонт Lumenis LightSheer DESIRE в Олеснице — утечка жидкости и неисправность системы охлаждения](https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/)
 - [Технический осмотр косметологического аппарата — почему мы отказались от ремонта?](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
+- [Ремонт манипулы диодного лазера Apolo HS-810N — Мысленице](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)

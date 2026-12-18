@@ -16,6 +16,34 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Apolo HS-810N — Widok z przodu](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
+
+Serwis stacjonarnyNaprawa zakończona
+
+Apolo HS-810N · Myślenice, Polska
+
+### [Naprawa głowicy lasera Apolo HS-810N – Myślenice](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)
+
+Naprawa połączeń elektrycznych głowicy lasera diodowego Apolo HS-810N. Diagnostyka w Myślenicach, naprawa we Wrocławiu.
+
+Data publikacji
+
+18.12.2026
+
+Czas realizacji
+
+4 godziny
+
+Gwarancja
+
+3 miesiące
+
+Koszt prac
+
+1500 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Aparat kosmetologiczny geneO+ Pollogen w serwisie we Wrocławiu.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
 
 Serwis stacjonarnyNaprawa zakończona
@@ -324,34 +352,6 @@ Szacowany koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
-![Laser diodowy Adonyss FG2000B](https://lasertechservice.pl/img/realizacje/adonyss-fg2000b-bielsko-biala/adonyss-fg2000b-front.webp)
-
-Serwis mobilnyNaprawa zakończona
-
-Adonyss Adonyss FG2000B · Bielsko-Biała, Polska
-
-### [Adonyss FG2000B – Bielsko-Biała](https://lasertechservice.pl/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/)
-
-Naprawa lasera Adonyss FG2000B w Bielsku-Białej. Usunięcie wycieku płynu chłodzącego, wymiana opasek zaciskowych, filtra i płynu.
-
-Data publikacji
-
-07.12.2026
-
-Szacowany czas
-
-1 dzień
-
-Gwarancja
-
-6 miesięcy
-
-Szacowany koszt prac
-
-1 300 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
 ## Najczęściej zadawane pytania
 
 ### Ile kosztuje naprawa lasera kosmetycznego?
@@ -398,6 +398,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Naprawa głowicy lasera diodowego Apolo HS-810N – Myślenice](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)
 - [Naprawa głowicy geneO+ Pollogen – wymiana silnika we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/)
 - [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
 - [Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)
@@ -409,4 +410,3 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 - [Naprawa lasera diodowego LUMENIX PRO Very Beauty we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/)
 - [Naprawa układu chłodzenia lasera diodowego ML w Opolu](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/)
 - [Gwarancyjny przegląd lasera diodowego LUMOS – Mladá Boleslav, Czechy](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/)
-- [Serwis lasera diodowego Adonyss FG2000B w Bielsku-Białej](https://lasertechservice.pl/realizacje/serwis-lasera-adonyss-fg2000b-bielsko-biala/)

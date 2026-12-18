@@ -138,6 +138,38 @@ We check the repaired systems before returning the equipment.
 
 [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/) — repair terms from EUR 165.
 
+![Apolo HS-810N Handpiece Repair – Myślenice](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
+
+Workshop serviceRepair completed
+
+Apolo HS-810N · Myślenice, Poland
+
+### Apolo HS-810N Handpiece Repair – Myślenice
+
+**Symptom:** The customer reported that the device would not allow the power setting to be increased to the required operating level.
+
+**Cause:** Diagnostics revealed incorrect electrical connections and inadequate assembly following previous repair work.
+
+**Result:** Normal equipment operation was restored and the repair was successfully completed.
+
+Publication date
+
+18.12.2026
+
+Service duration
+
+4 hours
+
+Warranty
+
+3 months
+
+Service cost
+
+1500 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![Laser handpiece refurbishment in Białystok](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
 
 On-site serviceRepair completed
@@ -358,6 +390,7 @@ Diagnostic findings, the extent of damage, compatible parts availability and req
 
 ## Related repairs
 
+- [Apolo HS-810N Diode Laser Handpiece Repair in Myślenice](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)
 - [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
 - [Replacement of a burned diode laser module in a handpiece in Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
 - [Flood-damaged laser diode module replacement – Poznań](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)

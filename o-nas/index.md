@@ -156,6 +156,34 @@ Wyjaśniamy zakres prac, możliwe rozwiązania i warunki gwarancji.
 
 Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczne. Zobacz wybrane realizacje Laser Tech Service.
 
+![Apolo HS-810N — Widok z przodu](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
+
+Serwis stacjonarnyNaprawa zakończona
+
+Apolo HS-810N · Myślenice, Polska
+
+### [Naprawa głowicy lasera Apolo HS-810N – Myślenice](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)
+
+Naprawa połączeń elektrycznych głowicy lasera diodowego Apolo HS-810N. Diagnostyka w Myślenicach, naprawa we Wrocławiu.
+
+Data publikacji
+
+18.12.2026
+
+Czas realizacji
+
+4 godziny
+
+Gwarancja
+
+3 miesiące
+
+Koszt prac
+
+1500 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Aparat kosmetologiczny geneO+ Pollogen w serwisie we Wrocławiu.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
 
 Serwis stacjonarnyNaprawa zakończona
@@ -212,34 +240,6 @@ od 800 zł
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
-![Osady w przewodach](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-deposits.webp)
-
-Serwis stacjonarnyNaprawa zakończona
-
-HM-IPL-B3 · Wrocław, Polska
-
-### [Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)
-
-Urządzenie IPL uruchamiało się, wykonywało kilka impulsów, a następnie przestawało działać. Naprawę wykonano w centrum Laser Tech Service we Wrocławiu.
-
-Data publikacji
-
-16.12.2026
-
-Szacowany czas
-
-Nie określono
-
-Gwarancja
-
-6 miesięcy
-
-Koszt prac
-
-1 500 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
 ![Wyróżnienie Laser Tech Service — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -289,6 +289,6 @@ Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gw
 
 ## Powiązane realizacje
 
+- [Naprawa głowicy lasera diodowego Apolo HS-810N – Myślenice](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)
 - [Naprawa głowicy geneO+ Pollogen – wymiana silnika we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/)
 - [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
-- [Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)

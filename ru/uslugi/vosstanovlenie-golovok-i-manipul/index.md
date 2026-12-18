@@ -138,6 +138,38 @@
 
 [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/) — условия ремонта от 600 zł.
 
+![Ремонт манипулы Apolo HS-810N — Мысленице](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
+
+Ремонт в сервисеРемонт завершён
+
+Apolo HS-810N · Мысленице (Myślenice), Польша
+
+### Ремонт манипулы Apolo HS-810N — Мысленице
+
+**Симптом:** Аппарат не позволял повышать мощность до требуемого уровня, вследствие чего его нормальная эксплуатация была затруднена.
+
+**Причина:** Было установлено, что после предыдущего ремонта электрические контакты внутри манипулы были подключены неправильно, а сама манипула собрана недостаточно качественно.
+
+**Результат:** Работоспособность аппарата восстановлена. Оборудование снова позволяет использовать предусмотренные рабочие функции.
+
+Дата публикации
+
+18.12.2026
+
+Время выполнения
+
+4 часа
+
+Гарантия
+
+3 месяца
+
+Стоимость работ
+
+1500 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Регенерация манипулы лазера в Белостоке](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
 
 Выездной сервисРемонт завершён
@@ -358,6 +390,7 @@ ESTETECH · Познань, Польша
 
 ## Связанные работы
 
+- [Ремонт манипулы диодного лазера Apolo HS-810N — Мысленице](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)
 - [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
 - [Замена сгоревшего диодного модуля в манипуле лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
 - [Замена диодного модуля лазера после залития — Познань](https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)

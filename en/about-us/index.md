@@ -156,6 +156,34 @@ We explain the proposed work, available solutions and applicable warranty condit
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![Apolo HS-810N — Front view](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
+
+Workshop serviceRepair completed
+
+Apolo HS-810N · Myślenice, Poland
+
+### [Apolo HS-810N Handpiece Repair – Myślenice](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)
+
+Restoration of electrical connections inside an Apolo HS-810N diode laser handpiece. On-site diagnostics in Myślenice and workshop repair in Wrocław.
+
+Publication date
+
+18.12.2026
+
+Service duration
+
+4 hours
+
+Warranty
+
+3 months
+
+Service cost
+
+1500 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![geneO+ Pollogen cosmetic device at the Wroclaw repair centre.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
 
 Workshop serviceRepair completed
@@ -212,34 +240,6 @@ from €220*
 
 [View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
-![Deposits in hoses](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-deposits.webp)
-
-Workshop serviceRepair completed
-
-HM-IPL-B3 · Wrocław, Poland
-
-### [HM-IPL-B3 IPL repair in Wrocław: cooling system cleaning and flow sensor replacement](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)
-
-The IPL machine started, emitted several pulses and then stopped working. The repair took place at the Laser Tech Service workshop in Wrocław.
-
-Publication date
-
-16.12.2026
-
-Estimated duration
-
-Not documented
-
-Warranty
-
-6 months
-
-Service cost
-
-EUR 413*
-
-[View case study](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
 ![Laser Tech Service Recognition — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -289,6 +289,6 @@ Warranty terms depend on the work and parts involved. [Warranty Terms](https://l
 
 ## Related repairs
 
+- [Apolo HS-810N Diode Laser Handpiece Repair in Myślenice](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)
 - [geneO+ Pollogen Handpiece Repair – Motor Replacement in Wroclaw](https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/)
 - [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
-- [HM-IPL-B3 IPL repair in Wrocław: cooling system cleaning and flow sensor replacement](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)

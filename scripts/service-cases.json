@@ -145,6 +145,38 @@
     "cases": [
       {
         "pages": {
+          "pl": "/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/",
+          "ru": "/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/",
+          "en": "/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/"
+        },
+        "image": {
+          "src": "/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp",
+          "width": "900",
+          "height": "1600"
+        },
+        "content": {
+          "pl": {
+            "title": "Naprawa głowicy lasera Apolo HS-810N – Myślenice",
+            "symptom": "Klient zgłosił problem z regulacją mocy lasera. Urządzenie nie pozwalało zwiększyć ustawień do wymaganego poziomu, co uniemożliwiało jego normalne użytkowanie.",
+            "cause": "Diagnostyka wykazała, że po wcześniejszej ingerencji serwisowej część połączeń elektrycznych wewnątrz głowicy została wykonana nieprawidłowo. Stwierdzono również niedokładny montaż elementów.",
+            "result": "Przywrócono prawidłowe działanie urządzenia oraz możliwość normalnego korzystania z jego funkcji."
+          },
+          "ru": {
+            "title": "Ремонт манипулы Apolo HS-810N — Мысленице",
+            "symptom": "Аппарат не позволял повышать мощность до требуемого уровня, вследствие чего его нормальная эксплуатация была затруднена.",
+            "cause": "Было установлено, что после предыдущего ремонта электрические контакты внутри манипулы были подключены неправильно, а сама манипула собрана недостаточно качественно.",
+            "result": "Работоспособность аппарата восстановлена. Оборудование снова позволяет использовать предусмотренные рабочие функции."
+          },
+          "en": {
+            "title": "Apolo HS-810N Handpiece Repair – Myślenice",
+            "symptom": "The customer reported that the device would not allow the power setting to be increased to the required operating level.",
+            "cause": "Diagnostics revealed incorrect electrical connections and inadequate assembly following previous repair work.",
+            "result": "Normal equipment operation was restored and the repair was successfully completed."
+          }
+        }
+      },
+      {
+        "pages": {
           "pl": "/realizacje/regeneracja-glowicy-lasera-bialystok/",
           "ru": "/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/",
           "en": "/en/case-studies/laser-handpiece-refurbishment-bialystok/"

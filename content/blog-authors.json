@@ -259,5 +259,14 @@
     },
     "profile_slug": "dmytro-zaitsev",
     "portrait": "/img/team/dmytro-zaitsev-640w.webp"
+  },
+  "blog:dlaczego-laser-diodowy-nie-pozwala-zwiekszyc-mocy": {
+    "author": "dmytro",
+    "names": {
+      "pl": "Dmitrij Zajcew",
+      "ru": "Дмитрий Зайцев",
+      "en": "Dmitry Zaytsev"
+    },
+    "profile_slug": "dmytro-zaitsev"
   }
 }

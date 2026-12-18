@@ -16,6 +16,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Apolo HS-810N — Вид спереди](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
+
+Ремонт в сервисеРемонт завершён
+
+Apolo HS-810N · Мысленице (Myślenice), Польша
+
+### [Ремонт манипулы Apolo HS-810N — Мысленице](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)
+
+Восстановление электрических соединений манипулы диодного лазера Apolo HS-810N. Диагностика в Мысленице, ремонт во Вроцлаве.
+
+Дата публикации
+
+18.12.2026
+
+Время выполнения
+
+4 часа
+
+Гарантия
+
+3 месяца
+
+Стоимость работ
+
+1500 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Аппарат geneO+ Pollogen в сервисном центре во Вроцлаве.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
 
 Ремонт в сервисеРемонт завершён
@@ -324,34 +352,6 @@ ALIS TECH LUMOS · Млада-Болеслав, Чехия
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
-![Диодный лазер Adonyss FG2000B](https://lasertechservice.pl/img/realizacje/adonyss-fg2000b-bielsko-biala/adonyss-fg2000b-front.webp)
-
-Выездной сервисРемонт завершён
-
-Adonyss Adonyss FG2000B · Бельско-Бяла, Польша
-
-### [Adonyss FG2000B — Бельско-Бяла](https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/)
-
-Выездной ремонт лазера Adonyss FG2000B. Устранение утечки охлаждающей жидкости, замена хомутов, фильтра и охлаждающей жидкости.
-
-Дата публикации
-
-07.12.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-6 месяцев
-
-Расчётная стоимость работ
-
-1 300 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
 ## Частые вопросы
 
 ### Сколько стоит ремонт косметологического лазера?
@@ -398,6 +398,7 @@ Adonyss Adonyss FG2000B · Бельско-Бяла, Польша
 
 ## Связанные работы
 
+- [Ремонт манипулы диодного лазера Apolo HS-810N — Мысленице](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)
 - [Ремонт манипулы geneO+ Pollogen – замена моторчика во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/)
 - [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
 - [Ремонт IPL HM-IPL-B3 во Вроцлаве: очистка охлаждения и замена датчика потока](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)
@@ -409,4 +410,3 @@ Adonyss Adonyss FG2000B · Бельско-Бяла, Польша
 - [Ремонт диодного лазера LUMENIX PRO Very Beauty во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/)
 - [Ремонт системы охлаждения диодного лазера ML в Ополе](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/)
 - [Гарантийное обслуживание диодного лазера LUMOS – Млада-Болеслав, Чехия](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/)
-- [Ремонт диодного лазера Adonyss FG2000B в Бельско-Бяле](https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/)

@@ -1357,6 +1357,76 @@
       ]
     },
     {
+      "id": "article:blog:dlaczego-laser-diodowy-nie-pozwala-zwiekszyc-mocy",
+      "title": "Dlaczego laser diodowy nie pozwala zwiększyć mocy? Diagnostyka i naprawa głowicy",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/dlaczego-laser-diodowy-nie-pozwala-zwiekszyc-mocy/",
+      "description": "Dlaczego laser diodowy nie pozwala zwiększyć mocy? Poznaj przyczyny usterek głowicy, problemy z elektroniką i rzeczywisty przypadek naprawy Apolo HS-810N.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev"
+      },
+      "faq": [
+        {
+          "question": "Dlaczego laser diodowy nie pozwala zwiększyć mocy?",
+          "answer": "Przyczyną mogą być nieprawidłowe połączenia elektryczne, elektronika sterująca, zasilanie, chłodzenie lub inne usterki urządzenia."
+        },
+        {
+          "question": "Czy brak możliwości zwiększenia mocy oznacza uszkodzenie diod?",
+          "answer": "Nie. Konieczna jest diagnostyka pozwalająca odróżnić problemy z regulacją parametrów od rzeczywistego spadku emisji laserowej."
+        },
+        {
+          "question": "Czy można naprawić głowicę bez wymiany modułu diodowego?",
+          "answer": "Tak, jeżeli przyczyna usterki znajduje się w innych podzespołach głowicy."
+        },
+        {
+          "question": "Czy wcześniejsza nieprawidłowa naprawa może powodować ograniczenie mocy?",
+          "answer": "Tak. Nieprawidłowe połączenia elektryczne i błędy montażowe mogą zakłócać normalne działanie urządzenia."
+        },
+        {
+          "question": "Czy głowicę można naprawić u klienta?",
+          "answer": "Zależy to od rodzaju usterki. Złożone prace mogą wymagać naprawy w centrum serwisowym."
+        },
+        {
+          "question": "Ile kosztowała naprawa Apolo HS-810N?",
+          "answer": "1500 zł plus koszty dojazdu."
+        },
+        {
+          "question": "Czy Laser Tech Service naprawia lasery Apolo?",
+          "answer": "Tak. Firma wykonuje diagnostykę i naprawy urządzeń Apolo, w tym głowic laserów diodowych."
+        },
+        {
+          "question": "Czy można samodzielnie naprawić połączenia wewnątrz głowicy?",
+          "answer": "Nie zaleca się samodzielnej ingerencji w profesjonalne urządzenia laserowe. Naprawę należy powierzyć wykwalifikowanemu serwisowi."
+        }
+      ],
+      "short_answer": "Brak możliwości zwiększenia mocy lasera diodowego nie zawsze oznacza uszkodzenie modułu laserowego. Przyczyną mogą być nieprawidłowe połączenia elektryczne w głowicy, problemy z elektroniką sterującą, układem zasilania lub chłodzeniem. Prawidłowa diagnostyka pozwala ustalić rzeczywistą przyczynę usterki i uniknąć niepotrzebnej wymiany kosztownych podzespołów.",
+      "related_cases": [
+        "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/"
+      ],
+      "topics": [
+        "Apolo HS-810N",
+        "Jak działa głowica lasera diodowego?",
+        "Najczęstsze przyczyny problemów z regulacją mocy"
+      ],
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "related_services": [
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
       "id": "article:blog:dlaczego-laser-pikosekundowy-traci-moc",
       "title": "Dlaczego laser pikosekundowy traci moc? Przyczyny, diagnostyka i serwis",
       "language": "pl",
@@ -1604,34 +1674,6 @@
         "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
         "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
       },
-      "short_answer": "Naprawa i regeneracja głowicy laserowej w Laser Tech Service kosztuje od 800 zł. Ostateczna cena zależy od rodzaju urządzenia, charakteru uszkodzenia, stanu technicznego manipuły oraz kosztu potrzebnych części.",
-      "related_cases": [
-        "https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/",
-        "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/",
-        "https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-pure-studio-wroclaw/",
-        "https://lasertechservice.pl/realizacje/naprawa-wycieku-chlodzenia-glowicy-klient-praga/",
-        "https://lasertechservice.pl/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/",
-        "https://lasertechservice.pl/realizacje/wymiana-modulu-peltiera-estetech-poznan/",
-        "https://lasertechservice.pl/realizacje/wymiana-peltiera-naprawa-lasera-nd-yag/",
-        "https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/",
-        "https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/",
-        "https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/",
-        "https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/",
-        "https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/",
-        "https://lasertechservice.pl/realizacje/wymiana-spalonej-diody-laserowej/",
-        "https://lasertechservice.pl/realizacje/smartpuls-ipl-swidnica/",
-        "https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/",
-        "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/",
-        "https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-808nm-warszawa/",
-        "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/",
-        "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/",
-        "https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/"
-      ],
-      "topics": [
-        "laser handpiece repair",
-        "laser handpiece refurbishment",
-        "repair costs"
-      ],
       "faq": [
         {
           "question": "Ile kosztuje regeneracja głowicy lasera diodowego?",
@@ -1673,6 +1715,35 @@
           "question": "Czy Laser Tech Service działa na terenie całej Polski?",
           "answer": "Tak. Realizujemy serwis mobilny na terenie Polski oraz naprawy w naszym centrum serwisowym we Wrocławiu."
         }
+      ],
+      "short_answer": "Naprawa i regeneracja głowicy laserowej w Laser Tech Service kosztuje od 800 zł. Ostateczna cena zależy od rodzaju urządzenia, charakteru uszkodzenia, stanu technicznego manipuły oraz kosztu potrzebnych części.",
+      "related_cases": [
+        "https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/",
+        "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/",
+        "https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-pure-studio-wroclaw/",
+        "https://lasertechservice.pl/realizacje/naprawa-wycieku-chlodzenia-glowicy-klient-praga/",
+        "https://lasertechservice.pl/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/",
+        "https://lasertechservice.pl/realizacje/wymiana-modulu-peltiera-estetech-poznan/",
+        "https://lasertechservice.pl/realizacje/wymiana-peltiera-naprawa-lasera-nd-yag/",
+        "https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/",
+        "https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/",
+        "https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/",
+        "https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/",
+        "https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/",
+        "https://lasertechservice.pl/realizacje/wymiana-spalonej-diody-laserowej/",
+        "https://lasertechservice.pl/realizacje/smartpuls-ipl-swidnica/",
+        "https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/",
+        "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/",
+        "https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-808nm-warszawa/",
+        "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/",
+        "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/",
+        "https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/",
+        "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/"
+      ],
+      "topics": [
+        "laser handpiece repair",
+        "laser handpiece refurbishment",
+        "repair costs"
       ],
       "pricing": {
         "currency": "PLN",
@@ -3046,6 +3117,76 @@
       ]
     },
     {
+      "id": "article:en:blog:diode-laser-power-setting-handpiece-repair",
+      "title": "Why Won't a Diode Laser Increase Its Power Setting? Handpiece Diagnostics and Repair",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/diode-laser-power-setting-handpiece-repair/",
+      "description": "Learn why a diode laser may not allow power settings to increase, how handpiece faults are diagnosed and how an Apolo HS-810N was repaired in Poland.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev"
+      },
+      "faq": [
+        {
+          "question": "Why won't my diode laser increase its power setting?",
+          "answer": "Possible causes include electrical connection faults, control electronics, power supply problems, cooling system faults and other equipment malfunctions."
+        },
+        {
+          "question": "Does this mean the diode module is damaged?",
+          "answer": "Not necessarily. Diagnostics must distinguish between parameter adjustment problems and an actual reduction in laser emission."
+        },
+        {
+          "question": "Can a laser handpiece be repaired without replacing the diode module?",
+          "answer": "Yes, when the fault involves other handpiece components."
+        },
+        {
+          "question": "Can incorrect previous repairs cause power setting problems?",
+          "answer": "Yes. Incorrect electrical connections and assembly errors may interfere with normal device operation."
+        },
+        {
+          "question": "Can handpiece repair be performed on-site?",
+          "answer": "It depends on the fault. Complex repairs may require workshop conditions."
+        },
+        {
+          "question": "How much did the Apolo HS-810N repair cost?",
+          "answer": "PLN 1,500 plus travel charges."
+        },
+        {
+          "question": "Does Laser Tech Service repair Apolo lasers?",
+          "answer": "Yes. Laser Tech Service provides Apolo laser diagnostics and repairs, including diode laser handpiece restoration."
+        },
+        {
+          "question": "Should I repair electrical connections inside the handpiece myself?",
+          "answer": "Professional laser equipment should be serviced by qualified technicians. Unqualified internal repairs are not recommended."
+        }
+      ],
+      "short_answer": "A diode laser that does not allow its power setting to be increased does not necessarily have a damaged diode module. The underlying problem may involve electrical connections inside the handpiece, control electronics, the power supply or the cooling system. Professional diagnostics can identify the actual cause and help avoid unnecessary replacement of expensive components.",
+      "related_cases": [
+        "https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/"
+      ],
+      "topics": [
+        "Apolo HS-810N",
+        "How does a diode laser handpiece work?",
+        "Common causes of power setting problems"
+      ],
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "related_services": [
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
       "id": "article:en:blog:diode-laser-stops-emitting-pulses",
       "title": "Diode laser stops emitting pulses during treatment: causes and diagnostics",
       "language": "en",
@@ -3512,34 +3653,6 @@
         "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev",
         "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
       },
-      "short_answer": "Laser handpiece repair and refurbishment at Laser Tech Service starts from PLN 800.",
-      "related_cases": [
-        "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/",
-        "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/",
-        "https://lasertechservice.pl/en/case-studies/diode-laser-service-pure-studio-wroclaw/",
-        "https://lasertechservice.pl/en/case-studies/handpiece-cooling-leak-repair-prague-customer/",
-        "https://lasertechservice.pl/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/",
-        "https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/",
-        "https://lasertechservice.pl/en/case-studies/peltier-replacement-nd-yag-laser-repair/",
-        "https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/",
-        "https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/",
-        "https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/",
-        "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/",
-        "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/",
-        "https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/",
-        "https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/",
-        "https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/",
-        "https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/",
-        "https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/",
-        "https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/",
-        "https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/",
-        "https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/"
-      ],
-      "topics": [
-        "laser handpiece repair",
-        "laser handpiece refurbishment",
-        "repair costs"
-      ],
       "faq": [
         {
           "question": "How much does diode laser handpiece refurbishment cost?",
@@ -3581,6 +3694,35 @@
           "question": "Does Laser Tech Service operate throughout Poland?",
           "answer": "Yes. We provide mobile servicing throughout Poland and workshop repairs at our service centre in Wrocław."
         }
+      ],
+      "short_answer": "Laser handpiece repair and refurbishment at Laser Tech Service starts from PLN 800.",
+      "related_cases": [
+        "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/",
+        "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/",
+        "https://lasertechservice.pl/en/case-studies/diode-laser-service-pure-studio-wroclaw/",
+        "https://lasertechservice.pl/en/case-studies/handpiece-cooling-leak-repair-prague-customer/",
+        "https://lasertechservice.pl/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/",
+        "https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/",
+        "https://lasertechservice.pl/en/case-studies/peltier-replacement-nd-yag-laser-repair/",
+        "https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/",
+        "https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/",
+        "https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/",
+        "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/",
+        "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/",
+        "https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/",
+        "https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/",
+        "https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/",
+        "https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/",
+        "https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/",
+        "https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/",
+        "https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/",
+        "https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/",
+        "https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/"
+      ],
+      "topics": [
+        "laser handpiece repair",
+        "laser handpiece refurbishment",
+        "repair costs"
       ],
       "pricing": {
         "currency": "PLN",
@@ -4945,6 +5087,76 @@
       ]
     },
     {
+      "id": "article:ru:blog:pochemu-diodnyy-lazer-ne-pozvolyaet-uvelichit-moshchnost",
+      "title": "Почему диодный лазер не позволяет увеличить мощность? Диагностика и ремонт манипулы",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/pochemu-diodnyy-lazer-ne-pozvolyaet-uvelichit-moshchnost/",
+      "description": "Почему диодный лазер не позволяет увеличивать мощность? Причины неисправностей манипулы, диагностика электроники и реальный ремонт Apolo HS-810N.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev"
+      },
+      "faq": [
+        {
+          "question": "Почему диодный лазер не позволяет увеличивать мощность?",
+          "answer": "Причиной могут быть неисправности электрических соединений, электроники, питания, охлаждения и других компонентов."
+        },
+        {
+          "question": "Означает ли это неисправность диодного модуля?",
+          "answer": "Не обязательно. Необходимо отличать проблемы регулировки параметров от фактического снижения энергии излучения."
+        },
+        {
+          "question": "Можно ли восстановить манипулу без замены диодов?",
+          "answer": "Да, если неисправность связана с другими компонентами манипулы."
+        },
+        {
+          "question": "Может ли неправильный предыдущий ремонт ограничивать мощность?",
+          "answer": "Да. Ошибки подключения электрических контактов и неправильная сборка могут нарушать работу аппарата."
+        },
+        {
+          "question": "Можно ли отремонтировать манипулу непосредственно у клиента?",
+          "answer": "Это зависит от неисправности. Сложные работы могут требовать условий сервисного центра."
+        },
+        {
+          "question": "Сколько стоил ремонт Apolo HS-810N?",
+          "answer": "1500 PLN плюс выезд."
+        },
+        {
+          "question": "Ремонтирует ли Laser Tech Service лазеры Apolo?",
+          "answer": "Да. Компания выполняет диагностику и ремонт лазеров Apolo, включая восстановление манипул диодных аппаратов."
+        },
+        {
+          "question": "Можно ли самостоятельно ремонтировать электрические соединения манипулы?",
+          "answer": "Самостоятельное вмешательство в профессиональное лазерное оборудование не рекомендуется. Такие работы необходимо доверять квалифицированным специалистам."
+        }
+      ],
+      "short_answer": "Невозможность увеличения мощности диодного лазера не всегда свидетельствует о неисправности диодного модуля. Причина может заключаться в электрических соединениях манипулы, управляющей электронике, системе питания или охлаждения. Профессиональная диагностика позволяет определить источник неисправности и избежать необоснованной замены дорогостоящих компонентов.",
+      "related_cases": [
+        "https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/"
+      ],
+      "topics": [
+        "Apolo HS-810N",
+        "Как работает манипула диодного лазера?",
+        "Основные причины проблем с регулировкой мощности"
+      ],
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "related_services": [
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
       "id": "article:ru:blog:pochemu-malenkiy-kabel-sozdayot-bolshie-problemy",
       "title": "Почему маленький кабель создаёт большие проблемы",
       "language": "ru",
@@ -5310,34 +5522,6 @@
         "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev",
         "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
       },
-      "short_answer": "Стоимость ремонта и регенерации лазерной манипулы в Laser Tech Service начинается от 800 PLN.",
-      "related_cases": [
-        "https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/",
-        "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/",
-        "https://lasertechservice.pl/ru/realizacje/obsluzhivanie-diodnogo-lazera-pure-studio-vrotslav/",
-        "https://lasertechservice.pl/ru/realizacje/remont-protechki-ohlazhdeniya-manipuly-klient-praga/",
-        "https://lasertechservice.pl/ru/realizacje/peregrev-lazernoy-manipuly-lyubin-remont-provodov/",
-        "https://lasertechservice.pl/ru/realizacje/zamena-modulya-pelte-estetech-poznan/",
-        "https://lasertechservice.pl/ru/realizacje/zamena-pelte-remont-lazera-nd-yag/",
-        "https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/",
-        "https://lasertechservice.pl/ru/realizacje/serwis-gme-exsys-308/",
-        "https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/",
-        "https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/",
-        "https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/",
-        "https://lasertechservice.pl/ru/realizacje/zamena-sgorevshego-lazernogo-dioda/",
-        "https://lasertechservice.pl/ru/realizacje/smartpuls-ipl-svidnica/",
-        "https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/",
-        "https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/",
-        "https://lasertechservice.pl/ru/realizacje/obsluzhivanie-diodnogo-lazera-808nm-varshava/",
-        "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/",
-        "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/",
-        "https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/"
-      ],
-      "topics": [
-        "laser handpiece repair",
-        "laser handpiece refurbishment",
-        "repair costs"
-      ],
       "faq": [
         {
           "question": "Сколько стоит регенерация манипулы диодного лазера?",
@@ -5379,6 +5563,35 @@
           "question": "Вы работаете по всей Польше?",
           "answer": "Да. Laser Tech Service выполняет выездные ремонты по всей Польше и обслуживает оборудование в сервисном центре во Вроцлаве."
         }
+      ],
+      "short_answer": "Стоимость ремонта и регенерации лазерной манипулы в Laser Tech Service начинается от 800 PLN.",
+      "related_cases": [
+        "https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/",
+        "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/",
+        "https://lasertechservice.pl/ru/realizacje/obsluzhivanie-diodnogo-lazera-pure-studio-vrotslav/",
+        "https://lasertechservice.pl/ru/realizacje/remont-protechki-ohlazhdeniya-manipuly-klient-praga/",
+        "https://lasertechservice.pl/ru/realizacje/peregrev-lazernoy-manipuly-lyubin-remont-provodov/",
+        "https://lasertechservice.pl/ru/realizacje/zamena-modulya-pelte-estetech-poznan/",
+        "https://lasertechservice.pl/ru/realizacje/zamena-pelte-remont-lazera-nd-yag/",
+        "https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/",
+        "https://lasertechservice.pl/ru/realizacje/serwis-gme-exsys-308/",
+        "https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/",
+        "https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/",
+        "https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/",
+        "https://lasertechservice.pl/ru/realizacje/zamena-sgorevshego-lazernogo-dioda/",
+        "https://lasertechservice.pl/ru/realizacje/smartpuls-ipl-svidnica/",
+        "https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/",
+        "https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/",
+        "https://lasertechservice.pl/ru/realizacje/obsluzhivanie-diodnogo-lazera-808nm-varshava/",
+        "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/",
+        "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/",
+        "https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/",
+        "https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/"
+      ],
+      "topics": [
+        "laser handpiece repair",
+        "laser handpiece refurbishment",
+        "repair costs"
       ],
       "datePublished": "2026-12-14",
       "dateModified": "2026-12-14",
@@ -6047,6 +6260,115 @@
         "model": "Accent",
         "equipment_type": "RF aesthetic system"
       }
+    },
+    {
+      "id": "case:en:case-studies:apolo-hs-810n-laser-handpiece-repair-myslenice",
+      "title": "Apolo HS-810N Diode Laser Handpiece Repair in Myślenice",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/",
+      "description": "Apolo HS-810N diode laser handpiece repair. On-site diagnostics in Myślenice, workshop repair in Wrocław, 4 hours of work, PLN 1,500 and a 3-month warranty.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "faq": [
+        {
+          "question": "How much did the Apolo HS-810N handpiece repair cost?",
+          "answer": "The repair cost PLN 1,500, excluding travel charges."
+        },
+        {
+          "question": "How long did the repair take?",
+          "answer": "The actual repair took four hours. The customer received the handpiece the following day."
+        },
+        {
+          "question": "Why could the diode laser power setting not be increased?",
+          "answer": "In this case, incorrect electrical connections inside the handpiece following a previous repair caused the malfunction."
+        },
+        {
+          "question": "Was diode module replacement necessary?",
+          "answer": "No. The repair involved restoring electrical connections and correctly reassembling the handpiece."
+        },
+        {
+          "question": "Does Laser Tech Service provide on-site diagnostics in Myślenice?",
+          "answer": "Yes. Laser Tech Service provides on-site diagnostics for aesthetic equipment in Myślenice and other locations in the Lesser Poland region."
+        },
+        {
+          "question": "What warranty was provided?",
+          "answer": "A three-month warranty was provided for the completed repair work."
+        }
+      ],
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "city": "Myślenice",
+      "equipment_type": "Diode laser",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Apolo HS-810N",
+        "description": "Diode laser, 810 nm, Shanghai Apolo Medical Technology Co., Ltd."
+      },
+      "country": "PL",
+      "service_case_id": "apolo-hs-810n-myslenice",
+      "brand": "Apolo",
+      "manufacturer": "Shanghai Apolo Medical Technology Co., Ltd.",
+      "region": "Lesser Poland",
+      "service_type": "handpiece repair",
+      "repair_status": "completed",
+      "model": "HS-810N",
+      "cause": "Diagnostics revealed incorrect electrical connections and inadequate assembly following previous repair work.",
+      "service_provider": "Laser Tech Service",
+      "repair_cost": {
+        "amount": 1500,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "fault": [
+        "The customer reported that the device would not allow the power setting to be increased to the required operating level."
+      ],
+      "performed_work": [
+        "During the service visit, technicians inspected the device and its handpiece.",
+        "The technicians restored the correct electrical connection configuration, resoldered the connections and correctly reassembled the handpiece.",
+        "Its operation was checked after the repair."
+      ],
+      "result": [
+        "Normal equipment operation was restored and the repair was successfully completed."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "duration_minutes": 240,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1500,
+        "price_basis": "actual",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "Apolo",
+        "model": "HS-810N",
+        "equipment_type": "Diode laser",
+        "duration_display": {
+          "pl": "4 godziny",
+          "ru": "4 часа",
+          "en": "4 hours"
+        },
+        "price_display": "1500 PLN*"
+      },
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ],
+      "cover": "https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp",
+      "related_articles": [
+        "https://lasertechservice.pl/en/blog/diode-laser-power-setting-handpiece-repair/"
+      ]
     },
     {
       "id": "case:en:case-studies:aragon-diode-laser-service-wroclaw",
@@ -8670,6 +8992,115 @@
       },
       "related_services": [
         "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
+      "id": "case:realizacje:naprawa-glowicy-lasera-apolo-hs-810n-myslenice",
+      "title": "Naprawa głowicy lasera diodowego Apolo HS-810N – Myślenice",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/",
+      "description": "Naprawa głowicy lasera diodowego Apolo HS-810N. Diagnostyka w Myślenicach, naprawa we Wrocławiu w 4 godziny. Koszt 1500 zł, gwarancja 3 miesiące.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "faq": [
+        {
+          "question": "Ile kosztowała naprawa głowicy Apolo HS-810N?",
+          "answer": "Koszt naprawy wyniósł 1500 zł. Dojazd serwisu rozliczono oddzielnie."
+        },
+        {
+          "question": "Jak długo trwała naprawa?",
+          "answer": "Rzeczywisty czas prac wyniósł cztery godziny. Głowica została zwrócona klientowi następnego dnia."
+        },
+        {
+          "question": "Dlaczego laser nie pozwalał zwiększyć mocy?",
+          "answer": "W tym przypadku przyczyną były nieprawidłowe połączenia elektryczne wewnątrz głowicy po wcześniejszej naprawie."
+        },
+        {
+          "question": "Czy konieczna była wymiana modułu diodowego?",
+          "answer": "Nie. W tej realizacji przywrócenie sprawności wymagało naprawy połączeń elektrycznych i poprawnego montażu głowicy."
+        },
+        {
+          "question": "Czy Laser Tech Service wykonuje diagnostykę z dojazdem do Myślenic?",
+          "answer": "Tak. Laser Tech Service realizuje wyjazdową diagnostykę urządzeń kosmetologicznych również w Myślenicach i innych miejscowościach województwa małopolskiego."
+        },
+        {
+          "question": "Jaka jest gwarancja na wykonaną naprawę?",
+          "answer": "Na wykonane prace udzielono trzymiesięcznej gwarancji."
+        }
+      ],
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "city": "Myślenice",
+      "equipment_type": "Laser diodowy",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Apolo HS-810N",
+        "description": "Laser diodowy, 810 nm, Shanghai Apolo Medical Technology Co., Ltd."
+      },
+      "country": "PL",
+      "service_case_id": "apolo-hs-810n-myslenice",
+      "brand": "Apolo",
+      "manufacturer": "Shanghai Apolo Medical Technology Co., Ltd.",
+      "region": "województwo małopolskie",
+      "service_type": "handpiece repair",
+      "repair_status": "completed",
+      "model": "HS-810N",
+      "cause": "Diagnostyka wykazała, że po wcześniejszej ingerencji serwisowej część połączeń elektrycznych wewnątrz głowicy została wykonana nieprawidłowo. Stwierdzono również niedokładny montaż elementów.",
+      "service_provider": "Laser Tech Service",
+      "repair_cost": {
+        "amount": 1500,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "fault": [
+        "Klient zgłosił problem z regulacją mocy lasera. Urządzenie nie pozwalało zwiększyć ustawień do wymaganego poziomu, co uniemożliwiało jego normalne użytkowanie."
+      ],
+      "performed_work": [
+        "Podczas wizyty serwisowej sprawdzono urządzenie oraz jego głowicę.",
+        "W warunkach warsztatowych przywrócono prawidłową konfigurację połączeń elektrycznych, wykonano ponowne lutowanie oraz poprawnie złożono głowicę.",
+        "Po zakończeniu prac sprawdzono jej działanie."
+      ],
+      "result": [
+        "Przywrócono prawidłowe działanie urządzenia oraz możliwość normalnego korzystania z jego funkcji."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "duration_minutes": 240,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1500,
+        "price_basis": "actual",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "Apolo",
+        "model": "HS-810N",
+        "equipment_type": "Diode laser",
+        "duration_display": {
+          "pl": "4 godziny",
+          "ru": "4 часа",
+          "en": "4 hours"
+        },
+        "price_display": "1500 PLN*"
+      },
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ],
+      "cover": "https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp",
+      "related_articles": [
+        "https://lasertechservice.pl/blog/dlaczego-laser-diodowy-nie-pozwala-zwiekszyc-mocy/"
       ]
     },
     {
@@ -12441,6 +12872,115 @@
       ]
     },
     {
+      "id": "case:ru:realizacje:remont-manipuly-lazera-apolo-hs-810n-myslenice",
+      "title": "Ремонт манипулы диодного лазера Apolo HS-810N — Мысленице",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/",
+      "description": "Ремонт манипулы диодного лазера Apolo HS-810N. Диагностика в Мысленице, ремонт во Вроцлаве за 4 часа. Стоимость 1500 PLN, гарантия 3 месяца.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "faq": [
+        {
+          "question": "Сколько стоил ремонт манипулы Apolo HS-810N?",
+          "answer": "Стоимость ремонта составила 1500 PLN без учёта выезда специалиста."
+        },
+        {
+          "question": "Сколько времени занял ремонт?",
+          "answer": "Фактическое время ремонта составило четыре часа. Клиент получил манипулу на следующий день."
+        },
+        {
+          "question": "Почему диодный лазер не позволял увеличивать мощность?",
+          "answer": "В данном случае причиной стали неправильно подключённые электрические контакты внутри манипулы после предыдущего ремонта."
+        },
+        {
+          "question": "Потребовалась ли замена диодного модуля?",
+          "answer": "Нет. Работоспособность была восстановлена посредством ремонта электрических соединений и правильной сборки манипулы."
+        },
+        {
+          "question": "Возможна ли выездная диагностика лазера в Мысленице?",
+          "answer": "Да. Laser Tech Service выполняет выездную диагностику косметологического оборудования в Мысленице и других городах Малопольского воеводства."
+        },
+        {
+          "question": "Какая гарантия предоставляется на ремонт?",
+          "answer": "На выполненные работы предоставлена гарантия три месяца."
+        }
+      ],
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "city": "Мысленице (Myślenice)",
+      "equipment_type": "Диодный лазер",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Apolo HS-810N",
+        "description": "Диодный лазер, 810 нм, Shanghai Apolo Medical Technology Co., Ltd."
+      },
+      "country": "PL",
+      "service_case_id": "apolo-hs-810n-myslenice",
+      "brand": "Apolo",
+      "manufacturer": "Shanghai Apolo Medical Technology Co., Ltd.",
+      "region": "Малопольское воеводство",
+      "service_type": "handpiece repair",
+      "repair_status": "completed",
+      "model": "HS-810N",
+      "cause": "Было установлено, что после предыдущего ремонта электрические контакты внутри манипулы были подключены неправильно, а сама манипула собрана недостаточно качественно.",
+      "service_provider": "Laser Tech Service",
+      "repair_cost": {
+        "amount": 1500,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "fault": [
+        "Аппарат не позволял повышать мощность до требуемого уровня, вследствие чего его нормальная эксплуатация была затруднена."
+      ],
+      "performed_work": [
+        "Во время диагностики специалисты проверили аппарат и внутренние компоненты манипулы.",
+        "В сервисном центре специалисты восстановили правильную конфигурацию электрических соединений, выполнили перепайку контактов и корректно собрали манипулу.",
+        "После завершения работ была проверена её работоспособность."
+      ],
+      "result": [
+        "Работоспособность аппарата восстановлена. Оборудование снова позволяет использовать предусмотренные рабочие функции."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "duration_minutes": 240,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1500,
+        "price_basis": "actual",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "Apolo",
+        "model": "HS-810N",
+        "equipment_type": "Diode laser",
+        "duration_display": {
+          "pl": "4 godziny",
+          "ru": "4 часа",
+          "en": "4 hours"
+        },
+        "price_display": "1500 PLN*"
+      },
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ],
+      "cover": "https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp",
+      "related_articles": [
+        "https://lasertechservice.pl/ru/blog/pochemu-diodnyy-lazer-ne-pozvolyaet-uvelichit-moshchnost/"
+      ]
+    },
+    {
       "id": "case:ru:realizacje:remont-ohlazhdeniya-lightsheer-desire-vrotslav",
       "title": "Ремонт системы охлаждения Lumenis LightSheer DESIRE — замена трубок и восстановление циркуляции",
       "language": "ru",
@@ -13842,6 +14382,7 @@
       "https://lasertechservice.pl/blog/chlodzenie-lasera-a-skutecznosc-depilacji/": "https://lasertechservice.pl/blog/chlodzenie-lasera-a-skutecznosc-depilacji/index.md",
       "https://lasertechservice.pl/blog/czyszczenie-glowicy-lasera/": "https://lasertechservice.pl/blog/czyszczenie-glowicy-lasera/index.md",
       "https://lasertechservice.pl/blog/czyszczenie-ukladu-chlodzenia-lasera-wentylatory-przegrzanie/": "https://lasertechservice.pl/blog/czyszczenie-ukladu-chlodzenia-lasera-wentylatory-przegrzanie/index.md",
+      "https://lasertechservice.pl/blog/dlaczego-laser-diodowy-nie-pozwala-zwiekszyc-mocy/": "https://lasertechservice.pl/blog/dlaczego-laser-diodowy-nie-pozwala-zwiekszyc-mocy/index.md",
       "https://lasertechservice.pl/blog/dlaczego-laser-pikosekundowy-traci-moc/": "https://lasertechservice.pl/blog/dlaczego-laser-pikosekundowy-traci-moc/index.md",
       "https://lasertechservice.pl/blog/dlaczego-maly-przewod-powoduje-duze-problemy/": "https://lasertechservice.pl/blog/dlaczego-maly-przewod-powoduje-duze-problemy/index.md",
       "https://lasertechservice.pl/blog/dlaczego-nie-warto-samodzielnie-wymieniac-uszczelek-w-laserze/": "https://lasertechservice.pl/blog/dlaczego-nie-warto-samodzielnie-wymieniac-uszczelek-w-laserze/index.md",
@@ -13918,6 +14459,7 @@
       "https://lasertechservice.pl/en/blog/diode-laser-handpiece-seals-optics/": "https://lasertechservice.pl/en/blog/diode-laser-handpiece-seals-optics/index.md",
       "https://lasertechservice.pl/en/blog/diode-laser-maintenance-checklist/": "https://lasertechservice.pl/en/blog/diode-laser-maintenance-checklist/index.md",
       "https://lasertechservice.pl/en/blog/diode-laser-not-starting-water-flow-sensor/": "https://lasertechservice.pl/en/blog/diode-laser-not-starting-water-flow-sensor/index.md",
+      "https://lasertechservice.pl/en/blog/diode-laser-power-setting-handpiece-repair/": "https://lasertechservice.pl/en/blog/diode-laser-power-setting-handpiece-repair/index.md",
       "https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/": "https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/index.md",
       "https://lasertechservice.pl/en/blog/diode-laser-water-filter-replacement/": "https://lasertechservice.pl/en/blog/diode-laser-water-filter-replacement/index.md",
       "https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/": "https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/index.md",
@@ -13974,6 +14516,7 @@
       "https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/": "https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/index.md",
       "https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/": "https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/index.md",
+      "https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/": "https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/index.md",
       "https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/": "https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/": "https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/index.md",
@@ -14060,6 +14603,7 @@
       "https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/index.md",
+      "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/": "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/": "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/index.md",
@@ -14146,6 +14690,7 @@
       "https://lasertechservice.pl/ru/blog/peregrev-lazernoy-manipuly-dlinnye-provoda/": "https://lasertechservice.pl/ru/blog/peregrev-lazernoy-manipuly-dlinnye-provoda/index.md",
       "https://lasertechservice.pl/ru/blog/pharaon-1470-istoriya-lazernoy-tehnologii/": "https://lasertechservice.pl/ru/blog/pharaon-1470-istoriya-lazernoy-tehnologii/index.md",
       "https://lasertechservice.pl/ru/blog/planovoe-obsluzhivanie-diodnogo-lazera-pochemu-eto-vazhno/": "https://lasertechservice.pl/ru/blog/planovoe-obsluzhivanie-diodnogo-lazera-pochemu-eto-vazhno/index.md",
+      "https://lasertechservice.pl/ru/blog/pochemu-diodnyy-lazer-ne-pozvolyaet-uvelichit-moshchnost/": "https://lasertechservice.pl/ru/blog/pochemu-diodnyy-lazer-ne-pozvolyaet-uvelichit-moshchnost/index.md",
       "https://lasertechservice.pl/ru/blog/pochemu-malenkiy-kabel-sozdayot-bolshie-problemy/": "https://lasertechservice.pl/ru/blog/pochemu-malenkiy-kabel-sozdayot-bolshie-problemy/index.md",
       "https://lasertechservice.pl/ru/blog/pochemu-ne-stoit-samostoyatelno-menyat-uplotneniya-v-lazere/": "https://lasertechservice.pl/ru/blog/pochemu-ne-stoit-samostoyatelno-menyat-uplotneniya-v-lazere/index.md",
       "https://lasertechservice.pl/ru/blog/pochemu-pikosekundnyy-lazer-teryaet-moshchnost/": "https://lasertechservice.pl/ru/blog/pochemu-pikosekundnyy-lazer-teryaet-moshchnost/index.md",
@@ -14215,6 +14760,7 @@
       "https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/": "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/index.md",
+      "https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/": "https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/": "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/": "https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-pompy-lazera-e808-praga/": "https://lasertechservice.pl/ru/realizacje/remont-pompy-lazera-e808-praga/index.md",
@@ -14278,5 +14824,5 @@
       "https://lasertechservice.pl/warunki-gwarancji/": "https://lasertechservice.pl/warunki-gwarancji/index.md"
     }
   },
-  "generated_at": "2026-12-18T10:54:00Z"
+  "generated_at": "2026-12-18T13:20:30Z"
 }

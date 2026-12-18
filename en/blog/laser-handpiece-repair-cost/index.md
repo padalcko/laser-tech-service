@@ -304,6 +304,8 @@ Laser Tech Service Service centre: ul. Rybacka 7, Wrocław, Poland Telephone: +4
 
 - [Technical inspection of aesthetic equipment: why we declined the repair](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
 
+- [Apolo HS-810N Handpiece Repair – Myślenice](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)
+
 - [Cosmetic equipment handpiece repair – geneO+ Pollogen case.](https://lasertechservice.pl/en/blog/geneo-plus-pollogen-handpiece-repair/)
 
 ## Service offerings
@@ -346,3 +348,4 @@ Laser Tech Service Service centre: ul. Rybacka 7, Wrocław, Poland Telephone: +4
 - [Lumenis LightSheer DESIRE Cooling System Repair – Tubing Replacement and Coolant Circulation Restoration](https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/)
 - [Lumenis LightSheer DESIRE repair in Oleśnica — coolant leak and cooling system failure](https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/)
 - [Technical inspection of aesthetic equipment: why we declined the repair](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
+- [Apolo HS-810N Diode Laser Handpiece Repair in Myślenice](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)

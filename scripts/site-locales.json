@@ -467,6 +467,32 @@
       ]
     },
     {
+      "id": "blog:dlaczego-laser-diodowy-nie-pozwala-zwiekszyc-mocy",
+      "type": "article",
+      "x_default": "/blog/dlaczego-laser-diodowy-nie-pozwala-zwiekszyc-mocy/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/dlaczego-laser-diodowy-nie-pozwala-zwiekszyc-mocy/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/pochemu-diodnyy-lazer-ne-pozvolyaet-uvelichit-moshchnost/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/diode-laser-power-setting-handpiece-repair/",
+          "status": "published"
+        }
+      },
+      "related_services": [
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki"
+      ]
+    },
+    {
       "id": "blog:dlaczego-laser-pikosekundowy-traci-moc",
       "type": "article",
       "x_default": "/blog/dlaczego-laser-pikosekundowy-traci-moc/",
@@ -2220,6 +2246,54 @@
       "related_services": [
         "uslugi:regeneracja-glowic-i-manipulatorow",
         "uslugi:cennik"
+      ]
+    },
+    {
+      "id": "realizacje:naprawa-glowicy-lasera-apolo-hs-810n-myslenice",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/",
+          "status": "published"
+        }
+      },
+      "card_equipment": "Apolo HS-810N",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "duration_minutes": 240,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1500,
+        "price_basis": "actual",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "Apolo",
+        "model": "HS-810N",
+        "equipment_type": "Diode laser",
+        "duration_display": {
+          "pl": "4 godziny",
+          "ru": "4 часа",
+          "en": "4 hours"
+        },
+        "price_display": "1500 PLN*"
+      },
+      "related_services": [
+        "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:diagnostyka-laserow-diodowych"
       ]
     },
     {

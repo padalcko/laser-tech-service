@@ -296,6 +296,8 @@ Laser Tech Service Centrum serwisowe: ul. Rybacka 7, Wrocław Telefon: +48 790 4
 
 - [Przegląd techniczny urządzenia kosmetycznego – dlaczego odmówiliśmy naprawy?](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)
 
+- [Naprawa głowicy lasera Apolo HS-810N – Myślenice](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)
+
 - [Naprawa głowic kosmetologicznych – przykład geneO+ Pollogen.](https://lasertechservice.pl/blog/naprawa-glowicy-geneo-plus-pollogen/)
 
 ## Usługi serwisowe
@@ -339,3 +341,4 @@ Laser Tech Service Centrum serwisowe: ul. Rybacka 7, Wrocław Telefon: +48 790 4
 - [Naprawa układu chłodzenia Lumenis LightSheer DESIRE – wymiana przewodów i przywrócenie cyrkulacji](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/)
 - [Naprawa Lumenis LightSheer DESIRE w Oleśnicy – wyciek płynu i awaria układu chłodzenia](https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/)
 - [Przegląd techniczny urządzenia kosmetycznego – dlaczego odmówiliśmy naprawy?](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)
+- [Naprawa głowicy lasera diodowego Apolo HS-810N – Myślenice](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)
