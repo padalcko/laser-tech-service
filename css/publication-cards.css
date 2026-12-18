@@ -16,21 +16,46 @@
 }
 .lts-card.lts-card .lts-card__title {
     box-sizing: content-box;
-    margin: 0 0 18px;
-    min-height: 4.2em;
-    height: 4.2em;
     font-size: 20px;
     font-weight: 600;
     line-height: 1.4;
     letter-spacing: -0.4px;
     overflow-wrap: anywhere;
 }
+.lts-card:not(.blog-card) .lts-card__title {
+    margin: 0 0 18px;
+    min-height: 4.2em;
+    height: 4.2em;
+}
 .lts-card .lts-card__description { margin: 0 0 24px; }
 .lts-card .lts-card__cta { align-self: start; margin-top: auto; }
-.lts-card .blog-card__footer { margin-top: auto; }
-@supports (grid-template-rows: subgrid) {
- .blog-grid > .lts-card.lts-card { display:grid; grid-row:span 5; grid-template-rows:subgrid; row-gap:0; }
- .blog-grid > .lts-card .lts-card__body { display:contents; }
+.blog-grid > .blog-card {
+    overflow-wrap: anywhere;
+}
+.blog-card .blog-card__footer { margin-top: auto; }
+.blog-card .blog-card__link { align-self: auto; margin-top: 0; }
+
+/* Share category, date, title, description and footer tracks within each row.
+   Single-column listings keep the natural flex layout. */
+@media (width > 760px) {
+    @supports (grid-template-rows: subgrid) {
+        .blog-grid > .blog-card.lts-card,
+        .blog-grid .blog-card__top {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            grid-template-rows: subgrid;
+            row-gap: 0;
+        }
+        .blog-grid > .blog-card.lts-card { grid-row: span 5; }
+        .blog-grid .blog-card__top {
+            grid-row: span 2;
+            justify-items: start;
+        }
+        .blog-grid .blog-card__category { align-self: start; }
+        .blog-grid .blog-card__date { padding-top: 12px; }
+        .blog-grid .blog-card__content { display: contents; }
+        .blog-grid .blog-card__footer { margin-top: 0; }
+    }
 }
 :is(.realizacje-grid,.about-cases,.service-landing .service-cases-grid) { display:grid; grid-template-columns:minmax(0,1fr); gap:24px; align-items:stretch; }
 @media(min-width:650px){ :is(.realizacje-grid,.about-cases,.service-landing .service-cases-grid){grid-template-columns:repeat(2,minmax(0,1fr));} }

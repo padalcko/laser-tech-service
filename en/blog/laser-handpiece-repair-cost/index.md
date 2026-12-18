@@ -304,6 +304,8 @@ Laser Tech Service Service centre: ul. Rybacka 7, Wrocław, Poland Telephone: +4
 
 - [Technical inspection of aesthetic equipment: why we declined the repair](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
 
+- [Cosmetic equipment handpiece repair – geneO+ Pollogen case.](https://lasertechservice.pl/en/blog/geneo-plus-pollogen-handpiece-repair/)
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -320,6 +322,7 @@ Laser Tech Service Service centre: ul. Rybacka 7, Wrocław, Poland Telephone: +4
 
 - [Should You Repair Older Aesthetic Equipment or Buy a New Device?](https://lasertechservice.pl/en/blog/repair-old-aesthetic-equipment-or-buy-new/)
 - [Choosing a diode laser handpiece module: compatibility and post-replacement assessment](https://lasertechservice.pl/en/blog/choosing-compatible-diode-laser-handpiece-module/)
+- [geneO+ Pollogen Handpiece Repair: Motor Failure, Diagnostics and Repair Costs](https://lasertechservice.pl/en/blog/geneo-plus-pollogen-handpiece-repair/)
 
 ## Related repairs
 

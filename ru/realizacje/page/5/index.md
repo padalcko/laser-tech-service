@@ -16,6 +16,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Обслуживание HIFU KIMED K1-W1601 в Гёрлице](https://lasertechservice.pl/img/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz.webp)
+
+Выездной сервисРемонт завершён
+
+KIMED K1-W1601 · Гёрлиц, Германия
+
+### [Ремонт и обслуживание HIFU KIMED K1-W1601](https://lasertechservice.pl/ru/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/)
+
+Ремонт неработающей манипулы HIFU, техническое обслуживание KIMED K1-W1601, очистка резервуара и элементов водяного контура у клиента в Гёрлице.
+
+Дата публикации
+
+04.09.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+3 месяца
+
+Расчётная стоимость работ
+
+1 600 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Ремонт аппарата Multipolar RF в Люблине](https://lasertechservice.pl/img/realizacje/multipolar-rf-lublin.webp)
 
 Выездной сервисРемонт завершён
@@ -122,6 +150,7 @@ ML-ND YAG LASER A1 · Легница, Польша
 
 ## Связанные работы
 
+- [Обслуживание HIFU KIMED K1-W1601 — ремонт манипулы и техническое обслуживание](https://lasertechservice.pl/ru/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/)
 - [Ремонт аппарата Multipolar RF в Люблине](https://lasertechservice.pl/ru/realizacje/naprawa-multipolar-rf-lublin/)
 - [Ремонт NUBWAY NBW-VSIII — обслуживание RF и вакуумной системы](https://lasertechservice.pl/ru/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)
 - [Ремонт лазера Nd:YAG — замена кристалла и технический осмотр](https://lasertechservice.pl/ru/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)

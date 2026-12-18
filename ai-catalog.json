@@ -2047,6 +2047,35 @@
       ]
     },
     {
+      "id": "article:blog:naprawa-glowicy-geneo-plus-pollogen",
+      "title": "Naprawa głowicy geneO+ Pollogen – objawy awarii silnika, diagnostyka i koszty",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/naprawa-glowicy-geneo-plus-pollogen/",
+      "description": "Nie działa głowica geneO+ Pollogen? Poznaj objawy awarii silnika, możliwości naprawy i rzeczywisty koszt serwisu: 600 zł we Wrocławiu.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "topics": [
+        "Diagnostyka i naprawa"
+      ],
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "related_services": [
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
       "id": "article:blog:naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego",
       "title": "Naprawiać stare urządzenie kosmetyczne czy kupić nowe?",
       "language": "pl",
@@ -3121,6 +3150,35 @@
       "related_services": [
         "service:uslugi:diagnostyka-laserow-diodowych",
         "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
+      "id": "article:en:blog:geneo-plus-pollogen-handpiece-repair",
+      "title": "geneO+ Pollogen Handpiece Repair: Motor Failure, Diagnostics and Repair Costs",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/geneo-plus-pollogen-handpiece-repair/",
+      "description": "Learn why geneO+ Pollogen handpieces stop working, how faults are diagnosed and how a PLN 600 motor replacement restored a device in Wroclaw.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "topics": [
+        "Diagnostics and repair"
+      ],
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "related_services": [
         "service:uslugi:regeneracja-glowic-i-manipulatorow"
       ]
     },
@@ -5105,6 +5163,35 @@
       ]
     },
     {
+      "id": "article:ru:blog:remont-manipuly-geneo-plus-pollogen",
+      "title": "Ремонт манипулы geneO+ Pollogen: признаки неисправности, диагностика и стоимость",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/remont-manipuly-geneo-plus-pollogen/",
+      "description": "Почему не работает манипула geneO+ Pollogen? Диагностика, признаки поломки и реальный пример ремонта за 600 PLN во Вроцлаве.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "topics": [
+        "Диагностика и ремонт"
+      ],
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "related_services": [
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
       "id": "article:ru:blog:remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo",
       "title": "Ремонтировать старый косметологический аппарат или купить новый?",
       "language": "ru",
@@ -6930,6 +7017,98 @@
       }
     },
     {
+      "id": "case:en:case-studies:geneo-plus-pollogen-handpiece-repair-wroclaw",
+      "title": "geneO+ Pollogen Handpiece Repair – Motor Replacement in Wroclaw",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/",
+      "description": "geneO+ Pollogen handpiece repair in Wroclaw for PLN 600 in one day. Motor replacement with a 12-month motor warranty and 3-month labour warranty.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "city": "Wrocław",
+      "equipment_type": "GeneO+ Pollogen",
+      "equipment": {
+        "@type": "Thing",
+        "name": "geneO+ Pollogen",
+        "brand": {
+          "@type": "Brand",
+          "name": "Pollogen"
+        },
+        "description": "OxyGeneo · NeoRevive"
+      },
+      "country": "PL",
+      "brand": "Pollogen",
+      "manufacturer": "Pollogen",
+      "service_provider": "Laser Tech Service",
+      "repair_status": "completed",
+      "model": "GeneO+",
+      "cause": "Diagnostics confirmed a faulty handpiece motor. Replacement of the complete handpiece or the main device was unnecessary.",
+      "repair_cost": {
+        "amount": 600,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "fault": [
+        "The control panel remained operational, and the NeoRevive programme was accessible. Treatment intensity and duration settings were available, but the handpiece mechanism did not operate."
+      ],
+      "performed_work": [
+        "Treatment handpiece disassembly.",
+        "Electronic and power supply diagnostics.",
+        "Motor testing.",
+        "Replacement of the faulty motor.",
+        "Handpiece reassembly.",
+        "Functional testing of the device."
+      ],
+      "result": [
+        "Following motor replacement, normal handpiece operation was restored. The device was tested using the NeoRevive programme and returned to working condition."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "documented",
+        "warranty_months": 3,
+        "warranty_status": "confirmed",
+        "price_pln": 600,
+        "price_basis": "actual",
+        "parts_included": true,
+        "travel_included": false,
+        "brand": "Pollogen",
+        "model": "geneO+",
+        "equipment_type": "Cosmetic treatment equipment",
+        "warranty_parts_months": 12,
+        "warranty_display": {
+          "pl": "Silnik 12 miesięcy · prace 3 miesiące",
+          "ru": "Моторчик 12 месяцев · работы 3 месяца",
+          "en": "Motor 12 months · labour 3 months"
+        },
+        "price_display": {
+          "pl": "600 PLN",
+          "ru": "600 PLN",
+          "en": "600 PLN"
+        }
+      },
+      "related_services": [
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
       "id": "case:en:case-studies:gme-exsys-308-service-inspection",
       "title": "GME ExSys 308 — handpiece wiring repair",
       "language": "en",
@@ -8400,6 +8579,98 @@
         "model": "LightSheer DESIRE",
         "equipment_type": "Diode laser"
       }
+    },
+    {
+      "id": "case:realizacje:naprawa-glowicy-geneo-plus-pollogen-wroclaw",
+      "title": "Naprawa głowicy geneO+ Pollogen – wymiana silnika we Wrocławiu",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/",
+      "description": "Naprawa głowicy geneO+ Pollogen we Wrocławiu. Wymiana silnika za 600 zł w jeden dzień. Gwarancja na silnik 12 miesięcy, na usługę 3 miesiące.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "city": "Wrocław",
+      "equipment_type": "GeneO+ Pollogen",
+      "equipment": {
+        "@type": "Thing",
+        "name": "geneO+ Pollogen",
+        "brand": {
+          "@type": "Brand",
+          "name": "Pollogen"
+        },
+        "description": "OxyGeneo · NeoRevive"
+      },
+      "country": "PL",
+      "brand": "Pollogen",
+      "manufacturer": "Pollogen",
+      "service_provider": "Laser Tech Service",
+      "repair_status": "completed",
+      "model": "GeneO+",
+      "cause": "Diagnostyka pozwoliła potwierdzić uszkodzenie silnika głowicy. Nie było konieczności wymiany całego aplikatora ani jednostki centralnej urządzenia.",
+      "repair_cost": {
+        "amount": 600,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "fault": [
+        "Panel sterowania działał, a program NeoRevive był dostępny. Pomimo możliwości ustawienia parametrów zabiegowych mechanizm głowicy nie uruchamiał się."
+      ],
+      "performed_work": [
+        "Demontaż głowicy zabiegowej.",
+        "Diagnostyka elektroniki i zasilania.",
+        "Weryfikacja działania silnika.",
+        "Wymiana uszkodzonego silnika.",
+        "Ponowny montaż głowicy.",
+        "Testy funkcjonalne urządzenia."
+      ],
+      "result": [
+        "Po wymianie silnika głowica odzyskała sprawność. Urządzenie zostało sprawdzone w programie NeoRevive i przywrócone do pracy."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "documented",
+        "warranty_months": 3,
+        "warranty_status": "confirmed",
+        "price_pln": 600,
+        "price_basis": "actual",
+        "parts_included": true,
+        "travel_included": false,
+        "brand": "Pollogen",
+        "model": "geneO+",
+        "equipment_type": "Cosmetic treatment equipment",
+        "warranty_parts_months": 12,
+        "warranty_display": {
+          "pl": "Silnik 12 miesięcy · prace 3 miesiące",
+          "ru": "Моторчик 12 месяцев · работы 3 месяца",
+          "en": "Motor 12 months · labour 3 months"
+        },
+        "price_display": {
+          "pl": "600 PLN",
+          "ru": "600 PLN",
+          "en": "600 PLN"
+        }
+      },
+      "related_services": [
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
     },
     {
       "id": "case:realizacje:naprawa-glowicy-lasera-diodowego-poznan",
@@ -12078,6 +12349,98 @@
       }
     },
     {
+      "id": "case:ru:realizacje:remont-manipuly-geneo-plus-pollogen-wroclaw",
+      "title": "Ремонт манипулы geneO+ Pollogen – замена моторчика во Вроцлаве",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/",
+      "description": "Ремонт манипулы geneO+ Pollogen во Вроцлаве за 600 PLN и 1 день. Замена моторчика. Гарантия на моторчик 12 месяцев, на работу 3 месяца.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev",
+        "image": "https://lasertechservice.pl/img/team/dmytro-zaitsev-640w.webp"
+      },
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "city": "Вроцлав",
+      "equipment_type": null,
+      "equipment": {
+        "@type": "Thing",
+        "name": "geneO+ Pollogen",
+        "brand": {
+          "@type": "Brand",
+          "name": "Pollogen"
+        },
+        "description": "OxyGeneo · NeoRevive"
+      },
+      "country": "PL",
+      "brand": "Pollogen",
+      "manufacturer": "Pollogen",
+      "service_provider": "Laser Tech Service",
+      "repair_status": "completed",
+      "model": "GeneO+",
+      "cause": "Диагностика подтвердила неисправность моторчика. Замена всей манипулы или основного блока аппарата не потребовалась.",
+      "repair_cost": {
+        "amount": 600,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "fault": [
+        "Панель управления работала, программа NeoRevive открывалась, настройки интенсивности и продолжительности процедуры были доступны. При этом рабочий механизм манипулы не функционировал."
+      ],
+      "performed_work": [
+        "Разборка рабочей манипулы.",
+        "Диагностика электроники и питания.",
+        "Проверка моторчика.",
+        "Замена неисправного моторчика.",
+        "Сборка манипулы.",
+        "Функциональное тестирование аппарата."
+      ],
+      "result": [
+        "После замены моторчика работоспособность манипулы восстановлена. Аппарат проверен в программе NeoRevive и возвращён в рабочее состояние."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "documented",
+        "warranty_months": 3,
+        "warranty_status": "confirmed",
+        "price_pln": 600,
+        "price_basis": "actual",
+        "parts_included": true,
+        "travel_included": false,
+        "brand": "Pollogen",
+        "model": "geneO+",
+        "equipment_type": "Cosmetic treatment equipment",
+        "warranty_parts_months": 12,
+        "warranty_display": {
+          "pl": "Silnik 12 miesięcy · prace 3 miesiące",
+          "ru": "Моторчик 12 месяцев · работы 3 месяца",
+          "en": "Motor 12 months · labour 3 months"
+        },
+        "price_display": {
+          "pl": "600 PLN",
+          "ru": "600 PLN",
+          "en": "600 PLN"
+        }
+      },
+      "related_services": [
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
       "id": "case:ru:realizacje:remont-ohlazhdeniya-lightsheer-desire-vrotslav",
       "title": "Ремонт системы охлаждения Lumenis LightSheer DESIRE — замена трубок и восстановление циркуляции",
       "language": "ru",
@@ -13147,7 +13510,8 @@
         "Nubway",
         "BTL",
         "LPG",
-        "Lutronic"
+        "Lutronic",
+        "Pollogen"
       ],
       "technologies": [
         "Diode lasers",
@@ -13218,7 +13582,8 @@
         "Nubway",
         "BTL",
         "LPG",
-        "Lutronic"
+        "Lutronic",
+        "Pollogen"
       ],
       "technologies": [
         "Lasery diodowe",
@@ -13289,7 +13654,8 @@
         "Nubway",
         "BTL",
         "LPG",
-        "Lutronic"
+        "Lutronic",
+        "Pollogen"
       ],
       "technologies": [
         "Диодные лазеры",
@@ -13505,6 +13871,7 @@
       "https://lasertechservice.pl/blog/lightsheer-desire-chlodzenie-niezawodnosc/": "https://lasertechservice.pl/blog/lightsheer-desire-chlodzenie-niezawodnosc/index.md",
       "https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/": "https://lasertechservice.pl/blog/lumos-serwis-gwarancyjny-po-szesciu-miesiacach/index.md",
       "https://lasertechservice.pl/blog/modul-peltiera-chlodzenie-glowicy-lasera/": "https://lasertechservice.pl/blog/modul-peltiera-chlodzenie-glowicy-lasera/index.md",
+      "https://lasertechservice.pl/blog/naprawa-glowicy-geneo-plus-pollogen/": "https://lasertechservice.pl/blog/naprawa-glowicy-geneo-plus-pollogen/index.md",
       "https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/": "https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/index.md",
       "https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/": "https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/index.md",
       "https://lasertechservice.pl/blog/nubway-nbw-vsiii-dzialanie-serwis/": "https://lasertechservice.pl/blog/nubway-nbw-vsiii-dzialanie-serwis/index.md",
@@ -13555,6 +13922,7 @@
       "https://lasertechservice.pl/en/blog/diode-laser-water-filter-replacement/": "https://lasertechservice.pl/en/blog/diode-laser-water-filter-replacement/index.md",
       "https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/": "https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/index.md",
       "https://lasertechservice.pl/en/blog/five-signs-laser-diode-needs-inspection/": "https://lasertechservice.pl/en/blog/five-signs-laser-diode-needs-inspection/index.md",
+      "https://lasertechservice.pl/en/blog/geneo-plus-pollogen-handpiece-repair/": "https://lasertechservice.pl/en/blog/geneo-plus-pollogen-handpiece-repair/index.md",
       "https://lasertechservice.pl/en/blog/hair-removal-laser-cooling-water-maintenance/": "https://lasertechservice.pl/en/blog/hair-removal-laser-cooling-water-maintenance/index.md",
       "https://lasertechservice.pl/en/blog/handpiece-connections-overheating-nd-yag-calibration/": "https://lasertechservice.pl/en/blog/handpiece-connections-overheating-nd-yag-calibration/index.md",
       "https://lasertechservice.pl/en/blog/hifu-technology-applications-service/": "https://lasertechservice.pl/en/blog/hifu-technology-applications-service/index.md",
@@ -13626,6 +13994,7 @@
       "https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/": "https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/index.md",
       "https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/": "https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/index.md",
+      "https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/": "https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/index.md",
       "https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/": "https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/index.md",
       "https://lasertechservice.pl/en/case-studies/handpiece-cooling-leak-repair-prague-customer/": "https://lasertechservice.pl/en/case-studies/handpiece-cooling-leak-repair-prague-customer/index.md",
@@ -13690,6 +14059,7 @@
       "https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/index.md",
+      "https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/": "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/index.md",
@@ -13788,6 +14158,7 @@
       "https://lasertechservice.pl/ru/blog/podklyuchenie-manipul-peregrev-kalibrovka-nd-yag/": "https://lasertechservice.pl/ru/blog/podklyuchenie-manipul-peregrev-kalibrovka-nd-yag/index.md",
       "https://lasertechservice.pl/ru/blog/povrezhdennyj-kabel-manipuly/": "https://lasertechservice.pl/ru/blog/povrezhdennyj-kabel-manipuly/index.md",
       "https://lasertechservice.pl/ru/blog/proverka-bu-lazera-pered-pokupkoy/": "https://lasertechservice.pl/ru/blog/proverka-bu-lazera-pered-pokupkoy/index.md",
+      "https://lasertechservice.pl/ru/blog/remont-manipuly-geneo-plus-pollogen/": "https://lasertechservice.pl/ru/blog/remont-manipuly-geneo-plus-pollogen/index.md",
       "https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/": "https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/index.md",
       "https://lasertechservice.pl/ru/blog/sanepid-mdr-dokumentatsiya-lazera/": "https://lasertechservice.pl/ru/blog/sanepid-mdr-dokumentatsiya-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/servis-promyshlennyh-i-tehnicheskih-lazerov/": "https://lasertechservice.pl/ru/blog/servis-promyshlennyh-i-tehnicheskih-lazerov/index.md",
@@ -13843,6 +14214,7 @@
       "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/": "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/index.md",
+      "https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/": "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/": "https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-pompy-lazera-e808-praga/": "https://lasertechservice.pl/ru/realizacje/remont-pompy-lazera-e808-praga/index.md",
@@ -13906,5 +14278,5 @@
       "https://lasertechservice.pl/warunki-gwarancji/": "https://lasertechservice.pl/warunki-gwarancji/index.md"
     }
   },
-  "generated_at": "2026-12-17T10:50:21Z"
+  "generated_at": "2026-12-18T10:54:00Z"
 }

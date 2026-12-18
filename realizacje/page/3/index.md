@@ -16,6 +16,34 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Technik obok aparatu Unique Light System E808 w Pradze](https://lasertechservice.pl/img/realizacje/praga-e808-pompa/serwis-unique-light-system-e808-praga.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+Unique Light System E808 · Praha, Czechy
+
+### [Unique Light System E808 — naprawa pompy w Pradze](https://lasertechservice.pl/realizacje/naprawa-pompy-lasera-e808-praga/)
+
+Nowy klient z Pragi zgłosił brak chłodzenia i komunikat „Water flow error”, mimo obecności płynu w układzie. Naprawiliśmy silnik pompy, przywracając cyrkulację bez zakupu nowego zespołu.
+
+Data publikacji
+
+02.11.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+6 miesięcy
+
+Szacowany koszt prac
+
+1 300 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-pompy-lasera-e808-praga/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Technik pracuje przy przewodach otwartej manipuły laserowej](https://lasertechservice.pl/img/realizacje/lubin-przewody-diody/serwis-lasera-lubin-naprawa-manipuly.webp)
 
 Serwis mobilnyNaprawa zakończona
@@ -324,34 +352,6 @@ Szacowany koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
-![Aparat laserowy z zamkniętą obudową w gabinecie w Poznaniu](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/aparat-laserowy-poznan.webp)
-
-Serwis mobilnyNaprawa zakończona
-
-Laser CO₂ · Poznań, Polska
-
-### [CO₂ w Poznaniu — naprawa przewodów](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)
-
-Pilny serwis lasera CO₂ w Poznaniu: sprawny pedał, wewnętrzne przerwanie czerwonego przewodu manipuły, jego wymiana i przywrócenie działania.
-
-Data publikacji
-
-06.10.2026
-
-Szacowany czas
-
-1 dzień
-
-Gwarancja
-
-3 miesiące
-
-Szacowany koszt prac
-
-1 500 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
 ## Naprawiamy urządzenia, zamiast wymieniać je bez potrzeby
 
 Każdą naprawę rozpoczynamy od diagnostyki technicznej. Pozwala nam to dokładnie określić przyczynę problemu oraz zakres niezbędnych prac.
@@ -374,6 +374,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Naprawa pompy chłodzenia lasera Unique Light System E808 w Pradze](https://lasertechservice.pl/realizacje/naprawa-pompy-lasera-e808-praga/)
 - [Przegrzewanie głowicy lasera w Lubinie — naprawa przewodów diody laserowej](https://lasertechservice.pl/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/)
 - [Przegrzewanie lasera diodowego w Gliwicach — pilna wymiana filtra wody](https://lasertechservice.pl/realizacje/przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra/)
 - [Serwis lasera Sapphire – wymiana płynu chłodzącego i konserwacja urządzenia](https://lasertechservice.pl/realizacje/serwis-lasera-sapphire-wymiana-plynu/)
@@ -385,4 +386,3 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 - [Wymiana wentylatorów chłodzenia lasera i konserwacja urządzenia — Wrocław](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)
 - [Pilna naprawa urządzenia do masażu RSL w Warszawie – naprawa przewodu i wymiana złącza](https://lasertechservice.pl/realizacje/naprawa-rsl-masaz-warszawa/)
 - [Naprawa zasilania i przegląd lasera do depilacji w Warszawie](https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/)
-- [Pilna naprawa lasera CO₂ w Poznaniu — serwis u klienta](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)

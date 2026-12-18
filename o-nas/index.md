@@ -156,6 +156,34 @@ Wyjaśniamy zakres prac, możliwe rozwiązania i warunki gwarancji.
 
 Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczne. Zobacz wybrane realizacje Laser Tech Service.
 
+![Aparat kosmetologiczny geneO+ Pollogen w serwisie we Wrocławiu.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
+
+Serwis stacjonarnyNaprawa zakończona
+
+Pollogen geneO+ · Wrocław, Polska
+
+### [Naprawa głowicy geneO+ Pollogen](https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/)
+
+Diagnostyka i naprawa głowicy aparatu geneO+ Pollogen. Wymiana uszkodzonego silnika i przywrócenie sprawności urządzenia.
+
+Data publikacji
+
+18.12.2026
+
+Czas realizacji
+
+1 dzień
+
+Gwarancja
+
+Silnik 12 miesięcy · prace 3 miesiące
+
+Koszt prac
+
+600 PLN
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/)Koszt dotyczy tej konkretnej naprawy.
+
 ![Białystok laser service](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
 
 Serwis mobilnyNaprawa zakończona
@@ -212,34 +240,6 @@ Koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
-![Wyjazdowa diagnostyka lasera ADSS FG2000B w Katowicach](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
-
-Serwis mobilnyNaprawa zakończona
-
-ADSS FG2000B · Katowice, Polska
-
-### [Naprawa lasera diodowego ADSS FG2000B w Katowicach](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
-
-Laser Tech Service przeprowadził wyjazdową diagnostykę lasera diodowego ADSS FG2000B w salonie kosmetycznym w Katowicach. Urządzenie przestawało emitować impulsy laserowe po wykonaniu około 400–600 strzałów. Przyczynę usterki zlokalizowano w ciągu 30 minut od rozpoczęcia diagnostyki.
-
-Data zakończenia
-
-14.12.2026
-
-Czas pierwszego wyjazdu
-
-3 godz.
-
-Gwarancja
-
-12 miesięcy
-
-Koszt prac
-
-2 000 zł
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
 ![Wyróżnienie Laser Tech Service — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -289,6 +289,6 @@ Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gw
 
 ## Powiązane realizacje
 
+- [Naprawa głowicy geneO+ Pollogen – wymiana silnika we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/)
 - [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
 - [Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)
-- [Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)

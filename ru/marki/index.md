@@ -56,7 +56,10 @@ LPG
 - ![Бренд лазерного оборудования Lutronic](https://lasertechservice.pl/img/marki/lutronic.svg)
 Lutronic
 
-Примеры выполненных ремонтов: [Lumenis](https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/), [Alma](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/), [Nubway](https://lasertechservice.pl/ru/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/).
+- ![Pollogen](https://lasertechservice.pl/img/marki/pollogen.svg)
+Pollogen
+
+Примеры выполненных ремонтов: [Lumenis](https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/), [Alma](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/), [Nubway](https://lasertechservice.pl/ru/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/), [Pollogen](https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/).
 
 ## Не нашли свой бренд в списке?
 
@@ -112,3 +115,4 @@ Laser Tech Service оказывает сервисные услуги на те�
 - [Ремонт Lumenis LightSheer DESIRE в Олеснице — утечка жидкости и неисправность системы охлаждения](https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/)
 - [Ремонт Alma Accent — замена шланга системы охлаждения RF-манипулы](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/)
 - [Ремонт NUBWAY NBW-VSIII — обслуживание RF и вакуумной системы](https://lasertechservice.pl/ru/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)
+- [Ремонт манипулы geneO+ Pollogen – замена моторчика во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/)

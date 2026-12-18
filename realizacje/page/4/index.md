@@ -16,6 +16,34 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Aparat laserowy z zamkniętą obudową w gabinecie w Poznaniu](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/aparat-laserowy-poznan.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+Laser CO₂ · Poznań, Polska
+
+### [CO₂ w Poznaniu — naprawa przewodów](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)
+
+Pilny serwis lasera CO₂ w Poznaniu: sprawny pedał, wewnętrzne przerwanie czerwonego przewodu manipuły, jego wymiana i przywrócenie działania.
+
+Data publikacji
+
+06.10.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+3 miesiące
+
+Szacowany koszt prac
+
+1 500 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Uszkodzony moduł diodowy ze śladami cieczy i osadów](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
 SerwisNaprawa zakończona
@@ -324,34 +352,6 @@ Szacowany koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
-![Serwis HIFU KIMED K1-W1601 w Görlitz](https://lasertechservice.pl/img/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz.webp)
-
-Serwis mobilnyNaprawa zakończona
-
-KIMED K1-W1601 · Görlitz, Niemcy
-
-### [Naprawa i serwis HIFU KIMED K1-W1601](https://lasertechservice.pl/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/)
-
-Naprawa niedziałającej głowicy HIFU, obsługa techniczna urządzenia KIMED K1-W1601 oraz czyszczenie zbiornika i elementów układu wodnego u klienta w Görlitz.
-
-Data publikacji
-
-04.09.2026
-
-Szacowany czas
-
-1 dzień
-
-Gwarancja
-
-3 miesiące
-
-Szacowany koszt prac
-
-1 600 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
 ## Naprawiamy urządzenia, zamiast wymieniać je bez potrzeby
 
 Każdą naprawę rozpoczynamy od diagnostyki technicznej. Pozwala nam to dokładnie określić przyczynę problemu oraz zakres niezbędnych prac.
@@ -374,6 +374,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Pilna naprawa lasera CO₂ w Poznaniu — serwis u klienta](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)
 - [Wymiana modułu diodowego lasera po zalaniu – Poznań](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
 - [GME ExSys 308 — naprawa okablowania manipuły](https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/)
 - [Przegląd i serwis Pharaon 1470 — Wrocław](https://lasertechservice.pl/realizacje/przeglad-serwis-pharaon-1470-wroclaw/)
@@ -385,4 +386,3 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 - [Serwis głowicy lasera diodowego – czyszczenie i przywrócenie szczelności](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
 - [Serwis Cavi Shape Advanced – naprawa RF, podczerwieni i ultradźwięków](https://lasertechservice.pl/realizacje/serwis-cavi-shape-advanced-wroclaw/)
 - [Serwis lasera diodowego — naprawa okablowania głowicy](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
-- [Serwis HIFU KIMED K1-W1601 – naprawa głowicy i obsługa techniczna](https://lasertechservice.pl/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/)

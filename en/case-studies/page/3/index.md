@@ -16,6 +16,34 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![Technician beside the Unique Light System E808 in Prague](https://lasertechservice.pl/img/realizacje/praga-e808-pompa/serwis-unique-light-system-e808-praga.webp)
+
+On-site serviceRepair completed
+
+Unique Light System E808 · Prague, Czechia
+
+### [Unique Light System E808 — pump repair in Prague](https://lasertechservice.pl/en/case-studies/e808-laser-cooling-pump-repair-prague/)
+
+A new customer in Prague reported no cooling and a “Water flow error” message despite coolant being present. We repaired the pump motor and restored circulation without purchasing a new assembly.
+
+Publication date
+
+02.11.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+1 300 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/e808-laser-cooling-pump-repair-prague/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![Technician working on the wiring of an open laser handpiece](https://lasertechservice.pl/img/realizacje/lubin-przewody-diody/serwis-lasera-lubin-naprawa-manipuly.webp)
 
 On-site serviceRepair completed
@@ -324,34 +352,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
-![Laser device with its housing closed at a clinic in Poznań](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/aparat-laserowy-poznan.webp)
-
-On-site serviceRepair completed
-
-CO₂ laser · Poznań, Poland
-
-### [Urgent CO₂ laser repair in Poznań — on-site service](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)
-
-Urgent CO₂ laser servicing in Poznań: a working pedal, an internal break in a red handpiece wire, replacement and restored operation.
-
-Publication date
-
-06.10.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-3 months
-
-Estimated service cost
-
-1 500 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
 ## We repair equipment rather than replace it unnecessarily
 
 Every repair begins with technical diagnostics to identify the cause precisely and establish the necessary work.
@@ -374,6 +374,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [Laser Cooling Pump Repair — Unique Light System E808 in Prague](https://lasertechservice.pl/en/case-studies/e808-laser-cooling-pump-repair-prague/)
 - [Overheating Laser Handpiece Repair in Lubin — Diode Wiring Correction](https://lasertechservice.pl/en/case-studies/overheating-laser-handpiece-lubin-diode-wiring/)
 - [Diode laser overheating in Gliwice — emergency water filter replacement](https://lasertechservice.pl/en/case-studies/diode-laser-overheating-gliwice-water-filter/)
 - [Sapphire Laser Service — Coolant Replacement and Equipment Maintenance](https://lasertechservice.pl/en/case-studies/sapphire-coolant-replacement-maintenance/)
@@ -385,4 +386,3 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [Laser cooling fan replacement and device maintenance — Wrocław](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)
 - [Urgent RSL massage device repair in Warsaw — cable repair and connector replacement](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)
 - [Hair removal laser power supply repair and maintenance in Warsaw](https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/)
-- [Urgent CO₂ laser repair in Poznań — on-site service](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)

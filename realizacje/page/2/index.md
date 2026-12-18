@@ -16,6 +16,34 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Autoklaw NBio B Class w serwisie Laser Tech Service we Wrocławiu](https://lasertechservice.pl/img/realizacje/autoklaw-klasy-b-wroclaw/04-class-b-autoclave.webp)
+
+Serwis stacjonarnyNaprawa zakończona
+
+NBio NBio B Class · Wrocław, Polska
+
+### [Naprawa NBio B Class we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/)
+
+Naprawa autoklawu NBio B Class, który przestał wytwarzać parę wskutek nagromadzenia osadów mineralnych. Przywrócenie pracy urządzenia bez wymiany grzałek.
+
+Data publikacji
+
+07.12.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+3 miesiące
+
+Szacowany koszt prac
+
+1 000 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Panel sterowania urządzenia IPL RF E-Light 10](https://lasertechservice.pl/img/realizacje/elight-10/elight-10-panel-sterowania.webp)
 
 SerwisNaprawa zakończona
@@ -324,34 +352,6 @@ Szacowany koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-wycieku-chlodzenia-glowicy-klient-praga/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
-![Technik obok aparatu Unique Light System E808 w Pradze](https://lasertechservice.pl/img/realizacje/praga-e808-pompa/serwis-unique-light-system-e808-praga.webp)
-
-Serwis mobilnyNaprawa zakończona
-
-Unique Light System E808 · Praha, Czechy
-
-### [Unique Light System E808 — naprawa pompy w Pradze](https://lasertechservice.pl/realizacje/naprawa-pompy-lasera-e808-praga/)
-
-Nowy klient z Pragi zgłosił brak chłodzenia i komunikat „Water flow error”, mimo obecności płynu w układzie. Naprawiliśmy silnik pompy, przywracając cyrkulację bez zakupu nowego zespołu.
-
-Data publikacji
-
-02.11.2026
-
-Szacowany czas
-
-1 dzień
-
-Gwarancja
-
-6 miesięcy
-
-Szacowany koszt prac
-
-1 300 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-pompy-lasera-e808-praga/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
 ## Naprawiamy urządzenia, zamiast wymieniać je bez potrzeby
 
 Każdą naprawę rozpoczynamy od diagnostyki technicznej. Pozwala nam to dokładnie określić przyczynę problemu oraz zakres niezbędnych prac.
@@ -374,6 +374,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Naprawa autoklawu NBio B Class we Wrocławiu – błąd nr 8 i usuwanie kamienia](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/)
 - [Naprawa płyty głównej i głowicy IPL E-Light 10 we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-ipl-elight-10-wroclaw/)
 - [Naprawa głowicy lasera diodowego 1200 W w Poznaniu](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/)
 - [Kalibracja plotera laserowego LONGER do cięcia i grawerowania](https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/)
@@ -385,4 +386,3 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 - [Pełny serwis lasera diodowego 808 nm w Warszawie – konserwacja, chłodzenie i uszczelnienie głowicy](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-808nm-warszawa/)
 - [Naprawa zaworu podciśnienia w NUBWAY NBW-VSIII we Wrocławiu](https://lasertechservice.pl/realizacje/nubway-nbw-vsiii-naprawa-zaworu-podcisnienia-wroclaw/)
 - [Naprawa wycieku chłodziwa z głowicy lasera kosmetycznego — klient z Pragi](https://lasertechservice.pl/realizacje/naprawa-wycieku-chlodzenia-glowicy-klient-praga/)
-- [Naprawa pompy chłodzenia lasera Unique Light System E808 w Pradze](https://lasertechservice.pl/realizacje/naprawa-pompy-lasera-e808-praga/)

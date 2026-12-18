@@ -56,7 +56,10 @@ LPG
 - ![Lutronic laser equipment brand](https://lasertechservice.pl/img/marki/lutronic.svg)
 Lutronic
 
-Examples of completed repairs: [Lumenis](https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/), [Alma](https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/), [Nubway](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-repair-wroclaw/).
+- ![Pollogen](https://lasertechservice.pl/img/marki/pollogen.svg)
+Pollogen
+
+Examples of completed repairs: [Lumenis](https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/), [Alma](https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/), [Nubway](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-repair-wroclaw/), [Pollogen](https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/).
 
 ## Can't find your brand on the list?
 
@@ -112,3 +115,4 @@ No. Laser Tech Service provides independent servicing. A brand's inclusion on th
 - [Lumenis LightSheer DESIRE repair in Oleśnica — coolant leak and cooling system failure](https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/)
 - [Alma Accent repair — RF handpiece cooling hose replacement](https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/)
 - [NUBWAY NBW-VSIII repair — RF and vacuum system servicing](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-repair-wroclaw/)
+- [geneO+ Pollogen Handpiece Repair – Motor Replacement in Wroclaw](https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/)

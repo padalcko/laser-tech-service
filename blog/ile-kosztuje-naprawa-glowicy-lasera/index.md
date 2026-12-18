@@ -296,6 +296,8 @@ Laser Tech Service Centrum serwisowe: ul. Rybacka 7, Wrocław Telefon: +48 790 4
 
 - [Przegląd techniczny urządzenia kosmetycznego – dlaczego odmówiliśmy naprawy?](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)
 
+- [Naprawa głowic kosmetologicznych – przykład geneO+ Pollogen.](https://lasertechservice.pl/blog/naprawa-glowicy-geneo-plus-pollogen/)
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -313,6 +315,7 @@ Laser Tech Service Centrum serwisowe: ul. Rybacka 7, Wrocław Telefon: +48 790 4
 - [Naprawiać stare urządzenie kosmetyczne czy kupić nowe?](https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/)
 - [Jak dobrać moduł diodowy do głowicy lasera? Kompatybilność i kontrola po wymianie](https://lasertechservice.pl/blog/dobor-modulu-diodowego-do-glowicy-lasera/)
 - [Ile kosztuje przestój lasera kosmetycznego? Kiedy serwis z dojazdem jest bardziej opłacalny?](https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/)
+- [Naprawa głowicy geneO+ Pollogen – objawy awarii silnika, diagnostyka i koszty](https://lasertechservice.pl/blog/naprawa-glowicy-geneo-plus-pollogen/)
 
 ## Powiązane realizacje
 

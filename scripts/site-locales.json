@@ -443,6 +443,30 @@
       }
     },
     {
+      "id": "blog:naprawa-glowicy-geneo-plus-pollogen",
+      "type": "article",
+      "x_default": "/blog/naprawa-glowicy-geneo-plus-pollogen/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/naprawa-glowicy-geneo-plus-pollogen/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/remont-manipuly-geneo-plus-pollogen/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/geneo-plus-pollogen-handpiece-repair/",
+          "status": "published"
+        }
+      },
+      "related_services": [
+        "uslugi:regeneracja-glowic-i-manipulatorow",
+        "uslugi:cennik"
+      ]
+    },
+    {
       "id": "blog:dlaczego-laser-pikosekundowy-traci-moc",
       "type": "article",
       "x_default": "/blog/dlaczego-laser-pikosekundowy-traci-moc/",
@@ -2143,6 +2167,60 @@
         "model": "LightSheer DESIRE",
         "equipment_type": "Diode laser"
       }
+    },
+    {
+      "id": "realizacje:naprawa-glowicy-geneo-plus-pollogen-wroclaw",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/",
+          "status": "published"
+        }
+      },
+      "card_equipment": "geneO+ Pollogen",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": 1,
+        "duration_basis": "documented",
+        "warranty_months": 3,
+        "warranty_status": "confirmed",
+        "price_pln": 600,
+        "price_basis": "actual",
+        "parts_included": true,
+        "travel_included": false,
+        "brand": "Pollogen",
+        "model": "geneO+",
+        "equipment_type": "Cosmetic treatment equipment",
+        "warranty_parts_months": 12,
+        "warranty_display": {
+          "pl": "Silnik 12 miesięcy · prace 3 miesiące",
+          "ru": "Моторчик 12 месяцев · работы 3 месяца",
+          "en": "Motor 12 months · labour 3 months"
+        },
+        "price_display": {
+          "pl": "600 PLN",
+          "ru": "600 PLN",
+          "en": "600 PLN"
+        }
+      },
+      "related_services": [
+        "uslugi:regeneracja-glowic-i-manipulatorow",
+        "uslugi:cennik"
+      ]
     },
     {
       "id": "realizacje:naprawa-lumenix-pro-very-beauty-wroclaw",

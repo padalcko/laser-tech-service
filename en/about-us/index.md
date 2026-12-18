@@ -156,6 +156,34 @@ We explain the proposed work, available solutions and applicable warranty condit
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![geneO+ Pollogen cosmetic device at the Wroclaw repair centre.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
+
+Workshop serviceRepair completed
+
+Pollogen geneO+ · Wrocław, Poland
+
+### [geneO+ Pollogen Handpiece Repair](https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/)
+
+Professional geneO+ Pollogen handpiece repair, electronic diagnostics, faulty motor replacement and restoration of normal operation.
+
+Publication date
+
+18.12.2026
+
+Service duration
+
+1 day
+
+Warranty
+
+Motor 12 months · labour 3 months
+
+Service cost
+
+600 PLN
+
+[View case study](https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/)The cost applies to this repair only.
+
 ![Białystok laser service](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
 
 On-site serviceRepair completed
@@ -212,34 +240,6 @@ EUR 413*
 
 [View case study](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
-![On-site diagnostics of an ADSS FG2000B laser in Katowice](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
-
-On-site serviceRepair completed
-
-ADSS FG2000B · Katowice, Poland
-
-### [ADSS FG2000B diode laser repair in Katowice](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
-
-Laser Tech Service performed on-site diagnostics of an ADSS FG2000B diode laser at a beauty salon in Katowice, Poland. The device stopped emitting laser pulses after approximately 400–600 shots. The fault was identified within 30 minutes.
-
-Completion date
-
-14.12.2026
-
-Initial visit duration
-
-3 hours
-
-Warranty
-
-12 months
-
-Service cost
-
-2,000 PLN
-
-[View case study](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
 ![Laser Tech Service Recognition — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -289,6 +289,6 @@ Warranty terms depend on the work and parts involved. [Warranty Terms](https://l
 
 ## Related repairs
 
+- [geneO+ Pollogen Handpiece Repair – Motor Replacement in Wroclaw](https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/)
 - [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
 - [HM-IPL-B3 IPL repair in Wrocław: cooling system cleaning and flow sensor replacement](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)
-- [ADSS FG2000B diode laser repair in Katowice: power supply diagnostics](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)

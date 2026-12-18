@@ -16,6 +16,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Лазерный аппарат с закрытым корпусом в кабинете в Познани](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/aparat-laserowy-poznan.webp)
+
+Выездной сервисРемонт завершён
+
+CO₂-лазер · Познань, Польша
+
+### [CO₂ в Познани — ремонт проводов](https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/)
+
+Выездной ремонт CO₂-аппарата в Познани: диагностика исправной педали, поиск обрыва красного провода манипулы, замена и обслуживание.
+
+Дата публикации
+
+06.10.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+3 месяца
+
+Расчётная стоимость работ
+
+1 500 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Повреждённый диодный модуль со следами жидкости и отложений](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
 СервисРемонт завершён
@@ -324,34 +352,6 @@ Cavi Shape Advanced · Вроцлав, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
-![Обслуживание HIFU KIMED K1-W1601 в Гёрлице](https://lasertechservice.pl/img/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz.webp)
-
-Выездной сервисРемонт завершён
-
-KIMED K1-W1601 · Гёрлиц, Германия
-
-### [Ремонт и обслуживание HIFU KIMED K1-W1601](https://lasertechservice.pl/ru/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/)
-
-Ремонт неработающей манипулы HIFU, техническое обслуживание KIMED K1-W1601, очистка резервуара и элементов водяного контура у клиента в Гёрлице.
-
-Дата публикации
-
-04.09.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-3 месяца
-
-Расчётная стоимость работ
-
-1 600 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
 ## Ремонтируем оборудование, не заменяя его без необходимости
 
 Каждый ремонт начинаем с технической диагностики. Она позволяет точно определить причину неисправности и объём необходимых работ.
@@ -374,6 +374,7 @@ KIMED K1-W1601 · Гёрлиц, Германия
 
 ## Связанные работы
 
+- [Срочный ремонт CO₂-аппарата в Познани с выездом к клиенту](https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/)
 - [Замена диодного модуля лазера после залития — Познань](https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
 - [GME ExSys 308 — ремонт проводки манипулы](https://lasertechservice.pl/ru/realizacje/serwis-gme-exsys-308/)
 - [Pharaon 1470 — диагностика и обслуживание во Вроцлаве](https://lasertechservice.pl/ru/realizacje/przeglad-serwis-pharaon-1470-wroclaw/)
@@ -385,4 +386,3 @@ KIMED K1-W1601 · Гёрлиц, Германия
 - [Обслуживание манипулы диодного лазера — очистка и восстановление герметичности](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
 - [Обслуживание Cavi Shape Advanced — ремонт RF, инфракрасного излучения и ультразвука](https://lasertechservice.pl/ru/realizacje/serwis-cavi-shape-advanced-wroclaw/)
 - [Обслуживание диодного лазера — ремонт проводки манипулы](https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
-- [Обслуживание HIFU KIMED K1-W1601 — ремонт манипулы и техническое обслуживание](https://lasertechservice.pl/ru/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/)

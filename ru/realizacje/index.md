@@ -16,6 +16,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Аппарат geneO+ Pollogen в сервисном центре во Вроцлаве.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
+
+Ремонт в сервисеРемонт завершён
+
+Pollogen geneO+ · Вроцлав, Польша
+
+### [Ремонт манипулы geneO+ Pollogen](https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/)
+
+Диагностика и ремонт манипулы косметологического аппарата geneO+ Pollogen. Замена неисправного моторчика и восстановление работоспособности.
+
+Дата публикации
+
+18.12.2026
+
+Время выполнения
+
+1 день
+
+Гарантия
+
+Моторчик 12 месяцев · работы 3 месяца
+
+Стоимость работ
+
+600 PLN
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/)Стоимость указана для этого ремонта.
+
 ![Białystok laser service](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
 
 Выездной сервисРемонт завершён
@@ -324,34 +352,6 @@ Adonyss Adonyss FG2000B · Бельско-Бяла, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
-![Автоклав NBio B Class в сервисном центре Laser Tech Service во Вроцлаве](https://lasertechservice.pl/img/realizacje/autoklaw-klasy-b-wroclaw/04-class-b-autoclave.webp)
-
-Ремонт в сервисеРемонт завершён
-
-NBio NBio B Class · Вроцлав, Польша
-
-### [Ремонт NBio B Class во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)
-
-Восстановление автоклава NBio B Class после образования минеральных отложений вследствие использования обычной воды.
-
-Дата публикации
-
-07.12.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-3 месяца
-
-Расчётная стоимость работ
-
-1 000 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
 ## Частые вопросы
 
 ### Сколько стоит ремонт косметологического лазера?
@@ -398,6 +398,7 @@ NBio NBio B Class · Вроцлав, Польша
 
 ## Связанные работы
 
+- [Ремонт манипулы geneO+ Pollogen – замена моторчика во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/)
 - [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
 - [Ремонт IPL HM-IPL-B3 во Вроцлаве: очистка охлаждения и замена датчика потока](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)
 - [Ремонт диодного лазера ADSS FG2000B в Катовице — диагностика блока питания](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)
@@ -409,4 +410,3 @@ NBio NBio B Class · Вроцлав, Польша
 - [Ремонт системы охлаждения диодного лазера ML в Ополе](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/)
 - [Гарантийное обслуживание диодного лазера LUMOS – Млада-Болеслав, Чехия](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/)
 - [Ремонт диодного лазера Adonyss FG2000B в Бельско-Бяле](https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/)
-- [Ремонт автоклава NBio B Class во Вроцлаве: ошибка № 8 и удаление накипи](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)

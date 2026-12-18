@@ -16,6 +16,34 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![geneO+ Pollogen cosmetic device at the Wroclaw repair centre.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
+
+Workshop serviceRepair completed
+
+Pollogen geneO+ · Wrocław, Poland
+
+### [geneO+ Pollogen Handpiece Repair](https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/)
+
+Professional geneO+ Pollogen handpiece repair, electronic diagnostics, faulty motor replacement and restoration of normal operation.
+
+Publication date
+
+18.12.2026
+
+Service duration
+
+1 day
+
+Warranty
+
+Motor 12 months · labour 3 months
+
+Service cost
+
+600 PLN
+
+[View case study](https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/)The cost applies to this repair only.
+
 ![Białystok laser service](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
 
 On-site serviceRepair completed
@@ -324,34 +352,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
-![NBio B Class autoclave at Laser Tech Service in Wrocław](https://lasertechservice.pl/img/realizacje/autoklaw-klasy-b-wroclaw/04-class-b-autoclave.webp)
-
-Workshop serviceRepair completed
-
-NBio NBio B Class · Wrocław, Poland
-
-### [NBio B Class Autoclave Repair](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)
-
-Restoration of a NBio B Class autoclave affected by mineral deposits caused by the use of ordinary water instead of distilled water.
-
-Publication date
-
-07.12.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-3 months
-
-Estimated service cost
-
-1 000 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
 ## Frequently asked questions
 
 ### How much does cosmetic laser repair cost?
@@ -398,6 +398,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [geneO+ Pollogen Handpiece Repair – Motor Replacement in Wroclaw](https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/)
 - [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
 - [HM-IPL-B3 IPL repair in Wrocław: cooling system cleaning and flow sensor replacement](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)
 - [ADSS FG2000B diode laser repair in Katowice: power supply diagnostics](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
@@ -409,4 +410,3 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [ML Diode Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)
 - [LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic](https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/)
 - [Adonyss FG2000B Diode Laser Repair in Bielsko-Biała](https://lasertechservice.pl/en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/)
-- [NBio B Class Autoclave Repair in Wrocław: Error 8 and Limescale Removal](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)

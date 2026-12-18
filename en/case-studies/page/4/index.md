@@ -16,6 +16,34 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![Laser device with its housing closed at a clinic in Poznań](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/aparat-laserowy-poznan.webp)
+
+On-site serviceRepair completed
+
+CO₂ laser · Poznań, Poland
+
+### [Urgent CO₂ laser repair in Poznań — on-site service](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)
+
+Urgent CO₂ laser servicing in Poznań: a working pedal, an internal break in a red handpiece wire, replacement and restored operation.
+
+Publication date
+
+06.10.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+3 months
+
+Estimated service cost
+
+1 500 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![Damaged diode module with traces of liquid and deposits](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
 ServiceRepair completed
@@ -324,34 +352,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
-![HIFU KIMED K1-W1601 servicing in Görlitz](https://lasertechservice.pl/img/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz.webp)
-
-On-site serviceRepair completed
-
-KIMED K1-W1601 · Görlitz, Germany
-
-### [HIFU KIMED K1-W1601 repair and servicing](https://lasertechservice.pl/en/case-studies/hifu-kimed-k1-w1601-service-gorlitz/)
-
-Repair of a non-functioning HIFU handpiece, KIMED K1-W1601 maintenance, and reservoir and water circuit cleaning at the client’s premises in Görlitz.
-
-Publication date
-
-04.09.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-3 months
-
-Estimated service cost
-
-1 600 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/hifu-kimed-k1-w1601-service-gorlitz/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
 ## We repair equipment rather than replace it unnecessarily
 
 Every repair begins with technical diagnostics to identify the cause precisely and establish the necessary work.
@@ -374,6 +374,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [Urgent CO₂ laser repair in Poznań — on-site service](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)
 - [Flood-damaged laser diode module replacement – Poznań](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)
 - [GME ExSys 308 — handpiece wiring repair](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)
 - [Pharaon 1470 maintenance and servicing — Wrocław](https://lasertechservice.pl/en/case-studies/pharaon-1470-maintenance-wroclaw/)
@@ -385,4 +386,3 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [Diode laser handpiece servicing — cleaning and resealing](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)
 - [Cavi Shape Advanced servicing — RF, infrared and ultrasound repair](https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/)
 - [Diode laser servicing — handpiece wiring repair](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/)
-- [HIFU KIMED K1-W1601 servicing — handpiece repair and maintenance](https://lasertechservice.pl/en/case-studies/hifu-kimed-k1-w1601-service-gorlitz/)

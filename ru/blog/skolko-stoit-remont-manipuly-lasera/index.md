@@ -296,6 +296,8 @@ Laser Tech Service Сервисный центр: ul. Rybacka 7, Wrocław Тел
 
 - [Технический осмотр косметологического аппарата — почему мы отказались от ремонта?](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
 
+- [Ремонт манипул косметологических аппаратов – пример geneO+ Pollogen.](https://lasertechservice.pl/ru/blog/remont-manipuly-geneo-plus-pollogen/)
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -313,6 +315,7 @@ Laser Tech Service Сервисный центр: ul. Rybacka 7, Wrocław Тел
 - [Ремонтировать старый косметологический аппарат или купить новый?](https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/)
 - [Как подобрать диодный модуль для манипулы лазера? Совместимость и контроль после замены](https://lasertechservice.pl/ru/blog/podbor-diodnogo-modulya-dlya-manipuly-lazera/)
 - [Сколько стоит простой косметологического лазера? Когда выездной ремонт выгоднее?](https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/)
+- [Ремонт манипулы geneO+ Pollogen: признаки неисправности, диагностика и стоимость](https://lasertechservice.pl/ru/blog/remont-manipuly-geneo-plus-pollogen/)
 
 ## Связанные работы
 

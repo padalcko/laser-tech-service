@@ -85,5 +85,17 @@
     "asset": "/img/marki/lutronic.svg",
     "asset_type": "neutral vector text label, not official logo",
     "service_evidence": "requires business confirmation"
+  },
+  {
+    "name": "Pollogen",
+    "alt": {
+      "pl": "Pollogen",
+      "ru": "Pollogen",
+      "en": "Pollogen"
+    },
+    "asset": "/img/marki/pollogen.svg",
+    "asset_type": "neutral vector text label, not official logo",
+    "service_evidence": "geneO+ handpiece repair",
+    "caseGroup": "realizacje:naprawa-glowicy-geneo-plus-pollogen-wroclaw"
   }
 ]

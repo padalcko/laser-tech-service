@@ -156,6 +156,34 @@ Frontend Developer & SEO Engineer
 
 Каждый ремонт — отдельная техническая задача. Посмотрите реальные примеры неисправностей и выполненных работ.
 
+![Аппарат geneO+ Pollogen в сервисном центре во Вроцлаве.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
+
+Ремонт в сервисеРемонт завершён
+
+Pollogen geneO+ · Вроцлав, Польша
+
+### [Ремонт манипулы geneO+ Pollogen](https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/)
+
+Диагностика и ремонт манипулы косметологического аппарата geneO+ Pollogen. Замена неисправного моторчика и восстановление работоспособности.
+
+Дата публикации
+
+18.12.2026
+
+Время выполнения
+
+1 день
+
+Гарантия
+
+Моторчик 12 месяцев · работы 3 месяца
+
+Стоимость работ
+
+600 PLN
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/)Стоимость указана для этого ремонта.
+
 ![Białystok laser service](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
 
 Выездной сервисРемонт завершён
@@ -212,34 +240,6 @@ IPL-аппарат запускался, выполнял несколько и�
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
-![Выездная диагностика ADSS FG2000B в Катовице](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
-
-Выездной сервисРемонт завершён
-
-ADSS FG2000B · Katowice, Польша
-
-### [Ремонт диодного лазера ADSS FG2000B в Катовице](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)
-
-Специалисты Laser Tech Service провели выездную диагностику диодного лазера ADSS FG2000B в косметологическом салоне в Катовице. Аппарат прекращал лазерное излучение после приблизительно 400–600 импульсов. Причина неисправности была установлена за 30 минут.
-
-Дата завершения
-
-14.12.2026
-
-Продолжительность первого выезда
-
-3 часа
-
-Гарантия
-
-12 месяцев
-
-Стоимость работ
-
-2 000 zł
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
 ![Награда Laser Tech Service — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -289,6 +289,6 @@ Polska
 
 ## Связанные работы
 
+- [Ремонт манипулы geneO+ Pollogen – замена моторчика во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/)
 - [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
 - [Ремонт IPL HM-IPL-B3 во Вроцлаве: очистка охлаждения и замена датчика потока](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)
-- [Ремонт диодного лазера ADSS FG2000B в Катовице — диагностика блока питания](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)

@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/blog/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/" />
@@ -313,6 +313,14 @@
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/modul-peltiera-chlodzenie-glowicy-lasera/" />
   </url>
   <url>
+    <loc>https://lasertechservice.pl/blog/naprawa-glowicy-geneo-plus-pollogen/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/naprawa-glowicy-geneo-plus-pollogen/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/remont-manipuly-geneo-plus-pollogen/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/geneo-plus-pollogen-handpiece-repair/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/naprawa-glowicy-geneo-plus-pollogen/" />
+  </url>
+  <url>
     <loc>https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/</loc>
     <lastmod>2026-12-02</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/" />
@@ -538,7 +546,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/blog/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/" />
@@ -711,6 +719,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/5-priznakov-zameny-dioda-v-lazere/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/five-signs-laser-diode-needs-inspection/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/5-oznak-wymiany-diody-w-laserze/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/en/blog/geneo-plus-pollogen-handpiece-repair/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/naprawa-glowicy-geneo-plus-pollogen/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/remont-manipuly-geneo-plus-pollogen/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/geneo-plus-pollogen-handpiece-repair/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/naprawa-glowicy-geneo-plus-pollogen/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/blog/hair-removal-laser-cooling-water-maintenance/</loc>
@@ -1058,7 +1074,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/" />
@@ -1281,6 +1297,14 @@
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/" />
   </url>
   <url>
+    <loc>https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/" />
+  </url>
+  <url>
     <loc>https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/</loc>
     <lastmod>2026-12-03</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/" />
@@ -1418,7 +1442,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/2/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/2/" />
@@ -1426,7 +1450,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/3/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/3/" />
@@ -1434,7 +1458,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/4/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/4/" />
@@ -1442,7 +1466,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/5/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/5/" />
@@ -1538,6 +1562,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/</loc>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/" />
@@ -1729,7 +1754,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/" />
@@ -1790,6 +1815,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/</loc>
@@ -1929,7 +1962,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/2/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/2/" />
@@ -1937,7 +1970,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/3/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/3/" />
@@ -1945,7 +1978,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/4/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/4/" />
@@ -1953,7 +1986,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/5/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/5/" />
@@ -2185,7 +2218,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/blog/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/" />
@@ -2576,6 +2609,14 @@
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/kontrola-uzywanego-lasera-przed-zakupem/" />
   </url>
   <url>
+    <loc>https://lasertechservice.pl/ru/blog/remont-manipuly-geneo-plus-pollogen/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/naprawa-glowicy-geneo-plus-pollogen/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/remont-manipuly-geneo-plus-pollogen/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/geneo-plus-pollogen-handpiece-repair/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/naprawa-glowicy-geneo-plus-pollogen/" />
+  </url>
+  <url>
     <loc>https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/</loc>
     <lastmod>2026-12-02</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/naprawa-starego-urzadzenia-kosmetycznego-czy-zakup-nowego/" />
@@ -2737,7 +2778,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/" />
@@ -2849,7 +2890,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/2/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/2/" />
@@ -2857,7 +2898,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/3/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/3/" />
@@ -2865,7 +2906,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/4/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/4/" />
@@ -2873,7 +2914,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/5/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/5/" />
@@ -3014,6 +3055,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-diodowego-poznan/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/</loc>
@@ -3185,7 +3234,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/uslugi/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/uslugi/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/uslugi/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/uslugi/" />
@@ -3201,6 +3250,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/</loc>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/" />
@@ -3344,7 +3394,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/uslugi/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/uslugi/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/uslugi/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/uslugi/" />
@@ -3360,6 +3410,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/</loc>
+    <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/" />

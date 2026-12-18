@@ -114,14 +114,12 @@
     box-shadow: var(--shadow-dark);
 
     transition:
-        transform var(--transition),
         box-shadow var(--transition),
         border-color var(--transition);
 }
 
 
 .blog-card:hover {
-    transform: translateY(-6px);
 
     border-color: var(--gold);
 }
@@ -174,7 +172,7 @@
 
 
 .blog-card__title {
-    margin: 0 0 18px;
+    margin: 0 0 20px;
 
     color: var(--white);
 
@@ -252,37 +250,6 @@
 
 .blog-card__link:hover span {
     transform: translateX(4px);
-}
-
-
-/* Align corresponding card sections within each listing row without clipping text. */
-@supports (grid-template-rows: subgrid) {
-    .blog-grid > .blog-card {
-        display: grid;
-        grid-row: span 5;
-        grid-template-rows: subgrid;
-        row-gap: 0;
-    }
-
-    .blog-card__top {
-        display: grid;
-        grid-row: span 2;
-        grid-template-rows: subgrid;
-        row-gap: 0;
-        justify-items: start;
-    }
-
-    .blog-card__category {
-        align-self: start;
-    }
-
-    .blog-card__date {
-        padding-top: 12px;
-    }
-
-    .blog-card__content {
-        display: contents;
-    }
 }
 
 

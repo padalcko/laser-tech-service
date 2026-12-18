@@ -16,6 +16,34 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![HIFU KIMED K1-W1601 servicing in Görlitz](https://lasertechservice.pl/img/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz.webp)
+
+On-site serviceRepair completed
+
+KIMED K1-W1601 · Görlitz, Germany
+
+### [HIFU KIMED K1-W1601 repair and servicing](https://lasertechservice.pl/en/case-studies/hifu-kimed-k1-w1601-service-gorlitz/)
+
+Repair of a non-functioning HIFU handpiece, KIMED K1-W1601 maintenance, and reservoir and water circuit cleaning at the client’s premises in Görlitz.
+
+Publication date
+
+04.09.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+3 months
+
+Estimated service cost
+
+1 600 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/hifu-kimed-k1-w1601-service-gorlitz/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![Multipolar RF equipment repair in Lublin](https://lasertechservice.pl/img/realizacje/multipolar-rf-lublin.webp)
 
 On-site serviceRepair completed
@@ -122,6 +150,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [HIFU KIMED K1-W1601 servicing — handpiece repair and maintenance](https://lasertechservice.pl/en/case-studies/hifu-kimed-k1-w1601-service-gorlitz/)
 - [Multipolar RF equipment repair in Lublin](https://lasertechservice.pl/en/case-studies/multipolar-rf-repair-lublin/)
 - [NUBWAY NBW-VSIII repair — RF and vacuum system servicing](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-repair-wroclaw/)
 - [Nd:YAG laser repair — crystal replacement and maintenance](https://lasertechservice.pl/en/case-studies/nd-yag-tattoo-removal-laser-filter-service/)

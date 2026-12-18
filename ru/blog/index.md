@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Диагностика и ремонт18.12.2026
+
+## [Ремонт манипулы geneO+ Pollogen: признаки неисправности, диагностика и стоимость](https://lasertechservice.pl/ru/blog/remont-manipuly-geneo-plus-pollogen/)
+
+Почему перестаёт работать манипула geneO+? Диагностика моторчика, восстановление косметологического оборудования и реальный пример ремонта за 600 PLN.
+
 Диагностика и ремонт17.12.2026
 
 ## [Манипула не охлаждается: цена простоя](https://lasertechservice.pl/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/)
@@ -396,6 +402,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Ремонт манипулы geneO+ Pollogen: признаки неисправности, диагностика и стоимость](https://lasertechservice.pl/ru/blog/remont-manipuly-geneo-plus-pollogen/)
 - [Манипула диодного лазера не охлаждается: как один повреждённый провод может остановить работу салона](https://lasertechservice.pl/ru/blog/obryv-provoda-manipuly-lazera-stoimost-prostoya/)
 - [Биоплёнка и отложения в системе охлаждения косметологического оборудования](https://lasertechservice.pl/ru/blog/bioplenka-v-sisteme-ohlazhdeniya/)
 - [Как неправильный ремонт CO₂-лазера может привести к травме оператора: реальный случай из практики сервиса](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/)

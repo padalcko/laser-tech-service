@@ -10,6 +10,12 @@ Other language version: [Polski](https://lasertechservice.pl/blog/), [Русск
 
 Practical knowledge about servicing, diagnostics, repairs and operation of laser and aesthetic equipment.
 
+Diagnostics and repair18.12.2026
+
+## [geneO+ Pollogen Handpiece Repair](https://lasertechservice.pl/en/blog/geneo-plus-pollogen-handpiece-repair/)
+
+Common geneO+ handpiece faults, professional motor diagnostics and a real cosmetic equipment repair completed for PLN 600.
+
 Diagnostics and repair17.12.2026
 
 ## [Laser handpiece cooling failure: downtime costs](https://lasertechservice.pl/en/blog/laser-handpiece-wiring-failure-downtime-cost/)
@@ -396,6 +402,7 @@ Warranty, work documentation, service history, prompt on-site visits and respons
 
 ## Related articles
 
+- [geneO+ Pollogen Handpiece Repair: Motor Failure, Diagnostics and Repair Costs](https://lasertechservice.pl/en/blog/geneo-plus-pollogen-handpiece-repair/)
 - [Diode Laser Handpiece Not Cooling? How One Broken Wire Can Shut Down a Salon](https://lasertechservice.pl/en/blog/laser-handpiece-wiring-failure-downtime-cost/)
 - [Biofilm and deposits in aesthetic equipment cooling systems](https://lasertechservice.pl/en/blog/biofilm-in-cooling-systems/)
 - [How Improper CO₂ Laser Repair Can Injure an Operator: A Real Service Case](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/)

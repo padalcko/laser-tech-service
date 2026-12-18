@@ -56,7 +56,10 @@ LPG
 - ![Marka urządzeń laserowych Lutronic](https://lasertechservice.pl/img/marki/lutronic.svg)
 Lutronic
 
-Przykłady wykonanych napraw: [Lumenis](https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/), [Alma](https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/), [Nubway](https://lasertechservice.pl/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/).
+- ![Pollogen](https://lasertechservice.pl/img/marki/pollogen.svg)
+Pollogen
+
+Przykłady wykonanych napraw: [Lumenis](https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/), [Alma](https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/), [Nubway](https://lasertechservice.pl/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/), [Pollogen](https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/).
 
 ## Nie widzisz swojej marki na liście?
 
@@ -112,3 +115,4 @@ Nie. Laser Tech Service świadczy niezależne usługi serwisowe. Obecność mark
 - [Naprawa Lumenis LightSheer DESIRE w Oleśnicy – wyciek płynu i awaria układu chłodzenia](https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/)
 - [Naprawa Alma Accent – wymiana przewodu układu chłodzenia głowicy RF](https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/)
 - [Naprawa NUBWAY NBW-VSIII – serwis RF i układu podciśnienia](https://lasertechservice.pl/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)
+- [Naprawa głowicy geneO+ Pollogen – wymiana silnika we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/)

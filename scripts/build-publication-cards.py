@@ -169,7 +169,12 @@ def case_card(card, heading, service, details, lang, href):
     waiting = f.get('parts_waiting_display')
     waiting_note = f'<small class="lts-case-note">{escape(waiting[lang])}</small>' if isinstance(waiting, dict) and waiting.get(lang) else ''
     note_prefix = '' if f.get('model') == 'FG900B-S' and f['price_basis'] in ('actual','actual_invoice') else '* '
-    card.children = [f'<figure class="lts-case-media">{media}<div class="lts-case-badges"><span>{escape(typ)}</span><span data-status="{f["status"]}">{escape(status)}</span></div></figure>',f'<div class="lts-case-identity">{escape(identity)}</div>',heading.render(),f'<div class="lts-case-description lts-card__description">{description}</div>',f'<dl class="lts-case-facts">{facts}</dl>',f'<a class="lts-card__cta realizacja-card__link" href="{escape(href,quote=True)}">{LABELS[lang][1]} <span aria-hidden="true">→</span></a>',waiting_note,f'<small class="lts-case-note">{note_prefix}{escape(labels[10])} <a href="{labels[12]}">{escape(labels[11])}</a>.</small>']
+    if f.get('parts_included') and f['price_basis'] in ('actual', 'actual_invoice'):
+        note = {'pl': 'Koszt dotyczy tej konkretnej naprawy.', 'ru': 'Стоимость указана для этого ремонта.', 'en': 'The cost applies to this repair only.'}[lang]
+        price_note = f'<small class="lts-case-note">{note}</small>'
+    else:
+        price_note = f'<small class="lts-case-note">{note_prefix}{escape(labels[10])} <a href="{labels[12]}">{escape(labels[11])}</a>.</small>'
+    card.children = [f'<figure class="lts-case-media">{media}<div class="lts-case-badges"><span>{escape(typ)}</span><span data-status="{f["status"]}">{escape(status)}</span></div></figure>',f'<div class="lts-case-identity">{escape(identity)}</div>',heading.render(),f'<div class="lts-case-description lts-card__description">{description}</div>',f'<dl class="lts-case-facts">{facts}</dl>',f'<a class="lts-card__cta realizacja-card__link" href="{escape(href,quote=True)}">{LABELS[lang][1]} <span aria-hidden="true">→</span></a>',waiting_note,price_note]
     return True
 
 def transform(source, page_route, details_for, missing_dates):

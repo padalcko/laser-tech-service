@@ -10,6 +10,12 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/), [
 
 Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń laserowych oraz kosmetycznych.
 
+Diagnostyka i naprawa18.12.2026
+
+## [Naprawa głowicy geneO+ Pollogen](https://lasertechservice.pl/blog/naprawa-glowicy-geneo-plus-pollogen/)
+
+Dlaczego głowica geneO+ przestaje działać? Objawy uszkodzenia silnika, profesjonalna diagnostyka oraz rzeczywisty przykład naprawy za 600 zł.
+
 Diagnostyka i naprawa17.12.2026
 
 ## [Głowica lasera nie chłodzi – koszt przestoju](https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/)
@@ -396,6 +402,7 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [Naprawa głowicy geneO+ Pollogen – objawy awarii silnika, diagnostyka i koszty](https://lasertechservice.pl/blog/naprawa-glowicy-geneo-plus-pollogen/)
 - [Głowica lasera diodowego nie chłodzi? Jak jeden uszkodzony przewód może zatrzymać pracę salonu](https://lasertechservice.pl/blog/uszkodzony-przewod-glowicy-lasera-koszt-przestoju/)
 - [Biofilm i osady w układzie chłodzenia urządzeń kosmetologicznych](https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/)
 - [Nieprawidłowa naprawa lasera CO₂ może doprowadzić do urazu operatora. Prawdziwy przypadek z serwisu](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/)
