@@ -12,9 +12,39 @@ Zobacz przykłady napraw, przeglądów i regeneracji urządzeń laserowych oraz 
 
 Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace oraz dokumentację zdjęciową i wideo.
 
+![Mapa prac serwisowych Laser Tech Service w Polsce z centrum we Wrocławiu](https://lasertechservice.pl/img/case-map.svg)
+
 ## Ostatnie realizacje
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
+
+![Laser diodowy ESTETECH ARAGON PLUS podczas serwisu w Zielonej Górze](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+ESTETECH ARAGON PLUS · Zielona Góra, Polska
+
+### [Naprawa ESTETECH ARAGON PLUS – Zielona Góra](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/)
+
+Wyjazdowy serwis lasera diodowego. Diagnostyka pompy, czyszczenie układu chłodzenia, wymiana filtrów i przywrócenie przepływu wody.
+
+Data zakończenia
+
+18.12.2026
+
+Czas realizacji
+
+2 godziny
+
+Gwarancja
+
+3 miesiące
+
+Koszt prac
+
+1 200 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
 ![Apolo HS-810N — Widok z przodu](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
 
@@ -324,34 +354,6 @@ Szacowany koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
-![Laser diodowy LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
-
-Serwis gwarancyjnyPrzegląd zakończony
-
-ALIS TECH LUMOS · Mladá Boleslav, Czechy
-
-### [Serwis gwarancyjny LUMOS – Czechy](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/)
-
-Planowy przegląd gwarancyjny lasera LUMOS po sześciu miesiącach eksploatacji. Wymiana filtra i płynu chłodzącego.
-
-Data zakończenia
-
-05.12.2026
-
-Szacowany czas
-
-1 dzień
-
-Gwarancja
-
-3 miesiące
-
-Szacowany koszt prac
-
-0 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
 ## Najczęściej zadawane pytania
 
 ### Ile kosztuje naprawa lasera kosmetycznego?
@@ -398,6 +400,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Naprawa lasera diodowego ESTETECH ARAGON PLUS w Zielonej Górze](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/)
 - [Naprawa głowicy lasera diodowego Apolo HS-810N – Myślenice](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)
 - [Naprawa głowicy geneO+ Pollogen – wymiana silnika we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/)
 - [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
@@ -409,4 +412,3 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 - [Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)
 - [Naprawa lasera diodowego LUMENIX PRO Very Beauty we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/)
 - [Naprawa układu chłodzenia lasera diodowego ML w Opolu](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/)
-- [Gwarancyjny przegląd lasera diodowego LUMOS – Mladá Boleslav, Czechy](https://lasertechservice.pl/realizacje/serwis-lumos-mlada-boleslav/)

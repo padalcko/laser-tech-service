@@ -16,6 +16,34 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![NUBWAY NBW-VSIII z oznaczeniem Body Space i technik podczas wizyty serwisowej](https://lasertechservice.pl/img/realizacje/nubway-vacuum-valve/nubway-nbw-vsiii-urzadzenie-body-space.webp)
+
+SerwisNaprawa zakończona
+
+NUBWAY NBW-VSIII · Wrocław, Polska
+
+### [NUBWAY NBW-VSIII — naprawa zaworu próżni](https://lasertechservice.pl/realizacje/nubway-nbw-vsiii-naprawa-zaworu-podcisnienia-wroclaw/)
+
+Naprawa zaworu podciśnienia NUBWAY NBW-VSIII we Wrocławiu. Czyszczenie i regeneracja zaworu bez kosztownej wymiany.
+
+Data publikacji
+
+03.11.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+3 miesiące
+
+Szacowany koszt prac
+
+1 500 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/nubway-nbw-vsiii-naprawa-zaworu-podcisnienia-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+
 ![Aparat z ekranem i przyciskiem awaryjnym](https://lasertechservice.pl/img/realizacje/praga-wyciek-chlodzenia/laser-kosmetyczny-panel-sterowania.webp)
 
 Serwis stacjonarnyNaprawa zakończona
@@ -324,34 +352,6 @@ Szacowany koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
 
-![Serwisant przy bocznym połączeniu manipuły aparatu RSL w Warszawie](https://lasertechservice.pl/img/realizacje/rsl-warszawa/rsl-serwis-wyjazdowy-warszawa.webp)
-
-Serwis mobilnyNaprawa zakończona
-
-Aparat do masażu RSL · Warszawa, Polska
-
-### [RSL — przewód i złącze, naprawa w Warszawie](https://lasertechservice.pl/realizacje/naprawa-rsl-masaz-warszawa/)
-
-Pilna naprawa urządzenia do masażu RSL w Warszawie. Naprawa przewodu manipulatora i wymiana złącza przez Laser Tech Service.
-
-Data publikacji
-
-09.10.2026
-
-Szacowany czas
-
-1 dzień
-
-Gwarancja
-
-6 miesięcy
-
-Szacowany koszt prac
-
-1 000 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-rsl-masaz-warszawa/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
-
 ## Naprawiamy urządzenia, zamiast wymieniać je bez potrzeby
 
 Każdą naprawę rozpoczynamy od diagnostyki technicznej. Pozwala nam to dokładnie określić przyczynę problemu oraz zakres niezbędnych prac.
@@ -374,6 +374,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Naprawa zaworu podciśnienia w NUBWAY NBW-VSIII we Wrocławiu](https://lasertechservice.pl/realizacje/nubway-nbw-vsiii-naprawa-zaworu-podcisnienia-wroclaw/)
 - [Naprawa wycieku chłodziwa z głowicy lasera kosmetycznego — klient z Pragi](https://lasertechservice.pl/realizacje/naprawa-wycieku-chlodzenia-glowicy-klient-praga/)
 - [Naprawa pompy chłodzenia lasera Unique Light System E808 w Pradze](https://lasertechservice.pl/realizacje/naprawa-pompy-lasera-e808-praga/)
 - [Przegrzewanie głowicy lasera w Lubinie — naprawa przewodów diody laserowej](https://lasertechservice.pl/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/)
@@ -385,4 +386,3 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 - [Wymiana modułu Peltiera w głowicy lasera ESTETECH – naprawa chłodzenia w Poznaniu](https://lasertechservice.pl/realizacje/wymiana-modulu-peltiera-estetech-poznan/)
 - [Naprawa Lumenis LightSheer DESIRE w Oleśnicy – wyciek płynu i awaria układu chłodzenia](https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/)
 - [Wymiana wentylatorów chłodzenia lasera i konserwacja urządzenia — Wrocław](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)
-- [Pilna naprawa urządzenia do masażu RSL w Warszawie – naprawa przewodu i wymiana złącza](https://lasertechservice.pl/realizacje/naprawa-rsl-masaz-warszawa/)

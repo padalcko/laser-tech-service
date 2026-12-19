@@ -216,6 +216,8 @@ The ARAGON PLUS catalogue helps identify the model; its current specifications m
 2. [CDC — Water, Appendix C](https://www.cdc.gov/infection-control/hcp/environmental-control/appendix-c-water.html)
 3. [PZLASER — 808 nm reference material](https://www.scribd.com/document/490197680/808nm-Laser)
 
+To reduce the risk of downtime, learn what to expect from [regular laser maintenance](https://lasertechservice.pl/en/blog/why-regular-laser-maintenance-is-important/).
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -233,3 +235,4 @@ The ARAGON PLUS catalogue helps identify the model; its current specifications m
 
 - [What Water Should You Use in a Diode Laser Cooling System?](https://lasertechservice.pl/en/blog/diode-laser-cooling-water-guide/)
 - [Diode Laser Cooling Filters: Why Regular Replacement Matters](https://lasertechservice.pl/en/blog/diode-laser-cooling-filter-maintenance/)
+- [Why Is Regular Laser Maintenance Important? Preventing Equipment Breakdowns and Salon Downtime](https://lasertechservice.pl/en/blog/why-regular-laser-maintenance-is-important/)

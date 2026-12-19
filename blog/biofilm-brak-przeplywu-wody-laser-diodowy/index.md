@@ -218,6 +218,8 @@ Katalog ARAGON PLUS służy identyfikacji modelu; jego aktualnych parametrów ni
 2. [CDC — Water, Appendix C](https://www.cdc.gov/infection-control/hcp/environmental-control/appendix-c-water.html)
 3. [PZLASER — materiał referencyjny 808 nm](https://www.scribd.com/document/490197680/808nm-Laser)
 
+Jak ograniczyć ryzyko przestojów? Sprawdź, co obejmuje [regularny przegląd techniczny lasera](https://lasertechservice.pl/blog/dlaczego-regularny-przeglad-techniczny-lasera-jest-wazny/).
+
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
@@ -235,3 +237,4 @@ Katalog ARAGON PLUS służy identyfikacji modelu; jego aktualnych parametrów ni
 
 - [Jaka woda do lasera diodowego? Woda destylowana, dejonizowana i przewodność elektryczna](https://lasertechservice.pl/blog/jaka-woda-do-lasera-diodowego/)
 - [Filtr układu chłodzenia lasera diodowego. Dlaczego jego regularna wymiana jest tak ważna?](https://lasertechservice.pl/blog/filtr-chlodzenia-lasera-diodowego/)
+- [Dlaczego regularny przegląd techniczny lasera jest tak ważny? Jak uniknąć awarii i przestojów w gabinecie](https://lasertechservice.pl/blog/dlaczego-regularny-przeglad-techniczny-lasera-jest-wazny/)

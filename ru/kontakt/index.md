@@ -16,7 +16,7 @@ ul. Rybacka 7
 53-656 Wrocław
 Польша
 
-[Посмотреть на карте](https://www.google.com/maps/search/?api=1&query=Rybacka+7+53-656+Wroclaw)
+[575 254 431](tel:+48575254431)[Посмотреть на карте](https://www.google.com/maps/search/?api=1&query=Rybacka+7+53-656+Wroclaw)
 
 ### Юридический адрес
 

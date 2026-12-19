@@ -493,6 +493,32 @@
       ]
     },
     {
+      "id": "blog:dlaczego-regularny-przeglad-techniczny-lasera-jest-wazny",
+      "type": "article",
+      "x_default": "/blog/dlaczego-regularny-przeglad-techniczny-lasera-jest-wazny/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/blog/dlaczego-regularny-przeglad-techniczny-lasera-jest-wazny/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/zachem-nuzhno-regulyarnoe-tehnicheskoe-obsluzhivanie-lazera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/why-regular-laser-maintenance-is-important/",
+          "status": "published"
+        }
+      },
+      "related_services": [
+        "uslugi:diagnostyka-laserow-diodowych",
+        "uslugi:naprawa-ukladow-chlodzenia",
+        "uslugi:deep-cooling-cleaning",
+        "uslugi:konserwacja-urzadzen-kosmetologicznych"
+      ]
+    },
+    {
       "id": "blog:dlaczego-laser-pikosekundowy-traci-moc",
       "type": "article",
       "x_default": "/blog/dlaczego-laser-pikosekundowy-traci-moc/",
@@ -2294,6 +2320,56 @@
       "related_services": [
         "service:uslugi:regeneracja-glowic-i-manipulatorow",
         "service:uslugi:diagnostyka-laserow-diodowych"
+      ]
+    },
+    {
+      "id": "realizacje:naprawa-lasera-estetech-aragon-plus-zielona-gora",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/",
+      "include_publication_metadata": true,
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/",
+          "status": "published"
+        }
+      },
+      "card_equipment": "ESTETECH ARAGON PLUS",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": "2026-12-18",
+        "duration_minutes": 120,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1200,
+        "price_basis": "actual",
+        "travel_included": false,
+        "brand": "ESTETECH",
+        "model": "ARAGON PLUS",
+        "equipment_type": "Diode laser",
+        "service_city": "Zielona Góra",
+        "duration_display": {
+          "pl": "2 godziny",
+          "ru": "2 часа",
+          "en": "2 hours"
+        }
+      },
+      "related_services": [
+        "uslugi:diagnostyka-laserow-diodowych",
+        "uslugi:naprawa-ukladow-chlodzenia",
+        "uslugi:deep-cooling-cleaning",
+        "uslugi:konserwacja-urzadzen-kosmetologicznych"
       ]
     },
     {

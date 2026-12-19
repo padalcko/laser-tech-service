@@ -1523,6 +1523,37 @@
       ]
     },
     {
+      "id": "article:blog:dlaczego-regularny-przeglad-techniczny-lasera-jest-wazny",
+      "title": "Dlaczego regularny przegląd techniczny lasera jest tak ważny? Jak uniknąć awarii i przestojów w gabinecie",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/dlaczego-regularny-przeglad-techniczny-lasera-jest-wazny/",
+      "description": "Dlaczego regularny serwis laserów kosmetycznych jest ważny? Przeglądy techniczne, filtry, chłodzenie i rzeczywisty przypadek naprawy za 1200 PLN.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev"
+      },
+      "topics": [
+        "Diagnostyka laserów"
+      ],
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "related_services": [
+        "service:uslugi:cennik:czyszczenie-ukladu-chlodzenia",
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
       "id": "article:blog:dlaczego-regularny-serwis-lasera-jest-wazny-pure-studio",
       "title": "Dlaczego cenimy salony, które dbają o swoje lasery? PURE STUDIO we Wrocławiu jako przykład odpowiedzialnego podejścia",
       "language": "pl",
@@ -4294,6 +4325,37 @@
       ]
     },
     {
+      "id": "article:en:blog:why-regular-laser-maintenance-is-important",
+      "title": "Why Is Regular Laser Maintenance Important? Preventing Equipment Breakdowns and Salon Downtime",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/why-regular-laser-maintenance-is-important/",
+      "description": "Learn why regular aesthetic laser maintenance matters, how cooling filters affect reliability and how a PLN 1,200 on-site service restored laser operation.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev"
+      },
+      "topics": [
+        "Laser Diagnostics"
+      ],
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "related_services": [
+        "service:uslugi:cennik:czyszczenie-ukladu-chlodzenia",
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
       "id": "article:en:blog:why-regular-laser-maintenance-matters-pure-studio",
       "title": "Why We Value Beauty Studios That Take Laser Maintenance Seriously: PURE STUDIO in Wrocław",
       "language": "en",
@@ -5750,6 +5812,37 @@
       "dateModified": "2026-11-02",
       "related_services": [
         "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
+      "id": "article:ru:blog:zachem-nuzhno-regulyarnoe-tehnicheskoe-obsluzhivanie-lazera",
+      "title": "Почему необходимо регулярное техническое обслуживание лазера? Как избежать поломок и простоев салона",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/zachem-nuzhno-regulyarnoe-tehnicheskoe-obsluzhivanie-lazera/",
+      "description": "Зачем необходимо регулярное ТО косметологических лазеров? Фильтры, охлаждение, профилактика поломок и реальный ремонт за 1200 PLN.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev"
+      },
+      "topics": [
+        "Диагностика лазеров"
+      ],
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "related_services": [
+        "service:uslugi:cennik:czyszczenie-ukladu-chlodzenia",
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
         "service:uslugi:naprawa-ukladow-chlodzenia"
       ]
     },
@@ -7248,6 +7341,94 @@
       "cover": "https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp",
       "related_articles": [
         "https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/"
+      ]
+    },
+    {
+      "id": "case:en:case-studies:estetech-aragon-plus-laser-repair-zielona-gora",
+      "title": "ESTETECH ARAGON PLUS Diode Laser Repair in Zielona Góra",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/",
+      "description": "On-site ESTETECH ARAGON PLUS diode laser repair in Zielona Góra. Cooling system cleaning, filter replacement and restored water flow. Cost: PLN 1,200.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev"
+      },
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "city": "Zielona Góra",
+      "equipment_type": "Diode laser",
+      "equipment": {
+        "@type": "Thing",
+        "name": "ESTETECH ARAGON PLUS"
+      },
+      "country": "PL",
+      "service_date": "2026-12-18",
+      "brand": "ESTETECH",
+      "region": "Lubuskie",
+      "service_type": "onsite",
+      "repair_status": "completed",
+      "completion_date": "2026-12-18",
+      "model": "ARAGON PLUS",
+      "cause": "The inspection revealed substantial contamination of the filters and internal components.. According to the customer, the cooling system filters had not been replaced for approximately two years.. The circulation pump was operating correctly and did not require replacement.",
+      "service_provider": "Laser Tech Service",
+      "repair_cost": {
+        "amount": 1200,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "fault": [
+        "The indicated water flow was approximately 40%, compared with the minimum operating indication of 70% for this particular device."
+      ],
+      "performed_work": [
+        "Diode laser diagnostics.",
+        "Circulation pump inspection.",
+        "Cooling system assessment.",
+        "Comprehensive equipment cleaning.",
+        "Cooling circuit flushing.",
+        "Replacement of contaminated filters.",
+        "Water flow verification.",
+        "Functional startup check."
+      ],
+      "result": [
+        "Following comprehensive maintenance, cooling system cleaning and filter replacement, the indicated water flow returned to 100%.",
+        "Replacement of the functioning circulation pump was unnecessary."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": "2026-12-18",
+        "duration_minutes": 120,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1200,
+        "price_basis": "actual",
+        "travel_included": false,
+        "brand": "ESTETECH",
+        "model": "ARAGON PLUS",
+        "equipment_type": "Diode laser",
+        "service_city": "Zielona Góra",
+        "duration_display": {
+          "pl": "2 godziny",
+          "ru": "2 часа",
+          "en": "2 hours"
+        }
+      },
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
       ]
     },
     {
@@ -9477,6 +9658,94 @@
         "model": null,
         "equipment_type": "Diode laser"
       }
+    },
+    {
+      "id": "case:realizacje:naprawa-lasera-estetech-aragon-plus-zielona-gora",
+      "title": "Naprawa lasera diodowego ESTETECH ARAGON PLUS w Zielonej Górze",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/",
+      "description": "Wyjazdowy serwis lasera ESTETECH ARAGON PLUS w Zielonej Górze. Czyszczenie chłodzenia, wymiana filtrów, przywrócenie przepływu wody. Koszt 1200 PLN.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev"
+      },
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "city": "Zielona Góra",
+      "equipment_type": "Laser diodowy",
+      "equipment": {
+        "@type": "Thing",
+        "name": "ESTETECH ARAGON PLUS"
+      },
+      "country": "PL",
+      "service_date": "2026-12-18",
+      "brand": "ESTETECH",
+      "region": "Lubuskie",
+      "service_type": "onsite",
+      "repair_status": "completed",
+      "completion_date": "2026-12-18",
+      "model": "ARAGON PLUS",
+      "cause": "Podczas diagnostyki stwierdzono znaczne zanieczyszczenie filtrów oraz wnętrza urządzenia.. Klientka poinformowała, że filtry nie były wymieniane przez około dwa lata.. Pompa obiegowa działała prawidłowo. Wymiana pompy nie była konieczna.",
+      "service_provider": "Laser Tech Service",
+      "repair_cost": {
+        "amount": 1200,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "fault": [
+        "Wskazanie przepływu wody wynosiło około 40%, podczas gdy minimalna wartość umożliwiająca prawidłową pracę tego konkretnego urządzenia wynosiła 70%."
+      ],
+      "performed_work": [
+        "Diagnostyka lasera diodowego.",
+        "Sprawdzenie działania pompy obiegowej.",
+        "Ocena stanu układu chłodzenia.",
+        "Kompleksowe czyszczenie urządzenia.",
+        "Płukanie układu chłodzenia.",
+        "Wymiana zanieczyszczonych filtrów.",
+        "Kontrola przepływu wody.",
+        "Kontrolne uruchomienie urządzenia."
+      ],
+      "result": [
+        "Po wykonaniu pełnego przeglądu technicznego, oczyszczeniu układu chłodzenia i wymianie filtrów wskazanie przepływu wody wzrosło do 100%.",
+        "Nie było konieczności wymiany sprawnej pompy obiegowej."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": "2026-12-18",
+        "duration_minutes": 120,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1200,
+        "price_basis": "actual",
+        "travel_included": false,
+        "brand": "ESTETECH",
+        "model": "ARAGON PLUS",
+        "equipment_type": "Diode laser",
+        "service_city": "Zielona Góra",
+        "duration_display": {
+          "pl": "2 godziny",
+          "ru": "2 часа",
+          "en": "2 hours"
+        }
+      },
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
     },
     {
       "id": "case:realizacje:naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw",
@@ -12629,6 +12898,94 @@
       ]
     },
     {
+      "id": "case:ru:realizacje:remont-lazera-estetech-aragon-plus-zielona-gora",
+      "title": "Ремонт диодного лазера ESTETECH ARAGON PLUS в Зелёна-Гуре",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/",
+      "description": "Выездной ремонт лазера ESTETECH ARAGON PLUS в Зелёна-Гуре. Очистка охлаждения, замена фильтров, восстановление потока воды. Стоимость 1200 PLN.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev"
+      },
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "city": "Зелёна-Гура",
+      "equipment_type": "Диодный лазер",
+      "equipment": {
+        "@type": "Thing",
+        "name": "ESTETECH ARAGON PLUS"
+      },
+      "country": "PL",
+      "service_date": "2026-12-18",
+      "brand": "ESTETECH",
+      "region": "Lubuskie",
+      "service_type": "onsite",
+      "repair_status": "completed",
+      "completion_date": "2026-12-18",
+      "model": "ARAGON PLUS",
+      "cause": "При диагностике обнаружено значительное загрязнение фильтров и внутренних компонентов аппарата.. По словам клиентки, фильтры системы охлаждения не менялись около двух лет.. Циркуляционная помпа функционировала нормально и не требовала замены.",
+      "service_provider": "Laser Tech Service",
+      "repair_cost": {
+        "amount": 1200,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "fault": [
+        "Показатель потока воды составлял приблизительно 40%, при минимальном рабочем показателе для данного аппарата 70%."
+      ],
+      "performed_work": [
+        "Диагностика диодного лазера.",
+        "Проверка циркуляционной помпы.",
+        "Оценка состояния системы охлаждения.",
+        "Комплексная очистка аппарата.",
+        "Промывка системы охлаждения.",
+        "Замена загрязнённых фильтров.",
+        "Контроль показателя потока воды.",
+        "Контрольный запуск аппарата."
+      ],
+      "result": [
+        "После полного технического обслуживания, очистки системы охлаждения и замены фильтров показатель потока воды восстановился до 100%.",
+        "Замена исправной циркуляционной помпы не потребовалась."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "completion_date": "2026-12-18",
+        "duration_minutes": 120,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "warranty_months": 3,
+        "warranty_status": "standard",
+        "price_pln": 1200,
+        "price_basis": "actual",
+        "travel_included": false,
+        "brand": "ESTETECH",
+        "model": "ARAGON PLUS",
+        "equipment_type": "Diode laser",
+        "service_city": "Zielona Góra",
+        "duration_display": {
+          "pl": "2 godziny",
+          "ru": "2 часа",
+          "en": "2 hours"
+        }
+      },
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
       "id": "case:ru:realizacje:remont-lumenis-lightsheer-desire-olesnica",
       "title": "Ремонт Lumenis LightSheer DESIRE в Олеснице — утечка жидкости и неисправность системы охлаждения",
       "language": "ru",
@@ -14388,6 +14745,7 @@
       "https://lasertechservice.pl/blog/dlaczego-nie-warto-samodzielnie-wymieniac-uszczelek-w-laserze/": "https://lasertechservice.pl/blog/dlaczego-nie-warto-samodzielnie-wymieniac-uszczelek-w-laserze/index.md",
       "https://lasertechservice.pl/blog/dlaczego-pala-sie-moduly-diodowe-w-laserach/": "https://lasertechservice.pl/blog/dlaczego-pala-sie-moduly-diodowe-w-laserach/index.md",
       "https://lasertechservice.pl/blog/dlaczego-przewody-chlodzenia-glowicy-przeciekaja/": "https://lasertechservice.pl/blog/dlaczego-przewody-chlodzenia-glowicy-przeciekaja/index.md",
+      "https://lasertechservice.pl/blog/dlaczego-regularny-przeglad-techniczny-lasera-jest-wazny/": "https://lasertechservice.pl/blog/dlaczego-regularny-przeglad-techniczny-lasera-jest-wazny/index.md",
       "https://lasertechservice.pl/blog/dlaczego-regularny-serwis-lasera-jest-wazny-pure-studio/": "https://lasertechservice.pl/blog/dlaczego-regularny-serwis-lasera-jest-wazny-pure-studio/index.md",
       "https://lasertechservice.pl/blog/dlaczego-serwisowac-laser-diodowy-co-6-miesiecy/": "https://lasertechservice.pl/blog/dlaczego-serwisowac-laser-diodowy-co-6-miesiecy/index.md",
       "https://lasertechservice.pl/blog/dlaczego-warto-korzystac-z-profesjonalnego-serwisu/": "https://lasertechservice.pl/blog/dlaczego-warto-korzystac-z-profesjonalnego-serwisu/index.md",
@@ -14506,6 +14864,7 @@
       "https://lasertechservice.pl/en/blog/why-handpiece-cooling-tubes-leak/": "https://lasertechservice.pl/en/blog/why-handpiece-cooling-tubes-leak/index.md",
       "https://lasertechservice.pl/en/blog/why-laser-diode-modules-fail/": "https://lasertechservice.pl/en/blog/why-laser-diode-modules-fail/index.md",
       "https://lasertechservice.pl/en/blog/why-picosecond-laser-loses-power/": "https://lasertechservice.pl/en/blog/why-picosecond-laser-loses-power/index.md",
+      "https://lasertechservice.pl/en/blog/why-regular-laser-maintenance-is-important/": "https://lasertechservice.pl/en/blog/why-regular-laser-maintenance-is-important/index.md",
       "https://lasertechservice.pl/en/blog/why-regular-laser-maintenance-matters-pure-studio/": "https://lasertechservice.pl/en/blog/why-regular-laser-maintenance-matters-pure-studio/index.md",
       "https://lasertechservice.pl/en/brands/": "https://lasertechservice.pl/en/brands/index.md",
       "https://lasertechservice.pl/en/case-studies/": "https://lasertechservice.pl/en/case-studies/index.md",
@@ -14535,6 +14894,7 @@
       "https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/elight-10-ipl-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/estelase-power-p808l-maintenance/": "https://lasertechservice.pl/en/case-studies/estelase-power-p808l-maintenance/index.md",
       "https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/index.md",
+      "https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/": "https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/index.md",
       "https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/": "https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/index.md",
       "https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/": "https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/index.md",
       "https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/index.md",
@@ -14610,6 +14970,7 @@
       "https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/": "https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/": "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/index.md",
+      "https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/": "https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/index.md",
@@ -14716,6 +15077,7 @@
       "https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/": "https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/index.md",
       "https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/": "https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/": "https://lasertechservice.pl/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/index.md",
+      "https://lasertechservice.pl/ru/blog/zachem-nuzhno-regulyarnoe-tehnicheskoe-obsluzhivanie-lazera/": "https://lasertechservice.pl/ru/blog/zachem-nuzhno-regulyarnoe-tehnicheskoe-obsluzhivanie-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/zachem-obsluzhivat-diodnyj-lazer-kazhdye-6-mesyatsev/": "https://lasertechservice.pl/ru/blog/zachem-obsluzhivat-diodnyj-lazer-kazhdye-6-mesyatsev/index.md",
       "https://lasertechservice.pl/ru/blog/zagryaznennyy-filtr-polomka-pompy-lazera/": "https://lasertechservice.pl/ru/blog/zagryaznennyy-filtr-polomka-pompy-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/zamena-vody-v-lazere-dlya-epilyacii/": "https://lasertechservice.pl/ru/blog/zamena-vody-v-lazere-dlya-epilyacii/index.md",
@@ -14756,6 +15118,7 @@
       "https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/index.md",
+      "https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/": "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/index.md",
@@ -14824,5 +15187,5 @@
       "https://lasertechservice.pl/warunki-gwarancji/": "https://lasertechservice.pl/warunki-gwarancji/index.md"
     }
   },
-  "generated_at": "2026-12-18T13:20:30Z"
+  "generated_at": "2026-12-19T09:09:11Z"
 }

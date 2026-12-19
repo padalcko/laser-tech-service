@@ -134,6 +134,8 @@ Not always. The cause may be a faulty sensor, pump, power supply or another comp
 
 Yes. Laser Tech Service provides diagnostics, repair and maintenance of LUMENIX PRO Very Beauty diode lasers at its workshop in Wrocław, Poland.
 
+To reduce the risk of downtime, learn what to expect from [regular laser maintenance](https://lasertechservice.pl/en/blog/why-regular-laser-maintenance-is-important/).
+
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
@@ -145,3 +147,7 @@ Yes. Laser Tech Service provides diagnostics, repair and maintenance of LUMENIX 
 ## Related repairs
 
 - [LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)
+
+## Related articles
+
+- [Why Is Regular Laser Maintenance Important? Preventing Equipment Breakdowns and Salon Downtime](https://lasertechservice.pl/en/blog/why-regular-laser-maintenance-is-important/)

@@ -16,6 +16,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Диодный лазер LUMOS](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
+
+Гарантийное обслуживаниеОбслуживание завершено
+
+ALIS TECH LUMOS · Млада-Болеслав, Чехия
+
+### [Гарантийное обслуживание LUMOS – Чехия](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/)
+
+Плановое гарантийное обслуживание лазера LUMOS после шести месяцев эксплуатации. Замена фильтра и охлаждающей жидкости.
+
+Дата завершения
+
+05.12.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+3 месяца
+
+Расчётная стоимость работ
+
+0 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Диодный лазер Adonyss FG2000B](https://lasertechservice.pl/img/realizacje/adonyss-fg2000b-bielsko-biala/adonyss-fg2000b-front.webp)
 
 Выездной сервисРемонт завершён
@@ -324,34 +352,6 @@ HS-A0406 · Варшава, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-diodnogo-lazera-808nm-varshava/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
-![NUBWAY NBW-VSIII с маркировкой Body Space и мастер во время сервисного выезда](https://lasertechservice.pl/img/realizacje/nubway-vacuum-valve/nubway-nbw-vsiii-urzadzenie-body-space.webp)
-
-СервисРемонт завершён
-
-NUBWAY NBW-VSIII · Вроцлав, Польша
-
-### [NUBWAY NBW-VSIII — ремонт клапана вакуума](https://lasertechservice.pl/ru/realizacje/nubway-nbw-vsiii-remont-klapana-vakuuma-vrotslav/)
-
-Ремонт клапана сброса вакуума NUBWAY NBW-VSIII. Восстановление всасывания манипул без замены клапана.
-
-Дата публикации
-
-03.11.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-3 месяца
-
-Расчётная стоимость работ
-
-1 500 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/nubway-nbw-vsiii-remont-klapana-vakuuma-vrotslav/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
 ## Ремонтируем оборудование, не заменяя его без необходимости
 
 Каждый ремонт начинаем с технической диагностики. Она позволяет точно определить причину неисправности и объём необходимых работ.
@@ -374,6 +374,7 @@ NUBWAY NBW-VSIII · Вроцлав, Польша
 
 ## Связанные работы
 
+- [Гарантийное обслуживание диодного лазера LUMOS – Млада-Болеслав, Чехия](https://lasertechservice.pl/ru/realizacje/serwis-lumos-mlada-boleslav/)
 - [Ремонт диодного лазера Adonyss FG2000B в Бельско-Бяле](https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/)
 - [Ремонт автоклава NBio B Class во Вроцлаве: ошибка № 8 и удаление накипи](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/)
 - [Ремонт платы управления и манипулы IPL E-Light 10 во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/)
@@ -385,4 +386,3 @@ NUBWAY NBW-VSIII · Вроцлав, Польша
 - [Обслуживание диодного лазера в PURE STUDIO, Вроцлав — замена корпуса манипулы и проверка мощности](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-diodnogo-lazera-pure-studio-vrotslav/)
 - [smartPULS — восстановление работы IPL-манипулы в Свиднице](https://lasertechservice.pl/ru/realizacje/smartpuls-ipl-svidnica/)
 - [Полное техническое обслуживание диодного лазера 808 нм в Варшаве — охлаждение, очистка и герметизация манипулы](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-diodnogo-lazera-808nm-varshava/)
-- [Ремонт клапана сброса вакуума NUBWAY NBW-VSIII во Вроцлаве](https://lasertechservice.pl/ru/realizacje/nubway-nbw-vsiii-remont-klapana-vakuuma-vrotslav/)

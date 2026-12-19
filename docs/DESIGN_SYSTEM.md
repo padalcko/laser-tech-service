@@ -111,6 +111,8 @@ Breakpoints належать компонентам. Шаблон блогу в 
 Компонент `.brands-grid` використовує дві колонки на телефонах, три від 650 px і чотири від 1000 px. Картка `.brand-card` має світлу панель для пропорційного SVG і темний підпис із видимою назвою. Картка стає посиланням за наявності опублікованої локалізованої сторінки бренду. Блок `.brands-support` використовує спільну кнопку `.btn` і переходить від вертикальної до горизонтальної розкладки від 1000 px.
 
 ### Case catalog navigation
+
+The first catalog Hero pairs its existing copy with the transparent `/img/case-map.svg` in an 11:9 grid above 900px. Stack the map below the copy on smaller screens. Keep localized alt text in the pagination generator and reduced-motion styles inside the shared SVG.
 Use 12 cards per static page (3/2/1 responsive grid), numbered crawlable pagination, 44px minimum navigation/filter controls, current-page state, and equipment/city filters across the entire catalog. Generate localized filter choices during production build from the full case registry, using stable equipment category IDs; sort unique cities alphabetically and omit empty categories. New cases automatically join pagination and filters. Keep existing card design. Use H3 for card titles. First page includes five localized FAQ entries; later pages retain navigation without duplicating FAQ. Link warranty summaries to the current localized warranty policy; retain historical case-specific warranty facts.
 
 ## Warranty policy page

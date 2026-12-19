@@ -231,7 +231,13 @@
       "category": "business",
       "city": "",
       "address": "",
-      "phone": "+48575254431"
+      "phone": "+48575254431",
+      "area_served": "Poland",
+      "city_localized": {
+        "pl": "Cała Polska",
+        "ru": "Вся Польша",
+        "en": "Nationwide — Poland"
+      }
     },
     {
       "id": "pro-beauty-esen",
@@ -551,7 +557,7 @@
       "content": {
         "pl": {
           "title": "Raccoon SEO Studio",
-          "image_html": "<img src=\"/img/partnerzy/raccoon-seo-studio-logo.webp\" alt=\"Logo Raccoon SEO Studio\" width=\"402\" height=\"402\" loading=\"lazy\" decoding=\"async\" />",
+          "image_html": "<img src=\"/img/partnerzy/raccoon-trishula.webp\" alt=\"Logo Raccoon SEO Studio\" width=\"1024\" height=\"1024\" loading=\"lazy\" decoding=\"async\" />",
           "descriptions_html": [
             "Partner technologiczny Laser Tech Service, specjalizujący się w tworzeniu stron internetowych, SEO technicznym, GEO, AEO oraz automatyzacji procesów biznesowych z wykorzystaniem sztucznej inteligencji."
           ],
@@ -559,7 +565,7 @@
         },
         "ru": {
           "title": "Raccoon SEO Studio",
-          "image_html": "<img src=\"/img/partnerzy/raccoon-seo-studio-logo.webp\" alt=\"Логотип Raccoon SEO Studio\" width=\"402\" height=\"402\" loading=\"lazy\" decoding=\"async\" />",
+          "image_html": "<img src=\"/img/partnerzy/raccoon-trishula.webp\" alt=\"Логотип Raccoon SEO Studio\" width=\"1024\" height=\"1024\" loading=\"lazy\" decoding=\"async\" />",
           "descriptions_html": [
             "Технологический партнёр Laser Tech Service, специализирующийся на разработке сайтов, техническом SEO, GEO, AEO и автоматизации бизнес-процессов с использованием искусственного интеллекта."
           ],
@@ -567,7 +573,7 @@
         },
         "en": {
           "title": "Raccoon SEO Studio",
-          "image_html": "<img src=\"/img/partnerzy/raccoon-seo-studio-logo.webp\" alt=\"Raccoon SEO Studio logo\" width=\"402\" height=\"402\" loading=\"lazy\" decoding=\"async\" />",
+          "image_html": "<img src=\"/img/partnerzy/raccoon-trishula.webp\" alt=\"Raccoon SEO Studio logo\" width=\"1024\" height=\"1024\" loading=\"lazy\" decoding=\"async\" />",
           "descriptions_html": [
             "Technology partner of Laser Tech Service specializing in web development, technical SEO, GEO, AEO, and AI-powered business process automation."
           ],
@@ -577,7 +583,140 @@
       "category": "business",
       "city": "",
       "address": "",
-      "phone": ""
+      "phone": "",
+      "schema_type": "Organization",
+      "schema_id": "https://raccoon-studio.com.ua/#organization",
+      "area_served": "Poland",
+      "city_localized": {
+        "pl": "Cała Polska",
+        "ru": "Вся Польша",
+        "en": "Nationwide — Poland"
+      }
+    },
+    {
+      "id": "in-shine",
+      "priority": 160,
+      "url": "https://www.instagram.com/inshine_pl/",
+      "category": "salons",
+      "city": "Białystok",
+      "phone": "+48451150200",
+      "schema_type": "BeautySalon",
+      "content": {
+        "pl": {
+          "title": "In Shine — Depilacja laserowa",
+          "image_html": "<img src=\"/img/partnerzy/in-shine.webp\" alt=\"Logo In Shine — Depilacja laserowa\" width=\"1774\" height=\"887\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "In Shine to studio depilacji laserowej w Białymstoku, specjalizujące się w zabiegach usuwania niechcianego owłosienia. Studio koncentruje się na indywidualnym podejściu do klientów oraz komforcie wykonywanych zabiegów. Partner serwisowy Laser Tech Service.",
+            "Białystok, Polska"
+          ],
+          "badge": "Partner Laser Tech Service"
+        },
+        "ru": {
+          "title": "In Shine — Depilacja laserowa",
+          "image_html": "<img src=\"/img/partnerzy/in-shine.webp\" alt=\"Логотип In Shine — Depilacja laserowa\" width=\"1774\" height=\"887\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "In Shine — студия лазерной эпиляции в Белостоке, специализирующаяся на процедурах удаления нежелательных волос. Студия уделяет внимание индивидуальному подходу к клиентам и комфорту проведения процедур. Сервисный партнёр Laser Tech Service.",
+            "Białystok, Польша"
+          ],
+          "badge": "Партнёр Laser Tech Service"
+        },
+        "en": {
+          "title": "In Shine — Depilacja laserowa",
+          "image_html": "<img src=\"/img/partnerzy/in-shine.webp\" alt=\"In Shine — Depilacja laserowa logo\" width=\"1774\" height=\"887\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "In Shine is a laser hair removal studio in Białystok, Poland, specialising in unwanted hair removal treatments. The studio focuses on an individual approach to clients and treatment comfort. A service partner of Laser Tech Service.",
+            "Białystok, Poland"
+          ],
+          "badge": "Laser Tech Service partner"
+        }
+      }
+    },
+    {
+      "id": "l3-skin-body-care",
+      "priority": 150,
+      "url": "https://www.instagram.com/depilacjalaserowa.zielonagora/",
+      "category": "salons",
+      "city": "Zielona Góra",
+      "phone": "+48730351423",
+      "schema_type": "BeautySalon",
+      "content": {
+        "pl": {
+          "title": "L3 — Skin | Body | Care",
+          "image_html": "<img src=\"/img/partnerzy/l3-skin-body-care.webp\" alt=\"Logo L3 — Skin | Body | Care\" width=\"1254\" height=\"1254\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "L3 — Skin | Body | Care to studio depilacji laserowej i modelowania sylwetki w Zielonej Górze. Studio oferuje zabiegi z zakresu pielęgnacji ciała, depilacji laserowej oraz modelowania sylwetki. Partner serwisowy Laser Tech Service.",
+            "ul. Piaskowa 7<br />Zielona Góra, Polska"
+          ],
+          "badge": "Partner Laser Tech Service"
+        },
+        "ru": {
+          "title": "L3 — Skin | Body | Care",
+          "image_html": "<img src=\"/img/partnerzy/l3-skin-body-care.webp\" alt=\"Логотип L3 — Skin | Body | Care\" width=\"1254\" height=\"1254\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "L3 — Skin | Body | Care — студия лазерной эпиляции и коррекции фигуры в Зелёна-Гуре. Студия предлагает процедуры лазерной эпиляции, ухода за телом и моделирования фигуры. Сервисный партнёр Laser Tech Service.",
+            "ul. Piaskowa 7<br />Zielona Góra, Польша"
+          ],
+          "badge": "Партнёр Laser Tech Service"
+        },
+        "en": {
+          "title": "L3 — Skin | Body | Care",
+          "image_html": "<img src=\"/img/partnerzy/l3-skin-body-care.webp\" alt=\"L3 — Skin | Body | Care logo\" width=\"1254\" height=\"1254\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "L3 — Skin | Body | Care is a laser hair removal and body contouring studio in Zielona Góra, Poland. The studio offers laser hair removal, body care and body contouring treatments. A service partner of Laser Tech Service.",
+            "ul. Piaskowa 7<br />Zielona Góra, Poland"
+          ],
+          "badge": "Laser Tech Service partner"
+        }
+      },
+      "address": "ul. Piaskowa 7, Zielona Góra, Polska",
+      "postal_address": {
+        "streetAddress": "ul. Piaskowa 7"
+      },
+      "map_url": "https://www.google.com/maps/dir/?api=1&destination=Piaskowa+7%2C+Zielona+G%C3%B3ra%2C+Polska"
+    },
+    {
+      "id": "expres-polish",
+      "priority": 115,
+      "url": "https://expres-polish.pl/",
+      "category": "business",
+      "city": "Wrocław",
+      "phone": "+48881576552",
+      "schema_type": "EducationalOrganization",
+      "content": {
+        "pl": {
+          "title": "Expres Polish",
+          "image_html": "<img src=\"/img/partnerzy/expres-polish-reader.webp\" alt=\"Logo Expres Polish\" width=\"1078\" height=\"1459\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "Expres Polish to szkoła języka polskiego we Wrocławiu, oferująca kursy stacjonarne i online dla obcokrajowców. Szkoła prowadzi zajęcia grupowe i indywidualne, kursy językowe na różnych poziomach zaawansowania oraz przygotowanie do państwowych egzaminów certyfikatowych z języka polskiego.",
+            "Psie Budy 18/19<br />53-600 Wrocław, Polska"
+          ],
+          "badge": "Partner Laser Tech Service"
+        },
+        "ru": {
+          "title": "Expres Polish",
+          "image_html": "<img src=\"/img/partnerzy/expres-polish-reader.webp\" alt=\"Логотип Expres Polish\" width=\"1078\" height=\"1459\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "Expres Polish — школа польского языка во Вроцлаве, предлагающая очные и онлайн-курсы для иностранцев. Школа проводит групповые и индивидуальные занятия, обучение на разных уровнях владения языком и подготовку к государственным сертификационным экзаменам по польскому языку.",
+            "Psie Budy 18/19<br />53-600 Wrocław, Польша"
+          ],
+          "badge": "Партнёр Laser Tech Service"
+        },
+        "en": {
+          "title": "Expres Polish",
+          "image_html": "<img src=\"/img/partnerzy/expres-polish-reader.webp\" alt=\"Expres Polish logo\" width=\"1078\" height=\"1459\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "Expres Polish is a Polish language school in Wrocław, offering in-person and online courses for foreigners. The school provides group and individual lessons, courses at different proficiency levels and preparation for state Polish language certification examinations.",
+            "Psie Budy 18/19<br />53-600 Wrocław, Poland"
+          ],
+          "badge": "Laser Tech Service partner"
+        }
+      },
+      "address": "Psie Budy 18/19, 53-600 Wrocław, Polska",
+      "postal_address": {
+        "streetAddress": "Psie Budy 18/19",
+        "postalCode": "53-600"
+      }
     }
-  ]
+  ],
+  "date_modified": "2026-12-19"
 }

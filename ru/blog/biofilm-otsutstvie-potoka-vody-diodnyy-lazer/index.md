@@ -218,6 +218,8 @@ Laser Tech Service выполняет диагностику, ремонт и т
 2. [CDC — Water, Appendix C](https://www.cdc.gov/infection-control/hcp/environmental-control/appendix-c-water.html)
 3. [PZLASER — справочный материал 808 нм](https://www.scribd.com/document/490197680/808nm-Laser)
 
+Как снизить риск простоев? Узнайте, что включает [регулярное техническое обслуживание лазера](https://lasertechservice.pl/ru/blog/zachem-nuzhno-regulyarnoe-tehnicheskoe-obsluzhivanie-lazera/).
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -235,3 +237,4 @@ Laser Tech Service выполняет диагностику, ремонт и т
 
 - [Какую воду заливать в диодный лазер? Дистиллированная, деионизированная и электропроводность](https://lasertechservice.pl/ru/blog/kakuyu-vodu-zalivat-v-diodnyy-lazer/)
 - [Фильтр охлаждения диодного лазера. Почему его необходимо своевременно менять?](https://lasertechservice.pl/ru/blog/filtr-ohlazhdeniya-diodnogo-lasera/)
+- [Почему необходимо регулярное техническое обслуживание лазера? Как избежать поломок и простоев салона](https://lasertechservice.pl/ru/blog/zachem-nuzhno-regulyarnoe-tehnicheskoe-obsluzhivanie-lazera/)

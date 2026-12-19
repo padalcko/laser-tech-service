@@ -12,9 +12,39 @@ Examples of laser and aesthetic equipment repairs, inspections and refurbishment
 
 Actual service work: the job scope, completed repairs and photographic and video documentation.
 
+![Laser Tech Service work across Poland, with Wrocław as the service hub](https://lasertechservice.pl/img/case-map.svg)
+
 ## Recent case studies
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
+
+![ESTETECH ARAGON PLUS diode laser during on-site servicing in Zielona Góra](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
+
+On-site serviceRepair completed
+
+ESTETECH ARAGON PLUS · Zielona Góra, Poland
+
+### [ESTETECH ARAGON PLUS Repair – Zielona Góra](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)
+
+On-site diode laser service, circulation pump diagnostics, cooling system cleaning, filter replacement and restored water flow.
+
+Completion date
+
+18.12.2026
+
+Service duration
+
+2 hours
+
+Warranty
+
+3 months
+
+Service cost
+
+1 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
 ![Apolo HS-810N — Front view](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
 
@@ -324,34 +354,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
-![LUMOS diode laser](https://lasertechservice.pl/img/realizacje/lumos-mlada-boleslav/lumos-front.webp)
-
-Warranty serviceMaintenance completed
-
-ALIS TECH LUMOS · Mladá Boleslav, Czechia
-
-### [LUMOS Warranty Maintenance – Czech Republic](https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/)
-
-Scheduled warranty maintenance after six months of operation. Cooling system filter and coolant replacement.
-
-Completion date
-
-05.12.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-3 months
-
-Estimated service cost
-
-0 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
 ## Frequently asked questions
 
 ### How much does cosmetic laser repair cost?
@@ -398,6 +400,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [ESTETECH ARAGON PLUS Diode Laser Repair in Zielona Góra](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)
 - [Apolo HS-810N Diode Laser Handpiece Repair in Myślenice](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)
 - [geneO+ Pollogen Handpiece Repair – Motor Replacement in Wroclaw](https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/)
 - [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
@@ -409,4 +412,3 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [ESTETECH and ARAGON PLUS diode laser repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
 - [LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)
 - [ML Diode Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)
-- [LUMOS Diode Laser Warranty Maintenance – Mladá Boleslav, Czech Republic](https://lasertechservice.pl/en/case-studies/lumos-maintenance-mlada-boleslav/)

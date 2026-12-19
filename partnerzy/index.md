@@ -16,6 +16,39 @@ Znamy urządzenia, na których pracują — dbamy o ich serwis i naprawy. Dzięk
 
 > Laser Tech Service poleca tych, których pracę i sprzęt zna od podszewki.
 
+![Logo In Shine — Depilacja laserowa](https://lasertechservice.pl/img/partnerzy/in-shine.webp)
+
+## In Shine — Depilacja laserowa
+
+Białystok
+
+## In Shine — Depilacja laserowa
+
+In Shine to studio depilacji laserowej w Białymstoku, specjalizujące się w zabiegach usuwania niechcianego owłosienia. Studio koncentruje się na indywidualnym podejściu do klientów oraz komforcie wykonywanych zabiegów. Partner serwisowy Laser Tech Service.
+
+Białystok, Polska
+
+[Zadzwoń](tel:+48451150200)[Instagram](https://www.instagram.com/inshine_pl/)
+
+Partner Laser Tech Service
+
+![Logo L3 — Skin | Body | Care](https://lasertechservice.pl/img/partnerzy/l3-skin-body-care.webp)
+
+## L3 — Skin | Body | Care
+
+Zielona Góra
+
+## L3 — Skin | Body | Care
+
+L3 — Skin | Body | Care to studio depilacji laserowej i modelowania sylwetki w Zielonej Górze. Studio oferuje zabiegi z zakresu pielęgnacji ciała, depilacji laserowej oraz modelowania sylwetki. Partner serwisowy Laser Tech Service.
+
+ul. Piaskowa 7
+Zielona Góra, Polska
+
+[Zadzwoń](tel:+48730351423)[Wyznacz trasę](https://www.google.com/maps/dir/?api=1&destination=Piaskowa+7%2C+Zielona+G%C3%B3ra%2C+Polska)[Instagram](https://www.instagram.com/depilacjalaserowa.zielonagora/)
+
+Partner Laser Tech Service
+
 ![LALI Skin – estetyka skóry i depilacja laserowa w Poznaniu](https://lasertechservice.pl/img/partnerzy/lali-skin-poznan.webp)
 
 ## LALI Skin
@@ -68,6 +101,23 @@ Wrocław, Polska
 
 Partner Laser Tech Service
 
+![Logo Expres Polish](https://lasertechservice.pl/img/partnerzy/expres-polish-reader.webp)
+
+## Expres Polish
+
+Wrocław
+
+## Expres Polish
+
+Expres Polish to szkoła języka polskiego we Wrocławiu, oferująca kursy stacjonarne i online dla obcokrajowców. Szkoła prowadzi zajęcia grupowe i indywidualne, kursy językowe na różnych poziomach zaawansowania oraz przygotowanie do państwowych egzaminów certyfikatowych z języka polskiego.
+
+Psie Budy 18/19
+53-600 Wrocław, Polska
+
+[Zadzwoń](tel:+48881576552)[Wyznacz trasę](https://www.google.com/maps/search/?api=1&query=Psie%20Budy%2018%2F19%2C%2053-600%20Wroc%C5%82aw%2C%20Polska)[Strona internetowa](https://expres-polish.pl/)
+
+Partner Laser Tech Service
+
 ![PURE STUDIO — Wrocław](https://lasertechservice.pl/img/partnerzy/pure-studio-logo.webp)
 
 ## PURE STUDIO Depilacja laserowa
@@ -85,13 +135,17 @@ ul. gen. Kazimierza Pułaskiego 8G
 
 Partner Laser Tech Service
 
-![Logo Raccoon SEO Studio](https://lasertechservice.pl/img/partnerzy/raccoon-seo-studio-logo.webp)
+![Logo Raccoon SEO Studio](https://lasertechservice.pl/img/partnerzy/raccoon-trishula.webp)
 
 ## Raccoon SEO Studio
+
+Cała Polska
 
 ## Raccoon SEO Studio
 
 Partner technologiczny Laser Tech Service, specjalizujący się w tworzeniu stron internetowych, SEO technicznym, GEO, AEO oraz automatyzacji procesów biznesowych z wykorzystaniem sztucznej inteligencji.
+
+Cała Polska
 
 [Strona internetowa](https://raccoon-studio.com.ua/)
 
@@ -172,12 +226,16 @@ Partner Laser Tech Service
 
 ## LTS Market
 
+Cała Polska
+
 ## LTS Market
 
 Sprzedaż nowych i używanych urządzeń kosmetologicznych.
 
 +48 575 254 431
 sales@ltsmarket.pl
+
+Cała Polska
 
 [Zadzwoń](tel:+48575254431)[Strona internetowa](https://ltsmarket.pl/)
 

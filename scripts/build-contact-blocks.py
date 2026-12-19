@@ -31,7 +31,7 @@ def cards(lang):
     map_icon = '<svg class="contact-card__map-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z"/><path d="M9 3v15M15 6v15"/></svg>'
     ext = '<svg class="contact-card__external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/></svg>'
     data = [
-        (centre, f'<address><span class="contact-card__primary">ul. Rybacka 7<br />53-656 Wrocław<br />{country}</span></address><a class="contact-card__map-link" href="{MAPS}" target="_blank" rel="noopener noreferrer">{map_icon}<span>{map_label}</span>{ext}</a>'),
+        (centre, f'<address><span class="contact-card__primary">ul. Rybacka 7<br />53-656 Wrocław<br />{country}</span></address><a class="contact-card__map-link" href="tel:+48575254431"><img src="/img/icons/gold-phone.svg" alt="" aria-hidden="true" width="16" height="16" /><span>575 254 431</span></a><a class="contact-card__map-link" href="{MAPS}" target="_blank" rel="noopener noreferrer">{map_icon}<span>{map_label}</span>{ext}</a>'),
         (office, f'<address>ul. Marsz. Józefa Piłsudskiego 74 lok. 320<br />50-020 Wrocław<br />{country}</address>'),
         (phone, f'<a href="tel:+48790402597" class="contact-card__primary">+48 790 402 597</a>{socials}'),
         (email, f'<a href="mailto:service@lasertechservice.pl" class="contact-card__primary">service@lasertechservice.pl</a><span>{reply}</span>'),

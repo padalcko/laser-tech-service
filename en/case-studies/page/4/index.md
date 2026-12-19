@@ -16,6 +16,34 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![Technician at the side handpiece connection of an RSL device in Warsaw](https://lasertechservice.pl/img/realizacje/rsl-warszawa/rsl-serwis-wyjazdowy-warszawa.webp)
+
+On-site serviceRepair completed
+
+RSL massage device · Warsaw, Poland
+
+### [RSL — cable and connector repair in Warsaw](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)
+
+Urgent RSL massage device repair in Warsaw. Handpiece cable repair and connector replacement by Laser Tech Service.
+
+Publication date
+
+09.10.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+1 000 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![Technician at a hair removal laser panel holding the handpiece](https://lasertechservice.pl/img/realizacje/serwis-lasera-do-depilacji/laser-do-depilacji-panel-i-manipula.webp)
 
 On-site serviceRepair completed
@@ -324,34 +352,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
 
-![Checking a connection inside a Cavi Shape Advanced handpiece](https://lasertechservice.pl/img/realizacje/cavi-shape-advanced-wroclaw/cavi-shape-advanced-serwis-wroclaw-13.webp)
-
-ServiceRepair completed
-
-Cavi Shape Advanced · Wrocław, Poland
-
-### [Cavi Shape Advanced servicing – RF, IR and ultrasound repair](https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/)
-
-Comprehensive Cavi Shape Advanced diagnostics. Three RF handpieces and infrared light did not work, while ultrasound malfunctioned. We cleaned contacts and the main board, repaired connections and corrected solder joints.
-
-Publication date
-
-07.09.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-3 months
-
-Estimated service cost
-
-1 300 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
 ## We repair equipment rather than replace it unnecessarily
 
 Every repair begins with technical diagnostics to identify the cause precisely and establish the necessary work.
@@ -374,6 +374,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [Urgent RSL massage device repair in Warsaw — cable repair and connector replacement](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)
 - [Hair removal laser power supply repair and maintenance in Warsaw](https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/)
 - [Urgent CO₂ laser repair in Poznań — on-site service](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)
 - [Flood-damaged laser diode module replacement – Poznań](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)
@@ -385,4 +386,3 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [ESTELASE POWER P-808L maintenance — filter and water replacement](https://lasertechservice.pl/en/case-studies/estelase-power-p808l-maintenance/)
 - [Alma Accent repair — RF handpiece cooling hose replacement](https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/)
 - [Diode laser handpiece servicing — cleaning and resealing](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)
-- [Cavi Shape Advanced servicing — RF, infrared and ultrasound repair](https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/)

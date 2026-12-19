@@ -84,6 +84,30 @@
 }
 
 
+.realizacje-hero .container:has(> .case-map) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    gap: 24px;
+}
+
+.realizacje-hero .case-map {
+    width: 100%;
+    max-width: 540px;
+    height: auto;
+    justify-self: center;
+}
+
+@media (min-width: 901px) {
+    .realizacje-hero .container:has(> .case-map) {
+        grid-template-columns: minmax(0, 11fr) minmax(0, 9fr);
+    }
+
+    .realizacje-hero .container:has(> .case-map) .realizacje-hero__title {
+        overflow-wrap: anywhere;
+    }
+}
+
 .realizacje-hero__content {
     max-width: 900px;
 }

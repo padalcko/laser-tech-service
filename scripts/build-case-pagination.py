@@ -99,7 +99,17 @@ def run():
             policy_url={'pl':'/warunki-gwarancji/','ru':'/ru/warunki-gwarancji/','en':'/en/warranty-terms/'}[lang]
             faq='<section class="container case-catalog-faq"><h2>'+l[5]+'</h2>'+''.join(f'<details><summary><h3>{escape(q)}</h3></summary><p>{escape(a)}</p></details>' for q,a in FAQ[lang])+f'<p><a href="{policy_url}">{escape(l[13])}</a></p></section>'
             if n==1: tail=tail.replace('</main>','<!-- case-catalog-extra:start -->'+faq+'<!-- case-catalog-extra:end --></main>',1)
-            text=prefix+'\n'+'\n'.join(subset)+tail
+            hero=prefix
+            if n==1:
+                alt={
+                    'pl':'Mapa prac serwisowych Laser Tech Service w Polsce z centrum we Wrocławiu',
+                    'ru':'Карта сервисных работ Laser Tech Service в Польше с центром во Вроцлаве',
+                    'en':'Laser Tech Service work across Poland, with Wrocław as the service hub',
+                }[lang]
+                image=f'<!-- case-catalog-extra:start --><img class="case-map" src="/img/case-map.svg" width="540" height="510" alt="{alt}"><!-- case-catalog-extra:end -->'
+                hero=re.sub(r'(<header class="realizacje-hero">.*?</div>)(\s*</div>\s*</header>)',
+                            lambda m:m[1]+image+m[2],prefix,count=1,flags=re.S)
+            text=hero+'\n'+'\n'.join(subset)+tail
             text=re.sub(r'<strong>3[–-]6 (?:mies\.|мес\.|months)</strong>\s*<span>.*?</span>',f'<strong>{l[6]}</strong><span>{l[7]}</span>',text,flags=re.S)
             if n>1:
                 head,body=text.split('</head>',1)

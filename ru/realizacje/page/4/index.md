@@ -16,6 +16,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Специалист у бокового соединения манипулы аппарата RSL в Варшаве](https://lasertechservice.pl/img/realizacje/rsl-warszawa/rsl-serwis-wyjazdowy-warszawa.webp)
+
+Выездной сервисРемонт завершён
+
+Аппарат для массажа RSL · Варшава, Польша
+
+### [RSL — ремонт кабеля и разъёма в Варшаве](https://lasertechservice.pl/ru/realizacje/naprawa-rsl-masaz-warszawa/)
+
+Срочный ремонт аппарата для RSL-массажа в Варшаве: ремонт кабеля манипулы, замена разъёма и восстановление соединения. Laser Tech Service.
+
+Дата публикации
+
+09.10.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+6 месяцев
+
+Расчётная стоимость работ
+
+1 000 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-rsl-masaz-warszawa/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+
 ![Специалист у панели управления лазера для эпиляции с манипулой в руке](https://lasertechservice.pl/img/realizacje/serwis-lasera-do-depilacji/laser-do-depilacji-panel-i-manipula.webp)
 
 Выездной сервисРемонт завершён
@@ -324,34 +352,6 @@ Alma Accent · Гёрлиц, Германия
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
 
-![Проверка соединения внутри манипулы Cavi Shape Advanced](https://lasertechservice.pl/img/realizacje/cavi-shape-advanced-wroclaw/cavi-shape-advanced-serwis-wroclaw-13.webp)
-
-СервисРемонт завершён
-
-Cavi Shape Advanced · Вроцлав, Польша
-
-### [Cavi Shape Advanced — ремонт RF, ИК и ультразвука](https://lasertechservice.pl/ru/realizacje/serwis-cavi-shape-advanced-wroclaw/)
-
-Комплексная диагностика Cavi Shape Advanced. Не работали три RF-манипулы и инфракрасное излучение, а ультразвук работал некорректно. Выполнены очистка контактов и основной платы, ремонт соединений и восстановление пайки электронных компонентов.
-
-Дата публикации
-
-07.09.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-3 месяца
-
-Расчётная стоимость работ
-
-1 300 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-cavi-shape-advanced-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
-
 ## Ремонтируем оборудование, не заменяя его без необходимости
 
 Каждый ремонт начинаем с технической диагностики. Она позволяет точно определить причину неисправности и объём необходимых работ.
@@ -374,6 +374,7 @@ Cavi Shape Advanced · Вроцлав, Польша
 
 ## Связанные работы
 
+- [Срочный ремонт аппарата для RSL-массажа в Варшаве — ремонт кабеля и замена разъёма](https://lasertechservice.pl/ru/realizacje/naprawa-rsl-masaz-warszawa/)
 - [Ремонт питания и техническое обслуживание лазера для эпиляции в Варшаве](https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/)
 - [Срочный ремонт CO₂-аппарата в Познани с выездом к клиенту](https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/)
 - [Замена диодного модуля лазера после залития — Познань](https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)
@@ -385,4 +386,3 @@ Cavi Shape Advanced · Вроцлав, Польша
 - [Обслуживание лазера ESTELASE POWER P-808L — замена фильтра и воды](https://lasertechservice.pl/ru/realizacje/przeglad-estelase-power-p808l/)
 - [Ремонт Alma Accent — замена шланга системы охлаждения RF-манипулы](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/)
 - [Обслуживание манипулы диодного лазера — очистка и восстановление герметичности](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
-- [Обслуживание Cavi Shape Advanced — ремонт RF, инфракрасного излучения и ультразвука](https://lasertechservice.pl/ru/realizacje/serwis-cavi-shape-advanced-wroclaw/)

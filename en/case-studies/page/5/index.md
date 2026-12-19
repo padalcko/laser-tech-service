@@ -16,6 +16,34 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![Checking a connection inside a Cavi Shape Advanced handpiece](https://lasertechservice.pl/img/realizacje/cavi-shape-advanced-wroclaw/cavi-shape-advanced-serwis-wroclaw-13.webp)
+
+ServiceRepair completed
+
+Cavi Shape Advanced · Wrocław, Poland
+
+### [Cavi Shape Advanced servicing – RF, IR and ultrasound repair](https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/)
+
+Comprehensive Cavi Shape Advanced diagnostics. Three RF handpieces and infrared light did not work, while ultrasound malfunctioned. We cleaned contacts and the main board, repaired connections and corrected solder joints.
+
+Publication date
+
+07.09.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+3 months
+
+Estimated service cost
+
+1 300 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![Technician at the rear of a diode laser](https://lasertechservice.pl/img/realizacje/serwis-lasera-diodowego-wymiana-glowicy-3.webp)
 
 ServiceRepair completed
@@ -178,6 +206,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [Cavi Shape Advanced servicing — RF, infrared and ultrasound repair](https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/)
 - [Diode laser servicing — handpiece wiring repair](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/)
 - [HIFU KIMED K1-W1601 servicing — handpiece repair and maintenance](https://lasertechservice.pl/en/case-studies/hifu-kimed-k1-w1601-service-gorlitz/)
 - [Multipolar RF equipment repair in Lublin](https://lasertechservice.pl/en/case-studies/multipolar-rf-repair-lublin/)

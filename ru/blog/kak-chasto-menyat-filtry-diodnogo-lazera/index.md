@@ -134,6 +134,8 @@ Laser Tech Service рекомендует менять фильтры систе
 
 Да. Laser Tech Service выполняет диагностику, ремонт и техническое обслуживание лазеров LUMENIX PRO Very Beauty в мастерской во Вроцлаве.
 
+Как снизить риск простоев? Узнайте, что включает [регулярное техническое обслуживание лазера](https://lasertechservice.pl/ru/blog/zachem-nuzhno-regulyarnoe-tehnicheskoe-obsluzhivanie-lazera/).
+
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
@@ -145,3 +147,7 @@ Laser Tech Service рекомендует менять фильтры систе
 ## Связанные работы
 
 - [Ремонт диодного лазера LUMENIX PRO Very Beauty во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/)
+
+## Связанные статьи
+
+- [Почему необходимо регулярное техническое обслуживание лазера? Как избежать поломок и простоев салона](https://lasertechservice.pl/ru/blog/zachem-nuzhno-regulyarnoe-tehnicheskoe-obsluzhivanie-lazera/)

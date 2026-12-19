@@ -156,6 +156,34 @@ We explain the proposed work, available solutions and applicable warranty condit
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![ESTETECH ARAGON PLUS diode laser during on-site servicing in Zielona Góra](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
+
+On-site serviceRepair completed
+
+ESTETECH ARAGON PLUS · Zielona Góra, Poland
+
+### [ESTETECH ARAGON PLUS Repair – Zielona Góra](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)
+
+On-site diode laser service, circulation pump diagnostics, cooling system cleaning, filter replacement and restored water flow.
+
+Completion date
+
+18.12.2026
+
+Service duration
+
+2 hours
+
+Warranty
+
+3 months
+
+Service cost
+
+1 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+
 ![Apolo HS-810N — Front view](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
 
 Workshop serviceRepair completed
@@ -212,34 +240,6 @@ Service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/)The cost applies to this repair only.
 
-![Białystok laser service](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
-
-On-site serviceRepair completed
-
-Quattro 3D · Białystok, Poland
-
-### [Urgent laser handpiece refurbishment in Białystok](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
-
-Handpiece cooling restored after a wiring break. The repair took one hour.
-
-Service date
-
-16.12.2026
-
-Estimated duration
-
-1 hour
-
-Warranty
-
-3 months on labour
-
-Estimated service cost
-
-from €220*
-
-[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
-
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
 ![Laser Tech Service Recognition — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -289,6 +289,6 @@ Warranty terms depend on the work and parts involved. [Warranty Terms](https://l
 
 ## Related repairs
 
+- [ESTETECH ARAGON PLUS Diode Laser Repair in Zielona Góra](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)
 - [Apolo HS-810N Diode Laser Handpiece Repair in Myślenice](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)
 - [geneO+ Pollogen Handpiece Repair – Motor Replacement in Wroclaw](https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/)
-- [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)

@@ -16,7 +16,7 @@ ul. Rybacka 7
 53-656 Wrocław
 Polska
 
-[Zobacz na mapie](https://www.google.com/maps/search/?api=1&query=Rybacka+7+53-656+Wroclaw)
+[575 254 431](tel:+48575254431)[Zobacz na mapie](https://www.google.com/maps/search/?api=1&query=Rybacka+7+53-656+Wroclaw)
 
 ### Adres rejestrowy
 

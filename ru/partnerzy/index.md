@@ -16,6 +16,39 @@
 
 > Laser Tech Service рекомендует тех, чью работу и оборудование знает изнутри.
 
+![Логотип In Shine — Depilacja laserowa](https://lasertechservice.pl/img/partnerzy/in-shine.webp)
+
+## In Shine — Depilacja laserowa
+
+Białystok
+
+## In Shine — Depilacja laserowa
+
+In Shine — студия лазерной эпиляции в Белостоке, специализирующаяся на процедурах удаления нежелательных волос. Студия уделяет внимание индивидуальному подходу к клиентам и комфорту проведения процедур. Сервисный партнёр Laser Tech Service.
+
+Białystok, Польша
+
+[Позвонить](tel:+48451150200)[Instagram](https://www.instagram.com/inshine_pl/)
+
+Партнёр Laser Tech Service
+
+![Логотип L3 — Skin | Body | Care](https://lasertechservice.pl/img/partnerzy/l3-skin-body-care.webp)
+
+## L3 — Skin | Body | Care
+
+Zielona Góra
+
+## L3 — Skin | Body | Care
+
+L3 — Skin | Body | Care — студия лазерной эпиляции и коррекции фигуры в Зелёна-Гуре. Студия предлагает процедуры лазерной эпиляции, ухода за телом и моделирования фигуры. Сервисный партнёр Laser Tech Service.
+
+ul. Piaskowa 7
+Zielona Góra, Польша
+
+[Позвонить](tel:+48730351423)[Построить маршрут](https://www.google.com/maps/dir/?api=1&destination=Piaskowa+7%2C+Zielona+G%C3%B3ra%2C+Polska)[Instagram](https://www.instagram.com/depilacjalaserowa.zielonagora/)
+
+Партнёр Laser Tech Service
+
 ![LALI Skin – эстетический уход за кожей и лазерная эпиляция в Познани](https://lasertechservice.pl/img/partnerzy/lali-skin-poznan.webp)
 
 ## LALI Skin
@@ -68,6 +101,23 @@ Wrocław, Polska
 
 Партнёр Laser Tech Service
 
+![Логотип Expres Polish](https://lasertechservice.pl/img/partnerzy/expres-polish-reader.webp)
+
+## Expres Polish
+
+Wrocław
+
+## Expres Polish
+
+Expres Polish — школа польского языка во Вроцлаве, предлагающая очные и онлайн-курсы для иностранцев. Школа проводит групповые и индивидуальные занятия, обучение на разных уровнях владения языком и подготовку к государственным сертификационным экзаменам по польскому языку.
+
+Psie Budy 18/19
+53-600 Wrocław, Польша
+
+[Позвонить](tel:+48881576552)[Построить маршрут](https://www.google.com/maps/search/?api=1&query=Psie%20Budy%2018%2F19%2C%2053-600%20Wroc%C5%82aw%2C%20Polska)[Веб-сайт](https://expres-polish.pl/)
+
+Партнёр Laser Tech Service
+
 ![PURE STUDIO — Wrocław](https://lasertechservice.pl/img/partnerzy/pure-studio-logo.webp)
 
 ## PURE STUDIO Depilacja laserowa
@@ -85,13 +135,17 @@ ul. gen. Kazimierza Pułaskiego 8G
 
 Партнёр Laser Tech Service
 
-![Логотип Raccoon SEO Studio](https://lasertechservice.pl/img/partnerzy/raccoon-seo-studio-logo.webp)
+![Логотип Raccoon SEO Studio](https://lasertechservice.pl/img/partnerzy/raccoon-trishula.webp)
 
 ## Raccoon SEO Studio
+
+Вся Польша
 
 ## Raccoon SEO Studio
 
 Технологический партнёр Laser Tech Service, специализирующийся на разработке сайтов, техническом SEO, GEO, AEO и автоматизации бизнес-процессов с использованием искусственного интеллекта.
+
+Вся Польша
 
 [Веб-сайт](https://raccoon-studio.com.ua/)
 
@@ -172,12 +226,16 @@ Svatoplukova 42, Prostějov
 
 ## LTS Market
 
+Вся Польша
+
 ## LTS Market
 
 Продажа нового и подержанного косметологического оборудования.
 
 +48 575 254 431
 sales@ltsmarket.pl
+
+Вся Польша
 
 [Позвонить](tel:+48575254431)[Веб-сайт](https://ltsmarket.pl/)
 
