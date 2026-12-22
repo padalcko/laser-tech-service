@@ -44,7 +44,7 @@ ESTETECH ARAGON PLUS · Zielona Góra, Польша
 
 1 200 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Apolo HS-810N — Вид спереди](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
 
@@ -72,7 +72,7 @@ Apolo HS-810N · Мысленице (Myślenice), Польша
 
 1500 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Аппарат geneO+ Pollogen в сервисном центре во Вроцлаве.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
 
@@ -128,7 +128,7 @@ Quattro 3D · Białystok, Польша
 
 от 800 PLN
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Отложения в шлангах](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-deposits.webp)
 
@@ -156,7 +156,7 @@ IPL-аппарат запускался, выполнял несколько и�
 
 1 500 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Выездная диагностика ADSS FG2000B в Катовице](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
 
@@ -184,7 +184,7 @@ ADSS FG2000B · Katowice, Польша
 
 2 000 zł
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Ремонт CO₂-лазера ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
 
@@ -212,7 +212,7 @@ ADSS FG900B-S · Wrocław, Польша
 
 2200 PLN
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Ожидание запчасти: около 14 днейВ стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Ожидание запчасти: около 14 днейВ стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Внутренние компоненты косметологического аппарата при оценке состояния](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 
@@ -240,7 +240,7 @@ ADSS FG900B-S · Wrocław, Польша
 
 600 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Специалист Laser Tech Service во время ремонта лазерной манипулы во Вроцлаве](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
@@ -268,7 +268,7 @@ ADSS FG900B-S · Wrocław, Польша
 
 1 200 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Лазер ESTETECH с открытым корпусом в сервисе](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
@@ -296,7 +296,7 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 
 2 600 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Диодный лазер LUMENIX PRO Very Beauty в мастерской Laser Tech Service во Вроцлаве](https://lasertechservice.pl/img/realizacje/lumenix-pro/lumenix-pro-front.webp)
 
@@ -324,7 +324,7 @@ Very Beauty LUMENIX PRO P-808 · Вроцлав, Польша
 
 1 300 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Диодный лазер ML 755 808 1064 нм во время ремонта в Ополе](https://lasertechservice.pl/img/realizacje/diode-laser-cooling-repair-opole/diode-laser-ml-opole.webp)
 
@@ -352,7 +352,7 @@ ML-Photo flash equipment · Ополе, Польша
 
 1 600 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ## Частые вопросы
 
@@ -395,7 +395,6 @@ ML-Photo flash equipment · Ополе, Польша
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 
 ## Связанные работы

@@ -44,7 +44,7 @@ Service cost
 
 1 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Apolo HS-810N — Front view](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
 
@@ -72,7 +72,7 @@ Service cost
 
 1500 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![geneO+ Pollogen cosmetic device at the Wroclaw repair centre.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
 
@@ -128,7 +128,7 @@ Estimated service cost
 
 from €220*
 
-[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Deposits in hoses](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-deposits.webp)
 
@@ -156,7 +156,7 @@ Service cost
 
 EUR 413*
 
-[View case study](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![On-site diagnostics of an ADSS FG2000B laser in Katowice](https://lasertechservice.pl/img/realizacje/adss-fg2000b-katowice/adss-fg2000b-onsite-diagnostics-katowice.webp)
 
@@ -184,7 +184,7 @@ Service cost
 
 2,000 PLN
 
-[View case study](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![ADSS FG900B-S CO₂ laser repair](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
 
@@ -212,7 +212,7 @@ Service cost
 
 PLN 2,200
 
-[View case study](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)Parts delivery: approximately 14 daysThe price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)Parts delivery: approximately 14 daysThe price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Internal aesthetic equipment components during condition assessment](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 
@@ -240,7 +240,7 @@ Estimated service cost
 
 600 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Laser Tech Service technician repairing a laser handpiece in Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
@@ -268,7 +268,7 @@ Estimated service cost
 
 1 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![ESTETECH laser with its enclosure open at the service centre](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
@@ -296,7 +296,7 @@ Estimated service cost
 
 2 600 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![LUMENIX PRO Very Beauty diode laser at the Laser Tech Service workshop in Wrocław](https://lasertechservice.pl/img/realizacje/lumenix-pro/lumenix-pro-front.webp)
 
@@ -324,7 +324,7 @@ Estimated service cost
 
 1 300 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![ML 755 808 1064 nm diode laser during repair in Opole](https://lasertechservice.pl/img/realizacje/diode-laser-cooling-repair-opole/diode-laser-ml-opole.webp)
 
@@ -352,7 +352,7 @@ Estimated service cost
 
 1 600 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ## Frequently asked questions
 
@@ -395,7 +395,6 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 
 ## Related repairs

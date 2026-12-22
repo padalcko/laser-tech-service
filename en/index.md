@@ -112,7 +112,7 @@ We serve clients across Poland, including Wrocław, Warsaw, Kraków, Poznań, Gd
 
 Our practical guide explains how to recognise the first signs of problems with a diode laser. The PDF is available in Polish.
 
-[View PDF (Polish)](https://lasertechservice.pl/files/Sprawdz-sprzet.pdf)
+[View PDF (Polish)](https://lasertechservice.pl/files/Check-your-equipment.pdf)
 
 ## Frequently asked questions
 
@@ -198,7 +198,6 @@ Poland
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 - [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)

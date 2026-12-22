@@ -100,12 +100,11 @@ Operators should monitor readings and messages as instructed, report changes in 
 
 If the contact surface does not cool correctly, stop using the handpiece until a specialist checks it. Provide the device identification, symptoms, exact screen message and service history. Knowing whether the symptom occurs at start-up or later helps prepare diagnostics, but cannot replace assessment.
 
-The scope of aesthetic laser and cooling repairs depends on the identified fault. [The service price list](https://lasertechservice.pl/en/pricing/) provides a reference; the individual cost is established after defining the work. Laser servicing in Poznań and an on-site visit can be arranged by [contacting Laser Tech Service](https://lasertechservice.pl/en/contact/).
+The scope of aesthetic laser and cooling repairs depends on the identified fault. [The service price list](https://lasertechservice.pl/en/services/#ceny) provides a reference; the individual cost is established after defining the work. Laser servicing in Poznań and an on-site visit can be arranged by [contacting Laser Tech Service](https://lasertechservice.pl/en/contact/).
 
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 
 ## Related repairs

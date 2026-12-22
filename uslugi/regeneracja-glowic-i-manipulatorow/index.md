@@ -114,7 +114,7 @@ Dojazd specjalisty i transport płatne osobno.
 
 Ostateczna cena zależy od usterki, potrzebnych komponentów i zakresu prac. Kwota od 800 zł nie oznacza pełnej wymiany wszystkich części. Poszczególne naprawy, w tym wymiana diody, mogą kosztować więcej; części wyceniamy indywidualnie.
 
-[Sama diagnostyka: zakres i warunki usługi](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/). [Sprawdź cennik poszczególnych prac](https://lasertechservice.pl/uslugi/cennik/).
+[Sama diagnostyka: zakres i warunki usługi](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/). [Sprawdź cennik poszczególnych prac](https://lasertechservice.pl/uslugi/#ceny).
 
 ## Dlaczego Laser Tech Service?
 
@@ -168,7 +168,7 @@ Koszt prac
 
 1500 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Regeneracja głowicy lasera w Białymstoku](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
 
@@ -200,7 +200,7 @@ Szacowany koszt prac
 
 od 800 zł
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Wymiana modułu diodowego – Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
@@ -232,7 +232,7 @@ Szacowany koszt prac
 
 1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Wymiana modułu po zalaniu — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
@@ -264,7 +264,7 @@ Szacowany koszt prac
 
 1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Serwis głowicy lasera diodowego — Poznań](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
@@ -296,7 +296,7 @@ Szacowany koszt prac
 
 1 300 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Naprawa chłodzenia ESTETECH — Poznań](https://lasertechservice.pl/img/realizacje/estetech-peltier-poznan/estetech-rozebrana-manipula.webp)
 
@@ -328,7 +328,7 @@ Szacowany koszt prac
 
 1 600 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-peltiera-estetech-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-peltiera-estetech-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
 
 ## Wiedza techniczna i powiązane usługi
 
@@ -383,7 +383,6 @@ Od wyniku diagnostyki, zakresu uszkodzeń, dostępności kompatybilnych części
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 - [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)

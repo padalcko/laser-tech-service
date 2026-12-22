@@ -282,6 +282,16 @@ def build(pages):
     }
     resources = {'sitemap': BASE + '/sitemap.xml', 'llms': BASE + '/llms.txt', 'llms_full': BASE + '/llms-full.txt',
                  'markdown': {p['canonical']: p['md'] for p in pages}}
+    for page in pages:
+        if page['group_id'] == 'uslugi':
+            rows = [node for node in page['tags'] if node.tag == 'tr' and 'data-kind' in node.attrs]
+            items = []
+            for row in rows:
+                cells = [child.text() for child in row.children if child.tag in ('th','td')]
+                items.append({'service': cells[0], 'price': cells[1],
+                              'urls': [BASE + a.attrs['href'] for a in row.all('a')]})
+            resources.setdefault('pricing', {})[page['lang']] = {
+                'url': page['canonical'], 'currency': 'EUR' if page['lang']=='en' else 'PLN', 'items': items}
     return {'schema_version': '1.0', 'catalog_type': 'business_content_catalog', 'business': business, 'languages': [lang for lang in homepage['languages'] if any(p['lang'] == lang for p in pages)],
             'services': sorted(services, key=lambda x:x['id']), 'articles': sorted(articles, key=lambda x:x['id']),
             'case_studies': sorted(cases, key=lambda x:x['id']), 'error_codes': error_codes,

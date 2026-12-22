@@ -91,7 +91,7 @@ Płatny osobno
 
 Cena początkowa nie określa kosztu każdej naprawy. Części oraz dodatkowe prace wyceniamy po diagnostyce.
 
-[Cennik i warunki serwisu](https://lasertechservice.pl/uslugi/cennik/)
+[Cennik i warunki serwisu](https://lasertechservice.pl/uslugi/#ceny)
 
 ## Techniczne podejście do naprawy
 
@@ -125,7 +125,7 @@ Głowica RF Alma Accent: udokumentowana naprawa układu chłodzenia.
 
 - [Naprawa układów chłodzenia — katalog usług](https://lasertechservice.pl/uslugi/)
 
-- [Przeglądy i obsługa techniczna — cennik i warunki](https://lasertechservice.pl/uslugi/cennik/)
+- [Przeglądy i obsługa techniczna — cennik i warunki](https://lasertechservice.pl/uslugi/#ceny)
 
 ## Najczęstsze pytania
 
@@ -168,7 +168,6 @@ Dojazd specjalisty płatny osobno. [+48 790 402 597](tel:+48790402597) · [servi
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 - [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)

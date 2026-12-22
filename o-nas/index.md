@@ -182,7 +182,7 @@ Koszt prac
 
 1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Apolo HS-810N — Widok z przodu](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
 
@@ -210,7 +210,7 @@ Koszt prac
 
 1500 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Aparat kosmetologiczny geneO+ Pollogen w serwisie we Wrocławiu.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
 
@@ -279,7 +279,6 @@ Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gw
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 - [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)

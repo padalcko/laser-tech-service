@@ -132,7 +132,7 @@ Koszty ustalamy oddzielnie. Bezpłatna diagnostyka przy naprawie nie oznacza bez
 
 Cena od 600 zł nie oznacza, że w tej kwocie zawiera się dowolny nowy zasilacz lub wszystkie części zamienne. Koszt części określamy po diagnostyce i uzgadniamy z klientem. Sama diagnostyka, bez zlecenia naprawy lub obsługi serwisowej, jest płatna według aktualnych warunków odpowiedniej usługi.
 
-[Warunki diagnostyki](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/) · [Diagnostyka i dojazd w cenniku](https://lasertechservice.pl/uslugi/cennik/#ceny)
+[Warunki diagnostyki](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/) · [Diagnostyka i dojazd w cenniku](https://lasertechservice.pl/uslugi/#ceny)
 
 ## Przykłady wykonanych prac
 
@@ -168,7 +168,7 @@ Szacowany koszt prac
 
 1 300 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
 
 ![RSL — naprawa kabla i wymiana złącza](https://lasertechservice.pl/img/realizacje/rsl-warszawa/rsl-naprawa-zlacza-manipuly-warszawa.webp)
 
@@ -200,7 +200,7 @@ Szacowany koszt prac
 
 1 000 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-rsl-masaz-warszawa/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-rsl-masaz-warszawa/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
 
 ## Powiązane usługi i wiedza techniczna
 
@@ -259,7 +259,6 @@ Dojazd specjalisty i koszty transportu płatne osobno — również przy zleceni
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 - [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)

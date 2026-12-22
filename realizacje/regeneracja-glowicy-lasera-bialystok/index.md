@@ -178,7 +178,7 @@ To przykład obrotu pod ryzykiem, a nie potwierdzona strata. Regeneracja jest ko
 
 - [Naprawa układów chłodzenia](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
 
-- [Cennik](https://lasertechservice.pl/uslugi/cennik/)
+- [Cennik](https://lasertechservice.pl/uslugi/#ceny)
 
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 
@@ -227,7 +227,6 @@ Tak, szczególnie przy pełnym harmonogramie salonu, wysokiej wartości zaplanow
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
 - [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)

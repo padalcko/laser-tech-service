@@ -188,7 +188,7 @@ Ile kosztuje profesjonalna konserwacja lasera do depilacji?UsługaCenaKonserwacj
 
 Ostateczny koszt zależy od rodzaju urządzenia, jego stanu technicznego oraz zakresu wymaganych prac. Szczegółową wycenę można uzyskać, kontaktując się z Laser Tech Service.
 
-[Sprawdź aktualny cennik usług serwisowych.](https://lasertechservice.pl/uslugi/cennik/)
+[Sprawdź aktualny cennik usług serwisowych.](https://lasertechservice.pl/uslugi/#ceny)
 
 ## Najczęściej zadawane pytania
 
@@ -227,7 +227,6 @@ Laser Tech Service wykonuje profesjonalne przeglądy, diagnostykę i naprawy las
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 - [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)

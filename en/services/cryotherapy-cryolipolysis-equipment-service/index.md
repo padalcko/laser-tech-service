@@ -91,7 +91,7 @@ Charged separately
 
 The starting price does not cover every repair. Parts and additional work are quoted after diagnostics.
 
-[Service price list and terms](https://lasertechservice.pl/en/pricing/)
+[Service price list and terms](https://lasertechservice.pl/en/services/#ceny)
 
 ## Our technical approach to repair
 
@@ -123,7 +123,7 @@ Cryo-Vacuum device with applicators — equipment illustration.
 
 - [Cooling system repair — service catalogue](https://lasertechservice.pl/en/services/)
 
-- [Inspections and maintenance — prices and terms](https://lasertechservice.pl/en/pricing/)
+- [Inspections and maintenance — prices and terms](https://lasertechservice.pl/en/services/#ceny)
 
 - [Beauty Planet 3D Contour — technologies and servicing](https://lasertechservice.pl/en/blog/beauty-planet-3d-contour-features-service/)
 
@@ -168,7 +168,6 @@ Engineer travel is charged separately. [+48 790 402 597](tel:+48790402597) · [s
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 - [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)

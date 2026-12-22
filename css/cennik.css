@@ -29,7 +29,7 @@
 .price-maintenance__scope p { margin-bottom: 24px; }
 .price-calculator { display: block; max-width: 760px; margin: 0 auto; background: var(--section-soft); }
 .price-calculator label { display: block; margin-bottom: 12px; font-weight: 600; }
-.price-calculator input { display: block; width: 100%; min-height: 50px; padding: 12px 14px; border: 1px solid var(--gold-dark); border-radius: var(--radius-sm); background: var(--white); color: var(--text); font: inherit; font-size: 18px; }
+.price-calculator input, .price-calculator select { display: block; width: 100%; min-height: 50px; padding: 12px 14px; border: 1px solid var(--gold-dark); border-radius: var(--radius-sm); background: var(--white); color: var(--text); font: inherit; font-size: 18px; }
 .price-calculator p { margin: 14px 0; line-height: 1.7; }
 .price-calculator__error { color: var(--text); font-weight: 600; }
 .price-calculator [aria-invalid="true"] { outline: 2px solid var(--gold-dark); outline-offset: 2px; }
@@ -59,3 +59,142 @@
 /* Small supplementary price text needs normal-text contrast on white cards. */
 .price-page .price-amount span { color: var(--text); }
 .price-maintenance .price-amount span { color: var(--gold-light); }
+
+/* Combined catalogue */
+.service-rates { scroll-margin-top: 100px; color: var(--text); }
+.service-rates .title-1 { text-align: center; margin-bottom: 20px; }
+.service-rates .container > p, .rate-terms { line-height: 1.7; margin: 14px 0; }
+.service-rates table {
+    width: 100%; margin: 24px 0; border-collapse: separate; border-spacing: 0;
+    background: var(--white);
+    overflow: hidden; font-size: 15px; line-height: 1.5;
+}
+.service-rates thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+.service-rates tbody { display: block; }
+.service-rates tbody tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 45%); align-items: center; }
+.service-rates tbody tr { border-bottom: 1px solid var(--border); }
+.service-rates .category-rates tr:first-child { border-top: 2px solid var(--gold); }
+.service-rates tbody tr:not([data-kind="quote"]) td:nth-child(2) { font-size: 17px; font-weight: 700; color: var(--black); }
+.service-rates tbody tr[data-kind="quote"] td:nth-child(2) { font-weight: 500; color: var(--text-soft); }
+.service-rates th, .service-rates td { text-align: left; vertical-align: middle; padding: 10px 14px; }
+.service-rates tbody th { grid-column: 1 / -1; padding-bottom: 0; font-weight: 600; }
+.service-rates small { display: block; font-size: 13px; font-weight: 500; color: var(--text-soft); }
+.service-rates td:nth-child(2) { font-variant-numeric: tabular-nums; font-weight: 600; }
+.service-rates tr > :last-child { text-align: right; }
+.service-rates td a, .rate-terms a:not(.btn) { color: var(--text); text-decoration: underline; text-decoration-color: var(--gold-dark); text-underline-offset: 4px; }
+.service-rates td a { display: inline-block; padding: 10px 0; }
+.service-rates td a:hover { text-decoration-thickness: 2px; }
+.rate-terms { border-block: 1px solid var(--border); padding-block: 14px; }
+.rate-terms summary { cursor: pointer; font-weight: 600; }
+.rate-terms h3 { font-weight: 700; margin: 18px 0 6px; }
+.rate-terms p { margin-bottom: 12px; }
+.rate-terms ul { list-style: disc; padding-left: 20px; }
+.service-rates .price-grid { margin: 24px 0; }
+.service-estimate .container { padding: 0; }
+.service-estimate .section-heading-small { margin-bottom: 20px; }
+.service-estimate .price-calculator { min-width: 0; min-height: 0; }
+.service-estimate [hidden] { display: none; }
+@media (min-width: 768px) {
+    .service-rates table { table-layout: fixed; }
+    .service-rates thead { position: static; clip-path: none; width: auto; height: auto; background: var(--white); color: var(--text-soft); }
+    .service-rates thead th { font-size: 14px; font-weight: 600; border-bottom: 2px solid var(--gold); }
+    .service-rates tbody tr > * { border-bottom: 1px solid var(--border); }
+    .service-rates .category-rates tr:first-child > * { border-top: 1px solid var(--gold); }
+    .service-rates thead th:first-child { width: 46%; }
+    .service-rates thead th:nth-child(2) { width: 27%; }
+    .service-rates tbody { display: table-row-group; }
+    .service-rates tbody tr { display: table-row; }
+    .service-rates tbody th { padding-bottom: 10px; }
+    .service-rates td a { padding: 4px 0; }
+}
+
+/* Service order. Each fieldset owns its work rows and conditional diagnostics. */
+.service-estimate .price-calculator {
+    max-width: 900px;
+    background: var(--page-bg);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.5;
+}
+.service-estimate .order-unit, .service-estimate .order-summary {
+    min-width: 0;
+    padding: 16px;
+    margin: 0 0 16px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+}
+.service-estimate legend, .service-estimate h3 {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--text);
+}
+.service-estimate legend { padding-inline: 8px; max-width: 100%; }
+.service-estimate .order-field, .service-estimate .order-job { min-width: 0; }
+.service-estimate .order-field label, .service-estimate #distance label { margin-bottom: 6px; font-size: 14px; }
+.service-estimate input, .service-estimate select { min-width: 0; max-width: 100%; font-size: 16px; }
+.service-estimate select { text-overflow: ellipsis; }
+.service-estimate .order-job { display: grid; margin-top: 16px; }
+.service-estimate .order-controls, .service-estimate .order-line {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 6px 16px;
+}
+.service-estimate .order-line { padding-block: 6px; }
+.service-estimate .order-line strong { font-weight: 700; font-variant-numeric: tabular-nums; }
+.service-estimate .order-controls { align-items: center; margin-top: 14px; }
+.service-estimate .job-price, .service-estimate .order-alert, .service-estimate #travel-help {
+    font-size: 14px;
+    color: var(--text-soft);
+}
+.service-estimate .job-price strong { color: var(--text); }
+.service-estimate .btn, .service-estimate .btn-outline, .service-estimate .order-remove {
+    max-width: 100%;
+    min-height: 44px;
+    white-space: normal;
+    cursor: pointer;
+    font-size: 14px;
+}
+.service-estimate .btn-outline { color: var(--text); padding: 10px 16px; }
+.service-estimate .btn-outline:hover { background: var(--gold-light); }
+.service-estimate .order-remove {
+    justify-self: start;
+    color: var(--text-soft);
+    background: transparent;
+    border: 0;
+    padding: 6px 0;
+    text-decoration: underline;
+    text-decoration-color: var(--gold-dark);
+    text-underline-offset: 4px;
+}
+.service-estimate .order-remove:hover { color: var(--black); }
+.service-estimate .order-condition { font-size: 14px; }
+.service-estimate .order-condition input {
+    display: inline-block;
+    min-height: 0;
+    width: 18px;
+    height: 18px;
+    vertical-align: middle;
+    margin: 0 8px 0 0;
+    accent-color: var(--gold-dark);
+}
+.service-estimate .order-condition label { display: inline; cursor: pointer; }
+.service-estimate .order-subtotal { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--border); }
+.service-estimate .price-calculator > .order-field, .service-estimate #distance { margin-top: 20px; }
+.service-estimate .order-summary { margin-top: 24px; background: var(--section-soft); }
+.service-estimate .order-summary h3 { margin-bottom: 12px; }
+.service-estimate .order-summary .estimate {
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 2px solid var(--gold);
+    font-size: 18px;
+}
+.service-estimate #service-total { font-size: clamp(22px, 3vw, 30px); line-height: 1.3; }
+.service-estimate .order-note { max-width: 900px; margin: 0 auto; color: var(--text-soft); }
+@media (min-width: 768px) {
+    .service-estimate .order-unit, .service-estimate .order-summary { padding: 20px 24px; }
+    .service-estimate .order-job { grid-template-columns: minmax(0, 1fr) auto; align-items: end; column-gap: 16px; }
+    .service-estimate .job-price { grid-column: 1 / -1; }
+}

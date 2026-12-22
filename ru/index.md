@@ -112,7 +112,7 @@ Laser Tech Service
 
 Мы подготовили практическую памятку, которая поможет вовремя заметить первые признаки неисправности диодного лазера.
 
-[Посмотреть PDF](https://lasertechservice.pl/files/Sprawdz-sprzet.pdf)
+[Посмотреть PDF](https://lasertechservice.pl/files/Proverte-oborudovanie.pdf)
 
 ## Часто задаваемые вопросы
 
@@ -198,7 +198,6 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 - [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)

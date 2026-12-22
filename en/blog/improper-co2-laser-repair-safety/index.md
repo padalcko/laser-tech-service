@@ -56,7 +56,7 @@ After selecting a compatible component, we performed the replacement, optical sy
 
 The actual service work required four hours. Delivery of the appropriate replacement component took approximately two weeks.
 
-[The completed repair cost](https://lasertechservice.pl/en/pricing/) PLN 2,200.
+[The completed repair cost](https://lasertechservice.pl/en/services/#ceny) PLN 2,200.
 
 A detailed description of the repair and photographic documentation are available in the related [ADSS FG900B-S case](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/) study.
 
@@ -118,7 +118,7 @@ In the [ADSS FG900B-S case](https://lasertechservice.pl/en/case-studies/adss-fg9
 
 This is not a universal price for repairing all CO₂ lasers.
 
-Current service prices are available in the [Laser Tech Service price list](https://lasertechservice.pl/en/pricing/).
+Current service prices are available in the [Laser Tech Service price list](https://lasertechservice.pl/en/services/#ceny).
 
 ## FAQ
 
@@ -148,7 +148,7 @@ It depends on the fault and component availability. In this case, the actual rep
 
 ### How much did the ADSS FG900B-S repair cost?
 
-[The completed repair cost](https://lasertechservice.pl/en/pricing/) PLN 2,200. Other repairs depend on the damage and required replacement components.
+[The completed repair cost](https://lasertechservice.pl/en/services/#ceny) PLN 2,200. Other repairs depend on the damage and required replacement components.
 
 ### What warranty did the customer receive?
 
@@ -167,7 +167,6 @@ Laser Tech Service provides diagnostics, repairs and calibration of CO₂ lasers
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [CO₂ laser servicing and repair](https://lasertechservice.pl/en/services/co2-laser-service/)
 

@@ -178,7 +178,7 @@ Inspection and cleaning of accessible optical components are part of routine equ
 
 Repairing a damaged handpiece may involve optical component replacement, seal replacement, cooling system disassembly and verification of operating parameters.
 
-[Repair costs](https://lasertechservice.pl/en/pricing/) depend on the device design and the nature of the damage.
+[Repair costs](https://lasertechservice.pl/en/services/#ceny) depend on the device design and the nature of the damage.
 
 For salon owners, [regular maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/) helps reduce the risk of unexpected downtime and additional expenses.
 
@@ -253,7 +253,6 @@ At a qualified service facility equipped with suitable measurement instruments.
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
 - [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)

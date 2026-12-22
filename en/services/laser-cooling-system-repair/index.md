@@ -81,7 +81,7 @@ Engineer travel and transport costs are charged separately.
 
 The final cost of work and replacement parts is agreed with the customer after diagnostics. Parts, laser sources, displays and comprehensive calibration are not automatically included in the starting price.
 
-[Service price list and terms](https://lasertechservice.pl/en/pricing/)
+[Service price list and terms](https://lasertechservice.pl/en/services/#ceny)
 
 ## Laser Tech Service's technical approach
 
@@ -129,7 +129,7 @@ Estimated service cost
 
 from €220*
 
-[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![ESTETECH and ARAGON PLUS Repair in Wrocław](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
@@ -161,7 +161,7 @@ Estimated service cost
 
 2 600 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Cooling fan replacement — Wrocław](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
@@ -193,7 +193,7 @@ Estimated service cost
 
 1 300 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ## Related services and reading
 
@@ -242,7 +242,6 @@ Diagnostics are free when you commission repair or maintenance from Laser Tech S
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Aesthetic equipment cleaning and maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
 - [Nd:YAG laser servicing and repair](https://lasertechservice.pl/en/services/nd-yag-laser-service/)

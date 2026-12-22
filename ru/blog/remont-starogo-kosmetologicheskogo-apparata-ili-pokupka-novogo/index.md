@@ -121,7 +121,7 @@ LTS Market предлагает возможность приобретения 
 
 - [Контакты](https://lasertechservice.pl/ru/kontakt/)
 
-- [Прайс сервисных услуг](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Прайс сервисных услуг](https://lasertechservice.pl/ru/uslugi/#ceny)
 
 ## FAQ
 
@@ -148,7 +148,6 @@ LTS Market предлагает возможность приобретения 
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Сервис и ремонт оборудования IPL](https://lasertechservice.pl/ru/uslugi/servis-ipl/)
 - [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)

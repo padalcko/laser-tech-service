@@ -10,92 +10,92 @@
       ],
       [
         {
-          "file": "uslugi/cennik/index.html",
-          "token": 12,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 12,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 8,
-          "endpoint": 2
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
+          "file": "uslugi/wymiana-i-kalibracja-diod-laserowych/index.html",
           "token": 0,
           "endpoint": 1
         }
       ],
       [
         {
-          "file": "uslugi/cennik/index.html",
+          "file": "uslugi/regeneracja-glowic-i-manipulatorow/index.html",
           "token": 0,
           "endpoint": 1
         }
       ],
       [
         {
-          "file": "uslugi/cennik/index.html",
-          "token": 12,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 12,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 5,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 5,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
+          "file": "uslugi/naprawa-ukladow-chlodzenia/index.html",
           "token": 0,
           "endpoint": 1
         }
       ],
       [
         {
-          "file": "uslugi/cennik/index.html",
-          "token": 12,
+          "file": "uslugi/naprawa-zasilaczy-i-elektroniki/index.html",
+          "token": 0,
           "endpoint": 1
         }
       ],
       [
         {
-          "file": "uslugi/cennik/index.html",
-          "token": 5,
+          "file": "uslugi/naprawa-ekranow-dotykowych/index.html",
+          "token": 0,
           "endpoint": 1
         }
       ],
       [
         {
-          "file": "uslugi/cennik/index.html",
-          "token": 5,
+          "file": "uslugi/serwis-ipl/index.html",
+          "token": 0,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/serwis-laserow-nd-yag/index.html",
+          "token": 0,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/serwis-laserow-co2/index.html",
+          "token": 0,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/serwis-laserow-pikosekundowych/index.html",
+          "token": 0,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/naprawa-urzadzen-rf/index.html",
+          "token": 0,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/naprawa-urzadzen-lpg/index.html",
+          "token": 0,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/serwis-urzadzen-do-krioterapii/index.html",
+          "token": 0,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/konserwacja-urzadzen-kosmetologicznych/index.html",
+          "token": 0,
           "endpoint": 1
         }
       ],
@@ -110,183 +110,6 @@
         {
           "file": "uslugi/cennik/index.html",
           "token": 5,
-          "endpoint": 1
-        }
-      ]
-    ],
-    "en/pricing/index.html": [
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 0,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 0,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 2,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 3,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 4,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 5,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 5,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 7,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 8,
-          "endpoint": 1
-        },
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 8,
-          "endpoint": 2
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 9,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 10,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 5,
-          "endpoint": 1
-        },
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 11,
-          "endpoint": 2
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 12,
-          "endpoint": 1
-        },
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 12,
-          "endpoint": 2
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 5,
-          "endpoint": 1
-        },
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 10,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 2,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 2,
-          "endpoint": 1,
-          "multiplier": "100"
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 2,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 0,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 0,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 5,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 2,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "uslugi/cennik/index.html",
-          "token": 21,
           "endpoint": 1
         }
       ]
@@ -1370,5 +1193,184 @@
     "en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/index.html",
     "en/case-studies/laser-handpiece-refurbishment-bialystok/index.html",
     "en/blog/laser-handpiece-wiring-failure-downtime-cost/index.html"
-  ]
+  ],
+  "tariff_template": {
+    "en/pricing/index.html": [
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 0,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 0,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 2,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 3,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 4,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 5,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 5,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 7,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 8,
+          "endpoint": 1
+        },
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 8,
+          "endpoint": 2
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 9,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 10,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 5,
+          "endpoint": 1
+        },
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 11,
+          "endpoint": 2
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 12,
+          "endpoint": 1
+        },
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 12,
+          "endpoint": 2
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 5,
+          "endpoint": 1
+        },
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 10,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 2,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 2,
+          "endpoint": 1,
+          "multiplier": "100"
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 2,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 0,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 0,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 5,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 2,
+          "endpoint": 1
+        }
+      ],
+      [
+        {
+          "file": "uslugi/cennik/index.html",
+          "token": 21,
+          "endpoint": 1
+        }
+      ]
+    ]
+  }
 }

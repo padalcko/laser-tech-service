@@ -42,7 +42,7 @@ Cavi Shape Advanced · Вроцлав, Польша
 
 1 300 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-cavi-shape-advanced-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-cavi-shape-advanced-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Техник у задней панели диодного лазера](https://lasertechservice.pl/img/realizacje/serwis-lasera-diodowego-wymiana-glowicy-3.webp)
 
@@ -70,7 +70,7 @@ Cavi Shape Advanced · Вроцлав, Польша
 
 1 300 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Обслуживание HIFU KIMED K1-W1601 в Гёрлице](https://lasertechservice.pl/img/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz.webp)
 
@@ -98,7 +98,7 @@ KIMED K1-W1601 · Гёрлиц, Германия
 
 1 600 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Ремонт аппарата Multipolar RF в Люблине](https://lasertechservice.pl/img/realizacje/multipolar-rf-lublin.webp)
 
@@ -126,7 +126,7 @@ Multipolar RF · Люблин, Польша
 
 1 500 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-multipolar-rf-lublin/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-multipolar-rf-lublin/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Ремонт аппарата NUBWAY NBW-VSIII 5D во Вроцлаве](https://lasertechservice.pl/img/realizacje/naprawa-nubway-nbw-vsiii-wroclaw.webp)
 
@@ -154,7 +154,7 @@ NUBWAY NBW-VSIII · Вроцлав, Польша
 
 1 500 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-nubway-nbw-vsiii-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Обслуживание лазера для удаления татуировок — замена фильтра](https://lasertechservice.pl/img/realizacje/serwis-lasera-tatuaz.webp)
 
@@ -182,7 +182,7 @@ ML-ND YAG LASER A1 · Легница, Польша
 
 2 200 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-lasera-do-usuwania-tatuazu-wymiana-filtra/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ## Ремонтируем оборудование, не заменяя его без необходимости
 
@@ -201,7 +201,6 @@ ML-ND YAG LASER A1 · Легница, Польша
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 
 ## Связанные работы

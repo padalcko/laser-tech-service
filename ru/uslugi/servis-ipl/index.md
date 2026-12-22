@@ -102,7 +102,7 @@
 
 Стоимость обслуживания начинается от 800 zł. Окончательную сумму согласовываем после диагностики. Запасные части, замена лампы, другие компоненты и дополнительные работы оцениваются индивидуально; 800 zł не означает любой ремонт со всеми деталями. Если нужна только диагностика, её условия и оплату согласовываем заранее.
 
-[Прайс и условия сервиса](https://lasertechservice.pl/ru/uslugi/cennik/)
+[Прайс и условия сервиса](https://lasertechservice.pl/ru/uslugi/#ceny)
 
 ## Почему Laser Tech Service?
 
@@ -128,7 +128,7 @@
 
 - [Ремонт систем охлаждения — каталог услуг](https://lasertechservice.pl/ru/uslugi/)
 
-- [Техническое обслуживание — прайс и условия](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Техническое обслуживание — прайс и условия](https://lasertechservice.pl/ru/uslugi/#ceny)
 
 - [Проверка подержанного оборудования: различия тестов лазера и IPL](https://lasertechservice.pl/ru/blog/kak-kupit-bu-lazer-dlya-epilyacii/)
 
@@ -173,7 +173,6 @@
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 - [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/)

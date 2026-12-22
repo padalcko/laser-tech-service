@@ -81,7 +81,7 @@
 
 Окончательную стоимость работ и запасных частей согласовываем с клиентом после диагностики. Детали, лазерные источники, дисплеи и полный объём калибровки не включены автоматически в начальную цену.
 
-[Прайс и условия сервиса](https://lasertechservice.pl/ru/uslugi/cennik/)
+[Прайс и условия сервиса](https://lasertechservice.pl/ru/uslugi/#ceny)
 
 ## Технический подход Laser Tech Service
 
@@ -129,7 +129,7 @@ Nd:YAG-лазер · Вроцлав, Польша
 
 2 200 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/zamena-pelte-remont-lazera-nd-yag/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/zamena-pelte-remont-lazera-nd-yag/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ## Связанные услуги и материалы
 
@@ -176,7 +176,6 @@ Nd:YAG-лазер · Вроцлав, Польша
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
 - [Сервис и ремонт пикосекундных лазеров](https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/)

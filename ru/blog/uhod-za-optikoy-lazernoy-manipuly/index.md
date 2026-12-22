@@ -176,7 +176,7 @@
 
 Ремонт повреждённой манипулы может потребовать замены оптики, уплотнений, демонтажа [системы охлаждения](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/) и повторной проверки рабочих параметров.
 
-[Стоимость](https://lasertechservice.pl/ru/uslugi/cennik/) зависит от конструкции аппарата и характера повреждения.
+[Стоимость](https://lasertechservice.pl/ru/uslugi/#ceny) зависит от конструкции аппарата и характера повреждения.
 
 Для владельца салона [регулярное обслуживание](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/) помогает снизить риск незапланированных простоев и дополнительных расходов.
 
@@ -251,7 +251,6 @@ Laser Tech Service во Вроцлаве выполняет [диагности�
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
 - [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)

@@ -84,7 +84,7 @@ Koszt naprawy wyniósł 600 zł. Na zamontowany silnik udzielono 12 miesięcy gw
 
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 
-- [Cennik](https://lasertechservice.pl/uslugi/cennik/)
+- [Cennik](https://lasertechservice.pl/uslugi/#ceny)
 
 - [Kontakt](https://lasertechservice.pl/kontakt/)
 
@@ -95,7 +95,6 @@ Koszt naprawy wyniósł 600 zł. Na zamontowany silnik udzielono 12 miesięcy gw
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)

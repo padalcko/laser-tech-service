@@ -182,7 +182,7 @@ ESTETECH ARAGON PLUS · Zielona Góra, Польша
 
 1 200 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Apolo HS-810N — Вид спереди](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
 
@@ -210,7 +210,7 @@ Apolo HS-810N · Мысленице (Myślenice), Польша
 
 1500 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Аппарат geneO+ Pollogen в сервисном центре во Вроцлаве.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
 
@@ -279,7 +279,6 @@ Polska
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 - [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)

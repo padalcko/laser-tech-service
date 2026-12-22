@@ -114,7 +114,7 @@ Engineer travel and transport are charged separately.
 
 The final price depends on the fault, required components and scope. The starting price of EUR 220 does not mean replacement of all parts. Individual repairs, including diode replacement, may cost more; parts are quoted individually.
 
-[Diagnostics only: scope and terms](https://lasertechservice.pl/en/services/diode-laser-diagnostics/). [See prices for individual jobs](https://lasertechservice.pl/en/pricing/).
+[Diagnostics only: scope and terms](https://lasertechservice.pl/en/services/diode-laser-diagnostics/). [See prices for individual jobs](https://lasertechservice.pl/en/services/#ceny).
 
 ## Why Laser Tech Service?
 
@@ -168,7 +168,7 @@ Service cost
 
 1500 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Laser handpiece refurbishment in Białystok](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
 
@@ -200,7 +200,7 @@ Estimated service cost
 
 from €220*
 
-[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Diode module replacement – Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
@@ -232,7 +232,7 @@ Estimated service cost
 
 1 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Module replacement after liquid ingress — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
@@ -264,7 +264,7 @@ Estimated service cost
 
 1 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Diode laser handpiece service — Poznań](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
@@ -296,7 +296,7 @@ Estimated service cost
 
 1 300 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![ESTETECH cooling repair — Poznań](https://lasertechservice.pl/img/realizacje/estetech-peltier-poznan/estetech-rozebrana-manipula.webp)
 
@@ -328,7 +328,7 @@ Estimated service cost
 
 1 600 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ## Technical information and related services
 
@@ -383,7 +383,6 @@ Diagnostic findings, the extent of damage, compatible parts availability and req
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 - [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)

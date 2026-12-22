@@ -230,14 +230,13 @@ Czy Laser Tech Service wykonuje przeglądy starszych urządzeń?
 
 Tak. Możliwość obsługi jest oceniana indywidualnie, z uwzględnieniem stanu urządzenia, jego konstrukcji i dostępności części.
 
-Zakres i wycenę usługi [przegląd techniczny lasera kosmetycznego Wrocław](https://lasertechservice.pl/uslugi/cennik/) opisuje nasz cennik. Oferujemy [konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/) oraz [serwis urządzeń IPL](https://lasertechservice.pl/uslugi/serwis-ipl/). Zakres usług obejmuje również [serwis laserów kosmetycznych Wrocław](https://lasertechservice.pl/uslugi/), [regenerację głowic i manipulatorów](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/), [naprawę układów chłodzenia](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/).
+Zakres i wycenę usługi [przegląd techniczny lasera kosmetycznego Wrocław](https://lasertechservice.pl/uslugi/#ceny) opisuje nasz cennik. Oferujemy [konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/) oraz [serwis urządzeń IPL](https://lasertechservice.pl/uslugi/serwis-ipl/). Zakres usług obejmuje również [serwis laserów kosmetycznych Wrocław](https://lasertechservice.pl/uslugi/), [regenerację głowic i manipulatorów](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/), [naprawę układów chłodzenia](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/).
 
 W osobnych artykułach omawiamy [checklistę przeglądu lasera diodowego](https://lasertechservice.pl/blog/przeglad-techniczny-lasera-diodowego-checklista/), [znaczenie planowych przeglądów](https://lasertechservice.pl/blog/planowy-przeglad-lasera-diodowego-dlaczego-to-wazne/), [kontrolę używanego lasera przed zakupem](https://lasertechservice.pl/blog/kontrola-uzywanego-lasera-przed-zakupem/), [konserwację laserów kosmetycznych](https://lasertechservice.pl/blog/konserwacja-laserow-kosmetycznych/).
 
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
 - [Serwis i naprawa urządzeń IPL](https://lasertechservice.pl/uslugi/serwis-ipl/)

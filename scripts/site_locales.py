@@ -5,7 +5,7 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-TYPES = {'home', 'services', 'service-detail', 'pricing', 'blog', 'article',
+TYPES = {'home', 'services', 'service-detail', 'blog', 'article',
          'case-studies', 'case-study', 'contact', 'partners', 'about', 'error-codes', 'brands', 'warranty-policy'}
 
 

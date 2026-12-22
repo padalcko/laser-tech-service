@@ -108,7 +108,7 @@
 
 Ремонт начинается от 1 200 zł. Окончательную цену определяем после диагностики, стоимость деталей согласовываем индивидуально. В действующем прайсе указан ориентир 1 200–1 800 zł за ремонт плюс запчасти; 1 800 zł не является максимальной ценой любой неисправности. Калибровка в прайсе стоит 1 600 zł и не входит автоматически в базовую цену. Доступность, объём и оплату калибровки сканера подтверждаем для конкретной модели. Отдельно заказанная диагностика оплачивается по согласованным условиям.
 
-[Прайс и условия сервиса](https://lasertechservice.pl/ru/uslugi/cennik/)
+[Прайс и условия сервиса](https://lasertechservice.pl/ru/uslugi/#ceny)
 
 ## Подход Laser Tech Service к ремонту CO₂
 
@@ -158,7 +158,7 @@ ADSS FG900B-S · Wrocław, Польша
 
 2200 PLN
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Ожидание запчасти: около 14 днейВ стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Ожидание запчасти: около 14 днейВ стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![CO₂ в Познани — диагностика проводов манипулы](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/manipula-lasera-diagnostyka-multimetrem.webp)
 
@@ -190,7 +190,7 @@ CO₂-лазер · Познань, Польша
 
 1 500 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ## Связанные услуги и материалы
 
@@ -202,7 +202,7 @@ CO₂-лазер · Познань, Польша
 
 - [Ремонт систем охлаждения — каталог услуг](https://lasertechservice.pl/ru/uslugi/)
 
-- [Техническое обслуживание — прайс и условия](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Техническое обслуживание — прайс и условия](https://lasertechservice.pl/ru/uslugi/#ceny)
 
 - [CO₂ не реагирует на педаль: почему нужна диагностика](https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/)
 
@@ -251,7 +251,6 @@ CO₂-лазер · Познань, Польша
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 - [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/)

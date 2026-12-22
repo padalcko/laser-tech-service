@@ -164,7 +164,7 @@ Laser Tech Service выполняет диагностику, ремонт и т
 
 Если аппарат показывает ошибку потока воды, перегревается или работает нестабильно, необходимо установить причину неисправности.
 
-Услуги Laser Tech Service: [ремонт систем охлаждения](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/), [диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/), [сервис косметологических лазеров](https://lasertechservice.pl/ru/uslugi/). Стоимость и условия: [прайс-лист сервиса](https://lasertechservice.pl/ru/uslugi/cennik/).
+Услуги Laser Tech Service: [ремонт систем охлаждения](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/), [диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/), [сервис косметологических лазеров](https://lasertechservice.pl/ru/uslugi/). Стоимость и условия: [прайс-лист сервиса](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ## FAQ
 
@@ -223,7 +223,6 @@ Laser Tech Service выполняет диагностику, ремонт и т
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)

@@ -81,7 +81,7 @@ Dojazd specjalisty i koszty transportu są płatne osobno.
 
 Końcowy koszt prac i części zamiennych uzgadniamy z klientem po diagnostyce. Części, źródła laserowe, wyświetlacze i pełny zakres kalibracji nie są automatycznie wliczone w cenę początkową.
 
-[Cennik i warunki serwisu](https://lasertechservice.pl/uslugi/cennik/)
+[Cennik i warunki serwisu](https://lasertechservice.pl/uslugi/#ceny)
 
 ## Techniczne podejście Laser Tech Service
 
@@ -142,7 +142,6 @@ Diagnostyka jest bezpłatna przy zleceniu naprawy lub obsługi przez specjalist�
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Serwis pogwarancyjny urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/serwis-pogwarancyjny/)
 - [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)

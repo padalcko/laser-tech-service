@@ -42,7 +42,7 @@ Estimated service cost
 
 1 000 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Technician at a hair removal laser panel holding the handpiece](https://lasertechservice.pl/img/realizacje/serwis-lasera-do-depilacji/laser-do-depilacji-panel-i-manipula.webp)
 
@@ -70,7 +70,7 @@ Estimated service cost
 
 1 600 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Laser device with its housing closed at a clinic in Poznań](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/aparat-laserowy-poznan.webp)
 
@@ -98,7 +98,7 @@ Estimated service cost
 
 1 500 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Damaged diode module with traces of liquid and deposits](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
@@ -126,7 +126,7 @@ Estimated service cost
 
 1 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![GME ExSys 308 control panel displaying EPL IS ACTIVE](https://lasertechservice.pl/img/realizacje/gme-exsys-308/gme-exsys-308-panel-sterowania.webp)
 
@@ -154,7 +154,7 @@ Estimated service cost
 
 1 300 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/gme-exsys-308-service-inspection/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Pharaon 1470 with its control panel switched on at Denica clinic](https://lasertechservice.pl/img/realizacje/pharaon-1470/pharaon-1470-panel-sterowania.webp)
 
@@ -182,7 +182,7 @@ Estimated service cost
 
 1 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/pharaon-1470-maintenance-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/pharaon-1470-maintenance-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Electrical diagnostics of a dismantled Beauty Planet 3D Contour handpiece at Laser Tech Service](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/beauty-planet-3d-contour-naprawa-przewodu-wroclaw.webp)
 
@@ -210,7 +210,7 @@ Estimated service cost
 
 1 500 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![A team member beside a 3000 NAIN with its side cover removed](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-3000-nain-laser-tech-service-karta.webp)
 
@@ -238,7 +238,7 @@ Estimated service cost
 
 1 300 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Beauty Planet 3D Contour repair — vacuum and RF in Wrocław](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-wroclaw/beauty-planet-3d-contour-serwis-wroclaw.webp)
 
@@ -266,7 +266,7 @@ Estimated service cost
 
 1 500 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![ESTELASE POWER P-808L laser with its panel switched on after scheduled maintenance](https://lasertechservice.pl/img/realizacje/przeglad-estelase-power-p808l/estelase-power-p808l-wlaczony-panel.webp)
 
@@ -294,7 +294,7 @@ Estimated service cost
 
 1 000 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/estelase-power-p808l-maintenance/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/estelase-power-p808l-maintenance/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Alma Accent repair in Görlitz](https://lasertechservice.pl/img/realizacje/alma-accent-gorlitz/alma-accent-serwis-gorlitz.webp)
 
@@ -322,7 +322,7 @@ Estimated service cost
 
 1 600 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Checking the housing joint on a laser handpiece with a failed seal](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
@@ -350,7 +350,7 @@ Estimated service cost
 
 1 300 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ## We repair equipment rather than replace it unnecessarily
 
@@ -369,7 +369,6 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 
 ## Related repairs

@@ -109,7 +109,7 @@ def discover():
         assert {n.attrs['hreflang']: n.attrs['href'] for n in actual_alternates} == expected_alternates, path
         h1s = [n for n in tags if n.tag == 'h1']; assert len(h1s) == 1, path
         kind = {'case-study': 'case', 'article': 'article', 'services': 'service',
-                'service-detail': 'service', 'pricing': 'service'}.get(group['type'], 'other')
+                'service-detail': 'service'}.get(group['type'], 'other')
         pages.append(dict(path=path, source=source, tree=tree, tags=tags, meta=meta,
                           canonical=url, lang=lang, page_type=group['type'], group_id=group['id'],
                           route_group=group, languages=registry['languages'], title=h1s[0].text(), kind=kind,
@@ -299,15 +299,13 @@ The website is published in Polish and Russian. HTML pages are the canonical sou
         if p['page_type'] == 'brands':
             out += f'- [{p["title"]}]({p["canonical"]}): {p["meta"]["description"]} [Markdown]({p["md"]})\n'
     out+='\n## Services\n\n'
-    out+=item('/uslugi/','Diagnostics, diode replacement, handpieces, cooling, power supplies, electronics and preventive maintenance; Wrocław and Poland.',True)
-    out+=item('/ru/uslugi/','Russian representation of the services page.',True)
+    for p in pages:
+        if p['group_id']=='uslugi':
+            out+=item(p['route_group']['routes'][p['lang']]['url'],p['meta']['description'],True)
     for p in pages:
         if p['kind']=='service' and p['page_type']!='services':
             description = p['meta']['description']
             target = p['md']
-            if p['page_type']=='pricing':
-                target = p['canonical']
-                description = (p['meta']['description'] if p['lang']=='en' else 'Orientacyjne ceny diagnostyki, naprawy i konserwacji. Koszt części może być rozliczany osobno; końcowa wycena po diagnostyce.' if p['lang'] == 'pl' else 'Ориентировочные цены диагностики, ремонта и обслуживания. Запчасти могут рассчитываться отдельно; окончательная стоимость после диагностики.')
             out+=f'- [{p["title"]}]({target}): {description}\n'
     publication_index = [p for p in pages if p['lang'] == 'pl' or (
         p['lang'] == 'ru' and p['route_group'].get('include_publication_metadata'))]
@@ -336,7 +334,7 @@ The website is published in Polish and Russian. HTML pages are the canonical sou
         out = out.replace('published in Polish and Russian.', 'published in ' + ', '.join(dict.fromkeys(p['languages'][p['lang']] for p in pages)) + '.')
         out += '\n## Additional published language pages\n\n'
         for p in extra:
-            if p['page_type'] in ('error-codes', 'brands') or p['kind'] == 'service' and p['page_type'] != 'services':
+            if p['page_type'] in ('error-codes', 'brands') or p['kind'] == 'service':
                 continue  # Already included above.
             out += f'- [{p["title"]}]({p["md"]}): {p["meta"].get("description", "")}\n'
     return out

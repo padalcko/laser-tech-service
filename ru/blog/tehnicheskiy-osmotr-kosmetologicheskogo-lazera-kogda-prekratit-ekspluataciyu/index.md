@@ -216,14 +216,13 @@ Laser Tech Service выполняет технические осмотры, д�
 
 Да. Возможность обслуживания определяется индивидуально с учётом состояния, конструкции аппарата и доступности деталей.
 
-Объём и стоимость услуги [технический осмотр косметологического лазера](https://lasertechservice.pl/ru/uslugi/cennik/) представлены в прайс-листе. Также доступны [техническое обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/) и [обслуживание и ремонт IPL-аппаратов](https://lasertechservice.pl/ru/uslugi/servis-ipl/). Наши услуги также включают [сервис косметологического оборудования](https://lasertechservice.pl/ru/uslugi/), [восстановление манипул](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/), [ремонт систем охлаждения](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/).
+Объём и стоимость услуги [технический осмотр косметологического лазера](https://lasertechservice.pl/ru/uslugi/#ceny) представлены в прайс-листе. Также доступны [техническое обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/) и [обслуживание и ремонт IPL-аппаратов](https://lasertechservice.pl/ru/uslugi/servis-ipl/). Наши услуги также включают [сервис косметологического оборудования](https://lasertechservice.pl/ru/uslugi/), [восстановление манипул](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/), [ремонт систем охлаждения](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/).
 
 В отдельных статьях мы рассматриваем [чек-лист осмотра диодного лазера](https://lasertechservice.pl/ru/blog/chek-list-obsluzhivaniya-diodnogo-lasera/), [значение плановых осмотров](https://lasertechservice.pl/ru/blog/planovoe-obsluzhivanie-diodnogo-lazera-pochemu-eto-vazhno/), [проверку подержанного лазера перед покупкой](https://lasertechservice.pl/ru/blog/proverka-bu-lazera-pered-pokupkoy/), [обслуживание косметологических лазеров](https://lasertechservice.pl/ru/blog/obsluzhivanie-kosmetologicheskih-lazerov/).
 
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Чистка и техническое обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)
 - [Сервис и ремонт оборудования IPL](https://lasertechservice.pl/ru/uslugi/servis-ipl/)

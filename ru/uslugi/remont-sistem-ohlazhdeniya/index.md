@@ -81,7 +81,7 @@
 
 Окончательную стоимость работ и запасных частей согласовываем с клиентом после диагностики. Детали, лазерные источники, дисплеи и полный объём калибровки не включены автоматически в начальную цену.
 
-[Прайс и условия сервиса](https://lasertechservice.pl/ru/uslugi/cennik/)
+[Прайс и условия сервиса](https://lasertechservice.pl/ru/uslugi/#ceny)
 
 ## Технический подход Laser Tech Service
 
@@ -129,7 +129,7 @@ Quattro 3D · Białystok, Польша
 
 от 800 PLN
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Ремонт ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
@@ -161,7 +161,7 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 
 2 600 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Замена вентиляторов охлаждения — Вроцлав](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
@@ -193,7 +193,7 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 
 1 300 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ## Связанные услуги и материалы
 
@@ -242,7 +242,6 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Чистка и техническое обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)
 - [Сервис и ремонт лазеров ND:YAG](https://lasertechservice.pl/ru/uslugi/servis-lazerov-nd-yag/)

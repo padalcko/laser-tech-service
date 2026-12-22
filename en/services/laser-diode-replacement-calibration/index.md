@@ -93,7 +93,7 @@ Charged separately
 
 From EUR 220 for the initial service. Diode replacement labour is listed at EUR 330. A new module, additional components and calibration scope are quoted individually and are not automatically included in the starting price.
 
-[Service price list and terms](https://lasertechservice.pl/en/pricing/)
+[Service price list and terms](https://lasertechservice.pl/en/services/#ceny)
 
 ## Our technical approach to repair
 
@@ -141,7 +141,7 @@ Estimated service cost
 
 1 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Module replacement after liquid ingress — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
@@ -173,7 +173,7 @@ Estimated service cost
 
 1 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ## Related services and reading
 
@@ -185,7 +185,7 @@ Estimated service cost
 
 - [Cooling system repair — service catalogue](https://lasertechservice.pl/en/services/)
 
-- [Inspections and maintenance — prices and terms](https://lasertechservice.pl/en/pricing/)
+- [Inspections and maintenance — prices and terms](https://lasertechservice.pl/en/services/#ceny)
 
 - [Symptoms of a diode fault](https://lasertechservice.pl/en/blog/five-signs-laser-diode-needs-inspection/)
 
@@ -230,7 +230,6 @@ Engineer travel is charged separately. [+48 790 402 597](tel:+48790402597) · [s
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 - [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)

@@ -42,7 +42,7 @@
 
 1 000 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-rsl-masaz-warszawa/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-rsl-masaz-warszawa/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Специалист у панели управления лазера для эпиляции с манипулой в руке](https://lasertechservice.pl/img/realizacje/serwis-lasera-do-depilacji/laser-do-depilacji-panel-i-manipula.webp)
 
@@ -70,7 +70,7 @@
 
 1 600 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Лазерный аппарат с закрытым корпусом в кабинете в Познани](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/aparat-laserowy-poznan.webp)
 
@@ -98,7 +98,7 @@ CO₂-лазер · Познань, Польша
 
 1 500 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Повреждённый диодный модуль со следами жидкости и отложений](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
@@ -126,7 +126,7 @@ CO₂-лазер · Познань, Польша
 
 1 200 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Панель GME ExSys 308 с сообщением EPL IS ACTIVE](https://lasertechservice.pl/img/realizacje/gme-exsys-308/gme-exsys-308-panel-sterowania.webp)
 
@@ -154,7 +154,7 @@ GME ExSys 308 · Вроцлав, Польша
 
 1 300 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-gme-exsys-308/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-gme-exsys-308/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Pharaon 1470 с включённой панелью управления в клинике Denica](https://lasertechservice.pl/img/realizacje/pharaon-1470/pharaon-1470-panel-sterowania.webp)
 
@@ -182,7 +182,7 @@ LSO Medical Pharaon 1470 · Вроцлав, Польша
 
 1 200 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/przeglad-serwis-pharaon-1470-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/przeglad-serwis-pharaon-1470-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Диагностика электрической цепи разобранной манипулы Beauty Planet 3D Contour в Laser Tech Service](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/beauty-planet-3d-contour-naprawa-przewodu-wroclaw.webp)
 
@@ -210,7 +210,7 @@ Beauty Planet 3D Contour · Вроцлав, Польша
 
 1 500 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Участник команды рядом с аппаратом 3000 NAIN со снятой боковой панелью](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-3000-nain-laser-tech-service-karta.webp)
 
@@ -238,7 +238,7 @@ Beauty Planet 3D Contour · Вроцлав, Польша
 
 1 300 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Ремонт Beauty Planet 3D Contour — вакуум и RF во Вроцлаве](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-wroclaw/beauty-planet-3d-contour-serwis-wroclaw.webp)
 
@@ -266,7 +266,7 @@ Beauty Planet 3D Contour · Вроцлав, Польша
 
 1 500 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Лазер ESTELASE POWER P-808L с включённой панелью после планового обслуживания](https://lasertechservice.pl/img/realizacje/przeglad-estelase-power-p808l/estelase-power-p808l-wlaczony-panel.webp)
 
@@ -294,7 +294,7 @@ ESTELASE POWER P-808L · Вроцлав, Польша
 
 1 000 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/przeglad-estelase-power-p808l/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/przeglad-estelase-power-p808l/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Ремонт аппарата Alma Accent в Гёрлице](https://lasertechservice.pl/img/realizacje/alma-accent-gorlitz/alma-accent-serwis-gorlitz.webp)
 
@@ -322,7 +322,7 @@ Alma Accent · Гёрлиц, Германия
 
 1 600 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Проверка соединения корпуса негерметичной манипулы лазера](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
@@ -350,7 +350,7 @@ Alma Accent · Гёрлиц, Германия
 
 1 300 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ## Ремонтируем оборудование, не заменяя его без необходимости
 
@@ -369,7 +369,6 @@ Alma Accent · Гёрлиц, Германия
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 
 ## Связанные работы

@@ -69,7 +69,7 @@ After replacing the faulty Peltier module and completing maintenance, we restore
 
 The article [on Peltier modules and faulty handpiece cooling](https://lasertechservice.pl/en/blog/peltier-module-laser-handpiece-cooling/) explains how a TEC works, the role of the thermal interface and possible causes of similar symptoms. We tailor [diagnostics, aesthetic laser repairs, handpiece repairs and maintenance](https://lasertechservice.pl/en/services/) to the individual device.
 
-Another cooling problem is documented in the [fan replacement case study from Wrocław](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/). Scheduled maintenance is discussed in the article on [cooling system fluid](https://lasertechservice.pl/en/blog/hair-removal-laser-cooling-water-maintenance/). Indicative costs are available in our [aesthetic equipment servicing price list](https://lasertechservice.pl/en/pricing/).
+Another cooling problem is documented in the [fan replacement case study from Wrocław](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/). Scheduled maintenance is discussed in the article on [cooling system fluid](https://lasertechservice.pl/en/blog/hair-removal-laser-cooling-water-maintenance/). Indicative costs are available in our [aesthetic equipment servicing price list](https://lasertechservice.pl/en/services/#ceny).
 
 ## Repair photographs
 
@@ -88,7 +88,6 @@ Select a photograph to view the details.
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
 

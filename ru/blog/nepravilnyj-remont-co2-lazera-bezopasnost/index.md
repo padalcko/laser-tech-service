@@ -118,7 +118,7 @@ CO₂-лазер генерирует инфракрасное излучени�
 
 Это не универсальная цена ремонта всех CO₂-лазеров.
 
-Актуальные цены услуг доступны в [прайс-листе Laser Tech Service](https://lasertechservice.pl/ru/uslugi/cennik/).
+Актуальные цены услуг доступны в [прайс-листе Laser Tech Service](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ## FAQ
 
@@ -148,7 +148,7 @@ CO₂-лазер генерирует инфракрасное излучени�
 
 ### Сколько стоил ремонт ADSS FG900B-S?
 
-[Стоимость выполненного ремонта](https://lasertechservice.pl/ru/uslugi/cennik/) составила 2200 PLN. Цена других ремонтов зависит от характера повреждения и необходимых запасных частей.
+[Стоимость выполненного ремонта](https://lasertechservice.pl/ru/uslugi/#ceny) составила 2200 PLN. Цена других ремонтов зависит от характера повреждения и необходимых запасных частей.
 
 ### Какую гарантию получил клиент?
 
@@ -167,7 +167,6 @@ Laser Tech Service выполняет диагностику, ремонт и к
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Сервис и ремонт лазеров CO₂](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/)
 

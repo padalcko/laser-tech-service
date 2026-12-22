@@ -102,7 +102,7 @@ Płatny osobno
 
 Cena serwisu zaczyna się od 800 zł. Ostateczną kwotę uzgadniamy po diagnostyce. Części zamienne, wymiana lampy, inne komponenty i dodatkowe prace wymagają indywidualnej wyceny; 800 zł nie oznacza dowolnej naprawy z kompletem części. Jeśli zamawiasz wyłącznie diagnostykę, jej warunki i opłatę ustalamy przed realizacją.
 
-[Cennik i warunki serwisu](https://lasertechservice.pl/uslugi/cennik/)
+[Cennik i warunki serwisu](https://lasertechservice.pl/uslugi/#ceny)
 
 ## Dlaczego Laser Tech Service?
 
@@ -128,7 +128,7 @@ Po obsłudze oceniamy działanie naprawionych zespołów i przekazujemy informac
 
 - [Naprawa układów chłodzenia — katalog usług](https://lasertechservice.pl/uslugi/)
 
-- [Przeglądy i obsługa techniczna — cennik i warunki](https://lasertechservice.pl/uslugi/cennik/)
+- [Przeglądy i obsługa techniczna — cennik i warunki](https://lasertechservice.pl/uslugi/#ceny)
 
 - [Ocena używanego sprzętu: różnice między testami lasera i IPL](https://lasertechservice.pl/blog/jak-kupic-uzywany-laser-do-depilacji/)
 
@@ -173,7 +173,6 @@ Dojazd specjalisty płatny osobno. Części i dodatkowe prace wyceniamy indywidu
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 - [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)

@@ -27,7 +27,7 @@
       },
       "related_services": [
         "uslugi:regeneracja-glowic-i-manipulatorow",
-        "uslugi:cennik"
+        "uslugi"
       ],
       "include_publication_metadata": true,
       "case_facts": {
@@ -84,7 +84,7 @@
       },
       "related_services": [
         "uslugi:regeneracja-glowic-i-manipulatorow",
-        "uslugi:cennik"
+        "uslugi"
       ],
       "include_publication_metadata": true
     },
@@ -110,7 +110,7 @@
       "related_services": [
         "uslugi:deep-cooling-cleaning",
         "uslugi:naprawa-ukladow-chlodzenia",
-        "uslugi:cennik"
+        "uslugi"
       ],
       "card_equipment": {
         "pl": "IPL",
@@ -204,7 +204,7 @@
       },
       "related_services": [
         "uslugi:serwis-laserow-co2",
-        "uslugi:cennik"
+        "uslugi"
       ],
       "card_equipment": {
         "pl": "Laser frakcyjny CO₂",
@@ -267,7 +267,7 @@
       },
       "related_services": [
         "uslugi:serwis-laserow-co2",
-        "uslugi:cennik"
+        "uslugi"
       ]
     },
     {
@@ -463,7 +463,7 @@
       },
       "related_services": [
         "uslugi:regeneracja-glowic-i-manipulatorow",
-        "uslugi:cennik"
+        "uslugi"
       ]
     },
     {
@@ -925,7 +925,7 @@
         "uslugi:naprawa-ukladow-chlodzenia",
         "uslugi:naprawa-zasilaczy-i-elektroniki",
         "uslugi:regeneracja-glowic-i-manipulatorow",
-        "uslugi:cennik"
+        "uslugi"
       ]
     },
     {
@@ -956,7 +956,7 @@
         "uslugi:serwis-ipl",
         "uslugi:serwis-laserow-co2",
         "uslugi:konserwacja-urzadzen-kosmetologicznych",
-        "uslugi:cennik"
+        "uslugi"
       ]
     },
     {
@@ -2271,7 +2271,7 @@
       },
       "related_services": [
         "uslugi:regeneracja-glowic-i-manipulatorow",
-        "uslugi:cennik"
+        "uslugi"
       ]
     },
     {
@@ -3771,25 +3771,6 @@
         },
         "en": {
           "url": "/en/services/",
-          "status": "published"
-        }
-      }
-    },
-    {
-      "id": "uslugi:cennik",
-      "type": "pricing",
-      "x_default": "/uslugi/cennik/",
-      "routes": {
-        "pl": {
-          "url": "/uslugi/cennik/",
-          "status": "published"
-        },
-        "ru": {
-          "url": "/ru/uslugi/cennik/",
-          "status": "published"
-        },
-        "en": {
-          "url": "/en/pricing/",
           "status": "published"
         }
       }

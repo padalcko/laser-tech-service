@@ -132,7 +132,7 @@ Laser Tech Service выполняет профессиональную диаг�
 
 Стоимость от 600 zł не означает, что в неё входит любой новый блок питания или все запасные части. Стоимость деталей определяем после диагностики и согласовываем с клиентом. Если заказана только диагностика без ремонта или обслуживания, она оплачивается по действующим условиям соответствующей услуги.
 
-[Условия диагностики](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/) · [Диагностика и выезд в прайс-листе](https://lasertechservice.pl/ru/uslugi/cennik/#ceny)
+[Условия диагностики](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/) · [Диагностика и выезд в прайс-листе](https://lasertechservice.pl/ru/uslugi/#ceny)
 
 ## Примеры выполненных работ
 
@@ -168,7 +168,7 @@ Laser Tech Service выполняет профессиональную диаг�
 
 1 300 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![RSL — ремонт кабеля и замена разъёма](https://lasertechservice.pl/img/realizacje/rsl-warszawa/rsl-naprawa-zlacza-manipuly-warszawa.webp)
 
@@ -200,7 +200,7 @@ Laser Tech Service выполняет профессиональную диаг�
 
 1 000 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-rsl-masaz-warszawa/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-rsl-masaz-warszawa/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ## Связанные услуги и технические материалы
 
@@ -259,7 +259,6 @@ Laser Tech Service выполняет профессиональную диаг�
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 - [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)

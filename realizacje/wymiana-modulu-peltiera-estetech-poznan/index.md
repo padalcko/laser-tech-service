@@ -69,7 +69,7 @@ Po wymianie niesprawnego modułu Peltiera i wykonaniu obsługi technicznej przyw
 
 Artykuł [o module Peltiera i niesprawnym chłodzeniu głowicy](https://lasertechservice.pl/blog/modul-peltiera-chlodzenie-glowicy-lasera/) wyjaśnia działanie TEC, rolę termointerfejsu i możliwe źródła podobnych objawów. Zakres [diagnostyki, naprawy laserów kosmetycznych, napraw manipuł i konserwacji](https://lasertechservice.pl/uslugi/) dobieramy do konkretnego urządzenia.
 
-Inny problem z chłodzeniem przedstawia [realizacja wymiany wentylatorów we Wrocławiu](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/). Zasady planowej obsługi opisuje tekst o [płynie w układzie chłodzenia](https://lasertechservice.pl/blog/wymiana-wody-w-laserze-do-depilacji/). Orientacyjny zakres kosztów znajdziesz w [cenniku serwisu urządzeń kosmetycznych](https://lasertechservice.pl/uslugi/cennik/).
+Inny problem z chłodzeniem przedstawia [realizacja wymiany wentylatorów we Wrocławiu](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/). Zasady planowej obsługi opisuje tekst o [płynie w układzie chłodzenia](https://lasertechservice.pl/blog/wymiana-wody-w-laserze-do-depilacji/). Orientacyjny zakres kosztów znajdziesz w [cenniku serwisu urządzeń kosmetycznych](https://lasertechservice.pl/uslugi/#ceny).
 
 ## Zdjęcia z naprawy
 
@@ -88,7 +88,6 @@ Wybierz zdjęcie, aby zobaczyć szczegóły.
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
 

@@ -118,7 +118,7 @@ W przypadku ADSS FG900B-S koszt zakończonej naprawy wyniósł 2200 zł.
 
 Nie jest to uniwersalna cena naprawy wszystkich laserów CO₂.
 
-Aktualne ceny usług dostępne są w [cenniku Laser Tech Service](https://lasertechservice.pl/uslugi/cennik/).
+Aktualne ceny usług dostępne są w [cenniku Laser Tech Service](https://lasertechservice.pl/uslugi/#ceny).
 
 ## FAQ
 
@@ -148,7 +148,7 @@ Zależy to od usterki i dostępności komponentów. W opisanym przypadku prace z
 
 ### Ile kosztowała naprawa ADSS FG900B-S?
 
-[Koszt wykonanej naprawy](https://lasertechservice.pl/uslugi/cennik/) wyniósł 2200 zł. Cena innych napraw zależy od zakresu uszkodzenia i wymaganych części.
+[Koszt wykonanej naprawy](https://lasertechservice.pl/uslugi/#ceny) wyniósł 2200 zł. Cena innych napraw zależy od zakresu uszkodzenia i wymaganych części.
 
 ### Jaką gwarancję otrzymał klient?
 
@@ -167,7 +167,6 @@ Laser Tech Service wykonuje diagnostykę, naprawy i kalibrację laserów CO₂ w
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Serwis i naprawa laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/)
 

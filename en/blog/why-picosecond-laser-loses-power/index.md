@@ -175,7 +175,7 @@ The service scope depends on the equipment model, reported symptoms and diagnost
 
 If your picosecond laser loses power, produces inconsistent pulses or fails to achieve expected performance, contact Laser Tech Service for a technical assessment.
 
-Learn more about [picosecond laser service and repair](https://lasertechservice.pl/en/services/picosecond-laser-service/). Diagnostic and servicing costs are described in our [service pricing](https://lasertechservice.pl/en/pricing/).
+Learn more about [picosecond laser service and repair](https://lasertechservice.pl/en/services/picosecond-laser-service/). Diagnostic and servicing costs are described in our [service pricing](https://lasertechservice.pl/en/services/#ceny).
 
 ## Frequently asked questions
 
@@ -222,7 +222,6 @@ Manufacturer materials concern specific designs and do not replace the documenta
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
 - [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)

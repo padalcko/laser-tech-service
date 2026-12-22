@@ -128,7 +128,7 @@ We serve customers throughout Poland.
 
 ## More about the causes
 
-See the scope of [diode laser diagnostics and repair](https://lasertechservice.pl/en/services/diode-laser-diagnostics/). Costs and terms: [service pricing](https://lasertechservice.pl/en/pricing/).
+See the scope of [diode laser diagnostics and repair](https://lasertechservice.pl/en/services/diode-laser-diagnostics/). Costs and terms: [service pricing](https://lasertechservice.pl/en/services/#ceny).
 
 The causes of contamination and restricted circulation are explained in our article: [Why does a diode laser lose water flow? Biofilm, contaminated filters and pump failure](https://lasertechservice.pl/en/blog/diode-laser-water-flow-error-biofilm-pump-failure/).
 
@@ -193,7 +193,6 @@ Diagnostics of two separate ESTETECH and ARAGON PLUS diode lasers at the Laser T
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)

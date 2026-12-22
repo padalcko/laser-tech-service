@@ -81,7 +81,7 @@
 
 Стоимость определяется индивидуально по выявленной неисправности, ремонтопригодности и необходимым деталям. Окончательные работы и запасные части согласовываем с клиентом.
 
-[Прайс и условия сервиса](https://lasertechservice.pl/ru/uslugi/cennik/)
+[Прайс и условия сервиса](https://lasertechservice.pl/ru/uslugi/#ceny)
 
 ## Технический подход Laser Tech Service
 
@@ -129,7 +129,7 @@
 
 1 200 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/cennik/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ## Связанные услуги и материалы
 
@@ -176,7 +176,6 @@
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Чистка и техническое обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)
 - [Ремонт сенсорных экранов и панелей управления](https://lasertechservice.pl/ru/uslugi/remont-sensornyh-ekranov/)

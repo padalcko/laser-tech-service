@@ -140,12 +140,11 @@ Warranty: 6 months on repair work and 12 months on replacement parts.
 
 Spare parts and technician travel are charged separately under LTS terms.
 
-[Pricing](https://lasertechservice.pl/en/pricing/#ceny) · [Warranty terms](https://lasertechservice.pl/en/warranty-terms/)
+[Pricing](https://lasertechservice.pl/en/services/#ceny) · [Warranty terms](https://lasertechservice.pl/en/warranty-terms/)
 
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 - [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)

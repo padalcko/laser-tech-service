@@ -81,7 +81,7 @@
 
 Окончательную стоимость работ и запасных частей согласовываем с клиентом после диагностики. Детали, лазерные источники, дисплеи и полный объём калибровки не включены автоматически в начальную цену.
 
-[Прайс и условия сервиса](https://lasertechservice.pl/ru/uslugi/cennik/)
+[Прайс и условия сервиса](https://lasertechservice.pl/ru/uslugi/#ceny)
 
 ## Технический подход Laser Tech Service
 
@@ -150,7 +150,6 @@
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
 - [Послегарантийное обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/poslegarantiynoe-obsluzhivanie/)

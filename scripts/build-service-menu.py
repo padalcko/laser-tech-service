@@ -17,13 +17,14 @@ def main():
     args = parser.parse_args()
     groups = {g['id']: g for g in locales.load()['pages']}
     b2b = groups['uslugi:serwis-dla-sieci-salonow']
-    pricing = next(g for g in groups.values() if g['type'] == 'pricing')
+    titles = {'pl': 'Usługi i ceny', 'ru': 'Услуги и цены', 'en': 'Services & Pricing'}
     brands = groups['brands']
     brand_labels = {
         lang: copy['name'] for lang, copy in json.loads(
             (locales.ROOT / 'content/brands-page.json').read_text()
         )['localizations'].items()
     }
+    brand_labels['en'] = 'Brands We Service'
     targets = {locales.ROOT / r['url'].lstrip('/') / 'index.html': (lang, r['url'])
                for g in groups.values() for lang, r in g['routes'].items()
                if r['status'] == 'published'}
@@ -40,18 +41,19 @@ def main():
         menu = re.search(r'<ul class="nav-submenu" id="servicesSubmenu"[^>]*>.*?</ul>', source, re.S)
         assert menu, f'Missing services submenu: {path}'
         b2b_url, brands_url = (g['routes'][lang]['url'] for g in (b2b, brands))
-        block = menu[0]
-        for url in (b2b_url, brands_url):
-            block = re.sub(r'<li><a href="' + re.escape(url) + r'"[^>]*>.*?</a></li>', '', block)
-        price = re.search(r'<li><a href="' + re.escape(pricing['routes'][lang]['url']) + r'"[^>]*>.*?</a></li>', block)
-        assert price, f'Missing price entry: {path}'
+        block = menu[0].split('>', 1)[0] + '>'
         current = ' aria-current="page"' if route == b2b_url else ''
         entry = f'<li><a href="{b2b_url}"{current}>{escape(B2B_LABELS[lang])}</a></li>'
-        block = block[:price.end()] + entry + block[price.end():]
+        block += entry
         current = ' aria-current="page"' if route == brands_url else ''
         brand_link = f'<a href="{brands_url}"{current}>{escape(brand_labels[lang])}</a>'
-        block = block.removesuffix('</ul>') + f'<li>{brand_link}</li></ul>'
+        block += f'<li>{brand_link}</li></ul>'
         updated = source[:menu.start()] + block + source[menu.end():]
+
+        url = groups['uslugi']['routes'][lang]['url']
+        updated, count = re.subn(r'(<div class="nav-services__row">\s*<a href=")[^"]+("[^>]*>)[^<]*(</a>)',
+                                 lambda m: m[1]+url+m[2]+escape(titles[lang])+m[3], updated)
+        assert count == 1, path
 
         # Restore the approved footer without altering its other markup or styles.
         updated = FOOTER_LINK.sub('', updated)

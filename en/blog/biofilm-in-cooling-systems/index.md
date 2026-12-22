@@ -77,7 +77,6 @@ EUR 358
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Comprehensive Water Cooling System Deep Cleaning](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
 

@@ -140,12 +140,11 @@ Gwarancja: 6 miesięcy na wykonane prace i 12 miesięcy na części zamienne.
 
 Koszt części zamiennych i dojazdu specjalisty jest rozliczany oddzielnie zgodnie z zasadami LTS.
 
-[Cennik](https://lasertechservice.pl/uslugi/cennik/#ceny) · [Warunki gwarancji](https://lasertechservice.pl/warunki-gwarancji/)
+[Cennik](https://lasertechservice.pl/uslugi/#ceny) · [Warunki gwarancji](https://lasertechservice.pl/warunki-gwarancji/)
 
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 - [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)

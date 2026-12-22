@@ -132,7 +132,7 @@ Costs are agreed separately. Free diagnostics with a repair do not mean free tra
 
 The price from EUR 165 does not include any new power supply or all replacement parts. Parts are priced after diagnostics and agreed with the customer. Diagnostics ordered without repair or servicing are charged under the current terms of the relevant service.
 
-[Diagnostic terms](https://lasertechservice.pl/en/services/diode-laser-diagnostics/) · [Diagnostics and travel in the price list](https://lasertechservice.pl/en/pricing/#ceny)
+[Diagnostic terms](https://lasertechservice.pl/en/services/diode-laser-diagnostics/) · [Diagnostics and travel in the price list](https://lasertechservice.pl/en/services/#ceny)
 
 ## Examples of completed work
 
@@ -168,7 +168,7 @@ Estimated service cost
 
 1 300 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![RSL — cable repair and connector replacement](https://lasertechservice.pl/img/realizacje/rsl-warszawa/rsl-naprawa-zlacza-manipuly-warszawa.webp)
 
@@ -200,7 +200,7 @@ Estimated service cost
 
 1 000 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ## Related services and technical information
 
@@ -259,7 +259,6 @@ Engineer travel and transport costs are charged separately, including when you c
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 - [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)

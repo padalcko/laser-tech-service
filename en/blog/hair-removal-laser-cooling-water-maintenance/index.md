@@ -92,9 +92,9 @@ If the problem concerns the handpiece contact surface, also read [how a Peltier 
 
 ## Service offerings
 
-- [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
 
 ## Related repairs
 

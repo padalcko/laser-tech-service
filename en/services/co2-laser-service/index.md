@@ -108,7 +108,7 @@ A separate price list item; feasibility and scope are confirmed for the model.
 
 Repair starts at EUR 330. The final price is agreed after diagnostics, with parts quoted individually. The current price list gives an indicative EUR 330–495 for repair plus parts; EUR 495 is not a maximum for every repair. Calibration is listed at EUR 440 and is not automatically included in the base price. Scanner calibration availability, scope and charges are confirmed for the model. Diagnostics ordered on their own are charged on agreed terms.
 
-[Service price list and terms](https://lasertechservice.pl/en/pricing/)
+[Service price list and terms](https://lasertechservice.pl/en/services/#ceny)
 
 ## Laser Tech Service's approach to CO₂
 
@@ -158,7 +158,7 @@ Service cost
 
 2,200 PLN
 
-[View case study](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)Parts delivery: approximately 14 daysThe price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)Parts delivery: approximately 14 daysThe price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![CO₂ in Poznań — handpiece cable diagnostics](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/manipula-lasera-diagnostyka-multimetrem.webp)
 
@@ -190,7 +190,7 @@ Estimated service cost
 
 1 500 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ## Related services and reading
 
@@ -202,7 +202,7 @@ Estimated service cost
 
 - [Cooling system repair — service catalogue](https://lasertechservice.pl/en/services/)
 
-- [Inspections and maintenance — prices and terms](https://lasertechservice.pl/en/pricing/)
+- [Inspections and maintenance — prices and terms](https://lasertechservice.pl/en/services/#ceny)
 
 - [CO₂ laser not responding to the pedal: why diagnostics are needed](https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/)
 
@@ -251,7 +251,6 @@ Travel is charged separately. Calibration is listed at EUR 440 and is not automa
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 - [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)

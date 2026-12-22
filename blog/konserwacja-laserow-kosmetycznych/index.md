@@ -224,7 +224,7 @@ Koszt usługi zależy od rodzaju urządzenia, zakresu prac, stanu technicznego o
 | Lasery CO₂ i pikosekundowe: Naprawa | 1 200–1 800 zł + koszt części | Przedział jest orientacyjny. Górna granica nie stanowi maksymalnej ceny każdej naprawy; ostateczna wycena zależy od diagnozy i zakresu prac. |
 | Dojazd do klienta | 1,40 zł/km | Stawka orientacyjna. Ostateczny koszt przejazdu i liczbę rozliczanych kilometrów uzgadniamy z klientem przed wizytą. |
 
-[Aktualny cennik](https://lasertechservice.pl/uslugi/cennik/)
+[Aktualny cennik](https://lasertechservice.pl/uslugi/#ceny)
 
 Ostateczna wycena naprawy jest ustalana na podstawie diagnostyki urządzenia. Aktualne ceny poszczególnych usług można sprawdzić w naszym cenniku.
 
@@ -242,7 +242,7 @@ Potencjalny dzienny przychód = Liczba zabiegów dziennie × Średnia cena zabie
 
 8 × 250 PLN = 2000 PLN; 2000 PLN × 3 = 6000 PLN; 6000 ÷ 800 = 7.5.
 
-[Źródło porównania w PLN: polski cennik, obsługa w naszym serwisie od 800 PLN.](https://lasertechservice.pl/uslugi/cennik/)
+[Źródło porównania w PLN: polski cennik, obsługa w naszym serwisie od 800 PLN.](https://lasertechservice.pl/uslugi/#ceny)
 
 Wynik przedstawia potencjalny niezrealizowany przychód, a nie utracony zysk netto. Część wizyt może zostać przełożona. Kalkulacja ma charakter orientacyjny.
 
@@ -323,7 +323,6 @@ Wrocław, 2026
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)

@@ -188,7 +188,7 @@ Maintenance pricesServicePriceServicing at our workshopEUR 220–358On-site serv
 
 The final cost depends on the equipment type, technical condition, required work and service location.
 
-[View our current service price list.](https://lasertechservice.pl/en/pricing/)
+[View our current service price list.](https://lasertechservice.pl/en/services/#ceny)
 
 ## Frequently asked questions
 
@@ -227,7 +227,6 @@ Laser Tech Service provides professional inspections, diagnostics, maintenance a
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 - [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)

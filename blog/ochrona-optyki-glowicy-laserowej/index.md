@@ -212,7 +212,7 @@ Kontrola i czyszczenie dostępnych elementów optycznych są częścią codzienn
 
 [Naprawa uszkodzonej głowicy](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/) może natomiast wymagać wymiany elementów optycznych, uszczelnień, demontażu układu chłodzenia oraz ponownej kontroli parametrów.
 
-Zakres i [koszt naprawy](https://lasertechservice.pl/uslugi/cennik/) zależą od modelu urządzenia oraz rodzaju uszkodzenia.
+Zakres i [koszt naprawy](https://lasertechservice.pl/uslugi/#ceny) zależą od modelu urządzenia oraz rodzaju uszkodzenia.
 
 Z perspektywy właściciela salonu [regularna konserwacja](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/) pomaga ograniczać ryzyko nieplanowanych przestojów i wydatków.
 
@@ -287,7 +287,6 @@ W serwisie dysponującym odpowiednimi przyrządami pomiarowymi i kompetencjami d
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
 - [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)

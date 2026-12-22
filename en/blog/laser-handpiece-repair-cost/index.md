@@ -38,7 +38,7 @@ For other services, the inclusion of components is confirmed as part of the indi
 
 Travel and equipment transportation are charged separately. The final price is agreed after diagnostics.
 
-Current prices are available in the [Laser Tech Service price list](https://lasertechservice.pl/en/pricing/).
+Current prices are available in the [Laser Tech Service price list](https://lasertechservice.pl/en/services/#ceny).
 
 ## Why Does a Faulty Handpiece Not Always Need Replacing?
 
@@ -311,7 +311,6 @@ Laser Tech Service Service centre: ul. Rybacka 7, Wrocław, Poland Telephone: +4
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 - [Nd:YAG laser servicing and repair](https://lasertechservice.pl/en/services/nd-yag-laser-service/)

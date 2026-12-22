@@ -93,7 +93,7 @@ Płatny osobno
 
 Od 800 zł za początkową usługę serwisową. Praca przy wymianie diody według cennika: 1 200 zł. Nowy moduł, dodatkowe komponenty i zakres kalibracji wyceniamy indywidualnie; nie są automatycznie wliczone w cenę początkową.
 
-[Cennik i warunki serwisu](https://lasertechservice.pl/uslugi/cennik/)
+[Cennik i warunki serwisu](https://lasertechservice.pl/uslugi/#ceny)
 
 ## Techniczne podejście do naprawy
 
@@ -141,7 +141,7 @@ Szacowany koszt prac
 
 1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Wymiana modułu po zalaniu — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
@@ -173,7 +173,7 @@ Szacowany koszt prac
 
 1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
 
 ## Powiązane usługi i materiały
 
@@ -185,7 +185,7 @@ Szacowany koszt prac
 
 - [Naprawa układów chłodzenia — katalog usług](https://lasertechservice.pl/uslugi/)
 
-- [Przeglądy i obsługa techniczna — cennik i warunki](https://lasertechservice.pl/uslugi/cennik/)
+- [Przeglądy i obsługa techniczna — cennik i warunki](https://lasertechservice.pl/uslugi/#ceny)
 
 - [Objawy usterki diody](https://lasertechservice.pl/blog/5-oznak-wymiany-diody-w-laserze/)
 
@@ -230,7 +230,6 @@ Dojazd specjalisty płatny osobno. [+48 790 402 597](tel:+48790402597) · [servi
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 - [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)

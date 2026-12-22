@@ -108,7 +108,7 @@ Oddzielna pozycja cennika; możliwość i zakres potwierdzamy dla modelu.
 
 Naprawa zaczyna się od 1 200 zł. Ostateczną cenę ustalamy po diagnostyce, a koszt części uzgadniamy indywidualnie. Aktualny cennik podaje orientacyjnie 1 200–1 800 zł za naprawę plus części; 1 800 zł nie jest maksymalną ceną każdej naprawy. Kalibracja w cenniku kosztuje 1 600 zł i nie jest automatycznie częścią ceny bazowej. Dostępność, zakres i rozliczenie kalibracji skanera potwierdzamy dla modelu. Samodzielnie zamawiana diagnostyka jest płatna według uzgodnionych warunków.
 
-[Cennik i warunki serwisu](https://lasertechservice.pl/uslugi/cennik/)
+[Cennik i warunki serwisu](https://lasertechservice.pl/uslugi/#ceny)
 
 ## Podejście Laser Tech Service do CO₂
 
@@ -158,7 +158,7 @@ Koszt prac
 
 2200 zł
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Oczekiwanie na część: około 14 dniCena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Oczekiwanie na część: około 14 dniCena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
 
 ![CO₂ w Poznaniu — diagnostyka przewodów manipuły](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/manipula-lasera-diagnostyka-multimetrem.webp)
 
@@ -190,7 +190,7 @@ Szacowany koszt prac
 
 1 500 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/cennik/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
 
 ## Powiązane usługi i materiały
 
@@ -202,7 +202,7 @@ Szacowany koszt prac
 
 - [Naprawa układów chłodzenia — katalog usług](https://lasertechservice.pl/uslugi/)
 
-- [Przeglądy i obsługa techniczna — cennik i warunki](https://lasertechservice.pl/uslugi/cennik/)
+- [Przeglądy i obsługa techniczna — cennik i warunki](https://lasertechservice.pl/uslugi/#ceny)
 
 - [CO₂ nie reaguje na pedał: dlaczego potrzebna jest diagnostyka](https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/)
 
@@ -251,7 +251,6 @@ Dojazd płatny osobno. Kalibracja według cennika: 1 600 zł — nie jest automa
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 - [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)

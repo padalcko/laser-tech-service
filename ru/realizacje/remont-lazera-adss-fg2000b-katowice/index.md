@@ -138,12 +138,11 @@ Laser Tech Service выполняет выездную диагностику и
 
 Запасные части и выезд специалиста оплачиваются отдельно согласно правилам LTS.
 
-[Прайс-лист](https://lasertechservice.pl/ru/uslugi/cennik/#ceny) · [Гарантийные условия](https://lasertechservice.pl/ru/warunki-gwarancji/)
+[Прайс-лист](https://lasertechservice.pl/ru/uslugi/#ceny) · [Гарантийные условия](https://lasertechservice.pl/ru/warunki-gwarancji/)
 
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 - [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)

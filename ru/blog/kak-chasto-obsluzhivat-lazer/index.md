@@ -188,7 +188,7 @@ Laser Tech Service выполняет профессиональную диаг�
 
 Окончательная стоимость зависит от типа оборудования, его технического состояния и объёма необходимых работ. Для получения подробной оценки свяжитесь с Laser Tech Service.
 
-[Посмотрите актуальный прайс сервисных услуг.](https://lasertechservice.pl/ru/uslugi/cennik/)
+[Посмотрите актуальный прайс сервисных услуг.](https://lasertechservice.pl/ru/uslugi/#ceny)
 
 ## Часто задаваемые вопросы
 
@@ -227,7 +227,6 @@ Laser Tech Service выполняет профессиональную диаг�
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 - [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)

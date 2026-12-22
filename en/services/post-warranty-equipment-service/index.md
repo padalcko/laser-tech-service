@@ -81,7 +81,7 @@ Engineer travel and transport costs are charged separately.
 
 Cost is assessed individually according to the fault, repairability and required parts. Final work and replacement parts are agreed with the customer.
 
-[Service price list and terms](https://lasertechservice.pl/en/pricing/)
+[Service price list and terms](https://lasertechservice.pl/en/services/#ceny)
 
 ## Laser Tech Service's technical approach
 
@@ -129,7 +129,7 @@ Estimated service cost
 
 1 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ## Related services and reading
 
@@ -176,7 +176,6 @@ Diagnostics are free when you commission repair or maintenance from Laser Tech S
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Aesthetic equipment cleaning and maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
 - [Touchscreen and control panel repair](https://lasertechservice.pl/en/services/touchscreen-control-panel-repair/)

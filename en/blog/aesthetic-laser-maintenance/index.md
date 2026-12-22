@@ -224,7 +224,7 @@ Service costs depend on the equipment type, required work, technical condition a
 | CO₂ lasers and picosecond lasers: Repair | EUR 330–495 + parts costs | This range is indicative. The upper figure is not a maximum price for every repair; the final quotation depends on diagnostics and the scope of work. |
 | Travel to your premises | EUR 1/km | Indicative rate. We agree the final travel cost and billable distance with you before the visit. |
 
-[Current price list](https://lasertechservice.pl/en/pricing/)
+[Current price list](https://lasertechservice.pl/en/services/#ceny)
 
 The final repair quotation is determined following equipment diagnostics. Current service prices are available in our price list.
 
@@ -242,7 +242,7 @@ Potential daily revenue = Treatments per day × Average treatment price (PLN). P
 
 8 × 250 PLN = 2000 PLN; 2000 PLN × 3 = 6000 PLN; 6000 ÷ 800 = 7.5.
 
-[PLN comparison source: the Polish price list, workshop servicing from PLN 800. The English service table uses EUR; no currency conversion is applied.](https://lasertechservice.pl/uslugi/cennik/)
+[PLN comparison source: the Polish price list, workshop servicing from PLN 800. The English service table uses EUR; no currency conversion is applied.](https://lasertechservice.pl/uslugi/#ceny)
 
 The result represents potential unrealised revenue, not lost net profit. Some appointments may be rescheduled. This calculation is indicative.
 
@@ -323,7 +323,6 @@ Wrocław, 2026
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Aesthetic equipment cleaning and maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)

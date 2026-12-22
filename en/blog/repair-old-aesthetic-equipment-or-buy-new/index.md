@@ -121,7 +121,7 @@ The customer decides whether to continue using their existing equipment or inves
 
 - [Contact](https://lasertechservice.pl/en/contact/)
 
-- [Service prices](https://lasertechservice.pl/en/pricing/)
+- [Service prices](https://lasertechservice.pl/en/services/#ceny)
 
 ## FAQ
 
@@ -148,7 +148,6 @@ At the Laser Tech Service headquarters in Wrocław, Poland.
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [IPL equipment servicing and repair](https://lasertechservice.pl/en/services/ipl-equipment-service/)
 - [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)

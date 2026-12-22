@@ -69,7 +69,7 @@ ESTETECH
 
 В статье [о модуле Пельтье и неисправностях охлаждения манипулы](https://lasertechservice.pl/ru/blog/modul-pelte-ohlazhdenie-manipuly-lazera/) объясняются работа TEC, значение термоинтерфейса и возможные причины похожих симптомов. Объём [диагностики, ремонта косметологических лазеров, манипул и технического обслуживания](https://lasertechservice.pl/ru/uslugi/) определяется для конкретного устройства.
 
-Другой случай неисправности охлаждения описан в [ремонте вентиляторов во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/). Правила планового ухода разобраны в статье о [жидкости в системе охлаждения](https://lasertechservice.pl/ru/blog/zamena-vody-v-lazere-dlya-epilyacii/). Ориентир по стоимости работ представлен в [прайс-листе сервиса](https://lasertechservice.pl/ru/uslugi/cennik/).
+Другой случай неисправности охлаждения описан в [ремонте вентиляторов во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/). Правила планового ухода разобраны в статье о [жидкости в системе охлаждения](https://lasertechservice.pl/ru/blog/zamena-vody-v-lazere-dlya-epilyacii/). Ориентир по стоимости работ представлен в [прайс-листе сервиса](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ## Фотографии ремонта
 
@@ -88,7 +88,6 @@ ESTETECH
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
 

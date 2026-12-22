@@ -110,7 +110,7 @@ Więcej informacji o kosztach przestoju urządzenia i opłacalności serwisu z d
 
 - [Diagnostyka laserów](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 
-- [Cennik](https://lasertechservice.pl/uslugi/cennik/)
+- [Cennik](https://lasertechservice.pl/uslugi/#ceny)
 
 - [Kontakt](https://lasertechservice.pl/kontakt/)
 
@@ -127,7 +127,6 @@ Więcej informacji o kosztach przestoju urządzenia i opłacalności serwisu z d
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)

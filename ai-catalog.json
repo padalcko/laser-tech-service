@@ -14929,7 +14929,6 @@
       "https://lasertechservice.pl/en/contact/": "https://lasertechservice.pl/en/contact/index.md",
       "https://lasertechservice.pl/en/error-codes/": "https://lasertechservice.pl/en/error-codes/index.md",
       "https://lasertechservice.pl/en/partners/": "https://lasertechservice.pl/en/partners/index.md",
-      "https://lasertechservice.pl/en/pricing/": "https://lasertechservice.pl/en/pricing/index.md",
       "https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/": "https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/index.md",
       "https://lasertechservice.pl/en/services/": "https://lasertechservice.pl/en/services/index.md",
       "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/": "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/index.md",
@@ -15146,7 +15145,6 @@
       "https://lasertechservice.pl/ru/realizacje/zamena-sgorevshego-lazernogo-dioda/": "https://lasertechservice.pl/ru/realizacje/zamena-sgorevshego-lazernogo-dioda/index.md",
       "https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/": "https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/index.md",
       "https://lasertechservice.pl/ru/uslugi/": "https://lasertechservice.pl/ru/uslugi/index.md",
-      "https://lasertechservice.pl/ru/uslugi/cennik/": "https://lasertechservice.pl/ru/uslugi/cennik/index.md",
       "https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/": "https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/index.md",
       "https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/": "https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/index.md",
       "https://lasertechservice.pl/ru/uslugi/poslegarantiynoe-obsluzhivanie/": "https://lasertechservice.pl/ru/uslugi/poslegarantiynoe-obsluzhivanie/index.md",
@@ -15166,7 +15164,6 @@
       "https://lasertechservice.pl/ru/uslugi/zamena-i-kalibrovka-lazernyh-diodov/": "https://lasertechservice.pl/ru/uslugi/zamena-i-kalibrovka-lazernyh-diodov/index.md",
       "https://lasertechservice.pl/ru/warunki-gwarancji/": "https://lasertechservice.pl/ru/warunki-gwarancji/index.md",
       "https://lasertechservice.pl/uslugi/": "https://lasertechservice.pl/uslugi/index.md",
-      "https://lasertechservice.pl/uslugi/cennik/": "https://lasertechservice.pl/uslugi/cennik/index.md",
       "https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/": "https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/index.md",
       "https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/": "https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/index.md",
       "https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/": "https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/index.md",
@@ -15185,7 +15182,633 @@
       "https://lasertechservice.pl/uslugi/serwis-urzadzen-do-krioterapii/": "https://lasertechservice.pl/uslugi/serwis-urzadzen-do-krioterapii/index.md",
       "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/": "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/index.md",
       "https://lasertechservice.pl/warunki-gwarancji/": "https://lasertechservice.pl/warunki-gwarancji/index.md"
+    },
+    "pricing": {
+      "en": {
+        "url": "https://lasertechservice.pl/en/services/",
+        "currency": "EUR",
+        "items": [
+          {
+            "service": "Diode laser diagnostics",
+            "price": "from EUR 165",
+            "urls": [
+              "https://lasertechservice.pl/en/services/diode-laser-diagnostics/"
+            ]
+          },
+          {
+            "service": "On-site equipment diagnostics",
+            "price": "EUR 165 + travel costs",
+            "urls": [
+              "https://lasertechservice.pl/en/services/diode-laser-diagnostics/"
+            ]
+          },
+          {
+            "service": "Travel to your premises",
+            "price": "EUR 1/km",
+            "urls": []
+          },
+          {
+            "service": "Nd:YAG / IPL / BBL Handpiece / treatment head replacement",
+            "price": "EUR 880",
+            "urls": [
+              "https://lasertechservice.pl/en/services/laser-handpiece-repair/"
+            ]
+          },
+          {
+            "service": "Nd:YAG / IPL / BBL Handpiece refurbishment",
+            "price": "EUR 605",
+            "urls": [
+              "https://lasertechservice.pl/en/services/laser-handpiece-repair/"
+            ]
+          },
+          {
+            "service": "Diode lasers for hair removal Laser diode replacement labour",
+            "price": "EUR 330",
+            "urls": [
+              "https://lasertechservice.pl/en/services/laser-diode-replacement-calibration/"
+            ]
+          },
+          {
+            "service": "Diode lasers for hair removal New laser diode",
+            "price": "Price on request",
+            "urls": [
+              "https://lasertechservice.pl/en/services/laser-diode-replacement-calibration/"
+            ]
+          },
+          {
+            "service": "Vacuum massage equipment Cleaning, maintenance and repair",
+            "price": "EUR 413",
+            "urls": []
+          },
+          {
+            "service": "Roller massage equipment Equipment repair",
+            "price": "EUR 193–275",
+            "urls": []
+          },
+          {
+            "service": "Roller massage equipment Handpiece roller replacement",
+            "price": "EUR 83",
+            "urls": []
+          },
+          {
+            "service": "CO₂ lasers and picosecond lasers Calibration",
+            "price": "EUR 440",
+            "urls": [
+              "https://lasertechservice.pl/en/services/co2-laser-service/",
+              "https://lasertechservice.pl/en/services/picosecond-laser-service/"
+            ]
+          },
+          {
+            "service": "CO₂ lasers and picosecond lasers Repair",
+            "price": "EUR 330–495 + parts costs",
+            "urls": [
+              "https://lasertechservice.pl/en/services/co2-laser-service/",
+              "https://lasertechservice.pl/en/services/picosecond-laser-service/"
+            ]
+          },
+          {
+            "service": "Equipment inspection and maintenance Servicing at our workshop",
+            "price": "EUR 220–358",
+            "urls": [
+              "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/"
+            ]
+          },
+          {
+            "service": "Equipment inspection and maintenance On-site servicing",
+            "price": "EUR 330–440 + travel costs",
+            "urls": [
+              "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/"
+            ]
+          },
+          {
+            "service": "Comprehensive water cooling system deep cleaning",
+            "price": "EUR 358",
+            "urls": [
+              "https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/"
+            ]
+          },
+          {
+            "service": "Laser diode replacement and calibration",
+            "price": "from EUR 220",
+            "urls": [
+              "https://lasertechservice.pl/en/services/laser-diode-replacement-calibration/"
+            ]
+          },
+          {
+            "service": "Handpiece and applicator refurbishment",
+            "price": "from EUR 220",
+            "urls": [
+              "https://lasertechservice.pl/en/services/laser-handpiece-repair/"
+            ]
+          },
+          {
+            "service": "Cooling system repair",
+            "price": "from EUR 275",
+            "urls": [
+              "https://lasertechservice.pl/en/services/laser-cooling-system-repair/"
+            ]
+          },
+          {
+            "service": "Power supply and electronics repair",
+            "price": "from EUR 165",
+            "urls": [
+              "https://lasertechservice.pl/en/services/power-supply-electronics-repair/"
+            ]
+          },
+          {
+            "service": "Touchscreen and control panel repair",
+            "price": "from EUR 165",
+            "urls": [
+              "https://lasertechservice.pl/en/services/touchscreen-control-panel-repair/"
+            ]
+          },
+          {
+            "service": "IPL equipment servicing",
+            "price": "from EUR 220",
+            "urls": [
+              "https://lasertechservice.pl/en/services/ipl-equipment-service/"
+            ]
+          },
+          {
+            "service": "Nd:YAG laser servicing",
+            "price": "from EUR 220",
+            "urls": [
+              "https://lasertechservice.pl/en/services/nd-yag-laser-service/"
+            ]
+          },
+          {
+            "service": "CO₂ laser servicing",
+            "price": "from EUR 330",
+            "urls": [
+              "https://lasertechservice.pl/en/services/co2-laser-service/"
+            ]
+          },
+          {
+            "service": "Picosecond laser servicing",
+            "price": "from EUR 330",
+            "urls": [
+              "https://lasertechservice.pl/en/services/picosecond-laser-service/"
+            ]
+          },
+          {
+            "service": "RF equipment repair",
+            "price": "from EUR 165",
+            "urls": [
+              "https://lasertechservice.pl/en/services/rf-equipment-repair/"
+            ]
+          },
+          {
+            "service": "LPG equipment repair",
+            "price": "from EUR 220",
+            "urls": [
+              "https://lasertechservice.pl/en/services/lpg-endermology-equipment-repair/"
+            ]
+          },
+          {
+            "service": "Cryotherapy equipment servicing",
+            "price": "from EUR 330",
+            "urls": [
+              "https://lasertechservice.pl/en/services/cryotherapy-cryolipolysis-equipment-service/"
+            ]
+          },
+          {
+            "service": "Aesthetic equipment cleaning and maintenance",
+            "price": "from EUR 330",
+            "urls": [
+              "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/"
+            ]
+          },
+          {
+            "service": "Output checks and optimisation",
+            "price": "Price on request",
+            "urls": []
+          },
+          {
+            "service": "Post-warranty servicing",
+            "price": "Quoted individually after diagnostics",
+            "urls": [
+              "https://lasertechservice.pl/en/services/post-warranty-equipment-service/"
+            ]
+          }
+        ]
+      },
+      "ru": {
+        "url": "https://lasertechservice.pl/ru/uslugi/",
+        "currency": "PLN",
+        "items": [
+          {
+            "service": "Диагностика диодных лазеров",
+            "price": "от 600 zł",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/"
+            ]
+          },
+          {
+            "service": "Диагностика оборудования у клиента",
+            "price": "600 zł + стоимость выезда",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/"
+            ]
+          },
+          {
+            "service": "Выезд к клиенту",
+            "price": "1,40 zł/км",
+            "urls": []
+          },
+          {
+            "service": "Nd:YAG / IPL / BBL Замена манипулы / головки",
+            "price": "3 200 zł",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/"
+            ]
+          },
+          {
+            "service": "Nd:YAG / IPL / BBL Восстановление манипулы",
+            "price": "2 200 zł",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/"
+            ]
+          },
+          {
+            "service": "Диодные лазеры для эпиляции Работа по замене лазерного диода",
+            "price": "1 200 zł",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/zamena-i-kalibrovka-lazernyh-diodov/"
+            ]
+          },
+          {
+            "service": "Диодные лазеры для эпиляции Новый лазерный диод",
+            "price": "Индивидуальный расчёт",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/zamena-i-kalibrovka-lazernyh-diodov/"
+            ]
+          },
+          {
+            "service": "Аппараты вакуумного массажа Чистка, обслуживание и ремонт",
+            "price": "1 500 zł",
+            "urls": []
+          },
+          {
+            "service": "Аппараты роликового массажа Ремонт аппарата",
+            "price": "700–1 000 zł",
+            "urls": []
+          },
+          {
+            "service": "Аппараты роликового массажа Замена роликов в манипуле",
+            "price": "300 zł",
+            "urls": []
+          },
+          {
+            "service": "Лазеры CO₂ и пикосекундные лазеры Калибровка",
+            "price": "1 600 zł",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/",
+              "https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/"
+            ]
+          },
+          {
+            "service": "Лазеры CO₂ и пикосекундные лазеры Ремонт",
+            "price": "1 200–1 800 zł + стоимость запчастей",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/",
+              "https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/"
+            ]
+          },
+          {
+            "service": "Техническое обслуживание и профилактика оборудования Обслуживание в нашем сервисе",
+            "price": "800–1 300 zł",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/"
+            ]
+          },
+          {
+            "service": "Техническое обслуживание и профилактика оборудования Обслуживание у клиента",
+            "price": "1 200–1 600 zł + стоимость выезда",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/"
+            ]
+          },
+          {
+            "service": "Комплексная глубокая очистка системы водяного охлаждения",
+            "price": "1 300 zł",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/"
+            ]
+          },
+          {
+            "service": "Замена и калибровка лазерных диодов",
+            "price": "от 800 zł",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/zamena-i-kalibrovka-lazernyh-diodov/"
+            ]
+          },
+          {
+            "service": "Восстановление головок и манипул",
+            "price": "от 800 zł",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/"
+            ]
+          },
+          {
+            "service": "Ремонт систем охлаждения",
+            "price": "от 1 000 zł",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/"
+            ]
+          },
+          {
+            "service": "Ремонт блоков питания и электроники",
+            "price": "от 600 zł",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/"
+            ]
+          },
+          {
+            "service": "Ремонт сенсорных экранов и панелей управления",
+            "price": "от 600 zł",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/remont-sensornyh-ekranov/"
+            ]
+          },
+          {
+            "service": "Сервис оборудования IPL",
+            "price": "от 800 zł",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/servis-ipl/"
+            ]
+          },
+          {
+            "service": "Сервис лазеров ND:YAG",
+            "price": "от 800 zł",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/servis-lazerov-nd-yag/"
+            ]
+          },
+          {
+            "service": "Сервис лазеров CO2",
+            "price": "от 1 200 zł",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/"
+            ]
+          },
+          {
+            "service": "Сервис пикосекундных лазеров",
+            "price": "от 1 200 zł",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/"
+            ]
+          },
+          {
+            "service": "Ремонт оборудования RF",
+            "price": "от 600 zł",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/remont-oborudovaniya-rf/"
+            ]
+          },
+          {
+            "service": "Ремонт оборудования LPG",
+            "price": "от 800 zł",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/remont-oborudovaniya-lpg/"
+            ]
+          },
+          {
+            "service": "Сервис оборудования для криотерапии",
+            "price": "от 1 200 zł",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/servis-oborudovaniya-dlya-krioterapii/"
+            ]
+          },
+          {
+            "service": "Чистка и техническое обслуживание косметологического оборудования",
+            "price": "от 1 200 zł",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/"
+            ]
+          },
+          {
+            "service": "Контроль и оптимизация мощности",
+            "price": "Индивидуальный расчёт",
+            "urls": []
+          },
+          {
+            "service": "Послегарантийное обслуживание",
+            "price": "Индивидуальная оценка после диагностики",
+            "urls": [
+              "https://lasertechservice.pl/ru/uslugi/poslegarantiynoe-obsluzhivanie/"
+            ]
+          }
+        ]
+      },
+      "pl": {
+        "url": "https://lasertechservice.pl/uslugi/",
+        "currency": "PLN",
+        "items": [
+          {
+            "service": "Diagnostyka laserów diodowych",
+            "price": "od 600 zł",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/"
+            ]
+          },
+          {
+            "service": "Diagnostyka urządzenia u klienta",
+            "price": "600 zł + koszt dojazdu",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/"
+            ]
+          },
+          {
+            "service": "Dojazd do klienta",
+            "price": "1,40 zł/km",
+            "urls": []
+          },
+          {
+            "service": "Nd:YAG / IPL / BBL Wymiana manipuły / głowicy",
+            "price": "3 200 zł",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/"
+            ]
+          },
+          {
+            "service": "Nd:YAG / IPL / BBL Regeneracja manipuły",
+            "price": "2 200 zł",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/"
+            ]
+          },
+          {
+            "service": "Lasery diodowe do depilacji Robocizna przy wymianie diody laserowej",
+            "price": "1 200 zł",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/"
+            ]
+          },
+          {
+            "service": "Lasery diodowe do depilacji Nowa dioda laserowa",
+            "price": "Wycena indywidualna",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/"
+            ]
+          },
+          {
+            "service": "Urządzenia do masażu próżniowego Czyszczenie, konserwacja i naprawa",
+            "price": "1 500 zł",
+            "urls": []
+          },
+          {
+            "service": "Urządzenia do masażu rolkowego Naprawa urządzenia",
+            "price": "700–1 000 zł",
+            "urls": []
+          },
+          {
+            "service": "Urządzenia do masażu rolkowego Wymiana rolek w manipule",
+            "price": "300 zł",
+            "urls": []
+          },
+          {
+            "service": "Lasery CO₂ i pikosekundowe Kalibracja",
+            "price": "1 600 zł",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/serwis-laserow-co2/",
+              "https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/"
+            ]
+          },
+          {
+            "service": "Lasery CO₂ i pikosekundowe Naprawa",
+            "price": "1 200–1 800 zł + koszt części",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/serwis-laserow-co2/",
+              "https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/"
+            ]
+          },
+          {
+            "service": "Przegląd techniczny i konserwacja urządzeń Obsługa w naszym serwisie",
+            "price": "800–1 300 zł",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/"
+            ]
+          },
+          {
+            "service": "Przegląd techniczny i konserwacja urządzeń Obsługa u klienta",
+            "price": "1 200–1 600 zł + koszt dojazdu",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/"
+            ]
+          },
+          {
+            "service": "Kompleksowe czyszczenie układu chłodzenia wodnego",
+            "price": "1 300 zł",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/"
+            ]
+          },
+          {
+            "service": "Wymiana i kalibracja diod laserowych",
+            "price": "od 800 zł",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/"
+            ]
+          },
+          {
+            "service": "Regeneracja głowic i manipulatorów",
+            "price": "od 800 zł",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/"
+            ]
+          },
+          {
+            "service": "Naprawa układów chłodzenia",
+            "price": "od 1 000 zł",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/"
+            ]
+          },
+          {
+            "service": "Naprawa zasilaczy i elektroniki",
+            "price": "od 600 zł",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/"
+            ]
+          },
+          {
+            "service": "Naprawa ekranów dotykowych i paneli sterujących",
+            "price": "od 600 zł",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/naprawa-ekranow-dotykowych/"
+            ]
+          },
+          {
+            "service": "Serwis urządzeń IPL",
+            "price": "od 800 zł",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/serwis-ipl/"
+            ]
+          },
+          {
+            "service": "Serwis laserów ND:YAG",
+            "price": "od 800 zł",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/serwis-laserow-nd-yag/"
+            ]
+          },
+          {
+            "service": "Serwis laserów CO2",
+            "price": "od 1 200 zł",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/serwis-laserow-co2/"
+            ]
+          },
+          {
+            "service": "Serwis laserów pikosekundowych",
+            "price": "od 1 200 zł",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/"
+            ]
+          },
+          {
+            "service": "Naprawa urządzeń RF",
+            "price": "od 600 zł",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/naprawa-urzadzen-rf/"
+            ]
+          },
+          {
+            "service": "Naprawa urządzeń LPG",
+            "price": "od 800 zł",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/naprawa-urzadzen-lpg/"
+            ]
+          },
+          {
+            "service": "Serwis urządzeń do krioterapii",
+            "price": "od 1 200 zł",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/serwis-urzadzen-do-krioterapii/"
+            ]
+          },
+          {
+            "service": "Czyszczenie i konserwacja urządzeń kosmetologicznych",
+            "price": "od 1 200 zł",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/"
+            ]
+          },
+          {
+            "service": "Kontrola i optymalizacja mocy",
+            "price": "Wycena indywidualna",
+            "urls": []
+          },
+          {
+            "service": "Serwis pogwarancyjny",
+            "price": "Wycena indywidualna po diagnostyce",
+            "urls": [
+              "https://lasertechservice.pl/uslugi/serwis-pogwarancyjny/"
+            ]
+          }
+        ]
+      }
     }
   },
-  "generated_at": "2026-12-19T09:09:11Z"
+  "generated_at": "2026-12-22T18:13:44Z"
 }

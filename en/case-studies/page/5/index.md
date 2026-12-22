@@ -42,7 +42,7 @@ Estimated service cost
 
 1 300 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Technician at the rear of a diode laser](https://lasertechservice.pl/img/realizacje/serwis-lasera-diodowego-wymiana-glowicy-3.webp)
 
@@ -70,7 +70,7 @@ Estimated service cost
 
 1 300 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![HIFU KIMED K1-W1601 servicing in Görlitz](https://lasertechservice.pl/img/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz.webp)
 
@@ -98,7 +98,7 @@ Estimated service cost
 
 1 600 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/hifu-kimed-k1-w1601-service-gorlitz/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/hifu-kimed-k1-w1601-service-gorlitz/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Multipolar RF equipment repair in Lublin](https://lasertechservice.pl/img/realizacje/multipolar-rf-lublin.webp)
 
@@ -126,7 +126,7 @@ Estimated service cost
 
 1 500 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/multipolar-rf-repair-lublin/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/multipolar-rf-repair-lublin/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![NUBWAY NBW-VSIII 5D equipment repair in Wrocław](https://lasertechservice.pl/img/realizacje/naprawa-nubway-nbw-vsiii-wroclaw.webp)
 
@@ -154,7 +154,7 @@ Estimated service cost
 
 1 500 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Tattoo removal laser servicing – filter replacement](https://lasertechservice.pl/img/realizacje/serwis-lasera-tatuaz.webp)
 
@@ -182,7 +182,7 @@ Estimated service cost
 
 2 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/nd-yag-tattoo-removal-laser-filter-service/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/pricing/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/nd-yag-tattoo-removal-laser-filter-service/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ## We repair equipment rather than replace it unnecessarily
 
@@ -201,7 +201,6 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 
 ## Related repairs

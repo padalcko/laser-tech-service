@@ -203,7 +203,7 @@ Jeżeli Twój laser pikosekundowy traci moc, pracuje niestabilnie lub nie osiąg
 
 Diagnostyka pozwala ustalić rzeczywistą przyczynę problemu i dobrać odpowiedni zakres naprawy.
 
-Więcej informacji: [serwis laserów pikosekundowych](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/). Koszty diagnostyki i obsługi opisuje [cennik serwisu](https://lasertechservice.pl/uslugi/cennik/).
+Więcej informacji: [serwis laserów pikosekundowych](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/). Koszty diagnostyki i obsługi opisuje [cennik serwisu](https://lasertechservice.pl/uslugi/#ceny).
 
 ## Najczęściej zadawane pytania
 
@@ -250,7 +250,6 @@ Materiały producentów dotyczą określonych konstrukcji i nie zastępują inst
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
 - [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)

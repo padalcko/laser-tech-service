@@ -86,7 +86,7 @@ Bezpośrednie prace serwisowe wraz z kalibracją zajęły cztery godziny.
 
 Czas oczekiwania na odpowiedni element optyczny od dostawcy wyniósł około dwóch tygodni.
 
-[Koszt wykonanej naprawy](https://lasertechservice.pl/uslugi/cennik/) wyniósł 2200 zł.
+[Koszt wykonanej naprawy](https://lasertechservice.pl/uslugi/#ceny) wyniósł 2200 zł.
 
 Czas oczekiwania na część nie był czasem wykonywania prac serwisowych.
 
@@ -143,7 +143,6 @@ Więcej informacji o zagrożeniach związanych z nieprawidłową naprawą układ
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Serwis i naprawa laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/)
 

@@ -162,7 +162,7 @@ We serve customers throughout Poland.
 
 If your diode laser reports insufficient water flow, overheats or operates inconsistently, contact our service team for technical diagnostics.
 
-Laser Tech Service offers [laser cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/), [diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/), [aesthetic laser servicing](https://lasertechservice.pl/en/services/). Costs and terms: [service pricing](https://lasertechservice.pl/en/pricing/).
+Laser Tech Service offers [laser cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/), [diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/), [aesthetic laser servicing](https://lasertechservice.pl/en/services/). Costs and terms: [service pricing](https://lasertechservice.pl/en/services/#ceny).
 
 ## Frequently asked questions
 
@@ -221,7 +221,6 @@ To reduce the risk of downtime, learn what to expect from [regular laser mainten
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)

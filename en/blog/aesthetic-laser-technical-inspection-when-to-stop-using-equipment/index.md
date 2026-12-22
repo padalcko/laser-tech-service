@@ -218,14 +218,13 @@ Does Laser Tech Service service older aesthetic equipment?
 
 Yes. Service feasibility is assessed individually according to equipment condition, construction and parts availability.
 
-Our pricing page describes the scope and pricing of an [aesthetic laser technical inspection](https://lasertechservice.pl/en/pricing/). We also provide [aesthetic equipment maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/) and [IPL equipment servicing](https://lasertechservice.pl/en/services/ipl-equipment-service/). Our services also include [aesthetic equipment servicing](https://lasertechservice.pl/en/services/), [handpiece regeneration](https://lasertechservice.pl/en/services/laser-handpiece-repair/), [cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/).
+Our pricing page describes the scope and pricing of an [aesthetic laser technical inspection](https://lasertechservice.pl/en/services/#ceny). We also provide [aesthetic equipment maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/) and [IPL equipment servicing](https://lasertechservice.pl/en/services/ipl-equipment-service/). Our services also include [aesthetic equipment servicing](https://lasertechservice.pl/en/services/), [handpiece regeneration](https://lasertechservice.pl/en/services/laser-handpiece-repair/), [cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/).
 
 Our other articles discuss [a diode laser inspection checklist](https://lasertechservice.pl/en/blog/diode-laser-maintenance-checklist/), [the importance of scheduled inspections](https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/), [used laser pre-purchase checks](https://lasertechservice.pl/en/blog/used-aesthetic-laser-pre-purchase-inspection/), [aesthetic laser maintenance](https://lasertechservice.pl/en/blog/aesthetic-laser-maintenance/).
 
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Aesthetic equipment cleaning and maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
 - [IPL equipment servicing and repair](https://lasertechservice.pl/en/services/ipl-equipment-service/)

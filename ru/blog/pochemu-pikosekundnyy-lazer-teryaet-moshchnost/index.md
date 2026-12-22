@@ -171,7 +171,7 @@ Laser Tech Service выполняет диагностику, ремонт и т
 
 Если пикосекундный лазер теряет мощность, работает нестабильно или не достигает предусмотренных параметров, обратитесь в Laser Tech Service.
 
-Подробнее: [ремонт и обслуживание пикосекундных лазеров](https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/). Стоимость диагностики и обслуживания указана в разделе [прайс-лист сервиса](https://lasertechservice.pl/ru/uslugi/cennik/).
+Подробнее: [ремонт и обслуживание пикосекундных лазеров](https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/). Стоимость диагностики и обслуживания указана в разделе [прайс-лист сервиса](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ## Часто задаваемые вопросы
 
@@ -218,7 +218,6 @@ Laser Tech Service выполняет диагностику, ремонт и т
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
 - [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/)

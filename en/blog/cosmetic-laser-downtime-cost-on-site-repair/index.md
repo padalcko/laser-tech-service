@@ -222,7 +222,7 @@ If you are considering purchasing additional equipment, explore the range of new
 
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 
-- [Price list](https://lasertechservice.pl/en/pricing/)
+- [Price list](https://lasertechservice.pl/en/services/#ceny)
 
 - [Contact](https://lasertechservice.pl/en/contact/)
 
@@ -233,7 +233,6 @@ If you are considering purchasing additional equipment, explore the range of new
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)

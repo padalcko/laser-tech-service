@@ -94,7 +94,7 @@ Po kompleksowym czyszczeniu, [płukaniu układu chłodzenia](https://lasertechse
 
 Pompa nie wymagała wymiany.
 
-Koszt prac wyniósł [1200 PLN](https://lasertechservice.pl/uslugi/cennik/), a dojazd rozliczono oddzielnie. Klientka mogła wznowić wykonywanie zabiegów tego samego dnia.
+Koszt prac wyniósł [1200 PLN](https://lasertechservice.pl/uslugi/#ceny), a dojazd rozliczono oddzielnie. Klientka mogła wznowić wykonywanie zabiegów tego samego dnia.
 
 ### Porównanie stanu urządzenia
 
@@ -223,7 +223,6 @@ Tak. Firma wykonuje wyjazdowy serwis laserów w Zielonej Górze i innych miastac
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
 - [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)

@@ -112,9 +112,9 @@ def case_card(card, heading, service, details, lang, href):
     if not f:
         return False
     labels = {
-        'pl': ('Data interwencji','Data publikacji','Czas realizacji','Szacowany czas','Gwarancja','Koszt prac','Szacowany koszt prac','Nie dotyczy','1 dzień','2,5 godz.','Cena nie obejmuje kosztów części zamiennych ani','dojazdu serwisanta','/uslugi/cennik/#ceny'),
-        'ru': ('Дата выезда','Дата публикации','Время выполнения','Ориентировочное время','Гарантия','Стоимость работ','Расчётная стоимость работ','Не применяется','1 день','2,5 часа','В стоимость не включены запасные части и','выезд специалиста','/ru/uslugi/cennik/#ceny'),
-        'en': ('Service date','Publication date','Service duration','Estimated duration','Warranty','Service cost','Estimated service cost','Not applicable','1 day','2.5 hours','The price excludes spare parts and','technician travel costs','/en/pricing/#ceny')
+        'pl': ('Data interwencji','Data publikacji','Czas realizacji','Szacowany czas','Gwarancja','Koszt prac','Szacowany koszt prac','Nie dotyczy','1 dzień','2,5 godz.','Cena nie obejmuje kosztów części zamiennych ani','dojazdu serwisanta','/uslugi/#ceny'),
+        'ru': ('Дата выезда','Дата публикации','Время выполнения','Ориентировочное время','Гарантия','Стоимость работ','Расчётная стоимость работ','Не применяется','1 день','2,5 часа','В стоимость не включены запасные части и','выезд специалиста','/ru/uslugi/#ceny'),
+        'en': ('Service date','Publication date','Service duration','Estimated duration','Warranty','Service cost','Estimated service cost','Not applicable','1 day','2.5 hours','The price excludes spare parts and','technician travel costs','/en/services/#ceny')
     }[lang]
     types = {'pl': ('Serwis stacjonarny','Serwis mobilny','Serwis gwarancyjny','Serwis'), 'ru': ('Ремонт в сервисе','Выездной сервис','Гарантийное обслуживание','Сервис'), 'en': ('Workshop service','On-site service','Warranty service','Service')}[lang]
     statuses = {'pl': ('Naprawa zakończona','Przegląd zakończony','Odmowa naprawy','Naprawa w toku — oczekiwanie na części'), 'ru': ('Ремонт завершён','Обслуживание завершено','Отказ от ремонта','Ремонт продолжается — ожидание запчастей'), 'en': ('Repair completed','Maintenance completed','Repair declined','Repair in progress — awaiting spare parts')}[lang]

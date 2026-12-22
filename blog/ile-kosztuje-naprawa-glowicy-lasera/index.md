@@ -34,7 +34,7 @@ Zakres pozostałych usług oraz uwzględnienie części w wycenie potwierdzamy i
 
 Dojazd serwisanta i transport urządzenia rozliczane są osobno. Ostateczny koszt ustalamy po diagnostyce.
 
-Aktualne ceny można sprawdzić w [cenniku Laser Tech Service](https://lasertechservice.pl/uslugi/cennik/).
+Aktualne ceny można sprawdzić w [cenniku Laser Tech Service](https://lasertechservice.pl/uslugi/#ceny).
 
 ## Dlaczego uszkodzona głowica nie zawsze wymaga wymiany?
 
@@ -303,7 +303,6 @@ Laser Tech Service Centrum serwisowe: ul. Rybacka 7, Wrocław Telefon: +48 790 4
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)

@@ -100,12 +100,11 @@ Operator powinien kontrolować wskazania i komunikaty w zakresie przewidzianym i
 
 Jeśli powierzchnia kontaktowa nie chłodzi prawidłowo, przerwij korzystanie z manipuły do sprawdzenia przez specjalistę. Przekaż oznaczenie urządzenia, opis objawów, dokładny komunikat z ekranu i historię przeglądów. Informacja, czy objaw występuje od uruchomienia czy dopiero później, pomaga przygotować diagnostykę, ale nie zastępuje oceny urządzenia.
 
-Naprawa laserów kosmetycznych i naprawa chłodzenia lasera mają zakres zależny od rozpoznanej usterki. [Cennik usług](https://lasertechservice.pl/uslugi/cennik/) stanowi punkt odniesienia; koszt konkretnego zlecenia ustala się po określeniu prac. Serwis laserów w Poznaniu oraz wyjazd do klienta można uzgodnić przez [kontakt z Laser Tech Service](https://lasertechservice.pl/kontakt/).
+Naprawa laserów kosmetycznych i naprawa chłodzenia lasera mają zakres zależny od rozpoznanej usterki. [Cennik usług](https://lasertechservice.pl/uslugi/#ceny) stanowi punkt odniesienia; koszt konkretnego zlecenia ustala się po określeniu prac. Serwis laserów w Poznaniu oraz wyjazd do klienta można uzgodnić przez [kontakt z Laser Tech Service](https://lasertechservice.pl/kontakt/).
 
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 
 ## Powiązane realizacje

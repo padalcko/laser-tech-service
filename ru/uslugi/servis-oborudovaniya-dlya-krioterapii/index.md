@@ -91,7 +91,7 @@
 
 Стартовая цена не определяет стоимость каждого ремонта. Детали и дополнительные работы оцениваем после диагностики.
 
-[Прайс и условия сервиса](https://lasertechservice.pl/ru/uslugi/cennik/)
+[Прайс и условия сервиса](https://lasertechservice.pl/ru/uslugi/#ceny)
 
 ## Технический подход к ремонту
 
@@ -123,7 +123,7 @@
 
 - [Ремонт систем охлаждения — каталог услуг](https://lasertechservice.pl/ru/uslugi/)
 
-- [Техническое обслуживание — прайс и условия](https://lasertechservice.pl/ru/uslugi/cennik/)
+- [Техническое обслуживание — прайс и условия](https://lasertechservice.pl/ru/uslugi/#ceny)
 
 - [Beauty Planet 3D Contour — технологии и сервис](https://lasertechservice.pl/ru/blog/beauty-planet-3d-contour-vozmozhnosti-servis/)
 
@@ -168,7 +168,6 @@
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 - [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/)

@@ -86,7 +86,7 @@ The actual repair and calibration required four hours.
 
 Delivery of the required optical component from the supplier took approximately two weeks.
 
-[The completed repair cost](https://lasertechservice.pl/en/pricing/) PLN 2,200.
+[The completed repair cost](https://lasertechservice.pl/en/services/#ceny) PLN 2,200.
 
 The parts delivery period was separate from the actual service work duration.
 
@@ -143,7 +143,6 @@ Read the [related article on our blog](https://lasertechservice.pl/en/blog/impro
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [CO₂ laser servicing and repair](https://lasertechservice.pl/en/services/co2-laser-service/)
 

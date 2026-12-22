@@ -1,3 +1,14 @@
+# Consolidated service catalogues
+/uslugi/cennik/ /uslugi/ 301!
+/uslugi/cennik/index.html /uslugi/ 301!
+/uslugi/cennik/index.md /uslugi/index.md 301!
+/ru/uslugi/cennik/ /ru/uslugi/ 301!
+/ru/uslugi/cennik/index.html /ru/uslugi/ 301!
+/ru/uslugi/cennik/index.md /ru/uslugi/index.md 301!
+/en/pricing/ /en/services/ 301!
+/en/pricing/index.html /en/services/ 301!
+/en/pricing/index.md /en/services/index.md 301!
+
 # Canonical English case-study routes
 /en/realizacje/class-b-autoclave-repair-wroclaw/ /en/case-studies/class-b-autoclave-repair-wroclaw/ 301!
 /en/realizacje/adonyss-fg2000b-laser-repair-bielsko-biala/ /en/case-studies/adonyss-fg2000b-laser-repair-bielsko-biala/ 301!

@@ -102,7 +102,7 @@ Charged separately
 
 Servicing starts at EUR 220. The final amount is agreed after diagnostics. Replacement parts, lamp replacement, other components and additional work require an individual quotation; EUR 220 does not cover any repair with a complete set of parts. If you order diagnostics only, we agree its terms and charge beforehand.
 
-[Service price list and terms](https://lasertechservice.pl/en/pricing/)
+[Service price list and terms](https://lasertechservice.pl/en/services/#ceny)
 
 ## Why Laser Tech Service?
 
@@ -128,7 +128,7 @@ After servicing, we assess the repaired assemblies and provide information on co
 
 - [Cooling system repair — service catalogue](https://lasertechservice.pl/en/services/)
 
-- [Inspections and maintenance — prices and terms](https://lasertechservice.pl/en/pricing/)
+- [Inspections and maintenance — prices and terms](https://lasertechservice.pl/en/services/#ceny)
 
 - [Assessing used equipment: differences between laser and IPL tests](https://lasertechservice.pl/en/blog/how-to-buy-a-used-hair-removal-laser/)
 
@@ -173,7 +173,6 @@ Engineer travel is charged separately. Parts and additional work are quoted indi
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 - [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)

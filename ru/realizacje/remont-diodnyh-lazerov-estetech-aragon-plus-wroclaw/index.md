@@ -128,7 +128,7 @@ Laser Tech Service выполняет профессиональную [диаг
 
 ## Подробнее о причинах проблемы
 
-Объём работ описан на странице [диагностика и ремонт диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/). Стоимость и условия: [прайс-лист сервиса](https://lasertechservice.pl/ru/uslugi/cennik/).
+Объём работ описан на странице [диагностика и ремонт диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/). Стоимость и условия: [прайс-лист сервиса](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 Причины загрязнения и нарушения циркуляции рассмотрены в статье: [Почему в диодном лазере пропадает поток воды? Биоплёнка, загрязнённые фильтры и неисправность помпы](https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/).
 
@@ -193,7 +193,6 @@ Laser Tech Service выполняет профессиональную [диаг
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)

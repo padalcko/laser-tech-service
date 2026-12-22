@@ -94,7 +94,7 @@ Following comprehensive cleaning, [cooling circuit flushing](https://lasertechse
 
 Pump replacement was unnecessary.
 
-The service cost was [PLN 1,200](https://lasertechservice.pl/en/pricing/), with travel charged separately. The customer resumed treatments on the same day.
+The service cost was [PLN 1,200](https://lasertechservice.pl/en/services/#ceny), with travel charged separately. The customer resumed treatments on the same day.
 
 ### Equipment condition before and after maintenance
 
@@ -211,7 +211,6 @@ Yes. Laser Tech Service provides on-site laser servicing in Zielona Góra and ot
 ## Service offerings
 
 - [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
-- [Service pricing](https://lasertechservice.pl/en/pricing/)
 - [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
 - [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
 - [Aesthetic equipment cleaning and maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)

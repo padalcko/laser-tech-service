@@ -121,7 +121,7 @@ To klient decyduje, czy chce kontynuować eksploatację swojego sprzętu, czy za
 
 - [Kontakt](https://lasertechservice.pl/kontakt/)
 
-- [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/cennik/)
+- [Cennik usług serwisowych](https://lasertechservice.pl/uslugi/#ceny)
 
 ## FAQ
 
@@ -148,7 +148,6 @@ W centralnym serwisie Laser Tech Service we Wrocławiu.
 ## Usługi serwisowe
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
-- [Cennik serwisu i naprawy laserów](https://lasertechservice.pl/uslugi/cennik/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Serwis i naprawa urządzeń IPL](https://lasertechservice.pl/uslugi/serwis-ipl/)
 - [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)

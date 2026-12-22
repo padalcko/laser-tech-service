@@ -86,7 +86,7 @@ ADSS FG900B-S · CO₂ · Wrocław
 
 Ожидание необходимого оптического компонента от поставщика составило около двух недель.
 
-[Стоимость выполненного ремонта](https://lasertechservice.pl/ru/uslugi/cennik/) составила 2200 PLN.
+[Стоимость выполненного ремонта](https://lasertechservice.pl/ru/uslugi/#ceny) составила 2200 PLN.
 
 Время ожидания запасной части не является временем непосредственного выполнения ремонтных работ.
 
@@ -143,7 +143,6 @@ CO₂-лазер работает с невидимым инфракрасным
 ## Услуги сервиса
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
-- [Цены на сервис и ремонт лазеров](https://lasertechservice.pl/ru/uslugi/cennik/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
 - [Сервис и ремонт лазеров CO₂](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/)
 
