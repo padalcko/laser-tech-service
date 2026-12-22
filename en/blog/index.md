@@ -10,6 +10,12 @@ Other language version: [Polski](https://lasertechservice.pl/blog/), [Русск
 
 Practical knowledge about servicing, diagnostics, repairs and operation of laser and aesthetic equipment.
 
+Diagnostics and repair22.12.2026
+
+## [Laser not firing – voltage regulator failure](https://lasertechservice.pl/en/blog/cosmetic-laser-voltage-regulator-failure/)
+
+Learn why a cosmetic laser may power on without displaying operating parameters or generating pulses, and how professional control board repair can help. Śmigiel case study – 1200 PLN.
+
 Laser Diagnostics19.12.2026
 
 ## [Why Is Regular Laser Maintenance Important?](https://lasertechservice.pl/en/blog/why-regular-laser-maintenance-is-important/)
@@ -413,6 +419,7 @@ Warranty, work documentation, service history, prompt on-site visits and respons
 
 ## Related articles
 
+- [Cosmetic Laser Powers On but Does Not Work: Control Board Voltage Regulator Failure](https://lasertechservice.pl/en/blog/cosmetic-laser-voltage-regulator-failure/)
 - [Why Is Regular Laser Maintenance Important? Preventing Equipment Breakdowns and Salon Downtime](https://lasertechservice.pl/en/blog/why-regular-laser-maintenance-is-important/)
 - [Why Won't a Diode Laser Increase Its Power Setting? Handpiece Diagnostics and Repair](https://lasertechservice.pl/en/blog/diode-laser-power-setting-handpiece-repair/)
 - [geneO+ Pollogen Handpiece Repair: Motor Failure, Diagnostics and Repair Costs](https://lasertechservice.pl/en/blog/geneo-plus-pollogen-handpiece-repair/)

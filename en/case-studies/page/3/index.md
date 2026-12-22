@@ -16,6 +16,34 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![Diode laser with a screen, handpiece and hose on a trolley](https://lasertechservice.pl/img/realizacje/diode-808-warsaw/laser-diodowy-808nm-serwis-warszawa.webp)
+
+On-site serviceMaintenance completed
+
+HS-A0406 · Warsaw, Poland
+
+### [808 nm laser — maintenance in Warsaw](https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/)
+
+Complete 808 nm diode laser maintenance in Warsaw. Coolant replacement, internal cleaning, diode power verification and handpiece sealing.
+
+Publication date
+
+05.11.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+3 months
+
+Estimated service cost
+
+1 600 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+
 ![NUBWAY NBW-VSIII with Body Space branding and a technician during the service visit](https://lasertechservice.pl/img/realizacje/nubway-vacuum-valve/nubway-nbw-vsiii-urzadzenie-body-space.webp)
 
 ServiceRepair completed
@@ -324,34 +352,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
-![Laser Tech Service technician beside the open laser device housing in Wrocław](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
-
-ServiceRepair completed
-
-Aesthetic laser · Wrocław, Poland
-
-### [Laser cooling fan replacement — Wrocław](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)
-
-Faulty fans and internal dust: diagnostics, component replacement, cleaning and restoration of cooling operation.
-
-Publication date
-
-12.10.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-6 months
-
-Estimated service cost
-
-1 300 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
-
 ## We repair equipment rather than replace it unnecessarily
 
 Every repair begins with technical diagnostics to identify the cause precisely and establish the necessary work.
@@ -373,6 +373,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [Complete 808 nm Diode Laser Maintenance in Warsaw – Cooling System Service and Handpiece Sealing](https://lasertechservice.pl/en/case-studies/808nm-diode-laser-maintenance-warsaw/)
 - [NUBWAY NBW-VSIII Vacuum Release Valve Repair in Wrocław](https://lasertechservice.pl/en/case-studies/nubway-nbw-vsiii-vacuum-release-valve-repair-wroclaw/)
 - [Laser Handpiece Cooling Leak Repair — Customer from Prague](https://lasertechservice.pl/en/case-studies/handpiece-cooling-leak-repair-prague-customer/)
 - [Laser Cooling Pump Repair — Unique Light System E808 in Prague](https://lasertechservice.pl/en/case-studies/e808-laser-cooling-pump-repair-prague/)
@@ -384,4 +385,3 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [One device, two faults — Peltier module replacement and Nd:YAG laser repair](https://lasertechservice.pl/en/case-studies/peltier-replacement-nd-yag-laser-repair/)
 - [ESTETECH laser handpiece Peltier module replacement – cooling repair in Poznań](https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/)
 - [Lumenis LightSheer DESIRE repair in Oleśnica — coolant leak and cooling system failure](https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/)
-- [Laser cooling fan replacement and device maintenance — Wrocław](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)

@@ -594,6 +594,34 @@ We explain the proposed work, available solutions and applicable warranty condit
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![Laser with Quattro 3D interface](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
+
+Workshop serviceRepair completed
+
+Combined cosmetic laser platform · Śmigiel, Poland
+
+##### [Control board repair in Śmigiel](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
+
+Same-day cosmetic laser repair in Śmigiel. Control board voltage regulator replacement for 1200 PLN, with a six-month warranty.
+
+Completion date
+
+22.12.2026
+
+Service duration
+
+1 day
+
+Warranty
+
+6 months on work · 6 months on parts
+
+Service cost
+
+1200 PLN
+
+[View case study](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)The cost applies to this repair only.
+
 ![ESTETECH ARAGON PLUS diode laser during on-site servicing in Zielona Góra](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
 
 On-site serviceRepair completed
@@ -650,34 +678,6 @@ Service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
-![geneO+ Pollogen cosmetic device at the Wroclaw repair centre.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
-
-Workshop serviceRepair completed
-
-Pollogen geneO+ · Wrocław, Poland
-
-##### [geneO+ Pollogen Handpiece Repair](https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/)
-
-Professional geneO+ Pollogen handpiece repair, electronic diagnostics, faulty motor replacement and restoration of normal operation.
-
-Publication date
-
-18.12.2026
-
-Service duration
-
-1 day
-
-Warranty
-
-Motor 12 months · labour 3 months
-
-Service cost
-
-600 PLN
-
-[View case study](https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/)The cost applies to this repair only.
-
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
 ![Laser Tech Service Recognition — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -726,9 +726,9 @@ Warranty terms depend on the work and parts involved. [Warranty Terms](https://l
 
 #### Related repairs
 
+- [Soprano Titanium Quattro 3D Laser Repair in Śmigiel](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
 - [ESTETECH ARAGON PLUS Diode Laser Repair in Zielona Góra](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)
 - [Apolo HS-810N Diode Laser Handpiece Repair in Myślenice](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)
-- [geneO+ Pollogen Handpiece Repair – Motor Replacement in Wroclaw](https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/)
 
 ### Poznaj Laser Tech Service
 
@@ -888,6 +888,34 @@ Wyjaśniamy zakres prac, możliwe rozwiązania i warunki gwarancji.
 
 Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczne. Zobacz wybrane realizacje Laser Tech Service.
 
+![Laser z interfejsem Quattro 3D](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
+
+Serwis stacjonarnyNaprawa zakończona
+
+Kombinowana platforma laserowa do zabiegów kosmetycznych · Śmigiel, Polska
+
+##### [Naprawa płyty sterującej w Śmiglu](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)
+
+Naprawa lasera kosmetycznego w Śmiglu w jeden dzień. Wymiana stabilizatora zasilania płyty sterującej. Koszt 1200 zł, gwarancja 6 miesięcy.
+
+Data zakończenia
+
+22.12.2026
+
+Czas realizacji
+
+1 dzień
+
+Gwarancja
+
+6 miesięcy na prace · 6 miesięcy na części
+
+Koszt prac
+
+1200 PLN
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)Koszt dotyczy tej konkretnej naprawy.
+
 ![Laser diodowy ESTETECH ARAGON PLUS podczas serwisu w Zielonej Górze](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
 
 Serwis mobilnyNaprawa zakończona
@@ -944,34 +972,6 @@ Koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
 
-![Aparat kosmetologiczny geneO+ Pollogen w serwisie we Wrocławiu.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
-
-Serwis stacjonarnyNaprawa zakończona
-
-Pollogen geneO+ · Wrocław, Polska
-
-##### [Naprawa głowicy geneO+ Pollogen](https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/)
-
-Diagnostyka i naprawa głowicy aparatu geneO+ Pollogen. Wymiana uszkodzonego silnika i przywrócenie sprawności urządzenia.
-
-Data publikacji
-
-18.12.2026
-
-Czas realizacji
-
-1 dzień
-
-Gwarancja
-
-Silnik 12 miesięcy · prace 3 miesiące
-
-Koszt prac
-
-600 PLN
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/)Koszt dotyczy tej konkretnej naprawy.
-
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
 ![Wyróżnienie Laser Tech Service — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -1020,9 +1020,9 @@ Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gw
 
 #### Powiązane realizacje
 
+- [Naprawa lasera Soprano Titanium Quattro 3D – Śmigiel](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)
 - [Naprawa lasera diodowego ESTETECH ARAGON PLUS w Zielonej Górze](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/)
 - [Naprawa głowicy lasera diodowego Apolo HS-810N – Myślenice](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)
-- [Naprawa głowicy geneO+ Pollogen – wymiana silnika we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/)
 
 ### Сервис и ремонт косметологических лазеров в Польше
 
@@ -1398,6 +1398,34 @@ Frontend Developer & SEO Engineer
 
 Каждый ремонт — отдельная техническая задача. Посмотрите реальные примеры неисправностей и выполненных работ.
 
+![Лазер с интерфейсом Quattro 3D](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
+
+Ремонт в сервисеРемонт завершён
+
+Комбинированная косметологическая лазерная платформа · Śmigiel, Польша
+
+##### [Ремонт платы управления в Шмигеле (Śmigiel)](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)
+
+Ремонт косметологического лазера в Шмигеле за один день. Замена стабилизатора питания платы управления. Стоимость 1200 PLN, гарантия 6 месяцев.
+
+Дата завершения
+
+22.12.2026
+
+Время выполнения
+
+1 день
+
+Гарантия
+
+6 месяцев на работы · 6 месяцев на запчасти
+
+Стоимость работ
+
+1200 PLN
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)Стоимость указана для этого ремонта.
+
 ![Диодный лазер ESTETECH ARAGON PLUS во время выездного обслуживания в Зелёна-Гуре](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
 
 Выездной сервисРемонт завершён
@@ -1454,34 +1482,6 @@ Apolo HS-810N · Мысленице (Myślenice), Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
-![Аппарат geneO+ Pollogen в сервисном центре во Вроцлаве.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
-
-Ремонт в сервисеРемонт завершён
-
-Pollogen geneO+ · Вроцлав, Польша
-
-##### [Ремонт манипулы geneO+ Pollogen](https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/)
-
-Диагностика и ремонт манипулы косметологического аппарата geneO+ Pollogen. Замена неисправного моторчика и восстановление работоспособности.
-
-Дата публикации
-
-18.12.2026
-
-Время выполнения
-
-1 день
-
-Гарантия
-
-Моторчик 12 месяцев · работы 3 месяца
-
-Стоимость работ
-
-600 PLN
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/)Стоимость указана для этого ремонта.
-
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
 ![Награда Laser Tech Service — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -1530,9 +1530,9 @@ Polska
 
 #### Связанные работы
 
+- [Ремонт лазера Soprano Titanium Quattro 3D — Шмигель](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)
 - [Ремонт диодного лазера ESTETECH ARAGON PLUS в Зелёна-Гуре](https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/)
 - [Ремонт манипулы диодного лазера Apolo HS-810N — Мысленице](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)
-- [Ремонт манипулы geneO+ Pollogen – замена моторчика во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/)
 
 ## Services
 
@@ -20100,6 +20100,178 @@ Contact Laser Tech Service for professional diagnostics.
 - [smartPULS: A German IPL Device Running Linux. Why Did an Intact Lamp Stop Working After 30,000 Pulses?](https://lasertechservice.pl/en/blog/smartpuls-ipl-linux-30000-pulses/)
 - [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
 
+### Soprano Titanium Quattro 3D Laser Repair in Śmigiel
+
+HTML source: [Soprano Titanium Quattro 3D Laser Repair in Śmigiel](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/), [Русский](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)
+
+> Same-day cosmetic laser repair in Śmigiel. Control board voltage regulator replacement for 1200 PLN, with a six-month warranty.
+
+Author: Dmitry Zaytsev
+
+Publication date: 2026-12-22
+
+Case facts: {"country_code": "PL", "service_type": "workshop", "status": "repair", "service_date": "2026-12-22", "completion_date": "2026-12-22", "duration_days": 1, "duration_minutes": null, "duration_basis": "documented", "warranty_months": 6, "warranty_parts_months": 6, "warranty_status": "confirmed", "price_pln": 1200, "price_basis": "actual", "parts_included": true, "travel_included": false, "price_display": {"pl": "1200 PLN", "ru": "1200 PLN", "en": "1200 PLN"}, "brand": null, "model": null, "equipment_type": "Combined cosmetic laser platform", "service_city": "Śmigiel"}
+
+Same-day cosmetic laser repair in Śmigiel. Control board voltage regulator replacement for 1200 PLN, with a six-month warranty.
+
+The manufacturer has not been confirmed.
+
+![Laser with Quattro 3D interface](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
+
+#### Repair summary
+
+- Equipment: Combined cosmetic laser platform
+
+- Interface name: Soprano Titanium Quattro 3D
+
+- City: Śmigiel
+
+- Repair date: 22.12.2026
+
+- Symptoms: Missing operating parameters and no laser pulses
+
+- Cause: Failed control board voltage regulator
+
+- Repair: Voltage regulator replacement
+
+- Turnaround: One day
+
+- Repair cost: 1200 PLN
+
+- Travel charges: Billed separately
+
+- Replacement component warranty: 6 months
+
+- Labour warranty: 6 months
+
+- Status: Completed
+
+![Display without operating parameters](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-08.webp)
+
+#### Cosmetic laser malfunction in Śmigiel
+
+On 22 December 2026, the owner of a beauty salon in Śmigiel contacted Laser Tech Service after her cosmetic laser stopped functioning correctly.
+
+The display powered on, but operating parameters were not displayed. The device was unable to generate laser pulses, preventing further treatments.
+
+The device interface displayed the name Soprano Titanium Quattro 3D, while the enclosure carried YJKJ markings.
+
+![Laser during on-site diagnostics at the salon](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-09.webp)
+
+#### On-site diagnostics at the client's salon
+
+Laser Tech Service technicians travelled to Śmigiel to inspect the equipment directly at the client's salon.
+
+Electrical diagnostics identified a failed voltage regulator on the control board as the cause of the malfunction.
+
+Although the display was able to power on, the electronic control system was not functioning correctly.
+
+![Electrical diagnostics of the control board](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-10.webp)
+
+#### Control board repair at the service centre
+
+The equipment was transported to the Laser Tech Service workshop because the repair required precise soldering and appropriate electronic repair conditions.
+
+The defective voltage regulator was replaced with a new component.
+
+Following the repair, the equipment was checked. Operating parameters were displayed again, and the functionality of the laser was restored.
+
+#### Same-day repair and return
+
+The on-site diagnostics, workshop repair and return of the equipment were completed on 22 December 2026.
+
+The total repair cost was 1200 PLN. Travel charges were billed separately.
+
+A six-month warranty was provided for both the replacement voltage regulator and the repair work.
+
+#### Photo gallery
+
+Laser with Quattro 3D interface
+
+![Side view and laser handpiece](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-02.webp)
+
+Side view and laser handpiece
+
+![Rear panel with YJKJ marking](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-03.webp)
+
+Rear panel with YJKJ marking
+
+![Diode laser handpiece](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-04.webp)
+
+Diode laser handpiece
+
+![Internal electronics and laser control board](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-05.webp)
+
+Internal electronics and laser control board
+
+![Internal liquid cooling system](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-06.webp)
+
+Internal liquid cooling system
+
+![Pump and flow control components](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-07.webp)
+
+Pump and flow control components
+
+Display without operating parameters
+
+Laser during on-site diagnostics at the salon
+
+Electrical diagnostics of the control board
+
+![Operating parameters displayed after repair](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-11.webp)
+
+Operating parameters displayed after repair
+
+#### Frequently asked questions
+
+##### Why did the display turn on without showing operating parameters?
+
+In this case, the cause was a failed voltage regulator on the control board.
+
+##### Was a complete control board replacement necessary?
+
+No. Replacing the defective electronic component restored functionality.
+
+##### Why was the device transported to the workshop?
+
+The repair required precise soldering and suitable electronic repair conditions.
+
+##### How much did the repair cost?
+
+1200 PLN, excluding travel charges.
+
+##### How long did the repair take?
+
+The entire service was completed within one day.
+
+##### What warranty was provided?
+
+Six months for the replacement voltage regulator and six months for labour.
+
+- [Laser not firing – voltage regulator failure](https://lasertechservice.pl/en/blog/cosmetic-laser-voltage-regulator-failure/)
+
+- [Services and prices](https://lasertechservice.pl/en/services/)
+
+- [Cosmetic laser repair](https://lasertechservice.pl/en/services/#rate-laser-repair)
+
+- [Power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)
+
+- [Contact](https://lasertechservice.pl/en/contact/)
+
+#### Service offerings
+
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)
+
+#### Related articles
+
+- [Cosmetic Laser Powers On but Does Not Work: Control Board Voltage Regulator Failure](https://lasertechservice.pl/en/blog/cosmetic-laser-voltage-regulator-failure/)
+
 ### Urgent CO₂ laser repair in Poznań — on-site service
 
 HTML source: [Urgent CO₂ laser repair in Poznań — on-site service](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)
@@ -22177,6 +22349,178 @@ W przypadku komunikatu o [niewystarczającym przepływie wody](https://lasertech
 - [Dlaczego regularny przegląd techniczny lasera jest tak ważny? Jak uniknąć awarii i przestojów w gabinecie](https://lasertechservice.pl/blog/dlaczego-regularny-przeglad-techniczny-lasera-jest-wazny/)
 - [Jak często wymieniać filtry w laserze diodowym? Zalecenia serwisowe na podstawie rzeczywistej awarii](https://lasertechservice.pl/blog/jak-czesto-wymieniac-filtry-w-laserze-diodowym/)
 - [Dlaczego laser diodowy traci przepływ wody? Biofilm, zanieczyszczone filtry i awarie pomp](https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/)
+
+### Naprawa lasera Soprano Titanium Quattro 3D – Śmigiel
+
+Źródło HTML: [Naprawa lasera Soprano Titanium Quattro 3D – Śmigiel](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/), [English](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
+
+> Naprawa lasera kosmetycznego w Śmiglu w jeden dzień. Wymiana stabilizatora zasilania płyty sterującej. Koszt 1200 zł, gwarancja 6 miesięcy.
+
+Autor: Dmitrij Zajcew
+
+Data publikacji: 2026-12-22
+
+Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "service_date": "2026-12-22", "completion_date": "2026-12-22", "duration_days": 1, "duration_minutes": null, "duration_basis": "documented", "warranty_months": 6, "warranty_parts_months": 6, "warranty_status": "confirmed", "price_pln": 1200, "price_basis": "actual", "parts_included": true, "travel_included": false, "price_display": {"pl": "1200 PLN", "ru": "1200 PLN", "en": "1200 PLN"}, "brand": null, "model": null, "equipment_type": "Combined cosmetic laser platform", "service_city": "Śmigiel"}
+
+Naprawa lasera kosmetycznego w Śmiglu w jeden dzień. Wymiana stabilizatora zasilania płyty sterującej. Koszt 1200 zł, gwarancja 6 miesięcy.
+
+Producent nie został potwierdzony.
+
+![Laser z interfejsem Quattro 3D](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
+
+#### Podsumowanie realizacji
+
+- Urządzenie: Kombinowana platforma laserowa do zabiegów kosmetycznych
+
+- Nazwa w interfejsie: Soprano Titanium Quattro 3D
+
+- Miasto: Śmigiel
+
+- Data naprawy: 22.12.2026
+
+- Usterka: Brak parametrów roboczych i impulsów laserowych
+
+- Przyczyna: Uszkodzony stabilizator zasilania płyty sterującej
+
+- Naprawa: Wymiana stabilizatora
+
+- Czas realizacji: Jeden dzień
+
+- Koszt: 1200 PLN
+
+- Dojazd: Płatny oddzielnie
+
+- Gwarancja na część: 6 miesięcy
+
+- Gwarancja na usługę: 6 miesięcy
+
+- Status: Zakończono
+
+![Ekran bez parametrów roboczych](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-08.webp)
+
+#### Awaria lasera kosmetycznego w Śmiglu
+
+22 grudnia 2026 roku do specjalistów Laser Tech Service zgłosiła się właścicielka salonu kosmetycznego w Śmiglu. Urządzenie przestało prawidłowo działać, uniemożliwiając wykonywanie zabiegów laserowych.
+
+Ekran urządzenia uruchamiał się, jednak interfejs nie wyświetlał prawidłowych parametrów roboczych. Laser nie generował impulsów, a dalsza praca z urządzeniem była niemożliwa.
+
+Na ekranie urządzenia widniała nazwa Soprano Titanium Quattro 3D. Na obudowie znajdowało się oznaczenie YJKJ.
+
+![Laser podczas diagnostyki w salonie](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-09.webp)
+
+#### Diagnostyka bezpośrednio w salonie klientki
+
+Specjaliści Laser Tech Service udali się do salonu kosmetycznego w Śmiglu, aby przeprowadzić diagnostykę urządzenia na miejscu.
+
+Podczas oględzin i pomiarów elektrycznych ustalono, że przyczyną nieprawidłowego działania był uszkodzony stabilizator zasilania na płycie sterującej.
+
+Awaria tego elementu zakłócała prawidłową pracę elektroniki odpowiedzialnej za obsługę urządzenia. Sam fakt uruchamiania się wyświetlacza nie oznaczał, że pozostałe obwody elektroniczne działały prawidłowo.
+
+![Diagnostyka elektryczna płyty sterującej](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-10.webp)
+
+#### Naprawa płyty sterującej w centrum serwisowym
+
+Ze względu na charakter uszkodzenia oraz konieczność precyzyjnego lutowania urządzenie zostało zabrane do centrum serwisowego Laser Tech Service.
+
+Naprawa obejmowała wymianę uszkodzonego stabilizatora zasilania oraz prawidłowe zamontowanie nowego elementu na płycie sterującej.
+
+Po zakończeniu prac sprawdzono działanie urządzenia. Interfejs ponownie wyświetlał parametry robocze, a funkcjonalność lasera została przywrócona.
+
+#### Naprawa i zwrot urządzenia w jednym dniu
+
+Diagnostyka, transport do serwisu, naprawa oraz zwrot urządzenia klientce zostały zrealizowane 22 grudnia 2026 roku.
+
+Całkowity koszt naprawy wyniósł 1200 zł. Koszt dojazdu został rozliczony oddzielnie.
+
+Na zamontowany stabilizator zasilania oraz wykonane prace udzielono sześciomiesięcznej gwarancji.
+
+#### Galeria zdjęć
+
+Laser z interfejsem Quattro 3D
+
+![Widok z boku i głowica laserowa](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-02.webp)
+
+Widok z boku i głowica laserowa
+
+![Tylny panel z oznaczeniem YJKJ](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-03.webp)
+
+Tylny panel z oznaczeniem YJKJ
+
+![Głowica lasera diodowego](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-04.webp)
+
+Głowica lasera diodowego
+
+![Elektronika i płyta sterująca lasera](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-05.webp)
+
+Elektronika i płyta sterująca lasera
+
+![Wewnętrzny układ chłodzenia cieczą](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-06.webp)
+
+Wewnętrzny układ chłodzenia cieczą
+
+![Pompa i elementy kontroli przepływu](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-07.webp)
+
+Pompa i elementy kontroli przepływu
+
+Ekran bez parametrów roboczych
+
+Laser podczas diagnostyki w salonie
+
+Diagnostyka elektryczna płyty sterującej
+
+![Parametry robocze na ekranie po naprawie](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-11.webp)
+
+Parametry robocze na ekranie po naprawie
+
+#### Najczęściej zadawane pytania
+
+##### Dlaczego ekran lasera działał, ale nie wyświetlał parametrów?
+
+W tym przypadku przyczyną był uszkodzony stabilizator zasilania na płycie sterującej.
+
+##### Czy konieczna była wymiana całej płyty?
+
+Nie. Wystarczyła wymiana uszkodzonego elementu elektronicznego.
+
+##### Dlaczego urządzenie zabrano do serwisu?
+
+Naprawa wymagała precyzyjnego lutowania i odpowiednich warunków serwisowych.
+
+##### Ile kosztowała naprawa?
+
+1200 zł. Koszt dojazdu rozliczono oddzielnie.
+
+##### Jak długo trwała naprawa?
+
+Całą realizację zakończono w jednym dniu.
+
+##### Jaka jest gwarancja?
+
+Sześć miesięcy na stabilizator zasilania i sześć miesięcy na wykonane prace.
+
+- [Laser nie generuje impulsów – stabilizator zasilania](https://lasertechservice.pl/blog/laser-nie-dziala-stabilizator-zasilania/)
+
+- [Usługi i ceny](https://lasertechservice.pl/uslugi/)
+
+- [Naprawa laserów kosmetycznych](https://lasertechservice.pl/uslugi/#rate-laser-repair)
+
+- [Naprawa zasilaczy i elektroniki](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)
+
+- [Kontakt](https://lasertechservice.pl/kontakt/)
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)
+
+#### Powiązane artykuły
+
+- [Laser kosmetyczny włącza się, ale nie działa – awaria stabilizatora zasilania płyty sterującej](https://lasertechservice.pl/blog/laser-nie-dziala-stabilizator-zasilania/)
 
 ### Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu
 
@@ -30355,6 +30699,180 @@ Laser Tech Service выполняет выездную диагностику и
 - [Почему необходимо регулярное техническое обслуживание лазера? Как избежать поломок и простоев салона](https://lasertechservice.pl/ru/blog/zachem-nuzhno-regulyarnoe-tehnicheskoe-obsluzhivanie-lazera/)
 - [Как часто нужно менять фильтры в диодном лазере? Рекомендации на основе реального ремонта](https://lasertechservice.pl/ru/blog/kak-chasto-menyat-filtry-diodnogo-lazera/)
 - [Почему в диодном лазере пропадает поток воды? Биоплёнка, загрязнённые фильтры и неисправность помпы](https://lasertechservice.pl/ru/blog/biofilm-otsutstvie-potoka-vody-diodnyy-lazer/)
+
+### Ремонт лазера Soprano Titanium Quattro 3D — Шмигель
+
+Источник HTML: [Ремонт лазера Soprano Titanium Quattro 3D — Шмигель](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/), [English](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
+
+> Ремонт косметологического лазера в Шмигеле за один день. Замена стабилизатора питания платы управления. Стоимость 1200 PLN, гарантия 6 месяцев.
+
+Автор: Дмитрий Зайцев
+
+Дата публикации: 2026-12-22
+
+Данные реализации: {"country_code": "PL", "service_type": "workshop", "status": "repair", "service_date": "2026-12-22", "completion_date": "2026-12-22", "duration_days": 1, "duration_minutes": null, "duration_basis": "documented", "warranty_months": 6, "warranty_parts_months": 6, "warranty_status": "confirmed", "price_pln": 1200, "price_basis": "actual", "parts_included": true, "travel_included": false, "price_display": {"pl": "1200 PLN", "ru": "1200 PLN", "en": "1200 PLN"}, "brand": null, "model": null, "equipment_type": "Combined cosmetic laser platform", "service_city": "Śmigiel"}
+
+Ремонт косметологического лазера в Шмигеле за один день. Замена стабилизатора питания платы управления. Стоимость 1200 PLN, гарантия 6 месяцев.
+
+Производитель не подтверждён.
+
+![Лазер с интерфейсом Quattro 3D](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
+
+#### Итоги ремонта
+
+- Оборудование: Комбинированная косметологическая лазерная платформа
+
+- Название в интерфейсе: Soprano Titanium Quattro 3D
+
+- Город: Śmigiel
+
+- Дата ремонта: 22.12.2026
+
+- Неисправность: Отсутствие рабочих параметров и лазерных импульсов
+
+- Причина: Неисправный стабилизатор питания платы управления
+
+- Выполненные работы: Замена стабилизатора
+
+- Срок: Один день
+
+- Стоимость: 1200 PLN
+
+- Выезд: Оплачивается отдельно
+
+- Гарантия на деталь: 6 месяцев
+
+- Гарантия на работу: 6 месяцев
+
+- Статус: Завершено
+
+![Дисплей без рабочих параметров](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-08.webp)
+
+#### Неисправность косметологического лазера
+
+22 декабря 2026 года к специалистам Laser Tech Service обратилась владелица косметологического салона в городе Шмигель (Śmigiel).
+
+Оборудование перестало нормально функционировать. Дисплей включался, однако рабочие параметры не отображались. Лазер не генерировал импульсы, вследствие чего проведение процедур стало невозможным.
+
+В интерфейсе аппарата отображалось название Soprano Titanium Quattro 3D. На корпусе присутствовала маркировка YJKJ.
+
+![Лазер во время диагностики в салоне](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-09.webp)
+
+#### Выездная диагностика в салоне клиентки
+
+Специалисты Laser Tech Service выехали в Шмигель и провели диагностику непосредственно в салоне.
+
+В ходе проверки электроники и электрических измерений была установлена причина неисправности — выход из строя стабилизатора питания на плате управления.
+
+Несмотря на то что дисплей включался, электронная система управления не могла функционировать должным образом.
+
+![Электрическая диагностика платы управления](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-10.webp)
+
+#### Ремонт платы управления в сервисном центре
+
+Для качественного выполнения работ аппарат необходимо было доставить в сервисный центр Laser Tech Service.
+
+Замена стабилизатора питания требует точного монтажа электронного компонента и профессионального паяльного оборудования.
+
+В сервисном центре неисправный стабилизатор был заменён новым. После завершения ремонта специалисты проверили функционирование аппарата.
+
+Рабочие параметры вновь отображались на дисплее, а работоспособность оборудования была восстановлена.
+
+#### Возвращение оборудования клиентке в день обращения
+
+Все работы — от выездной диагностики до ремонта и возвращения аппарата — были выполнены 22 декабря 2026 года.
+
+Стоимость ремонта составила 1200 PLN. Выезд специалистов оплачивался отдельно.
+
+Гарантия на установленный стабилизатор питания составляет шесть месяцев. Такой же гарантийный срок предоставлен на выполненные работы.
+
+#### Фотогалерея
+
+Лазер с интерфейсом Quattro 3D
+
+![Вид сбоку и лазерная манипула](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-02.webp)
+
+Вид сбоку и лазерная манипула
+
+![Задняя панель с маркировкой YJKJ](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-03.webp)
+
+Задняя панель с маркировкой YJKJ
+
+![Манипула диодного лазера](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-04.webp)
+
+Манипула диодного лазера
+
+![Электроника и плата управления лазером](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-05.webp)
+
+Электроника и плата управления лазером
+
+![Внутренняя система жидкостного охлаждения](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-06.webp)
+
+Внутренняя система жидкостного охлаждения
+
+![Насос и элементы контроля потока](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-07.webp)
+
+Насос и элементы контроля потока
+
+Дисплей без рабочих параметров
+
+Лазер во время диагностики в салоне
+
+Электрическая диагностика платы управления
+
+![Рабочие параметры на дисплее после ремонта](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-11.webp)
+
+Рабочие параметры на дисплее после ремонта
+
+#### Часто задаваемые вопросы
+
+##### Почему дисплей включался, но не отображал параметры?
+
+В данном случае причиной стал неисправный стабилизатор питания на плате управления.
+
+##### Потребовалась ли замена всей платы?
+
+Нет. Работоспособность удалось восстановить заменой неисправного электронного компонента.
+
+##### Почему аппарат забрали в сервисный центр?
+
+Для профессионального монтажа и точного паяния нового стабилизатора.
+
+##### Сколько стоил ремонт?
+
+1200 PLN без учёта стоимости выезда.
+
+##### Сколько времени занял ремонт?
+
+Весь комплекс работ был выполнен за один день.
+
+##### Какая гарантия предоставлена?
+
+Шесть месяцев на установленный стабилизатор и шесть месяцев на выполненные работы.
+
+- [Лазер не даёт импульсов — стабилизатор питания](https://lasertechservice.pl/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/)
+
+- [Услуги и цены](https://lasertechservice.pl/ru/uslugi/)
+
+- [Ремонт косметологических лазеров](https://lasertechservice.pl/ru/uslugi/#rate-laser-repair)
+
+- [Ремонт блоков питания и электроники](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/)
+
+- [Контакты](https://lasertechservice.pl/ru/kontakt/)
+
+#### Услуги сервиса
+
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/)
+
+#### Связанные статьи
+
+- [Косметологический лазер включается, но не работает: неисправность стабилизатора питания платы управления](https://lasertechservice.pl/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/)
 
 ### Ремонт Lumenis LightSheer DESIRE в Олеснице — утечка жидкости и неисправность системы охлаждения
 
@@ -39835,6 +40353,188 @@ Telefon i WhatsApp: [+48 790 402 597](tel:+48790402597)
 
 - [Naprawa lasera diodowego w Zielonej Górze. Wymiana czujnika przepływu wody](https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/)
 
+### Laser kosmetyczny włącza się, ale nie działa – awaria stabilizatora zasilania płyty sterującej
+
+Źródło HTML: [Laser kosmetyczny włącza się, ale nie działa – awaria stabilizatora zasilania płyty sterującej](https://lasertechservice.pl/blog/laser-nie-dziala-stabilizator-zasilania/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/), [English](https://lasertechservice.pl/en/blog/cosmetic-laser-voltage-regulator-failure/)
+
+> Dlaczego laser kosmetyczny uruchamia się, ale nie wyświetla parametrów i nie generuje impulsów? Diagnostyka elektroniki i naprawa płyty sterującej.
+
+Autor: Dmitrij Zajcew
+
+Data publikacji: 2026-12-22
+
+Dlaczego laser kosmetyczny uruchamia się, ale nie wyświetla parametrów i nie generuje impulsów? Diagnostyka elektroniki i naprawa płyty sterującej.
+
+#### Włączony ekran nie oznacza sprawnego urządzenia
+
+Jednym z problemów występujących w laserach kosmetycznych jest sytuacja, w której urządzenie uruchamia się, ale nie pozwala na wykonywanie zabiegów.
+
+Wyświetlacz może działać, podczas gdy parametry robocze pozostają niedostępne, a laser nie generuje impulsów.
+
+Taki objaw nie zawsze oznacza uszkodzenie wyświetlacza, głowicy laserowej lub głównego zasilacza. Przyczyna może znajdować się w elektronice sterującej urządzeniem.
+
+Jednym z elementów, którego awaria może prowadzić do takich objawów, jest stabilizator zasilania.
+
+![Ekran bez parametrów roboczych](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-08.webp)
+
+Ekran bez parametrów roboczych
+
+#### Jaką funkcję pełni stabilizator zasilania?
+
+Stabilizator napięcia odpowiada za dostarczanie odpowiedniego napięcia do określonych obwodów elektronicznych.
+
+W laserze kosmetycznym poszczególne układy mogą wymagać różnych napięć zasilających. Dotyczy to między innymi mikrokontrolerów, czujników oraz układów komunikacyjnych.
+
+Nieprawidłowe zasilanie jednego z obwodów może zakłócić pracę całego systemu sterowania, mimo że inne elementy urządzenia nadal działają.
+
+Dlatego podświetlony ekran nie jest wystarczającym potwierdzeniem sprawności elektroniki.
+
+![Elektronika i płyta sterująca lasera](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-05.webp)
+
+Elektronika i płyta sterująca lasera
+
+#### Objawy uszkodzenia elektroniki sterującej
+
+Problemy z zasilaniem płyty sterującej mogą powodować:
+
+- brak parametrów roboczych;
+
+- wyświetlanie wartości zerowych;
+
+- brak komunikacji pomiędzy modułami;
+
+- nieprawidłowe wskazania czujników;
+
+- brak możliwości przejścia do trybu pracy;
+
+- brak impulsów laserowych;
+
+- niestabilną pracę urządzenia.
+
+Podobne objawy mogą mieć również inne przyczyny. Dlatego nie należy wymieniać podzespołów wyłącznie na podstawie zachowania ekranu.
+
+#### Dlaczego stabilizator zasilania może ulec uszkodzeniu?
+
+Do potencjalnych przyczyn należą przeciążenia elektryczne, przegrzewanie elementów, nieprawidłowe napięcie wejściowe, zwarcia w zasilanych obwodach oraz zużycie komponentów.
+
+W każdym przypadku konieczna jest diagnostyka pozwalająca odróżnić uszkodzenie samego stabilizatora od problemu występującego w innym obwodzie.
+
+Wymiana elementu bez ustalenia charakteru usterki może doprowadzić do ponownego uszkodzenia elektroniki.
+
+#### Czy konieczna jest wymiana całej płyty sterującej?
+
+Nie zawsze.
+
+Jeżeli uszkodzenie dotyczy pojedynczego komponentu, naprawa na poziomie elementów elektronicznych może pozwolić na zachowanie oryginalnej płyty sterującej.
+
+Takie rozwiązanie może ograniczyć koszty, skrócić czas naprawy i pozwolić uniknąć oczekiwania na kompletny moduł zamienny.
+
+Możliwość wykonania naprawy zależy jednak od stanu płyty oraz dostępności odpowiednich komponentów.
+
+#### Diagnostyka w salonie czy naprawa w serwisie?
+
+Wyjazd technika umożliwia przeprowadzenie wstępnej diagnostyki bez konieczności samodzielnego transportowania urządzenia przez właściciela salonu.
+
+Nie wszystkie naprawy można jednak bezpiecznie i prawidłowo wykonać na miejscu.
+
+Prace wymagające precyzyjnego lutowania elektroniki mogą wymagać transportu urządzenia do odpowiednio wyposażonego centrum serwisowego.
+
+![Diagnostyka elektryczna płyty sterującej](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-10.webp)
+
+Diagnostyka elektryczna płyty sterującej
+
+#### Przykład z praktyki Laser Tech Service – Śmigiel
+
+22 grudnia 2026 roku specjaliści Laser Tech Service przeprowadzili diagnostykę lasera kosmetycznego w salonie w Śmiglu.
+
+Urządzenie uruchamiało się, ale nie wyświetlało prawidłowych parametrów i nie generowało impulsów.
+
+Diagnostyka wykazała uszkodzenie stabilizatora zasilania na płycie sterującej.
+
+Urządzenie przewieziono do centrum serwisowego, gdzie wymieniono uszkodzony komponent. Po zakończeniu prac przywrócono funkcjonalność lasera.
+
+Całą realizację zakończono tego samego dnia.
+
+Koszt naprawy wyniósł 1200 PLN. Dojazd rozliczono oddzielnie. Gwarancja na część oraz wykonaną usługę wyniosła po sześć miesięcy.
+
+- [Naprawa płyty sterującej w Śmiglu](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)
+
+![Parametry robocze na ekranie po naprawie](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-11.webp)
+
+Parametry robocze na ekranie po naprawie
+
+#### Ile kosztuje naprawa elektroniki lasera?
+
+Koszt naprawy zależy od rodzaju uszkodzenia, konstrukcji urządzenia, dostępności części oraz zakresu prac.
+
+Wymiana pojedynczego elementu elektronicznego i wymiana kompletnej płyty sterującej to różne zakresy naprawy.
+
+Przypadek ze Śmigla pokazuje, że profesjonalna diagnostyka może pozwolić na usunięcie usterki bez wymiany całego modułu.
+
+Kwota 1200 PLN jest rzeczywistą ceną opisanej realizacji, a nie uniwersalnym cennikiem napraw elektroniki.
+
+#### Kiedy skontaktować się z serwisem?
+
+Jeżeli laser uruchamia się, ale nie wyświetla parametrów lub nie generuje impulsów, należy przerwać użytkowanie urządzenia i skontaktować się z profesjonalnym serwisem.
+
+Laser Tech Service zajmuje się diagnostyką oraz naprawą elektroniki laserów kosmetycznych na terenie Polski.
+
+#### FAQ
+
+##### Czy działający ekran oznacza sprawną płytę sterującą?
+
+Nie. Wyświetlacz i pozostałe układy elektroniczne mogą korzystać z różnych obwodów zasilania.
+
+##### Czy brak impulsów oznacza uszkodzenie głowicy?
+
+Nie zawsze. Przyczyną może być elektronika sterująca, zasilanie lub inny podsystem urządzenia.
+
+##### Czy uszkodzony stabilizator można wymienić?
+
+Tak, jeżeli stan płyty i konstrukcja urządzenia pozwalają na naprawę komponentową.
+
+##### Czy trzeba wymieniać całą płytę?
+
+Decyzję podejmuje się po diagnostyce. W wielu przypadkach możliwa jest naprawa pojedynczego elementu.
+
+##### Czy naprawa może zostać wykonana w jeden dzień?
+
+Tak, jeśli usterka zostanie zidentyfikowana, a odpowiednie części są dostępne.
+
+##### Czy wszystkie naprawy elektroniki wykonuje się w salonie?
+
+Nie. Niektóre prace wymagają wyposażenia warsztatowego.
+
+##### Czy można nadal używać urządzenia z takimi objawami?
+
+Nie należy kontynuować pracy do czasu ustalenia przyczyny i potwierdzenia sprawności urządzenia.
+
+##### Czy Laser Tech Service realizuje naprawy wyjazdowe?
+
+Tak. Firma prowadzi diagnostykę i serwis urządzeń kosmetycznych na terenie Polski.
+
+- [Usługi i ceny](https://lasertechservice.pl/uslugi/)
+
+- [Naprawa laserów kosmetycznych](https://lasertechservice.pl/uslugi/#rate-laser-repair)
+
+- [Naprawa zasilaczy i elektroniki](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)
+
+- [Kontakt](https://lasertechservice.pl/kontakt/)
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)
+
+#### Powiązane realizacje
+
+- [Naprawa lasera Soprano Titanium Quattro 3D – Śmigiel](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)
+
 ### Laser nie pracował przez rok? Dlaczego długi przestój może doprowadzić do kosztownej naprawy układu chłodzenia
 
 Źródło HTML: [Laser nie pracował przez rok? Dlaczego długi przestój może doprowadzić do kosztownej naprawy układu chłodzenia](https://lasertechservice.pl/blog/laser-po-roku-przestoju-uklad-chlodzenia/)
@@ -47962,6 +48662,190 @@ If you are considering purchasing additional equipment, explore the range of new
 
 - [How Much Power Does Your Laser Really Deliver? Laser Tech Service Expands Its Diagnostic Capabilities](https://lasertechservice.pl/en/blog/laser-power-measurement-laserpoint/)
 - [Scheduled diode laser maintenance – why does it matter and what does it cover?](https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/)
+
+### Cosmetic Laser Powers On but Does Not Work: Control Board Voltage Regulator Failure
+
+HTML source: [Cosmetic Laser Powers On but Does Not Work: Control Board Voltage Regulator Failure](https://lasertechservice.pl/en/blog/cosmetic-laser-voltage-regulator-failure/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/blog/laser-nie-dziala-stabilizator-zasilania/), [Русский](https://lasertechservice.pl/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/)
+
+> Learn why a cosmetic laser may power on without displaying operating parameters or generating pulses, and how professional control board repair can help.
+
+Author: Dmitry Zaytsev
+
+Publication date: 2026-12-22
+
+Learn why a cosmetic laser may power on without displaying operating parameters or generating pulses, and how professional control board repair can help.
+
+#### A working display does not mean the laser is functional
+
+A cosmetic laser may power on while remaining unable to perform treatments.
+
+The display can illuminate, but operating parameters may be missing or incorrect. The laser may also fail to generate pulses.
+
+These symptoms do not necessarily indicate a defective display, laser handpiece or main power supply. The underlying fault may be located within the electronic control system.
+
+One component capable of causing such problems is the voltage regulator.
+
+![Display without operating parameters](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-08.webp)
+
+Display without operating parameters
+
+#### What does a voltage regulator do?
+
+A voltage regulator provides the appropriate supply voltage to specific electronic circuits.
+
+Different components within a cosmetic laser may require different supply voltages. These include microcontrollers, sensors and communication circuits.
+
+A fault in one supply circuit can disrupt the operation of the control system even when other parts of the equipment continue to function.
+
+Consequently, an illuminated display alone does not confirm that the electronic system is operating correctly.
+
+![Internal electronics and laser control board](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-05.webp)
+
+Internal electronics and laser control board
+
+#### Symptoms of control board power supply problems
+
+Electronic power supply faults may cause:
+
+- missing operating parameters;
+
+- zero-value readings;
+
+- communication failures between modules;
+
+- incorrect sensor readings;
+
+- inability to enter operating mode;
+
+- absence of laser pulses;
+
+- unstable equipment operation.
+
+Similar symptoms can result from different faults. Professional diagnostics are therefore necessary before replacing electronic components.
+
+#### Why can a voltage regulator fail?
+
+Potential causes include electrical overload, excessive component temperature, incorrect input voltage, short circuits in supplied circuits and component degradation.
+
+Diagnostics should establish whether the voltage regulator itself has failed or whether its failure is associated with another circuit fault.
+
+Replacing a component without understanding the nature of the malfunction may result in repeated electronic failure.
+
+#### Is complete control board replacement necessary?
+
+Not always.
+
+When damage is limited to an individual electronic component, component-level repair may allow the original control board to be retained.
+
+This approach can potentially reduce repair costs, shorten downtime and avoid waiting for a complete replacement module.
+
+The feasibility of component-level repair depends on the condition of the board and the availability of suitable components.
+
+#### On-site diagnostics versus workshop repair
+
+On-site service allows technicians to investigate the malfunction directly at the client's premises.
+
+However, not every electronic repair can be performed appropriately in a beauty salon.
+
+Work involving precise soldering and electronic component replacement may require a properly equipped service centre.
+
+![Electrical diagnostics of the control board](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-10.webp)
+
+Electrical diagnostics of the control board
+
+#### Laser Tech Service case study: Śmigiel
+
+On 22 December 2026, Laser Tech Service technicians visited a beauty salon in Śmigiel, Poland.
+
+The cosmetic laser powered on but did not display operating parameters or generate laser pulses.
+
+Diagnostics identified a failed voltage regulator on the control board.
+
+The device was transported to the workshop, where the defective component was replaced. The functionality of the laser was subsequently restored.
+
+Diagnostics, repair and return of the equipment were completed within the same day.
+
+The repair cost was 1200 PLN, excluding travel charges.
+
+A six-month warranty was provided for both the replacement component and the repair work.
+
+- [Control board repair in Śmigiel](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
+
+![Operating parameters displayed after repair](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-11.webp)
+
+Operating parameters displayed after repair
+
+#### How much does cosmetic laser electronic repair cost?
+
+The cost depends on the equipment design, type of failure, component availability and required scope of work.
+
+Component-level repair and complete control board replacement are different repair procedures with different costs.
+
+The Śmigiel case demonstrates how professional diagnostics can allow equipment to be restored without replacing the complete control board.
+
+The amount of 1200 PLN represents the actual cost of this specific repair, not a universal repair price.
+
+#### When should you contact a service provider?
+
+If a cosmetic laser powers on but does not display operating parameters or generate pulses, it should not be used until the malfunction has been diagnosed and the equipment has been confirmed functional.
+
+Laser Tech Service provides professional cosmetic laser diagnostics and electronic repairs throughout Poland.
+
+#### Frequently asked questions
+
+##### Can the display work when the control board is faulty?
+
+Yes. Different electronic circuits may have separate power supplies.
+
+##### Does a lack of laser pulses always indicate handpiece failure?
+
+No. The malfunction may originate in the control system, power supply or another subsystem.
+
+##### Can a voltage regulator be replaced separately?
+
+Yes, provided that the board design and condition allow component-level repair.
+
+##### Is a complete replacement board always required?
+
+No. The appropriate repair method depends on the diagnostic findings.
+
+##### Can the repair be completed in one day?
+
+Yes, when the malfunction can be resolved and suitable components are available.
+
+##### Why are some devices transported to a workshop?
+
+Certain electronic repairs require precise soldering and suitable workshop equipment.
+
+##### Can treatments continue when operating parameters are missing?
+
+No. The equipment should remain out of use until its condition has been professionally assessed.
+
+##### Does Laser Tech Service provide on-site service?
+
+Yes. The company provides cosmetic equipment diagnostics and repairs throughout Poland.
+
+- [Services and prices](https://lasertechservice.pl/en/services/)
+
+- [Cosmetic laser repair](https://lasertechservice.pl/en/services/#rate-laser-repair)
+
+- [Power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)
+
+- [Contact](https://lasertechservice.pl/en/contact/)
+
+#### Service offerings
+
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/)
+
+#### Related repairs
+
+- [Soprano Titanium Quattro 3D Laser Repair in Śmigiel](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
 
 ### A small cable, a big problem. Why is the handpiece connection so important?
 
@@ -62007,6 +62891,188 @@ Oleksandr Padalko с наградой Złota Firma 2026 для Laser Tech Servic
 #### Связанные работы
 
 - [3000 NAIN — диагностика и ремонт блока питания](https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/)
+
+### Косметологический лазер включается, но не работает: неисправность стабилизатора питания платы управления
+
+Источник HTML: [Косметологический лазер включается, но не работает: неисправность стабилизатора питания платы управления](https://lasertechservice.pl/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/blog/laser-nie-dziala-stabilizator-zasilania/), [English](https://lasertechservice.pl/en/blog/cosmetic-laser-voltage-regulator-failure/)
+
+> Почему косметологический лазер включается, но не отображает параметры и не генерирует импульсы. Диагностика и ремонт электроники лазера.
+
+Автор: Дмитрий Зайцев
+
+Дата публикации: 2026-12-22
+
+Почему косметологический лазер включается, но не отображает параметры и не генерирует импульсы. Диагностика и ремонт электроники лазера.
+
+#### Работающий дисплей не означает исправность лазера
+
+В практике ремонта косметологического оборудования встречаются ситуации, когда аппарат включается, но не позволяет проводить процедуры.
+
+Дисплей работает, однако параметры отсутствуют или отображаются некорректно. Лазер не генерирует импульсы.
+
+Причиной такой неисправности не обязательно является дисплей, лазерная манипула или основной блок питания. Проблема может находиться непосредственно в электронике управления.
+
+Одним из компонентов, неисправность которого способна вызвать подобные симптомы, является стабилизатор питания.
+
+![Дисплей без рабочих параметров](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-08.webp)
+
+Дисплей без рабочих параметров
+
+#### Для чего нужен стабилизатор питания?
+
+Стабилизатор напряжения обеспечивает необходимое напряжение питания определённых электронных цепей.
+
+Различные компоненты косметологического лазера могут работать от разных напряжений. Это касается микроконтроллеров, датчиков и интерфейсов связи между электронными модулями.
+
+Нарушение питания одной цепи способно привести к отказу системы управления, несмотря на то что другие компоненты аппарата продолжают функционировать.
+
+Поэтому включение дисплея не является подтверждением исправности всей электроники.
+
+![Электроника и плата управления лазером](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-05.webp)
+
+Электроника и плата управления лазером
+
+#### Признаки неисправности платы управления
+
+Нарушение питания электронных компонентов может сопровождаться следующими симптомами:
+
+- отсутствие рабочих параметров;
+
+- отображение нулевых значений;
+
+- отсутствие связи между модулями;
+
+- некорректные показания датчиков;
+
+- невозможность перехода в рабочий режим;
+
+- отсутствие лазерных импульсов;
+
+- нестабильная работа аппарата.
+
+Такие симптомы не позволяют однозначно определить неисправный компонент без профессиональной диагностики.
+
+#### Почему стабилизатор питания выходит из строя?
+
+Возможными причинами являются электрические перегрузки, перегрев компонентов, некорректное входное напряжение, короткие замыкания в питаемых цепях и естественный износ электроники.
+
+При диагностике важно определить, является ли стабилизатор первичным источником проблемы или его повреждение связано с неисправностью другого участка схемы.
+
+Замена компонента без понимания характера неисправности может привести к повторному отказу оборудования.
+
+#### Обязательно ли менять плату управления целиком?
+
+Нет. Если повреждение локализовано в одном электронном компоненте, возможен компонентный ремонт платы.
+
+Такой подход позволяет сохранить оригинальную электронику аппарата, потенциально снизить стоимость ремонта и сократить время ожидания запасных частей.
+
+Однако возможность восстановления определяется состоянием платы и доступностью необходимых компонентов.
+
+#### Почему некоторые ремонты нельзя выполнить непосредственно в салоне?
+
+Выездная диагностика позволяет определить характер неисправности непосредственно у клиента.
+
+При этом не все работы можно качественно выполнить в условиях косметологического кабинета.
+
+Замена отдельных электронных компонентов может требовать профессионального паяльного оборудования и соответствующих условий сервисного центра.
+
+![Электрическая диагностика платы управления](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-10.webp)
+
+Электрическая диагностика платы управления
+
+#### Практический случай Laser Tech Service — Шмигель
+
+22 декабря 2026 года специалисты Laser Tech Service выехали в косметологический салон в городе Шмигель.
+
+Аппарат включался, однако дисплей не отображал рабочие параметры, а лазер не генерировал импульсы.
+
+В ходе диагностики был обнаружен неисправный стабилизатор питания на плате управления.
+
+Оборудование доставили в сервисный центр, где заменили повреждённый компонент. После завершения работ функционирование лазера было восстановлено.
+
+Диагностика, ремонт и возвращение оборудования клиентке были выполнены в течение одного дня.
+
+Стоимость ремонта составила 1200 PLN. Выезд оплачивался отдельно.
+
+На установленный стабилизатор и выполненные работы предоставлена гарантия по шесть месяцев.
+
+- [Ремонт платы управления в Шмигеле (Śmigiel)](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)
+
+![Рабочие параметры на дисплее после ремонта](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-11.webp)
+
+Рабочие параметры на дисплее после ремонта
+
+#### Сколько стоит ремонт электроники косметологического лазера?
+
+Стоимость зависит от конструкции аппарата, характера неисправности, наличия запасных частей и объёма необходимых работ.
+
+Компонентный ремонт платы и полная замена электронного модуля имеют разную стоимость.
+
+В описанном случае профессиональная диагностика позволила восстановить аппарат без замены всей платы управления.
+
+Сумма 1200 PLN является фактической стоимостью конкретного ремонта, а не фиксированной ценой для всех аналогичных неисправностей.
+
+#### Когда необходимо обращаться в сервис?
+
+Если аппарат включается, но не отображает рабочие параметры или не генерирует импульсы, эксплуатацию необходимо прекратить до проведения диагностики.
+
+Laser Tech Service выполняет профессиональную диагностику и ремонт электроники косметологических лазеров по всей Польше.
+
+#### FAQ
+
+##### Может ли дисплей работать при неисправной плате управления?
+
+Да. Отдельные электронные цепи могут иметь независимое питание.
+
+##### Всегда ли отсутствие импульсов связано с манипулой?
+
+Нет. Причина может находиться в системе управления, питания или других подсистемах аппарата.
+
+##### Можно ли заменить стабилизатор питания отдельно?
+
+Да, если конструкция и состояние платы позволяют выполнить компонентный ремонт.
+
+##### Обязательно ли покупать новую плату?
+
+Нет. Необходимость полной замены определяется результатами диагностики.
+
+##### Возможен ли ремонт за один день?
+
+Да, при наличии необходимых компонентов и возможности устранения выявленной неисправности.
+
+##### Почему аппарат забирают в сервисный центр?
+
+Некоторые работы требуют профессионального оборудования и соответствующих условий для ремонта электроники.
+
+##### Можно ли продолжать процедуры при отсутствии рабочих параметров?
+
+Нет. До диагностики и подтверждения исправности использовать аппарат не следует.
+
+##### Работает ли Laser Tech Service с выездом к клиентам?
+
+Да. Компания обслуживает косметологическое оборудование по всей Польше.
+
+- [Услуги и цены](https://lasertechservice.pl/ru/uslugi/)
+
+- [Ремонт косметологических лазеров](https://lasertechservice.pl/ru/uslugi/#rate-laser-repair)
+
+- [Ремонт блоков питания и электроники](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/)
+
+- [Контакты](https://lasertechservice.pl/ru/kontakt/)
+
+#### Услуги сервиса
+
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/)
+
+#### Связанные работы
+
+- [Ремонт лазера Soprano Titanium Quattro 3D — Шмигель](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)
 
 ### Лазер не запускается? Иногда виноват маленький датчик, а не дорогой лазерный модуль
 
@@ -95480,6 +96546,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/): Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu
 - [Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/): Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław
 - [Naprawa lasera diodowego ESTETECH ARAGON PLUS w Zielonej Górze](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/): Zielona Góra
+- [Naprawa lasera Soprano Titanium Quattro 3D – Śmigiel](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/): Śmigiel
 - [Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/): Wrocław
 - [Naprawa lasera diodowego LUMENIX PRO Very Beauty we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/): LokalizacjaWarsztat Laser Tech Service, Wrocław
 - [Naprawa urządzenia Multipolar RF w Lublinie](https://lasertechservice.pl/realizacje/naprawa-multipolar-rf-lublin/): Lokalizacja Lublin
@@ -95550,6 +96617,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Polski: Laser CO₂ nie reaguje na pedał? Objaw to jeszcze nie diagnoza](https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/) — [Русский](https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/) — [English](https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/)
 - [Polski: Laser diodowy przestaje emitować impulsy podczas zabiegu – przyczyny i diagnostyka](https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/) — [Русский](https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/) — [English](https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/)
 - [Polski: Laser nie działa? Czasami winny jest mały czujnik, a nie drogi moduł laserowy](https://lasertechservice.pl/blog/laser-nie-dziala-czujnik-przeplywu-wody/) — [Русский](https://lasertechservice.pl/ru/blog/lazer-ne-zapuskaetsya-datchik-potoka-vody/) — [English](https://lasertechservice.pl/en/blog/diode-laser-not-starting-water-flow-sensor/)
+- [Polski: Laser kosmetyczny włącza się, ale nie działa – awaria stabilizatora zasilania płyty sterującej](https://lasertechservice.pl/blog/laser-nie-dziala-stabilizator-zasilania/) — [Русский](https://lasertechservice.pl/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/) — [English](https://lasertechservice.pl/en/blog/cosmetic-laser-voltage-regulator-failure/)
 - [Polski: Laser nie pracował przez rok? Dlaczego długi przestój może doprowadzić do kosztownej naprawy układu chłodzenia](https://lasertechservice.pl/blog/laser-po-roku-przestoju-uklad-chlodzenia/) — [Русский](https://lasertechservice.pl/ru/blog/lazer-posle-goda-prostoya-sistema-ohlazhdeniya/) — [English](https://lasertechservice.pl/en/blog/laser-unused-for-a-year-cooling-system/)
 - [Polski: Laser Tech Service z nagrodą Złota Firma 2026](https://lasertechservice.pl/blog/laser-tech-service-zlota-firma-2026/) — [Русский](https://lasertechservice.pl/ru/blog/laser-tech-service-zlota-firma-2026/) — [English](https://lasertechservice.pl/en/blog/laser-tech-service-zlota-firma-2026/)
 - [Polski: Lasery dinozaury – dlaczego wiek urządzenia ma znaczenie dla skuteczności zabiegów?](https://lasertechservice.pl/blog/lasery-dinozaury-wiek-stan-techniczny/) — [Русский](https://lasertechservice.pl/ru/blog/lazery-dinozavry-vozrast-tehnicheskoe-sostoyanie/) — [English](https://lasertechservice.pl/en/blog/dinosaur-lasers-age-technical-condition/)
@@ -95605,6 +96673,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Polski: Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
 - [Polski: Naprawa lasera diodowego w Zielonej Górze. Wymiana czujnika przepływu wody](https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/) — [English](https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/)
 - [Polski: Naprawa lasera diodowego ESTETECH ARAGON PLUS w Zielonej Górze](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/) — [English](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)
+- [Polski: Naprawa lasera Soprano Titanium Quattro 3D – Śmigiel](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/) — [English](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
 - [Polski: Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
 - [Polski: Naprawa Lumenis LightSheer DESIRE w Oleśnicy – wyciek płynu i awaria układu chłodzenia](https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/) — [English](https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/)
 - [Polski: Naprawa lasera diodowego LUMENIX PRO Very Beauty we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)

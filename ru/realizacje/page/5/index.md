@@ -16,6 +16,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Проверка соединения корпуса негерметичной манипулы лазера](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
+
+СервисОбслуживание завершено
+
+Диодный лазер · Познань, Польша
+
+### [Манипула — очистка и герметизация](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
+
+Из-за разгерметизации внутрь манипулы проникали пыль и загрязнения. Выполнены разборка, тщательная очистка, проверка оптической системы и повторная герметизация манипулы.
+
+Дата публикации
+
+11.09.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+3 месяца
+
+Расчётная стоимость работ
+
+1 300 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Проверка соединения внутри манипулы Cavi Shape Advanced](https://lasertechservice.pl/img/realizacje/cavi-shape-advanced-wroclaw/cavi-shape-advanced-serwis-wroclaw-13.webp)
 
 СервисРемонт завершён
@@ -205,6 +233,7 @@ ML-ND YAG LASER A1 · Легница, Польша
 
 ## Связанные работы
 
+- [Обслуживание манипулы диодного лазера — очистка и восстановление герметичности](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
 - [Обслуживание Cavi Shape Advanced — ремонт RF, инфракрасного излучения и ультразвука](https://lasertechservice.pl/ru/realizacje/serwis-cavi-shape-advanced-wroclaw/)
 - [Обслуживание диодного лазера — ремонт проводки манипулы](https://lasertechservice.pl/ru/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)
 - [Обслуживание HIFU KIMED K1-W1601 — ремонт манипулы и техническое обслуживание](https://lasertechservice.pl/ru/realizacje/serwis-hifu-kimed-k1-w1601-gorlitz/)

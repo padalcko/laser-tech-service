@@ -156,6 +156,34 @@ We explain the proposed work, available solutions and applicable warranty condit
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![Laser with Quattro 3D interface](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
+
+Workshop serviceRepair completed
+
+Combined cosmetic laser platform · Śmigiel, Poland
+
+### [Control board repair in Śmigiel](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
+
+Same-day cosmetic laser repair in Śmigiel. Control board voltage regulator replacement for 1200 PLN, with a six-month warranty.
+
+Completion date
+
+22.12.2026
+
+Service duration
+
+1 day
+
+Warranty
+
+6 months on work · 6 months on parts
+
+Service cost
+
+1200 PLN
+
+[View case study](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)The cost applies to this repair only.
+
 ![ESTETECH ARAGON PLUS diode laser during on-site servicing in Zielona Góra](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
 
 On-site serviceRepair completed
@@ -212,34 +240,6 @@ Service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
-![geneO+ Pollogen cosmetic device at the Wroclaw repair centre.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
-
-Workshop serviceRepair completed
-
-Pollogen geneO+ · Wrocław, Poland
-
-### [geneO+ Pollogen Handpiece Repair](https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/)
-
-Professional geneO+ Pollogen handpiece repair, electronic diagnostics, faulty motor replacement and restoration of normal operation.
-
-Publication date
-
-18.12.2026
-
-Service duration
-
-1 day
-
-Warranty
-
-Motor 12 months · labour 3 months
-
-Service cost
-
-600 PLN
-
-[View case study](https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/)The cost applies to this repair only.
-
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
 ![Laser Tech Service Recognition — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -288,6 +288,6 @@ Warranty terms depend on the work and parts involved. [Warranty Terms](https://l
 
 ## Related repairs
 
+- [Soprano Titanium Quattro 3D Laser Repair in Śmigiel](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
 - [ESTETECH ARAGON PLUS Diode Laser Repair in Zielona Góra](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)
 - [Apolo HS-810N Diode Laser Handpiece Repair in Myślenice](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)
-- [geneO+ Pollogen Handpiece Repair – Motor Replacement in Wroclaw](https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/)

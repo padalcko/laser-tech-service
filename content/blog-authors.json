@@ -277,5 +277,15 @@
       "en": "Dmitry Zaytsev"
     },
     "profile_slug": "dmytro-zaitsev"
+  },
+  "blog:laser-nie-dziala-stabilizator-zasilania": {
+    "author": "dmytro",
+    "names": {
+      "pl": "Dmitrij Zajcew",
+      "ru": "Дмитрий Зайцев",
+      "en": "Dmitry Zaytsev"
+    },
+    "profile_slug": "dmytro-zaitsev",
+    "text_signature": true
   }
 }

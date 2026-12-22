@@ -176,6 +176,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/blog/laser-nie-dziala-czujnik-przeplywu-wody/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/blog/laser-nie-dziala-stabilizator-zasilania/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/blog/laser-nie-dziala-stabilizator-zasilania/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /blog/laser-po-roku-przestoju-uklad-chlodzenia/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -405,6 +410,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/en/blog/cosmetic-laser-voltage-regulator-failure/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/blog/cosmetic-laser-voltage-regulator-failure/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /en/blog/damaged-handpiece-cable/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -981,6 +991,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/en/case-studies/soprano-titanium-laser-repair-smigiel/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /en/case-studies/urgent-co2-laser-repair-poznan/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -1205,6 +1220,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/realizacje/naprawa-lasera-soprano-titanium-smigiel/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -1520,6 +1540,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/ru/blog/laser-tech-service-zlota-firma-2026/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /ru/blog/lazer-ne-zapuskaetsya-datchik-potoka-vody/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -1945,6 +1970,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/ru/realizacje/remont-lazera-soprano-titanium-smigiel/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/index.md
   Content-Type: text/markdown; charset=utf-8

@@ -156,6 +156,34 @@ Wyjaśniamy zakres prac, możliwe rozwiązania i warunki gwarancji.
 
 Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczne. Zobacz wybrane realizacje Laser Tech Service.
 
+![Laser z interfejsem Quattro 3D](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
+
+Serwis stacjonarnyNaprawa zakończona
+
+Kombinowana platforma laserowa do zabiegów kosmetycznych · Śmigiel, Polska
+
+### [Naprawa płyty sterującej w Śmiglu](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)
+
+Naprawa lasera kosmetycznego w Śmiglu w jeden dzień. Wymiana stabilizatora zasilania płyty sterującej. Koszt 1200 zł, gwarancja 6 miesięcy.
+
+Data zakończenia
+
+22.12.2026
+
+Czas realizacji
+
+1 dzień
+
+Gwarancja
+
+6 miesięcy na prace · 6 miesięcy na części
+
+Koszt prac
+
+1200 PLN
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)Koszt dotyczy tej konkretnej naprawy.
+
 ![Laser diodowy ESTETECH ARAGON PLUS podczas serwisu w Zielonej Górze](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
 
 Serwis mobilnyNaprawa zakończona
@@ -212,34 +240,6 @@ Koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
 
-![Aparat kosmetologiczny geneO+ Pollogen w serwisie we Wrocławiu.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
-
-Serwis stacjonarnyNaprawa zakończona
-
-Pollogen geneO+ · Wrocław, Polska
-
-### [Naprawa głowicy geneO+ Pollogen](https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/)
-
-Diagnostyka i naprawa głowicy aparatu geneO+ Pollogen. Wymiana uszkodzonego silnika i przywrócenie sprawności urządzenia.
-
-Data publikacji
-
-18.12.2026
-
-Czas realizacji
-
-1 dzień
-
-Gwarancja
-
-Silnik 12 miesięcy · prace 3 miesiące
-
-Koszt prac
-
-600 PLN
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/)Koszt dotyczy tej konkretnej naprawy.
-
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
 ![Wyróżnienie Laser Tech Service — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -288,6 +288,6 @@ Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gw
 
 ## Powiązane realizacje
 
+- [Naprawa lasera Soprano Titanium Quattro 3D – Śmigiel](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)
 - [Naprawa lasera diodowego ESTETECH ARAGON PLUS w Zielonej Górze](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/)
 - [Naprawa głowicy lasera diodowego Apolo HS-810N – Myślenice](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)
-- [Naprawa głowicy geneO+ Pollogen – wymiana silnika we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/)

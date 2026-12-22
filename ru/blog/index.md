@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Диагностика и ремонт22.12.2026
+
+## [Лазер не даёт импульсов — стабилизатор питания](https://lasertechservice.pl/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/)
+
+Почему косметологический лазер включается, но не отображает параметры и не генерирует импульсы. Диагностика и ремонт электроники лазера. Пример из Шмигеля — 1200 PLN.
+
 Диагностика лазеров19.12.2026
 
 ## [Почему необходимо регулярное техническое обслуживание лазера?](https://lasertechservice.pl/ru/blog/zachem-nuzhno-regulyarnoe-tehnicheskoe-obsluzhivanie-lazera/)
@@ -413,6 +419,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Косметологический лазер включается, но не работает: неисправность стабилизатора питания платы управления](https://lasertechservice.pl/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/)
 - [Почему необходимо регулярное техническое обслуживание лазера? Как избежать поломок и простоев салона](https://lasertechservice.pl/ru/blog/zachem-nuzhno-regulyarnoe-tehnicheskoe-obsluzhivanie-lazera/)
 - [Почему диодный лазер не позволяет увеличить мощность? Диагностика и ремонт манипулы](https://lasertechservice.pl/ru/blog/pochemu-diodnyy-lazer-ne-pozvolyaet-uvelichit-moshchnost/)
 - [Ремонт манипулы geneO+ Pollogen: признаки неисправности, диагностика и стоимость](https://lasertechservice.pl/ru/blog/remont-manipuly-geneo-plus-pollogen/)

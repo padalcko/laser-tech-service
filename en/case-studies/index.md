@@ -18,6 +18,34 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![Laser with Quattro 3D interface](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
+
+Workshop serviceRepair completed
+
+Combined cosmetic laser platform · Śmigiel, Poland
+
+### [Control board repair in Śmigiel](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
+
+Same-day cosmetic laser repair in Śmigiel. Control board voltage regulator replacement for 1200 PLN, with a six-month warranty.
+
+Completion date
+
+22.12.2026
+
+Service duration
+
+1 day
+
+Warranty
+
+6 months on work · 6 months on parts
+
+Service cost
+
+1200 PLN
+
+[View case study](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)The cost applies to this repair only.
+
 ![ESTETECH ARAGON PLUS diode laser during on-site servicing in Zielona Góra](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
 
 On-site serviceRepair completed
@@ -326,34 +354,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
 
-![ML 755 808 1064 nm diode laser during repair in Opole](https://lasertechservice.pl/img/realizacje/diode-laser-cooling-repair-opole/diode-laser-ml-opole.webp)
-
-On-site serviceRepair completed
-
-ML-Photo flash equipment · Opole, Poland
-
-### [ML Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)
-
-ML diode laser repair in Opole. Circulation pump replacement, dedicated power supply installation and contaminated filter replacement.
-
-Publication date
-
-07.12.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-6 months
-
-Estimated service cost
-
-1 600 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
-
 ## Frequently asked questions
 
 ### How much does cosmetic laser repair cost?
@@ -399,6 +399,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [Soprano Titanium Quattro 3D Laser Repair in Śmigiel](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
 - [ESTETECH ARAGON PLUS Diode Laser Repair in Zielona Góra](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)
 - [Apolo HS-810N Diode Laser Handpiece Repair in Myślenice](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)
 - [geneO+ Pollogen Handpiece Repair – Motor Replacement in Wroclaw](https://lasertechservice.pl/en/case-studies/geneo-plus-pollogen-handpiece-repair-wroclaw/)
@@ -410,4 +411,3 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [Replacement of a burned diode laser module in a handpiece in Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
 - [ESTETECH and ARAGON PLUS diode laser repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
 - [LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)
-- [ML Diode Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)

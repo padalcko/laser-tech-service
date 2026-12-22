@@ -8,6 +8,80 @@
   },
   "pages": [
     {
+      "id": "realizacje:naprawa-lasera-soprano-titanium-smigiel",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-lasera-soprano-titanium-smigiel/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-lasera-soprano-titanium-smigiel/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-lazera-soprano-titanium-smigiel/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/soprano-titanium-laser-repair-smigiel/",
+          "status": "published"
+        }
+      },
+      "include_publication_metadata": true,
+      "related_services": [
+        "uslugi:naprawa-zasilaczy-i-elektroniki",
+        "uslugi"
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "service_date": "2026-12-22",
+        "completion_date": "2026-12-22",
+        "duration_days": 1,
+        "duration_minutes": null,
+        "duration_basis": "documented",
+        "warranty_months": 6,
+        "warranty_parts_months": 6,
+        "warranty_status": "confirmed",
+        "price_pln": 1200,
+        "price_basis": "actual",
+        "parts_included": true,
+        "travel_included": false,
+        "price_display": {
+          "pl": "1200 PLN",
+          "ru": "1200 PLN",
+          "en": "1200 PLN"
+        },
+        "brand": null,
+        "model": null,
+        "equipment_type": "Combined cosmetic laser platform",
+        "service_city": "Śmigiel"
+      }
+    },
+    {
+      "id": "blog:laser-nie-dziala-stabilizator-zasilania",
+      "type": "article",
+      "x_default": "/blog/laser-nie-dziala-stabilizator-zasilania/",
+      "routes": {
+        "pl": {
+          "url": "/blog/laser-nie-dziala-stabilizator-zasilania/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/cosmetic-laser-voltage-regulator-failure/",
+          "status": "published"
+        }
+      },
+      "include_publication_metadata": true,
+      "related_services": [
+        "uslugi:naprawa-zasilaczy-i-elektroniki",
+        "uslugi"
+      ]
+    },
+    {
       "id": "case:bialystok-handpiece",
       "type": "case-study",
       "x_default": "/realizacje/regeneracja-glowicy-lasera-bialystok/",

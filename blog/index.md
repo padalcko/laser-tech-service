@@ -10,6 +10,12 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/), [
 
 Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń laserowych oraz kosmetycznych.
 
+Diagnostyka i naprawa22.12.2026
+
+## [Laser nie generuje impulsów – stabilizator zasilania](https://lasertechservice.pl/blog/laser-nie-dziala-stabilizator-zasilania/)
+
+Dlaczego laser kosmetyczny uruchamia się, ale nie wyświetla parametrów i nie generuje impulsów? Diagnostyka elektroniki i naprawa płyty sterującej. Przykład ze Śmigla – 1200 PLN.
+
 Diagnostyka laserów19.12.2026
 
 ## [Dlaczego regularny przegląd techniczny lasera jest ważny?](https://lasertechservice.pl/blog/dlaczego-regularny-przeglad-techniczny-lasera-jest-wazny/)
@@ -413,6 +419,7 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [Laser kosmetyczny włącza się, ale nie działa – awaria stabilizatora zasilania płyty sterującej](https://lasertechservice.pl/blog/laser-nie-dziala-stabilizator-zasilania/)
 - [Dlaczego regularny przegląd techniczny lasera jest tak ważny? Jak uniknąć awarii i przestojów w gabinecie](https://lasertechservice.pl/blog/dlaczego-regularny-przeglad-techniczny-lasera-jest-wazny/)
 - [Dlaczego laser diodowy nie pozwala zwiększyć mocy? Diagnostyka i naprawa głowicy](https://lasertechservice.pl/blog/dlaczego-laser-diodowy-nie-pozwala-zwiekszyc-mocy/)
 - [Naprawa głowicy geneO+ Pollogen – objawy awarii silnika, diagnostyka i koszty](https://lasertechservice.pl/blog/naprawa-glowicy-geneo-plus-pollogen/)

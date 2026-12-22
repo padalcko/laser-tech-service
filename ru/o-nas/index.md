@@ -156,6 +156,34 @@ Frontend Developer & SEO Engineer
 
 Каждый ремонт — отдельная техническая задача. Посмотрите реальные примеры неисправностей и выполненных работ.
 
+![Лазер с интерфейсом Quattro 3D](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
+
+Ремонт в сервисеРемонт завершён
+
+Комбинированная косметологическая лазерная платформа · Śmigiel, Польша
+
+### [Ремонт платы управления в Шмигеле (Śmigiel)](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)
+
+Ремонт косметологического лазера в Шмигеле за один день. Замена стабилизатора питания платы управления. Стоимость 1200 PLN, гарантия 6 месяцев.
+
+Дата завершения
+
+22.12.2026
+
+Время выполнения
+
+1 день
+
+Гарантия
+
+6 месяцев на работы · 6 месяцев на запчасти
+
+Стоимость работ
+
+1200 PLN
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)Стоимость указана для этого ремонта.
+
 ![Диодный лазер ESTETECH ARAGON PLUS во время выездного обслуживания в Зелёна-Гуре](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
 
 Выездной сервисРемонт завершён
@@ -212,34 +240,6 @@ Apolo HS-810N · Мысленице (Myślenice), Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
-![Аппарат geneO+ Pollogen в сервисном центре во Вроцлаве.](https://lasertechservice.pl/img/realizacje/geneo-plus/geneo-plus-pollogen-device-wroclaw.webp)
-
-Ремонт в сервисеРемонт завершён
-
-Pollogen geneO+ · Вроцлав, Польша
-
-### [Ремонт манипулы geneO+ Pollogen](https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/)
-
-Диагностика и ремонт манипулы косметологического аппарата geneO+ Pollogen. Замена неисправного моторчика и восстановление работоспособности.
-
-Дата публикации
-
-18.12.2026
-
-Время выполнения
-
-1 день
-
-Гарантия
-
-Моторчик 12 месяцев · работы 3 месяца
-
-Стоимость работ
-
-600 PLN
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/)Стоимость указана для этого ремонта.
-
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
 ![Награда Laser Tech Service — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -288,6 +288,6 @@ Polska
 
 ## Связанные работы
 
+- [Ремонт лазера Soprano Titanium Quattro 3D — Шмигель](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)
 - [Ремонт диодного лазера ESTETECH ARAGON PLUS в Зелёна-Гуре](https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/)
 - [Ремонт манипулы диодного лазера Apolo HS-810N — Мысленице](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)
-- [Ремонт манипулы geneO+ Pollogen – замена моторчика во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/)

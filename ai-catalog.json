@@ -2025,6 +2025,36 @@
       ]
     },
     {
+      "id": "article:blog:laser-nie-dziala-stabilizator-zasilania",
+      "title": "Laser kosmetyczny włącza się, ale nie działa – awaria stabilizatora zasilania płyty sterującej",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/laser-nie-dziala-stabilizator-zasilania/",
+      "description": "Dlaczego laser kosmetyczny uruchamia się, ale nie wyświetla parametrów i nie generuje impulsów? Diagnostyka elektroniki i naprawa płyty sterującej.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev"
+      },
+      "topics": [
+        "Diagnostyka i naprawa"
+      ],
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki",
+        "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ]
+    },
+    {
       "id": "article:blog:laser-po-roku-przestoju-uklad-chlodzenia",
       "title": "Laser nie pracował przez rok? Dlaczego długi przestój może doprowadzić do kosztownej naprawy układu chłodzenia",
       "language": "pl",
@@ -3024,6 +3054,36 @@
       "dateModified": "2026-11-30",
       "related_services": [
         "service:uslugi:regeneracja-glowic-i-manipulatorow",
+        "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ]
+    },
+    {
+      "id": "article:en:blog:cosmetic-laser-voltage-regulator-failure",
+      "title": "Cosmetic Laser Powers On but Does Not Work: Control Board Voltage Regulator Failure",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/cosmetic-laser-voltage-regulator-failure/",
+      "description": "Learn why a cosmetic laser may power on without displaying operating parameters or generating pulses, and how professional control board repair can help.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev"
+      },
+      "topics": [
+        "Diagnostics and repair"
+      ],
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki",
         "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
       ]
     },
@@ -4781,6 +4841,36 @@
       "datePublished": "2026-10-02",
       "dateModified": "2026-10-02",
       "related_services": []
+    },
+    {
+      "id": "article:ru:blog:lazer-ne-rabotaet-stabilizator-pitaniya",
+      "title": "Косметологический лазер включается, но не работает: неисправность стабилизатора питания платы управления",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/",
+      "description": "Почему косметологический лазер включается, но не отображает параметры и не генерирует импульсы. Диагностика и ремонт электроники лазера.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev"
+      },
+      "topics": [
+        "Диагностика и ремонт"
+      ],
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki",
+        "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ]
     },
     {
       "id": "article:ru:blog:lazer-ne-zapuskaetsya-datchik-potoka-vody",
@@ -8700,6 +8790,79 @@
       }
     },
     {
+      "id": "case:en:case-studies:soprano-titanium-laser-repair-smigiel",
+      "title": "Soprano Titanium Quattro 3D Laser Repair in Śmigiel",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/",
+      "description": "Same-day cosmetic laser repair in Śmigiel. Control board voltage regulator replacement for 1200 PLN, with a six-month warranty.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev"
+      },
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "city": "Śmigiel",
+      "equipment_type": "Combined cosmetic laser platform",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Combined cosmetic laser platform"
+      },
+      "country": "PL",
+      "service_date": "2026-12-22",
+      "region": "Wielkopolskie",
+      "service_type": "workshop",
+      "repair_status": "completed",
+      "completion_date": "2026-12-22",
+      "cause": "Electrical diagnostics identified a failed voltage regulator on the control board as the cause of the malfunction.",
+      "fault": [
+        "The display powered on, but operating parameters were not displayed. The device was unable to generate laser pulses, preventing further treatments."
+      ],
+      "performed_work": [
+        "The defective voltage regulator was replaced with a new component."
+      ],
+      "result": [
+        "Following the repair, the equipment was checked. Operating parameters were displayed again, and the functionality of the laser was restored."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "service_date": "2026-12-22",
+        "completion_date": "2026-12-22",
+        "duration_days": 1,
+        "duration_minutes": null,
+        "duration_basis": "documented",
+        "warranty_months": 6,
+        "warranty_parts_months": 6,
+        "warranty_status": "confirmed",
+        "price_pln": 1200,
+        "price_basis": "actual",
+        "parts_included": true,
+        "travel_included": false,
+        "price_display": {
+          "pl": "1200 PLN",
+          "ru": "1200 PLN",
+          "en": "1200 PLN"
+        },
+        "brand": null,
+        "model": null,
+        "equipment_type": "Combined cosmetic laser platform",
+        "service_city": "Śmigiel"
+      },
+      "related_services": [
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki"
+      ]
+    },
+    {
       "id": "case:en:case-studies:urgent-co2-laser-repair-poznan",
       "title": "Urgent CO₂ laser repair in Poznań — on-site service",
       "language": "en",
@@ -9745,6 +9908,79 @@
         "service:uslugi:diagnostyka-laserow-diodowych",
         "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
         "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
+      "id": "case:realizacje:naprawa-lasera-soprano-titanium-smigiel",
+      "title": "Naprawa lasera Soprano Titanium Quattro 3D – Śmigiel",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/",
+      "description": "Naprawa lasera kosmetycznego w Śmiglu w jeden dzień. Wymiana stabilizatora zasilania płyty sterującej. Koszt 1200 zł, gwarancja 6 miesięcy.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev"
+      },
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "city": "Śmigiel",
+      "equipment_type": "Kombinowana platforma laserowa do zabiegów kosmetycznych",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Kombinowana platforma laserowa do zabiegów kosmetycznych"
+      },
+      "country": "PL",
+      "service_date": "2026-12-22",
+      "region": "Wielkopolskie",
+      "service_type": "workshop",
+      "repair_status": "completed",
+      "completion_date": "2026-12-22",
+      "cause": "Podczas oględzin i pomiarów elektrycznych ustalono, że przyczyną nieprawidłowego działania był uszkodzony stabilizator zasilania na płycie sterującej.",
+      "fault": [
+        "Ekran urządzenia uruchamiał się, jednak interfejs nie wyświetlał prawidłowych parametrów roboczych. Laser nie generował impulsów, a dalsza praca z urządzeniem była niemożliwa."
+      ],
+      "performed_work": [
+        "Naprawa obejmowała wymianę uszkodzonego stabilizatora zasilania oraz prawidłowe zamontowanie nowego elementu na płycie sterującej."
+      ],
+      "result": [
+        "Po zakończeniu prac sprawdzono działanie urządzenia. Interfejs ponownie wyświetlał parametry robocze, a funkcjonalność lasera została przywrócona."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "service_date": "2026-12-22",
+        "completion_date": "2026-12-22",
+        "duration_days": 1,
+        "duration_minutes": null,
+        "duration_basis": "documented",
+        "warranty_months": 6,
+        "warranty_parts_months": 6,
+        "warranty_status": "confirmed",
+        "price_pln": 1200,
+        "price_basis": "actual",
+        "parts_included": true,
+        "travel_included": false,
+        "price_display": {
+          "pl": "1200 PLN",
+          "ru": "1200 PLN",
+          "en": "1200 PLN"
+        },
+        "brand": null,
+        "model": null,
+        "equipment_type": "Combined cosmetic laser platform",
+        "service_city": "Śmigiel"
+      },
+      "related_services": [
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki"
       ]
     },
     {
@@ -12986,6 +13222,79 @@
       ]
     },
     {
+      "id": "case:ru:realizacje:remont-lazera-soprano-titanium-smigiel",
+      "title": "Ремонт лазера Soprano Titanium Quattro 3D — Шмигель",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/",
+      "description": "Ремонт косметологического лазера в Шмигеле за один день. Замена стабилизатора питания платы управления. Стоимость 1200 PLN, гарантия 6 месяцев.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev"
+      },
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "city": "Śmigiel",
+      "equipment_type": "Комбинированная косметологическая лазерная платформа",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Комбинированная косметологическая лазерная платформа"
+      },
+      "country": "PL",
+      "service_date": "2026-12-22",
+      "region": "Wielkopolskie",
+      "service_type": "workshop",
+      "repair_status": "completed",
+      "completion_date": "2026-12-22",
+      "cause": "В ходе проверки электроники и электрических измерений была установлена причина неисправности — выход из строя стабилизатора питания на плате управления.",
+      "fault": [
+        "Оборудование перестало нормально функционировать. Дисплей включался, однако рабочие параметры не отображались. Лазер не генерировал импульсы, вследствие чего проведение процедур стало невозможным."
+      ],
+      "performed_work": [
+        "В сервисном центре неисправный стабилизатор был заменён новым. После завершения ремонта специалисты проверили функционирование аппарата."
+      ],
+      "result": [
+        "Рабочие параметры вновь отображались на дисплее, а работоспособность оборудования была восстановлена."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "service_date": "2026-12-22",
+        "completion_date": "2026-12-22",
+        "duration_days": 1,
+        "duration_minutes": null,
+        "duration_basis": "documented",
+        "warranty_months": 6,
+        "warranty_parts_months": 6,
+        "warranty_status": "confirmed",
+        "price_pln": 1200,
+        "price_basis": "actual",
+        "parts_included": true,
+        "travel_included": false,
+        "price_display": {
+          "pl": "1200 PLN",
+          "ru": "1200 PLN",
+          "en": "1200 PLN"
+        },
+        "brand": null,
+        "model": null,
+        "equipment_type": "Combined cosmetic laser platform",
+        "service_city": "Śmigiel"
+      },
+      "related_services": [
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki"
+      ]
+    },
+    {
       "id": "case:ru:realizacje:remont-lumenis-lightsheer-desire-olesnica",
       "title": "Ремонт Lumenis LightSheer DESIRE в Олеснице — утечка жидкости и неисправность системы охлаждения",
       "language": "ru",
@@ -14764,6 +15073,7 @@
       "https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/": "https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/index.md",
       "https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/": "https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/index.md",
       "https://lasertechservice.pl/blog/laser-nie-dziala-czujnik-przeplywu-wody/": "https://lasertechservice.pl/blog/laser-nie-dziala-czujnik-przeplywu-wody/index.md",
+      "https://lasertechservice.pl/blog/laser-nie-dziala-stabilizator-zasilania/": "https://lasertechservice.pl/blog/laser-nie-dziala-stabilizator-zasilania/index.md",
       "https://lasertechservice.pl/blog/laser-po-roku-przestoju-uklad-chlodzenia/": "https://lasertechservice.pl/blog/laser-po-roku-przestoju-uklad-chlodzenia/index.md",
       "https://lasertechservice.pl/blog/laser-tech-service-zlota-firma-2026/": "https://lasertechservice.pl/blog/laser-tech-service-zlota-firma-2026/index.md",
       "https://lasertechservice.pl/blog/lasery-dinozaury-wiek-stan-techniczny/": "https://lasertechservice.pl/blog/lasery-dinozaury-wiek-stan-techniczny/index.md",
@@ -14810,6 +15120,7 @@
       "https://lasertechservice.pl/en/blog/clogged-filter-diode-laser-pump-failure/": "https://lasertechservice.pl/en/blog/clogged-filter-diode-laser-pump-failure/index.md",
       "https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/": "https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/index.md",
       "https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/": "https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/index.md",
+      "https://lasertechservice.pl/en/blog/cosmetic-laser-voltage-regulator-failure/": "https://lasertechservice.pl/en/blog/cosmetic-laser-voltage-regulator-failure/index.md",
       "https://lasertechservice.pl/en/blog/damaged-handpiece-cable/": "https://lasertechservice.pl/en/blog/damaged-handpiece-cable/index.md",
       "https://lasertechservice.pl/en/blog/dinosaur-lasers-age-technical-condition/": "https://lasertechservice.pl/en/blog/dinosaur-lasers-age-technical-condition/index.md",
       "https://lasertechservice.pl/en/blog/diode-laser-cooling-filter-maintenance/": "https://lasertechservice.pl/en/blog/diode-laser-cooling-filter-maintenance/index.md",
@@ -14925,6 +15236,7 @@
       "https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/": "https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/index.md",
       "https://lasertechservice.pl/en/case-studies/sapphire-coolant-replacement-maintenance/": "https://lasertechservice.pl/en/case-studies/sapphire-coolant-replacement-maintenance/index.md",
       "https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/": "https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/index.md",
+      "https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/": "https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/index.md",
       "https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/": "https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/index.md",
       "https://lasertechservice.pl/en/contact/": "https://lasertechservice.pl/en/contact/index.md",
       "https://lasertechservice.pl/en/error-codes/": "https://lasertechservice.pl/en/error-codes/index.md",
@@ -14970,6 +15282,7 @@
       "https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/": "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/": "https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/index.md",
+      "https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/": "https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/index.md",
@@ -15033,6 +15346,7 @@
       "https://lasertechservice.pl/ru/blog/kakuyu-vodu-zalivat-v-diodnyy-lazer/": "https://lasertechservice.pl/ru/blog/kakuyu-vodu-zalivat-v-diodnyy-lazer/index.md",
       "https://lasertechservice.pl/ru/blog/kogda-menyat-vodyanoy-filtr-diodnogo-lazera/": "https://lasertechservice.pl/ru/blog/kogda-menyat-vodyanoy-filtr-diodnogo-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/laser-tech-service-zlota-firma-2026/": "https://lasertechservice.pl/ru/blog/laser-tech-service-zlota-firma-2026/index.md",
+      "https://lasertechservice.pl/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/": "https://lasertechservice.pl/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/index.md",
       "https://lasertechservice.pl/ru/blog/lazer-ne-zapuskaetsya-datchik-potoka-vody/": "https://lasertechservice.pl/ru/blog/lazer-ne-zapuskaetsya-datchik-potoka-vody/index.md",
       "https://lasertechservice.pl/ru/blog/lazer-posle-goda-prostoya-sistema-ohlazhdeniya/": "https://lasertechservice.pl/ru/blog/lazer-posle-goda-prostoya-sistema-ohlazhdeniya/index.md",
       "https://lasertechservice.pl/ru/blog/lazery-dinozavry-vozrast-tehnicheskoe-sostoyanie/": "https://lasertechservice.pl/ru/blog/lazery-dinozavry-vozrast-tehnicheskoe-sostoyanie/index.md",
@@ -15118,6 +15432,7 @@
       "https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/index.md",
+      "https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/": "https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/index.md",
@@ -15810,5 +16125,5 @@
       }
     }
   },
-  "generated_at": "2026-12-22T18:13:44Z"
+  "generated_at": "2026-12-22T19:02:59Z"
 }
