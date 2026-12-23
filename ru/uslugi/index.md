@@ -18,8 +18,7 @@
 
 | Услуга | Цена | Подробнее |
 | --- | --- | --- |
-| Диагностика диодных лазеров | от 600 zł | [Подробнее](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/) |
-| Диагностика оборудования у клиента | 600 zł + стоимость выезда | [Подробнее](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/) |
+| Диагностика оборудования | 600 zł | [Подробнее](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/) |
 | Выезд к клиенту | 1,40 zł/км | — |
 | Nd:YAG / IPL / BBL Замена манипулы / головки | 3 200 zł | [Подробнее](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/) |
 | Nd:YAG / IPL / BBL Восстановление манипулы | 2 200 zł | [Подробнее](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/) |
@@ -28,10 +27,9 @@
 | Аппараты вакуумного массажа Чистка, обслуживание и ремонт | 1 500 zł | — |
 | Аппараты роликового массажа Ремонт аппарата | 700–1 000 zł | — |
 | Аппараты роликового массажа Замена роликов в манипуле | 300 zł | — |
-| Лазеры CO₂ и пикосекундные лазеры Калибровка | 1 600 zł | [Сервис лазеров CO2](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/) / [Сервис пикосекундных лазеров](https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/) |
-| Лазеры CO₂ и пикосекундные лазеры Ремонт | 1 200–1 800 zł + стоимость запчастей | [Сервис лазеров CO2](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/) / [Сервис пикосекундных лазеров](https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/) |
-| Техническое обслуживание и профилактика оборудования Обслуживание в нашем сервисе | 800–1 300 zł | [Подробнее](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/) |
-| Техническое обслуживание и профилактика оборудования Обслуживание у клиента | 1 200–1 600 zł + стоимость выезда | [Подробнее](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/) |
+| Лазеры CO₂ и пикосекундные лазеры Калибровка | 1 600 zł | [Подробнее](https://lasertechservice.pl/ru/uslugi/#laser-services) |
+| Лазеры CO₂ и пикосекундные лазеры Ремонт | 1 200–1 800 zł + стоимость запчастей | [Подробнее](https://lasertechservice.pl/ru/uslugi/#laser-services) |
+| Техническое обслуживание и профилактика оборудования | 800–1 300 zł | [Подробнее](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/) |
 | Комплексная глубокая очистка системы водяного охлаждения | 1 300 zł | [Подробнее](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/) |
 | Замена и калибровка лазерных диодов | от 800 zł | [Подробнее](https://lasertechservice.pl/ru/uslugi/zamena-i-kalibrovka-lazernyh-diodov/) |
 | Восстановление головок и манипул | от 800 zł | [Подробнее](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/) |
@@ -73,7 +71,7 @@
 
 Объём ремонта и включение деталей в конкретную позицию подтверждаем при расчёте стоимости.
 
-### [Лазеры CO₂](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/) и пикосекундные лазеры
+### [Сервис лазеров CO2](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/) / [Сервис пикосекундных лазеров](https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/)
 
 Диапазон ориентировочный. Его верхняя граница не является максимальной ценой любого ремонта: итог зависит от диагностики и объёма работ.
 
@@ -92,14 +90,6 @@
 ### Техническое обслуживание и профилактика оборудования
 
 Подбираем обслуживание с учётом конструкции и состояния аппарата. Регулярный осмотр помогает оценить его состояние, но не гарантирует отсутствие любых будущих поломок.
-
-### Обслуживание в нашем сервисе
-
-Стоимость зависит от типа и технического состояния оборудования.
-
-### Обслуживание у клиента
-
-Стоимость зависит от типа аппарата и объёма работ. Выезд рассчитываем отдельно с учётом расстояния.
 
 ### Что может входить в обслуживание?
 
@@ -125,7 +115,7 @@
 
 ### Когда проводится диагностика?
 
-Диагностика предшествует определению объёма ремонта и окончательной стоимости. Диагностика у клиента стоит ориентировочно 600 zł плюс выезд. Это не означает автоматического включения диагностики в цену ремонта. Для диодных лазеров действуют условия страницы диагностики: от 600 zł без заказа ремонта, бесплатно при заказе ремонта в Laser Tech Service. Выезд остаётся платным отдельно.
+Диагностика оборудования позволяет определить причину неисправности. При заказе ремонта в Laser Tech Service диагностика проводится бесплатно. Выезд специалиста оплачивается отдельно.
 
 ### Включены ли запасные части?
 
@@ -147,13 +137,11 @@
 
 Позвоните, напишите в WhatsApp или отправьте письмо. Укажите модель, опишите симптомы и по возможности приложите фотографии. Мы согласуем дальнейшие действия.
 
-### Диагностика оборудования у клиента
+### Диагностика оборудования
 
-[Диагностика диодных лазеров: от 600 zł](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/). Диагностика бесплатно при заказе ремонта. Выезд специалиста оплачивается отдельно — в том числе при заказе ремонта.
+600 zł
 
-600 zł + стоимость выезда
-
-Цены ориентировочные. Окончательную стоимость определяем после диагностики оборудования и согласования объёма работ.
+Диагностика оборудования позволяет определить причину неисправности. При заказе ремонта в Laser Tech Service диагностика проводится бесплатно.
 
 ### Выезд к клиенту
 
@@ -242,8 +230,6 @@ ul. Rybacka 7
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 - [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
 - [Замена и калибровка лазерных диодов](https://lasertechservice.pl/ru/uslugi/zamena-i-kalibrovka-lazernyh-diodov/)
-- [Сервис и ремонт лазеров CO₂](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/)
-- [Сервис и ремонт пикосекундных лазеров](https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/)
 - [Чистка и техническое обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)
 - [Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
 - [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
@@ -251,6 +237,8 @@ ul. Rybacka 7
 - [Ремонт сенсорных экранов и панелей управления](https://lasertechservice.pl/ru/uslugi/remont-sensornyh-ekranov/)
 - [Сервис и ремонт оборудования IPL](https://lasertechservice.pl/ru/uslugi/servis-ipl/)
 - [Сервис и ремонт лазеров ND:YAG](https://lasertechservice.pl/ru/uslugi/servis-lazerov-nd-yag/)
+- [Сервис и ремонт лазеров CO₂](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/)
+- [Сервис и ремонт пикосекундных лазеров](https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/)
 - [Ремонт и сервис RF-оборудования](https://lasertechservice.pl/ru/uslugi/remont-oborudovaniya-rf/)
 - [Ремонт оборудования LPG и аппаратов для эндермологии](https://lasertechservice.pl/ru/uslugi/remont-oborudovaniya-lpg/)
 - [Сервис оборудования для криотерапии и криолиполиза](https://lasertechservice.pl/ru/uslugi/servis-oborudovaniya-dlya-krioterapii/)

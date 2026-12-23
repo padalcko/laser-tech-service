@@ -90,6 +90,15 @@
 .rate-terms p { margin-bottom: 12px; }
 .rate-terms ul { list-style: disc; padding-left: 20px; }
 .service-rates .price-grid { margin: 24px 0; }
+@supports (grid-template-rows: subgrid) {
+    .service-rates .price-card {
+        display: grid;
+        grid-row: span 3;
+        grid-template-rows: subgrid;
+        row-gap: 0;
+        align-items: start;
+    }
+}
 .service-estimate .container { padding: 0; }
 .service-estimate .section-heading-small { margin-bottom: 20px; }
 .service-estimate .price-calculator { min-width: 0; min-height: 0; }

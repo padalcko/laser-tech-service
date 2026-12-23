@@ -42,7 +42,7 @@ Szacowany koszt prac
 
 1 300 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Serwisant przy bocznym połączeniu manipuły aparatu RSL w Warszawie](https://lasertechservice.pl/img/realizacje/rsl-warszawa/rsl-serwis-wyjazdowy-warszawa.webp)
 
@@ -70,7 +70,7 @@ Szacowany koszt prac
 
 1 000 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-rsl-masaz-warszawa/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-rsl-masaz-warszawa/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Serwisant przy panelu lasera do depilacji z manipułą w dłoni](https://lasertechservice.pl/img/realizacje/serwis-lasera-do-depilacji/laser-do-depilacji-panel-i-manipula.webp)
 
@@ -98,7 +98,7 @@ Szacowany koszt prac
 
 1 600 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/przeglad-techniczny-lasera-do-depilacji/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Aparat laserowy z zamkniętą obudową w gabinecie w Poznaniu](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/aparat-laserowy-poznan.webp)
 
@@ -126,7 +126,7 @@ Szacowany koszt prac
 
 1 500 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Uszkodzony moduł diodowy ze śladami cieczy i osadów](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
@@ -154,7 +154,7 @@ Szacowany koszt prac
 
 1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Panel sterowania GME ExSys 308 z komunikatem EPL IS ACTIVE](https://lasertechservice.pl/img/realizacje/gme-exsys-308/gme-exsys-308-panel-sterowania.webp)
 
@@ -182,7 +182,7 @@ Szacowany koszt prac
 
 1 300 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-gme-exsys-308/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Pharaon 1470 z włączonym panelem sterowania w klinice Denica](https://lasertechservice.pl/img/realizacje/pharaon-1470/pharaon-1470-panel-sterowania.webp)
 
@@ -210,7 +210,7 @@ Szacowany koszt prac
 
 1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/przeglad-serwis-pharaon-1470-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/przeglad-serwis-pharaon-1470-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Diagnostyka elektryczna rozebranej manipuły Beauty Planet 3D Contour w Laser Tech Service](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/beauty-planet-3d-contour-naprawa-przewodu-wroclaw.webp)
 
@@ -238,7 +238,7 @@ Szacowany koszt prac
 
 1 500 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Członek zespołu przy urządzeniu 3000 NAIN ze zdjętą osłoną boczną](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-3000-nain-laser-tech-service-karta.webp)
 
@@ -266,7 +266,7 @@ Szacowany koszt prac
 
 1 300 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Naprawa Beauty Planet 3D Contour – vacuum i RF we Wrocławiu](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-wroclaw/beauty-planet-3d-contour-serwis-wroclaw.webp)
 
@@ -294,7 +294,7 @@ Szacowany koszt prac
 
 1 500 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Laser ESTELASE POWER P-808L z włączonym panelem po planowym przeglądzie](https://lasertechservice.pl/img/realizacje/przeglad-estelase-power-p808l/estelase-power-p808l-wlaczony-panel.webp)
 
@@ -322,7 +322,7 @@ Szacowany koszt prac
 
 1 000 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/przeglad-estelase-power-p808l/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/przeglad-estelase-power-p808l/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Naprawa urządzenia Alma Accent w Görlitz](https://lasertechservice.pl/img/realizacje/alma-accent-gorlitz/alma-accent-serwis-gorlitz.webp)
 
@@ -350,7 +350,7 @@ Szacowany koszt prac
 
 1 600 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ## Naprawiamy urządzenia, zamiast wymieniać je bez potrzeby
 

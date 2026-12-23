@@ -138,7 +138,7 @@ Szacowany koszt prac
 
 2 600 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Wymiana modułu po zalaniu — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
@@ -170,7 +170,7 @@ Szacowany koszt prac
 
 1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Serwis głowicy lasera diodowego — Poznań](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
@@ -202,7 +202,7 @@ Szacowany koszt prac
 
 1 300 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Wymiana wentylatorów chłodzenia — Wrocław](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
@@ -234,7 +234,7 @@ Szacowany koszt prac
 
 1 300 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ## Pytania o diagnostykę
 

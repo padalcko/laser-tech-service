@@ -42,7 +42,7 @@ Szacowany koszt prac
 
 1 600 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-808nm-warszawa/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-808nm-warszawa/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![NUBWAY NBW-VSIII z oznaczeniem Body Space i technik podczas wizyty serwisowej](https://lasertechservice.pl/img/realizacje/nubway-vacuum-valve/nubway-nbw-vsiii-urzadzenie-body-space.webp)
 
@@ -70,7 +70,7 @@ Szacowany koszt prac
 
 1 500 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/nubway-nbw-vsiii-naprawa-zaworu-podcisnienia-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/nubway-nbw-vsiii-naprawa-zaworu-podcisnienia-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Aparat z ekranem i przyciskiem awaryjnym](https://lasertechservice.pl/img/realizacje/praga-wyciek-chlodzenia/laser-kosmetyczny-panel-sterowania.webp)
 
@@ -98,7 +98,7 @@ Szacowany koszt prac
 
 1 300 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-wycieku-chlodzenia-glowicy-klient-praga/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-wycieku-chlodzenia-glowicy-klient-praga/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Technik obok aparatu Unique Light System E808 w Pradze](https://lasertechservice.pl/img/realizacje/praga-e808-pompa/serwis-unique-light-system-e808-praga.webp)
 
@@ -126,7 +126,7 @@ Szacowany koszt prac
 
 1 300 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-pompy-lasera-e808-praga/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-pompy-lasera-e808-praga/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Technik pracuje przy przewodach otwartej manipuły laserowej](https://lasertechservice.pl/img/realizacje/lubin-przewody-diody/serwis-lasera-lubin-naprawa-manipuly.webp)
 
@@ -154,7 +154,7 @@ Szacowany koszt prac
 
 1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/przegrzewanie-glowicy-lasera-lubin-naprawa-przewodow/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Serwis lasera diodowego 808 nm podczas pilnej interwencji w Gliwicach](https://lasertechservice.pl/img/realizacje/gliwice-filtr-wody/serwis-lasera-diodowego-gliwice-808nm.webp)
 
@@ -182,7 +182,7 @@ Szacowany koszt prac
 
 1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Laser Sapphire przed obsługą serwisową](https://lasertechservice.pl/img/realizacje/sapphire-serwis/sapphire-serwis-lasera.webp)
 
@@ -210,7 +210,7 @@ Szacowany koszt prac
 
 1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-lasera-sapphire-wymiana-plynu/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-lasera-sapphire-wymiana-plynu/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Ekran Lumenis LightSheer DESIRE z ostrzeżeniem ET BP over temperature](https://lasertechservice.pl/img/realizacje/lightsheer-desire-wroclaw/lumenis-lightsheer-desire-cooling-error.webp)
 
@@ -238,7 +238,7 @@ Szacowany koszt prac
 
 1 300 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Specjalista Laser Tech Service przy rozebranej manipule laserowej](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/serwis-laserow-wymiana-diody-laserowej.webp)
 
@@ -266,7 +266,7 @@ Szacowany koszt prac
 
 1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-spalonej-diody-laserowej/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-spalonej-diody-laserowej/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Specjalista w koszulce Laser Tech Service podczas pracy przy rozebranej głowicy Nd:YAG](https://lasertechservice.pl/img/realizacje/peltier-nd-yag/specjalista-laser-tech-service-naprawa-nd-yag.webp)
 
@@ -294,7 +294,7 @@ Szacowany koszt prac
 
 2 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-peltiera-naprawa-lasera-nd-yag/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-peltiera-naprawa-lasera-nd-yag/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Zdemontowane elementy węzła chłodzenia kontaktowego manipuły ESTETECH](https://lasertechservice.pl/img/realizacje/estetech-peltier-poznan/estetech-demontaz-wezla-chlodzenia.webp)
 
@@ -322,7 +322,7 @@ Szacowany koszt prac
 
 1 600 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-peltiera-estetech-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-peltiera-estetech-poznan/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Lumenis LightSheer DESIRE z ekranem logowania w gabinecie w Oleśnicy](https://lasertechservice.pl/img/realizacje/lightsheer-desire-olesnica/lumenis-lightsheer-desire-aparat-olesnica.webp)
 
@@ -350,7 +350,7 @@ Szacowany koszt prac
 
 1 600 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ## Naprawiamy urządzenia, zamiast wymieniać je bez potrzeby
 

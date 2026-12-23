@@ -12,7 +12,7 @@
 
 Показываем реальные сервисные работы: задачу, выполненные операции, фото и видео.
 
-![Карта сервисных работ Laser Tech Service в Польше с центром во Вроцлаве](https://lasertechservice.pl/img/case-map.svg)
+![Карта сервисных работ Laser Tech Service в Польше с центром во Вроцлаве](https://lasertechservice.pl/img/case-map.svg#ru)
 
 ## Последние работы
 
@@ -20,7 +20,7 @@
 
 ![Лазер с интерфейсом Quattro 3D](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
 
-Ремонт в сервисеРемонт завершён
+Выездной сервисРемонт завершён
 
 Комбинированная косметологическая лазерная платформа · Śmigiel, Польша
 
@@ -38,13 +38,13 @@
 
 Гарантия
 
-6 месяцев на работы · 6 месяцев на запчасти
+6 месяцев
 
 Стоимость работ
 
-1200 PLN
+1 200 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)Стоимость указана для этого ремонта.
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)* Стоимость указана для этого ремонта.
 
 ![Диодный лазер ESTETECH ARAGON PLUS во время выездного обслуживания в Зелёна-Гуре](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
 
@@ -98,7 +98,7 @@ Apolo HS-810N · Мысленице (Myślenice), Польша
 
 Стоимость работ
 
-1500 PLN*
+1 500 PLN*
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
@@ -122,13 +122,13 @@ Pollogen geneO+ · Вроцлав, Польша
 
 Гарантия
 
-Моторчик 12 месяцев · работы 3 месяца
+12 месяцев
 
 Стоимость работ
 
-600 PLN
+600 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/)Стоимость указана для этого ремонта.
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/)* Стоимость указана для этого ремонта.
 
 ![Białystok laser service](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
 
@@ -150,11 +150,11 @@ Quattro 3D · Białystok, Польша
 
 Гарантия
 
-3 месяца на работы
+3 месяца
 
 Расчётная стоимость работ
 
-от 800 PLN
+от 800 PLN*
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
@@ -210,7 +210,7 @@ ADSS FG2000B · Katowice, Польша
 
 Стоимость работ
 
-2 000 zł
+2 000 PLN*
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
@@ -238,9 +238,11 @@ ADSS FG900B-S · Wrocław, Польша
 
 Стоимость работ
 
-2200 PLN
+2 200 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Ожидание запчасти: около 14 днейВ стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
+
+Ожидание запчасти: около 14 дней* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![Внутренние компоненты косметологического аппарата при оценке состояния](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 

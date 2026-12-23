@@ -129,7 +129,7 @@ Estimated service cost
 
 2 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/peltier-replacement-nd-yag-laser-repair/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/peltier-replacement-nd-yag-laser-repair/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ## Related services and reading
 

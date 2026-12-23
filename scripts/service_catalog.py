@@ -59,10 +59,24 @@ def calculator_markup(lang, travel):
 def catalogue(lang, template, rates, config):
     title, service, price, more, _, lower, _, _ = COPY[lang]
     token = EN_TOKEN if lang == 'en' else PL_TOKEN
+    diagnostics, maintenance_name, description, travel_note = {
+        'pl': ('Diagnostyka urządzeń', 'Konserwacja i profilaktyka urządzeń',
+               'Diagnostyka urządzenia pozwala ustalić przyczynę usterki. W przypadku zlecenia naprawy w Laser Tech Service diagnostyka jest bezpłatna.',
+               'Dojazd specjalisty jest płatny osobno.'),
+        'ru': ('Диагностика оборудования', 'Техническое обслуживание и профилактика оборудования',
+               'Диагностика оборудования позволяет определить причину неисправности. При заказе ремонта в Laser Tech Service диагностика проводится бесплатно.',
+               'Выезд специалиста оплачивается отдельно.'),
+        'en': ('Equipment diagnostics', 'Equipment maintenance and preventive servicing',
+               'Equipment diagnostics helps identify the cause of a malfunction. Diagnostics is free of charge when you order a repair from Laser Tech Service.',
+               'Specialist travel is charged separately.'),
+    }[lang]
     currency = 'EUR' if lang == 'en' else 'PLN'
     listing, tariffs = extract('template', template)
     info, repairs, maintenance, travel, faq, _, cleaning = extract('section', tariffs)
     cards = re.findall(r'<article.*?</article>', info, re.S)[:2]
+    diagnostic_price = plain(extract('p', cards[0])[1]).split('+')[0].strip()
+    cards[0] = (f'<article class="contact-card price-card"><h3>{diagnostics}</h3>'
+                f'<p class="price-amount">{diagnostic_price}</p><p>{description}</p></article>')
     items = extract('li', listing)
     links = [re.findall(r'href="([^"]+)"', item) for item in items]
     quote = extract('dd', repairs)[3]
@@ -75,9 +89,12 @@ def catalogue(lang, template, rates, config):
         attrs = ''
         offer = {'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': name}}
         if len(urls) == 1:
-            offer['url'] = 'https://lasertechservice.pl' + urls[0]
+            target = urls[0]
+            if target.startswith('#'):
+                target = '/' + ROUTES[lang][0] + '/' + target
+            offer['url'] = 'https://lasertechservice.pl' + target
         if match:
-            numbers = [x.replace(' ', '').replace('\xa0', '').replace(',', '' if lang == 'en' else '.')
+            numbers = [x.replace(' ', '').replace('\xa0', '').replace(',', '' if currency == 'EUR' else '.')
                        for x in match.groups() if x]
             kind = 'km' if key == 'travel' else 'from' if value.startswith(lower+' ') else 'range' if len(numbers)>1 else 'fixed'
             attrs = f' data-min="{numbers[0]}" data-max="{numbers[-1]}"'
@@ -93,16 +110,13 @@ def catalogue(lang, template, rates, config):
                 offer['description'] = value.split('+',1)[1].strip()
         offers.append(offer)
         detail = ' · '.join(f'<a href="{url}" aria-label="{escape(more+": "+name)}">{escape(more)}</a>' for url in urls)
-        if len(urls)>1:
-            detail = ' / '.join(f'<a href="{url}">{escape(plain(items[index]))}</a>' for url,index in zip(urls,(8,9)))
         heading = (f'<small>{escape(category)}</small> ' if category else '') + escape(label)
         rows.append(f'<tr id="rate-{key}" data-kind="{kind}"{attrs}><th scope="row">{heading}</th>'
                     f'<td>{escape(value)}</td><td>{detail or "—"}</td></tr>')
 
-    # The price list distinguishes diode diagnostics from a general on-site visit.
-    row('diode-diagnostics', plain(items[0]), lower+' '+token.search(cards[0])[0], links[0])
-    for card, key, urls in zip(cards, ('diagnostics', 'travel'), (links[0], [])):
-        row(key, plain(extract('h3', card)[0]), plain(re.search(r'class="price-amount">(.*?)</p>',card)[1]), urls)
+    row('diagnostics', diagnostics, diagnostic_price, links[0])
+    travel_name = 'On-site service travel' if lang == 'en' else plain(extract('h3', cards[1])[0])
+    row('travel', travel_name, plain(extract('p', cards[1])[0]), [])
     notes = [f'<p>{extract("p",info)[0]}</p>']
     repair_types = iter(REPAIRS)
     for article in extract('article', repairs):
@@ -111,14 +125,19 @@ def catalogue(lang, template, rates, config):
             key, index = next(repair_types)
             urls = [] if index is None else links[index]
             if index == 8:
-                urls = urls + links[9]
+                urls = ['#laser-services']
             row(key, plain(label), plain(value), urls, category)
+        if 'CO₂' in category:
+            destinations = ' / '.join(
+                f'<a href="{links[i][0]}">{escape(plain(items[i]))}</a>' for i in (8, 9)
+            )
+            article = re.sub(r'<h3>.*?</h3>', f'<h3 id="laser-services">{destinations}</h3>', article)
         notes.append(re.sub(r'<dl.*?</dl>', '', article, flags=re.S))
-    for key, article in zip(('workshop','onsite'), extract('article', maintenance)):
-        row(key, plain(extract('h3', article)[0]), plain(extract('p',article)[0]), links[13],
-            plain(extract('h2',maintenance)[0]))
+    maintenance_price = plain(extract('p', extract('article', maintenance)[0])[0])
+    row('maintenance', maintenance_name, maintenance_price, links[13])
     row('deep-cleaning', plain(extract('h3',cleaning)[0]), plain(extract('dd',cleaning)[0]),
         [re.search('href="([^"]+)"', cleaning)[1]])
+    specific_count = len(rows)
     # General starting rates are separate from the specific operations above.
     # Read the published service tariff, never a similarly priced repair row.
     for i, item in enumerate(items[1:], 1):
@@ -132,18 +151,20 @@ def catalogue(lang, template, rates, config):
             assert price_tag, url
             value = plain(price_tag[1])
         row(key, name, value, links[i])
-    assert len(rows) == 30
+    assert len(rows) == 28
     notes.append('<p>'+extract('p',cleaning)[-1]+'</p>')
     notes.append(re.search(r'<p><a class="lts-inline-link".*?</p>', tariffs)[0])
     conditions = listing.split('</ul>')[1]
     if lang == 'en':
-        conditions = conditions.format(calibration=render(rates[14],config),repair=render(rates[15],config))
-    scope = re.sub(r'<p class="price-amount">.*?</p>', '', maintenance)
+        conditions = conditions.format(calibration=render(rates[14],config),repair=render(rates[15],config)).replace('repair or maintenance', 'repair')
+    scope = re.sub(r'<article.*?</article>', '', maintenance, flags=re.S)
     scope = re.sub(r'</?(?:div|article)\b[^>]*>', '', scope)
     scope = re.sub(r'<span class="section-eyebrow">.*?</span>', '', scope)
     scope = re.sub(r'<h2.*?</h2>', '', scope)
-    notes.append('<h3>'+plain(extract('h2',maintenance)[0])+'</h3>'+scope)
+    notes.append('<h3>'+maintenance_name+'</h3>'+scope)
     for question, answer in zip(re.findall(r'<button[^>]*><span>(.*?)</span>',faq),extract('p',faq)[1:]):
+        if answer.count(diagnostic_price) >= 2:
+            answer = f'{description} {travel_note}'
         notes.append(f'<h3>{question}</h3><p>{answer}</p>')
     travel = calculator_markup(lang, travel)
     # Keep unit, limits and amounts on the visible rows; the calculator reads that same DOM.
@@ -151,8 +172,8 @@ def catalogue(lang, template, rates, config):
 <h2 class="title-1">{escape(title)}</h2>
 <p>{extract('p',repairs)[0]}</p>
 <table data-markdown="table" id="service-rates"><thead><tr><th scope="col">{service}</th><th scope="col">{price}</th><th scope="col">{more}</th></tr></thead>
-<tbody>{chr(10).join(rows[:15])}</tbody>
-<tbody class="category-rates">{chr(10).join(rows[15:])}</tbody></table>
+<tbody>{chr(10).join(rows[:specific_count])}</tbody>
+<tbody class="category-rates">{chr(10).join(rows[specific_count:])}</tbody></table>
 {conditions}
 <details class="rate-terms"><summary>{extract('h2',faq)[0]}</summary>{''.join(notes)}</details>
 <div class="price-grid">{''.join(cards)}</div>

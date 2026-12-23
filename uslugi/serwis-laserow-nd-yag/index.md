@@ -129,7 +129,7 @@ Szacowany koszt prac
 
 2 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-peltiera-naprawa-lasera-nd-yag/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-peltiera-naprawa-lasera-nd-yag/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ## Powiązane usługi i materiały
 

@@ -166,7 +166,7 @@ Apolo HS-810N · Мысленице (Myślenice), Польша
 
 Стоимость работ
 
-1500 PLN*
+1 500 PLN*
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
@@ -194,11 +194,11 @@ Quattro 3D · Białystok, Польша
 
 Гарантия
 
-3 месяца на работы
+3 месяца
 
 Расчётная стоимость работ
 
-от 800 PLN
+от 800 PLN*
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 

@@ -1138,29 +1138,6 @@
           "endpoint": 1
         }
       ]
-    ],
-    "en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/index.html": [
-      [
-        {
-          "file": "realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/index.html",
-          "token": 0,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/index.html",
-          "token": 0,
-          "endpoint": 1
-        }
-      ],
-      [
-        {
-          "file": "realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/index.html",
-          "token": 0,
-          "endpoint": 1
-        }
-      ]
     ]
   },
   "travel_tariff": {
@@ -1169,6 +1146,7 @@
     "endpoint": 1
   },
   "historical_pages": [
+    "en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/index.html",
     "en/case-studies/soprano-titanium-laser-repair-smigiel/index.html",
     "en/blog/cosmetic-laser-voltage-regulator-failure/index.html",
     "en/blog/why-regular-laser-maintenance-is-important/index.html",

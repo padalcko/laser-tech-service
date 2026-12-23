@@ -44,10 +44,10 @@ def bindings():
     # Preserve the original bindings for category rates. Reuse the price-list
     # bindings in visible order: rows, category notes, terms, cards and travel.
     data['category_rates'] = catalogue
-    rows = (1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 21)
-    terms = (6, 17, 18, 19, 20)
-    pages['en/services/index.html'] = (catalogue[:1] + [tariff[i] for i in rows] +
-        catalogue[1:] + [tariff[i] for i in terms] + tariff[:3] + tariff[14:17])
+    rows = (1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 21)
+    terms = (6, 19, 20)
+    pages['en/services/index.html'] = ([tariff[i] for i in rows] +
+        catalogue[1:] + [tariff[i] for i in terms] + tariff[1:3] + tariff[14:17])
     return data
 
 def update(source, refs, c):

@@ -112,23 +112,25 @@ def case_card(card, heading, service, details, lang, href):
     if not f:
         return False
     labels = {
-        'pl': ('Data interwencji','Data publikacji','Czas realizacji','Szacowany czas','Gwarancja','Koszt prac','Szacowany koszt prac','Nie dotyczy','1 dzień','2,5 godz.','Cena nie obejmuje kosztów części zamiennych ani','dojazdu serwisanta','/uslugi/#ceny'),
+        'pl': ('Data interwencji','Data publikacji','Czas realizacji','Szacowany czas','Gwarancja','Koszt prac','Szacowany koszt prac','Nie dotyczy','1 dzień','2,5 godz.','Cena nie obejmuje części zamiennych ani','dojazdu specjalisty','/uslugi/#ceny'),
         'ru': ('Дата выезда','Дата публикации','Время выполнения','Ориентировочное время','Гарантия','Стоимость работ','Расчётная стоимость работ','Не применяется','1 день','2,5 часа','В стоимость не включены запасные части и','выезд специалиста','/ru/uslugi/#ceny'),
-        'en': ('Service date','Publication date','Service duration','Estimated duration','Warranty','Service cost','Estimated service cost','Not applicable','1 day','2.5 hours','The price excludes spare parts and','technician travel costs','/en/services/#ceny')
+        'en': ('Service date','Publication date','Service duration','Estimated duration','Warranty','Service cost','Estimated service cost','Not applicable','1 day','2.5 hours','The price does not include spare parts or','specialist travel costs','/en/services/#ceny')
     }[lang]
     types = {'pl': ('Serwis stacjonarny','Serwis mobilny','Serwis gwarancyjny','Serwis'), 'ru': ('Ремонт в сервисе','Выездной сервис','Гарантийное обслуживание','Сервис'), 'en': ('Workshop service','On-site service','Warranty service','Service')}[lang]
     statuses = {'pl': ('Naprawa zakończona','Przegląd zakończony','Odmowa naprawy','Naprawa w toku — oczekiwanie na części'), 'ru': ('Ремонт завершён','Обслуживание завершено','Отказ от ремонта','Ремонт продолжается — ожидание запчастей'), 'en': ('Repair completed','Maintenance completed','Repair declined','Repair in progress — awaiting spare parts')}[lang]
     countries = {'pl': {'PL':'Polska','CZ':'Czechy','DE':'Niemcy'}, 'ru': {'PL':'Польша','CZ':'Чехия','DE':'Германия'}, 'en': {'PL':'Poland','CZ':'Czechia','DE':'Germany'}}[lang]
     typ = types[('workshop','onsite','warranty','service').index(f['service_type'])]
     status = statuses[('repair','maintenance','declined','in_progress').index(f['status'])]
-    months = f['warranty_months']
-    if f.get('warranty_parts_months') is not None:
-        warranty = {'pl': f"{months} miesięcy na prace · {f['warranty_parts_months']} miesięcy na części", 'ru': f"{months} месяцев на работы · {f['warranty_parts_months']} месяцев на запчасти", 'en': f"{months} months on work · {f['warranty_parts_months']} months on parts"}[lang]
-    else:
-        warranty = labels[7] if months is None else str(months) + {'pl':' miesiące' if months==3 else ' miesięcy','ru':' месяца' if months==3 else ' месяцев','en':' months'}[lang]
-    warranty_display = f.get('warranty_display')
-    if isinstance(warranty_display, dict):
-        warranty = warranty_display.get(lang) or warranty
+    months = max((m for m in (f.get('warranty_months'), f.get('warranty_parts_months')) if m is not None), default=None)
+    warranty = labels[7]
+    if months is not None:
+        few = months % 10 in (2, 3, 4) and months % 100 not in (12, 13, 14)
+        unit = {
+            'pl': 'miesiąc' if months == 1 else 'miesiące' if few else 'miesięcy',
+            'ru': 'месяц' if months % 10 == 1 and months % 100 != 11 else 'месяца' if few else 'месяцев',
+            'en': 'month' if months == 1 else 'months',
+        }[lang]
+        warranty = f'{months} {unit}'
     d = f.get('completion_date') or f.get('service_date'); published = details['date']
     iso = d or (published.isoformat() if published else '')
     display = '.'.join(reversed(iso.split('-'))) if iso else '—'
@@ -139,11 +141,13 @@ def case_card(card, heading, service, details, lang, href):
     duration_label = f.get('duration_label')
     if isinstance(duration_label, dict): duration_label = duration_label.get(lang)
     duration_label = duration_label or (labels[2] if f['duration_basis']=='documented' else labels[3])
-    price_display = f.get('price_display')
-    if isinstance(price_display, dict): price_display = price_display.get(lang)
-    price = price_display or ((f"{f['price_pln']:,}".replace(',', ' ') + ' PLN*') if f.get('price_pln') is not None else {'pl':'Wycena indywidualna','ru':'Индивидуальный расчёт','en':'Individual estimate'}[lang])
-    if service and lang == 'en' and f.get('model') == 'FG900B-S' and f['price_basis'] in ('actual','actual_invoice') and price.startswith('PLN '):
-        price = price.removeprefix('PLN ') + ' PLN'
+    included = f.get('parts_included') or f.get('travel_included')
+    if f.get('price_pln') is not None:
+        price = f"{f['price_pln']:,}".replace(',', ' ') + ' PLN*'
+        if isinstance(f.get('price_display'), dict) and f['price_display'].get('pl', '').startswith('od '):
+            price = {'pl':'od ', 'ru':'от ', 'en':'from '}[lang] + price
+    else:
+        price = {'pl':'Wycena indywidualna','ru':'Индивидуальный расчёт','en':'Individual estimate'}[lang]
     completion_labels = {'pl':'Data zakończenia','ru':'Дата завершения','en':'Completion date'}
     date_label = completion_labels[lang] if f.get('completion_date') else (labels[0] if f.get('service_date') else labels[1])
     values = [(date_label,date_html),(duration_label,escape(duration)),(labels[4],escape(warranty)),(labels[5] if f['price_basis'] in ('actual','actual_invoice') else labels[6],escape(price))]
@@ -168,13 +172,12 @@ def case_card(card, heading, service, details, lang, href):
     card.classes('service-case' if service else 'realizacja-card','lts-card','lts-card--case','lts-case-card')
     waiting = f.get('parts_waiting_display')
     waiting_note = f'<small class="lts-case-note">{escape(waiting[lang])}</small>' if isinstance(waiting, dict) and waiting.get(lang) else ''
-    note_prefix = '' if f.get('model') == 'FG900B-S' and f['price_basis'] in ('actual','actual_invoice') else '* '
-    if f.get('parts_included') and f['price_basis'] in ('actual', 'actual_invoice'):
+    if included:
         note = {'pl': 'Koszt dotyczy tej konkretnej naprawy.', 'ru': 'Стоимость указана для этого ремонта.', 'en': 'The cost applies to this repair only.'}[lang]
-        price_note = f'<small class="lts-case-note">{note}</small>'
+        price_note = f'<small class="lts-case-note">* {note}</small>'
     else:
-        price_note = f'<small class="lts-case-note">{note_prefix}{escape(labels[10])} <a href="{labels[12]}">{escape(labels[11])}</a>.</small>'
-    card.children = [f'<figure class="lts-case-media">{media}<div class="lts-case-badges"><span>{escape(typ)}</span><span data-status="{f["status"]}">{escape(status)}</span></div></figure>',f'<div class="lts-case-identity">{escape(identity)}</div>',heading.render(),f'<div class="lts-case-description lts-card__description">{description}</div>',f'<dl class="lts-case-facts">{facts}</dl>',f'<a class="lts-card__cta realizacja-card__link" href="{escape(href,quote=True)}">{LABELS[lang][1]} <span aria-hidden="true">→</span></a>',waiting_note,price_note]
+        price_note = f'<small class="lts-case-note">* {escape(labels[10])} <a href="{labels[12]}">{escape(labels[11])}</a>.</small>'
+    card.children = [f'<figure class="lts-case-media">{media}<div class="lts-case-badges"><span>{escape(typ)}</span><span data-status="{f["status"]}">{escape(status)}</span></div></figure>',f'<div class="lts-case-identity">{escape(identity)}</div>',heading.render(),f'<div class="lts-case-description lts-card__description">{description}</div>',f'<dl class="lts-case-facts">{facts}</dl>',f'<a class="lts-card__cta realizacja-card__link" href="{escape(href,quote=True)}">{LABELS[lang][1]} <span aria-hidden="true">→</span></a>',price_note if not waiting_note else f'<div>{waiting_note}{price_note}</div>']
     return True
 
 def transform(source, page_route, details_for, missing_dates):

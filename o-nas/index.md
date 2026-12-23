@@ -158,7 +158,7 @@ Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczn
 
 ![Laser z interfejsem Quattro 3D](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
 
-Serwis stacjonarnyNaprawa zakończona
+Serwis mobilnyNaprawa zakończona
 
 Kombinowana platforma laserowa do zabiegów kosmetycznych · Śmigiel, Polska
 
@@ -176,13 +176,13 @@ Czas realizacji
 
 Gwarancja
 
-6 miesięcy na prace · 6 miesięcy na części
+6 miesięcy
 
 Koszt prac
 
-1200 PLN
+1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)Koszt dotyczy tej konkretnej naprawy.
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)* Koszt dotyczy tej konkretnej naprawy.
 
 ![Laser diodowy ESTETECH ARAGON PLUS podczas serwisu w Zielonej Górze](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
 
@@ -210,7 +210,7 @@ Koszt prac
 
 1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Apolo HS-810N — Widok z przodu](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
 
@@ -236,9 +236,9 @@ Gwarancja
 
 Koszt prac
 
-1500 PLN*
+1 500 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 

@@ -83,6 +83,8 @@
 .lts-case-note {display:block;margin:0 16px 16px;font-size:12px;line-height:1.5;color:var(--text-soft);}
 .lts-case-note a {color:#80652d;text-decoration:underline;}
 @supports(grid-template-rows:subgrid){
- :is(.realizacje-grid,.about-cases,.service-cases-grid) > .lts-card.lts-case-card {display:grid;grid-row:span 7;grid-template-rows:subgrid;grid-template-columns:minmax(0,1fr);row-gap:0;}
- .lts-case-card .lts-case-facts {margin-block:0;align-self:stretch;}
+ :is(.realizacje-grid,.about-cases,.service-cases-grid) > .lts-card.lts-case-card {display:grid;grid-row:span 10;grid-template-rows:subgrid;grid-template-columns:minmax(0,1fr);row-gap:0;}
+ .lts-case-card .lts-case-facts {margin-block:0;align-self:stretch;grid-row:span 4;grid-template-rows:subgrid;row-gap:0;}
+ .lts-case-card .lts-case-facts > div {display:grid;grid-row:span 2;grid-template-rows:subgrid;}
+ .lts-case-card .lts-case-facts > div:nth-child(n+3) dt {padding-top:12px;}
 }

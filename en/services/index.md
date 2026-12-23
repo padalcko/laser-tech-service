@@ -18,9 +18,8 @@ Choose an equipment category. We confirm the repair scope and parts costs indivi
 
 | Service | Price | Learn more |
 | --- | --- | --- |
-| Diode laser diagnostics | from EUR 165 | [Learn more](https://lasertechservice.pl/en/services/diode-laser-diagnostics/) |
-| On-site equipment diagnostics | EUR 165 + travel costs | [Learn more](https://lasertechservice.pl/en/services/diode-laser-diagnostics/) |
-| Travel to your premises | EUR 1/km | — |
+| Equipment diagnostics | EUR 165 | [Learn more](https://lasertechservice.pl/en/services/diode-laser-diagnostics/) |
+| On-site service travel | EUR 1/km | — |
 | Nd:YAG / IPL / BBL Handpiece / treatment head replacement | EUR 880 | [Learn more](https://lasertechservice.pl/en/services/laser-handpiece-repair/) |
 | Nd:YAG / IPL / BBL Handpiece refurbishment | EUR 605 | [Learn more](https://lasertechservice.pl/en/services/laser-handpiece-repair/) |
 | Diode lasers for hair removal Laser diode replacement labour | EUR 330 | [Learn more](https://lasertechservice.pl/en/services/laser-diode-replacement-calibration/) |
@@ -28,10 +27,9 @@ Choose an equipment category. We confirm the repair scope and parts costs indivi
 | Vacuum massage equipment Cleaning, maintenance and repair | EUR 413 | — |
 | Roller massage equipment Equipment repair | EUR 193–275 | — |
 | Roller massage equipment Handpiece roller replacement | EUR 83 | — |
-| CO₂ lasers and picosecond lasers Calibration | EUR 440 | [CO₂ laser servicing](https://lasertechservice.pl/en/services/co2-laser-service/) / [Picosecond laser servicing](https://lasertechservice.pl/en/services/picosecond-laser-service/) |
-| CO₂ lasers and picosecond lasers Repair | EUR 330–495 + parts costs | [CO₂ laser servicing](https://lasertechservice.pl/en/services/co2-laser-service/) / [Picosecond laser servicing](https://lasertechservice.pl/en/services/picosecond-laser-service/) |
-| Equipment inspection and maintenance Servicing at our workshop | EUR 220–358 | [Learn more](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/) |
-| Equipment inspection and maintenance On-site servicing | EUR 330–440 + travel costs | [Learn more](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/) |
+| CO₂ lasers and picosecond lasers Calibration | EUR 440 | [Learn more](https://lasertechservice.pl/en/services/#laser-services) |
+| CO₂ lasers and picosecond lasers Repair | EUR 330–495 + parts costs | [Learn more](https://lasertechservice.pl/en/services/#laser-services) |
+| Equipment maintenance and preventive servicing | EUR 220–358 | [Learn more](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/) |
 | Comprehensive water cooling system deep cleaning | EUR 358 | [Learn more](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/) |
 | Laser diode replacement and calibration | from EUR 220 | [Learn more](https://lasertechservice.pl/en/services/laser-diode-replacement-calibration/) |
 | Handpiece and applicator refurbishment | from EUR 220 | [Learn more](https://lasertechservice.pl/en/services/laser-handpiece-repair/) |
@@ -49,7 +47,7 @@ Choose an equipment category. We confirm the repair scope and parts costs indivi
 | Output checks and optimisation | Price on request | — |
 | Post-warranty servicing | Quoted individually after diagnostics | [Learn more](https://lasertechservice.pl/en/services/post-warranty-equipment-service/) |
 
-These are starting prices for servicing, not the cost of a complete replacement module, source or display. Parts and additional work are quoted individually. Travel and transport are charged separately. Diagnostics are free when you order repair or maintenance from Laser Tech Service. CO₂ laser calibration is listed separately at EUR 440 and is not automatically included in a repair from EUR 330. Final scope and cost are agreed after diagnostics.
+These are starting prices for servicing, not the cost of a complete replacement module, source or display. Parts and additional work are quoted individually. Travel and transport are charged separately. Diagnostics are free when you order repair from Laser Tech Service. CO₂ laser calibration is listed separately at EUR 440 and is not automatically included in a repair from EUR 330. Final scope and cost are agreed after diagnostics.
 
 Cannot see your equipment on the list? Contact us with the model and a description of the fault so we can confirm whether we can repair it.
 
@@ -75,7 +73,7 @@ The scope of work and any parts costs are agreed after assessing the device. The
 
 We confirm the repair scope and whether parts are included in each item in the quotation.
 
-### [CO₂ lasers](https://lasertechservice.pl/en/services/co2-laser-service/) and picosecond lasers
+### [CO₂ laser servicing](https://lasertechservice.pl/en/services/co2-laser-service/) / [Picosecond laser servicing](https://lasertechservice.pl/en/services/picosecond-laser-service/)
 
 This range is indicative. The upper figure is not a maximum price for every repair; the final quotation depends on diagnostics and the scope of work.
 
@@ -91,17 +89,9 @@ The price covers cleaning; replacement of damaged parts is quoted separately.
 
 [See laser handpiece repair costs and when refurbishment makes financial sense.](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
 
-### Equipment inspection and maintenance
+### Equipment maintenance and preventive servicing
 
 We adapt servicing to the design and condition of each device. Regular inspections help assess its condition but cannot guarantee that all future faults will be prevented.
-
-### Servicing at our workshop
-
-The cost depends on the equipment type and technical condition.
-
-### On-site servicing
-
-The cost depends on the equipment type and scope of work. Travel is quoted separately, taking distance into account.
 
 ### What can an inspection include?
 
@@ -127,7 +117,7 @@ The price list gives indicative figures. The actual fault, equipment design, par
 
 ### When are diagnostics carried out?
 
-Diagnostics take place before the repair scope and final quotation are established. On-site diagnostics are approximately EUR 165 plus travel. This does not mean that diagnostics are automatically included in the repair price. For diode lasers, the terms on the diagnostics page apply: from EUR 165 without a repair order, or free when you commission Laser Tech Service to carry out the repair. Travel remains separately chargeable.
+Equipment diagnostics helps identify the cause of a malfunction. Diagnostics is free of charge when you order a repair from Laser Tech Service. Specialist travel is charged separately.
 
 ### Are replacement parts included?
 
@@ -149,13 +139,11 @@ Yes, workshop servicing is available. Contact us before bringing the equipment s
 
 Call us, contact us on WhatsApp or send an email. Include the equipment model, describe the symptoms and attach photographs if possible. We will agree the next steps.
 
-### On-site equipment diagnostics
+### Equipment diagnostics
 
-[Diode laser diagnostics: from EUR 165](https://lasertechservice.pl/en/services/diode-laser-diagnostics/). Diagnostics are free when you commission a repair. Engineer travel is charged separately, including when you commission a repair.
+EUR 165
 
-EUR 165 + travel costs
-
-Prices are indicative. We agree the final cost after diagnosing the device and confirming the scope of work.
+Equipment diagnostics helps identify the cause of a malfunction. Diagnostics is free of charge when you order a repair from Laser Tech Service.
 
 ### Travel to your premises
 
@@ -244,8 +232,6 @@ ul. Rybacka 7
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 - [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
 - [Laser diode replacement and calibration](https://lasertechservice.pl/en/services/laser-diode-replacement-calibration/)
-- [CO₂ laser servicing and repair](https://lasertechservice.pl/en/services/co2-laser-service/)
-- [Picosecond laser servicing and repair](https://lasertechservice.pl/en/services/picosecond-laser-service/)
 - [Aesthetic equipment cleaning and maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
 - [Comprehensive Water Cooling System Deep Cleaning](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
 - [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
@@ -253,6 +239,8 @@ ul. Rybacka 7
 - [Touchscreen and control panel repair](https://lasertechservice.pl/en/services/touchscreen-control-panel-repair/)
 - [IPL equipment servicing and repair](https://lasertechservice.pl/en/services/ipl-equipment-service/)
 - [Nd:YAG laser servicing and repair](https://lasertechservice.pl/en/services/nd-yag-laser-service/)
+- [CO₂ laser servicing and repair](https://lasertechservice.pl/en/services/co2-laser-service/)
+- [Picosecond laser servicing and repair](https://lasertechservice.pl/en/services/picosecond-laser-service/)
 - [RF equipment servicing and repair](https://lasertechservice.pl/en/services/rf-equipment-repair/)
 - [LPG endermology equipment servicing and repair](https://lasertechservice.pl/en/services/lpg-endermology-equipment-repair/)
 - [Cryotherapy and cryolipolysis equipment servicing](https://lasertechservice.pl/en/services/cryotherapy-cryolipolysis-equipment-service/)

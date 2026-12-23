@@ -18,8 +18,7 @@ Wybierz kategorię urządzenia. Zakres naprawy i koszty części potwierdzamy in
 
 | Usługa | Cena | Szczegóły |
 | --- | --- | --- |
-| Diagnostyka laserów diodowych | od 600 zł | [Szczegóły](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/) |
-| Diagnostyka urządzenia u klienta | 600 zł + koszt dojazdu | [Szczegóły](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/) |
+| Diagnostyka urządzeń | 600 zł | [Szczegóły](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/) |
 | Dojazd do klienta | 1,40 zł/km | — |
 | Nd:YAG / IPL / BBL Wymiana manipuły / głowicy | 3 200 zł | [Szczegóły](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/) |
 | Nd:YAG / IPL / BBL Regeneracja manipuły | 2 200 zł | [Szczegóły](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/) |
@@ -28,10 +27,9 @@ Wybierz kategorię urządzenia. Zakres naprawy i koszty części potwierdzamy in
 | Urządzenia do masażu próżniowego Czyszczenie, konserwacja i naprawa | 1 500 zł | — |
 | Urządzenia do masażu rolkowego Naprawa urządzenia | 700–1 000 zł | — |
 | Urządzenia do masażu rolkowego Wymiana rolek w manipule | 300 zł | — |
-| Lasery CO₂ i pikosekundowe Kalibracja | 1 600 zł | [Serwis laserów CO2](https://lasertechservice.pl/uslugi/serwis-laserow-co2/) / [Serwis laserów pikosekundowych](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/) |
-| Lasery CO₂ i pikosekundowe Naprawa | 1 200–1 800 zł + koszt części | [Serwis laserów CO2](https://lasertechservice.pl/uslugi/serwis-laserow-co2/) / [Serwis laserów pikosekundowych](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/) |
-| Przegląd techniczny i konserwacja urządzeń Obsługa w naszym serwisie | 800–1 300 zł | [Szczegóły](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/) |
-| Przegląd techniczny i konserwacja urządzeń Obsługa u klienta | 1 200–1 600 zł + koszt dojazdu | [Szczegóły](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/) |
+| Lasery CO₂ i pikosekundowe Kalibracja | 1 600 zł | [Szczegóły](https://lasertechservice.pl/uslugi/#laser-services) |
+| Lasery CO₂ i pikosekundowe Naprawa | 1 200–1 800 zł + koszt części | [Szczegóły](https://lasertechservice.pl/uslugi/#laser-services) |
+| Konserwacja i profilaktyka urządzeń | 800–1 300 zł | [Szczegóły](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/) |
 | Kompleksowe czyszczenie układu chłodzenia wodnego | 1 300 zł | [Szczegóły](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/) |
 | Wymiana i kalibracja diod laserowych | od 800 zł | [Szczegóły](https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/) |
 | Regeneracja głowic i manipulatorów | od 800 zł | [Szczegóły](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/) |
@@ -73,7 +71,7 @@ Zakres prac i ewentualne koszty części ustalamy po ocenie urządzenia. Cena ni
 
 Zakres naprawy oraz to, czy dana pozycja obejmuje części, potwierdzamy w wycenie.
 
-### [Lasery CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/) i [pikosekundowe](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/)
+### [Serwis laserów CO2](https://lasertechservice.pl/uslugi/serwis-laserow-co2/) / [Serwis laserów pikosekundowych](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/)
 
 Przedział jest orientacyjny. Górna granica nie stanowi maksymalnej ceny każdej naprawy; ostateczna wycena zależy od diagnozy i zakresu prac.
 
@@ -89,19 +87,11 @@ Cena dotyczy czyszczenia; wymianę uszkodzonych części wyceniamy osobno.
 
 [Sprawdź, ile kosztuje naprawa głowicy lasera i kiedy regeneracja jest opłacalna.](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
 
-### Przegląd techniczny i konserwacja urządzeń
+### Konserwacja i profilaktyka urządzeń
 
 Zakres obsługi dobieramy do konstrukcji i stanu konkretnego aparatu. Regularny przegląd pomaga ocenić jego stan, ale nie gwarantuje wyeliminowania wszystkich przyszłych awarii.
 
 [Szczegóły planowego przeglądu i konserwacji urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/).
-
-### Obsługa w naszym serwisie
-
-Koszt zależy od typu i stanu technicznego urządzenia.
-
-### Obsługa u klienta
-
-Koszt zależy od rodzaju urządzenia i zakresu prac. Dojazd wyceniamy osobno z uwzględnieniem odległości.
 
 ### Co może obejmować przegląd?
 
@@ -127,7 +117,7 @@ Cennik zawiera wartości orientacyjne. Rzeczywisty zakres usterki, konstrukcja u
 
 ### Kiedy przeprowadzana jest diagnostyka?
 
-Diagnostyka poprzedza określenie zakresu naprawy i ostatecznej wyceny. Diagnostyka u klienta kosztuje orientacyjnie 600 zł plus dojazd. Nie oznacza to automatycznego wliczenia diagnostyki w cenę naprawy. Dla laserów diodowych obowiązują warunki opisane na stronie diagnostyki: od 600 zł bez zlecenia naprawy, bezpłatnie przy zleceniu naprawy w Laser Tech Service. Dojazd pozostaje osobno płatny.
+Diagnostyka urządzenia pozwala ustalić przyczynę usterki. W przypadku zlecenia naprawy w Laser Tech Service diagnostyka jest bezpłatna. Dojazd specjalisty jest płatny osobno.
 
 ### Czy części zamienne są wliczone w cenę?
 
@@ -149,13 +139,11 @@ Tak, dostępna jest obsługa w naszym serwisie. Przed dostarczeniem sprzętu sko
 
 Zadzwoń, napisz przez WhatsApp albo wyślij e-mail. Podaj model urządzenia, opisz objawy i, jeśli możesz, dołącz zdjęcia. Ustalimy dalszy sposób działania.
 
-### Diagnostyka urządzenia u klienta
+### Diagnostyka urządzeń
 
-[Diagnostyka laserów diodowych: od 600 zł](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/). Diagnostyka bezpłatna przy zleceniu naprawy. Dojazd specjalisty płatny osobno — również przy zleceniu naprawy.
+600 zł
 
-600 zł + koszt dojazdu
-
-Podane ceny są orientacyjne. Ostateczny koszt ustalamy po diagnostyce urządzenia i uzgodnieniu zakresu prac.
+Diagnostyka urządzenia pozwala ustalić przyczynę usterki. W przypadku zlecenia naprawy w Laser Tech Service diagnostyka jest bezpłatna.
 
 ### Dojazd do klienta
 
@@ -244,8 +232,6 @@ ul. Rybacka 7
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 - [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
 - [Wymiana i kalibracja diod laserowych](https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/)
-- [Serwis i naprawa laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/)
-- [Serwis i naprawa laserów pikosekundowych](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/)
 - [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
 - [Kompleksowe czyszczenie układu chłodzenia wodnego](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
 - [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
@@ -253,6 +239,8 @@ ul. Rybacka 7
 - [Naprawa ekranów dotykowych i paneli sterowania](https://lasertechservice.pl/uslugi/naprawa-ekranow-dotykowych/)
 - [Serwis i naprawa urządzeń IPL](https://lasertechservice.pl/uslugi/serwis-ipl/)
 - [Serwis i naprawa laserów Nd:YAG](https://lasertechservice.pl/uslugi/serwis-laserow-nd-yag/)
+- [Serwis i naprawa laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/)
+- [Serwis i naprawa laserów pikosekundowych](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/)
 - [Serwis i naprawa urządzeń RF](https://lasertechservice.pl/uslugi/naprawa-urzadzen-rf/)
 - [Serwis i naprawa urządzeń LPG do endermologii](https://lasertechservice.pl/uslugi/naprawa-urzadzen-lpg/)
 - [Serwis urządzeń do krioterapii i kriolipolizy](https://lasertechservice.pl/uslugi/serwis-urzadzen-do-krioterapii/)

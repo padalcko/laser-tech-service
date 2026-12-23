@@ -7901,7 +7901,7 @@
           {
             "@type": "PropertyValue",
             "name": "Actual cost of the completed repair",
-            "value": "EUR 413"
+            "value": "1 500 PLN"
           },
           {
             "@type": "PropertyValue",
@@ -8819,7 +8819,7 @@
       "country": "PL",
       "service_date": "2026-12-22",
       "region": "Wielkopolskie",
-      "service_type": "workshop",
+      "service_type": "onsite",
       "repair_status": "completed",
       "completion_date": "2026-12-22",
       "cause": "Electrical diagnostics identified a failed voltage regulator on the control board as the cause of the malfunction.",
@@ -8834,7 +8834,7 @@
       ],
       "case_facts": {
         "country_code": "PL",
-        "service_type": "workshop",
+        "service_type": "onsite",
         "status": "repair",
         "service_date": "2026-12-22",
         "completion_date": "2026-12-22",
@@ -9940,7 +9940,7 @@
       "country": "PL",
       "service_date": "2026-12-22",
       "region": "Wielkopolskie",
-      "service_type": "workshop",
+      "service_type": "onsite",
       "repair_status": "completed",
       "completion_date": "2026-12-22",
       "cause": "Podczas oględzin i pomiarów elektrycznych ustalono, że przyczyną nieprawidłowego działania był uszkodzony stabilizator zasilania na płycie sterującej.",
@@ -9955,7 +9955,7 @@
       ],
       "case_facts": {
         "country_code": "PL",
-        "service_type": "workshop",
+        "service_type": "onsite",
         "status": "repair",
         "service_date": "2026-12-22",
         "completion_date": "2026-12-22",
@@ -13251,7 +13251,7 @@
       "country": "PL",
       "service_date": "2026-12-22",
       "region": "Wielkopolskie",
-      "service_type": "workshop",
+      "service_type": "onsite",
       "repair_status": "completed",
       "completion_date": "2026-12-22",
       "cause": "В ходе проверки электроники и электрических измерений была установлена причина неисправности — выход из строя стабилизатора питания на плате управления.",
@@ -13266,7 +13266,7 @@
       ],
       "case_facts": {
         "country_code": "PL",
-        "service_type": "workshop",
+        "service_type": "onsite",
         "status": "repair",
         "service_date": "2026-12-22",
         "completion_date": "2026-12-22",
@@ -15504,21 +15504,14 @@
         "currency": "EUR",
         "items": [
           {
-            "service": "Diode laser diagnostics",
-            "price": "from EUR 165",
+            "service": "Equipment diagnostics",
+            "price": "EUR 165",
             "urls": [
               "https://lasertechservice.pl/en/services/diode-laser-diagnostics/"
             ]
           },
           {
-            "service": "On-site equipment diagnostics",
-            "price": "EUR 165 + travel costs",
-            "urls": [
-              "https://lasertechservice.pl/en/services/diode-laser-diagnostics/"
-            ]
-          },
-          {
-            "service": "Travel to your premises",
+            "service": "On-site service travel",
             "price": "EUR 1/km",
             "urls": []
           },
@@ -15569,28 +15562,19 @@
             "service": "CO₂ lasers and picosecond lasers Calibration",
             "price": "EUR 440",
             "urls": [
-              "https://lasertechservice.pl/en/services/co2-laser-service/",
-              "https://lasertechservice.pl/en/services/picosecond-laser-service/"
+              "https://lasertechservice.pl#laser-services"
             ]
           },
           {
             "service": "CO₂ lasers and picosecond lasers Repair",
             "price": "EUR 330–495 + parts costs",
             "urls": [
-              "https://lasertechservice.pl/en/services/co2-laser-service/",
-              "https://lasertechservice.pl/en/services/picosecond-laser-service/"
+              "https://lasertechservice.pl#laser-services"
             ]
           },
           {
-            "service": "Equipment inspection and maintenance Servicing at our workshop",
+            "service": "Equipment maintenance and preventive servicing",
             "price": "EUR 220–358",
-            "urls": [
-              "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/"
-            ]
-          },
-          {
-            "service": "Equipment inspection and maintenance On-site servicing",
-            "price": "EUR 330–440 + travel costs",
             "urls": [
               "https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/"
             ]
@@ -15712,15 +15696,8 @@
         "currency": "PLN",
         "items": [
           {
-            "service": "Диагностика диодных лазеров",
-            "price": "от 600 zł",
-            "urls": [
-              "https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/"
-            ]
-          },
-          {
-            "service": "Диагностика оборудования у клиента",
-            "price": "600 zł + стоимость выезда",
+            "service": "Диагностика оборудования",
+            "price": "600 zł",
             "urls": [
               "https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/"
             ]
@@ -15777,28 +15754,19 @@
             "service": "Лазеры CO₂ и пикосекундные лазеры Калибровка",
             "price": "1 600 zł",
             "urls": [
-              "https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/",
-              "https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/"
+              "https://lasertechservice.pl#laser-services"
             ]
           },
           {
             "service": "Лазеры CO₂ и пикосекундные лазеры Ремонт",
             "price": "1 200–1 800 zł + стоимость запчастей",
             "urls": [
-              "https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/",
-              "https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/"
+              "https://lasertechservice.pl#laser-services"
             ]
           },
           {
-            "service": "Техническое обслуживание и профилактика оборудования Обслуживание в нашем сервисе",
+            "service": "Техническое обслуживание и профилактика оборудования",
             "price": "800–1 300 zł",
-            "urls": [
-              "https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/"
-            ]
-          },
-          {
-            "service": "Техническое обслуживание и профилактика оборудования Обслуживание у клиента",
-            "price": "1 200–1 600 zł + стоимость выезда",
             "urls": [
               "https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/"
             ]
@@ -15920,15 +15888,8 @@
         "currency": "PLN",
         "items": [
           {
-            "service": "Diagnostyka laserów diodowych",
-            "price": "od 600 zł",
-            "urls": [
-              "https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/"
-            ]
-          },
-          {
-            "service": "Diagnostyka urządzenia u klienta",
-            "price": "600 zł + koszt dojazdu",
+            "service": "Diagnostyka urządzeń",
+            "price": "600 zł",
             "urls": [
               "https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/"
             ]
@@ -15985,28 +15946,19 @@
             "service": "Lasery CO₂ i pikosekundowe Kalibracja",
             "price": "1 600 zł",
             "urls": [
-              "https://lasertechservice.pl/uslugi/serwis-laserow-co2/",
-              "https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/"
+              "https://lasertechservice.pl#laser-services"
             ]
           },
           {
             "service": "Lasery CO₂ i pikosekundowe Naprawa",
             "price": "1 200–1 800 zł + koszt części",
             "urls": [
-              "https://lasertechservice.pl/uslugi/serwis-laserow-co2/",
-              "https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/"
+              "https://lasertechservice.pl#laser-services"
             ]
           },
           {
-            "service": "Przegląd techniczny i konserwacja urządzeń Obsługa w naszym serwisie",
+            "service": "Konserwacja i profilaktyka urządzeń",
             "price": "800–1 300 zł",
-            "urls": [
-              "https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/"
-            ]
-          },
-          {
-            "service": "Przegląd techniczny i konserwacja urządzeń Obsługa u klienta",
-            "price": "1 200–1 600 zł + koszt dojazdu",
             "urls": [
               "https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/"
             ]
@@ -16125,5 +16077,5 @@
       }
     }
   },
-  "generated_at": "2026-12-22T19:02:59Z"
+  "generated_at": "2026-12-23T08:58:15Z"
 }

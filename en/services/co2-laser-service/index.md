@@ -156,9 +156,11 @@ Warranty
 
 Service cost
 
-2,200 PLN
+2 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)Parts delivery: approximately 14 daysThe price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
+
+Parts delivery: approximately 14 days* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![CO₂ in Poznań — handpiece cable diagnostics](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/manipula-lasera-diagnostyka-multimetrem.webp)
 
@@ -190,7 +192,7 @@ Estimated service cost
 
 1 500 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ## Related services and reading
 

@@ -158,7 +158,7 @@ Frontend Developer & SEO Engineer
 
 ![Лазер с интерфейсом Quattro 3D](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
 
-Ремонт в сервисеРемонт завершён
+Выездной сервисРемонт завершён
 
 Комбинированная косметологическая лазерная платформа · Śmigiel, Польша
 
@@ -176,13 +176,13 @@ Frontend Developer & SEO Engineer
 
 Гарантия
 
-6 месяцев на работы · 6 месяцев на запчасти
+6 месяцев
 
 Стоимость работ
 
-1200 PLN
+1 200 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)Стоимость указана для этого ремонта.
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)* Стоимость указана для этого ремонта.
 
 ![Диодный лазер ESTETECH ARAGON PLUS во время выездного обслуживания в Зелёна-Гуре](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
 
@@ -236,7 +236,7 @@ Apolo HS-810N · Мысленице (Myślenice), Польша
 
 Стоимость работ
 
-1500 PLN*
+1 500 PLN*
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 

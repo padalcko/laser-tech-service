@@ -26,7 +26,7 @@ The IPL machine started, emitted several pulses and then stopped working. The re
 
 - Repair warranty: 6 months
 
-- Actual repair cost: EUR 413
+- Actual repair cost: 1 500 PLN
 
 ![Hose interior](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-interior-closeup.webp)
 
@@ -52,7 +52,7 @@ Replacing coolant alone does not remove deposits attached to hose walls. Replaci
 
 ## Cost of completed repair
 
-EUR 413
+1 500 PLN
 
 ## Related resources
 

@@ -168,7 +168,7 @@ Estimated service cost
 
 1 300 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![RSL — cable repair and connector replacement](https://lasertechservice.pl/img/realizacje/rsl-warszawa/rsl-naprawa-zlacza-manipuly-warszawa.webp)
 
@@ -200,7 +200,7 @@ Estimated service cost
 
 1 000 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ## Related services and technical information
 

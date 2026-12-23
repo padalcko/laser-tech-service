@@ -12,7 +12,7 @@ Autor: Dmitrij Zajcew
 
 Data publikacji: 2026-12-22
 
-Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "service_date": "2026-12-22", "completion_date": "2026-12-22", "duration_days": 1, "duration_minutes": null, "duration_basis": "documented", "warranty_months": 6, "warranty_parts_months": 6, "warranty_status": "confirmed", "price_pln": 1200, "price_basis": "actual", "parts_included": true, "travel_included": false, "price_display": {"pl": "1200 PLN", "ru": "1200 PLN", "en": "1200 PLN"}, "brand": null, "model": null, "equipment_type": "Combined cosmetic laser platform", "service_city": "Śmigiel"}
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "service_date": "2026-12-22", "completion_date": "2026-12-22", "duration_days": 1, "duration_minutes": null, "duration_basis": "documented", "warranty_months": 6, "warranty_parts_months": 6, "warranty_status": "confirmed", "price_pln": 1200, "price_basis": "actual", "parts_included": true, "travel_included": false, "price_display": {"pl": "1200 PLN", "ru": "1200 PLN", "en": "1200 PLN"}, "brand": null, "model": null, "equipment_type": "Combined cosmetic laser platform", "service_city": "Śmigiel"}
 
 Naprawa lasera kosmetycznego w Śmiglu w jeden dzień. Wymiana stabilizatora zasilania płyty sterującej. Koszt 1200 zł, gwarancja 6 miesięcy.
 

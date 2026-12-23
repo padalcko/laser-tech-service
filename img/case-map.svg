@@ -88,6 +88,8 @@ text.base { fill:var(--gold-light); font-size:19px; font-weight:700 }
 .delay33 { animation-delay:-9.38s }
 .delay34 { animation-delay:-12.88s }
 .delay35 { animation-delay:-7.38s }
+.smigiel-ru, #ru:target .smigiel-pl {display:none}
+#ru:target .smigiel-ru {display:inline}
 </style>
 <defs>
 <radialGradient id="halo"><stop stop-color="#fff2be"/><stop offset=".35" stop-color="#eadc9d" stop-opacity=".65"/><stop offset="1" stop-color="#cbb26a" stop-opacity="0"/></radialGradient>
@@ -98,6 +100,7 @@ text.base { fill:var(--gold-light); font-size:19px; font-weight:700 }
 <g class="routes">
 <g class="medium"><path id="r1" pathLength="100" d="M166.9,315.3Q244.4,222.2 365.6,224.4"/><use href="#r1" class="signal delay0"/></g>
 <g class="far"><path id="r2" pathLength="100" d="M166.9,315.3Q269.3,138.3 473.4,151.3"/><use href="#r2" class="signal delay1"/></g>
+<g class="near"><path id="r19" pathLength="100" d="M166.9,315.3Q145,282 143.3,242.0"/><use href="#r19" class="signal delay2"/></g>
 <g class="near"><path id="r3" pathLength="100" d="M166.9,315.3Q188.3,261.4 161.3,210.1"/><use href="#r3" class="signal delay2"/></g>
 <g class="medium"><path id="r4" pathLength="100" d="M166.9,315.3Q203.6,368.3 266.2,383.5"/><use href="#r4" class="signal delay3"/></g>
 <g class="far"><path id="r5" pathLength="100" d="M166.9,315.3Q303.5,268.2 443.4,304.0"/><use href="#r5" class="signal delay4"/></g>
@@ -115,6 +118,7 @@ text.base { fill:var(--gold-light); font-size:19px; font-weight:700 }
 <g class="medium"><path id="r17" pathLength="100" d="M166.9,315.3Q166.7,226.4 215.4,152.0"/><use href="#r17" class="signal delay16"/></g>
 <g class="medium"><path id="r18" pathLength="100" d="M166.9,315.3Q258.2,310.7 346.4,334.8"/><use href="#r18" class="signal delay17"/></g>
 </g>
+<g id="ru"><circle class="stop" r="3.7" cx="143.3" cy="242.0"/><circle class="flash delay20" r="12" cx="143.3" cy="242.0"/><text class="label" x="155" y="243"><tspan class="smigiel-pl">Śmigiel</tspan><tspan class="smigiel-ru">Шмигель</tspan></text></g>
 <circle class="stop" r="3.7" cx="365.6" cy="224.4"/><circle class="flash delay18" r="12" cx="365.6" cy="224.4"/><text class="label" x="375" y="219" text-anchor="start">Warszawa</text>
 <circle class="stop" r="3.7" cx="473.4" cy="151.3"/><circle class="flash delay19" r="12" cx="473.4" cy="151.3"/><text class="label" x="464" y="143" text-anchor="end">Białystok</text>
 <circle class="stop" r="3.7" cx="161.3" cy="210.1"/><circle class="flash delay20" r="12" cx="161.3" cy="210.1"/><text class="label" x="152" y="206" text-anchor="end">Poznań</text>

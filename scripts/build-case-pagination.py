@@ -106,7 +106,8 @@ def run():
                     'ru':'Карта сервисных работ Laser Tech Service в Польше с центром во Вроцлаве',
                     'en':'Laser Tech Service work across Poland, with Wrocław as the service hub',
                 }[lang]
-                image=f'<!-- case-catalog-extra:start --><img class="case-map" src="/img/case-map.svg" width="540" height="510" alt="{alt}"><!-- case-catalog-extra:end -->'
+                fragment = "#ru" if lang == "ru" else ""
+                image=f'<!-- case-catalog-extra:start --><img class="case-map" src="/img/case-map.svg{fragment}" width="540" height="510" alt="{alt}"><!-- case-catalog-extra:end -->'
                 hero=re.sub(r'(<header class="realizacje-hero">.*?</div>)(\s*</div>\s*</header>)',
                             lambda m:m[1]+image+m[2],prefix,count=1,flags=re.S)
             text=hero+'\n'+'\n'.join(subset)+tail

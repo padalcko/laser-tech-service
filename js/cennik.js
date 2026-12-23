@@ -65,8 +65,6 @@
   });
   const money = cents => formatter.format(cents / 100);
   const cents = value => Math.round(Number(value) * 100);
-  const locations = { workshop: 'shop', diagnostics: 'visit', onsite: 'visit' };
-  const diagnostics = new Set(['diagnostics', 'diode-diagnostics']);
   const rates = new Map();
   for (const row of document.querySelectorAll('#service-rates tbody tr')) {
     const id = row.id.slice('rate-'.length);
@@ -76,8 +74,9 @@
     rates.set(id, {
       id, kind, general, category: category || (general ? t.categories : t.rates),
       label: row.cells[0].textContent.trim(), name: row.cells[0].lastChild.textContent.trim(),
-      price: row.cells[1].textContent.trim(), links: [...row.querySelectorAll('a')].map(a => a.pathname),
-      diagnosis: diagnostics.has(id), place: locations[id],
+      price: row.cells[1].textContent.trim(), links: [...row.querySelectorAll('a')].flatMap(a =>
+        a.hash === '#laser-services' ? [...document.querySelectorAll('#laser-services a')].map(link => link.pathname) : [a.pathname]),
+      diagnosis: id === 'diagnostics',
       amount: kind === 'quote' ? null : { low: cents(min), high: cents(max), from: kind === 'from' },
     });
   }
@@ -87,7 +86,6 @@
     if (a.id === b.id || (a.diagnosis && b.diagnosis)) return true;
     const ids = new Set([a.id, b.id]);
     if (ids.has('head-replacement') && ids.has('head-renewal')) return true;
-    if (ids.has('workshop') && ids.has('onsite')) return true;
     if (ids.has('roller') && ids.has('roller-parts')) return true;
     if (a.general === b.general || ids.has('diode-part')) return false;
     return a.links.some(link => b.links.includes(link));
@@ -124,10 +122,9 @@
       const jobs = unit.jobs.map(rate => ({
         rate, amount: rate.diagnosis && unit.approved ? { low: 0, high: 0 } : rate.amount,
       }));
-      const conflict = jobs.some(j => j.rate.place && j.rate.place !== location);
       const overlap = jobs.some((a, i) => jobs.slice(i + 1).some(b => overlaps(a.rate, b.rate)));
       const unknown = jobs.filter(j => !j.amount || j.rate.id === 'laser-repair');
-      const issue = conflict ? t.conflict : overlap ? t.overlap : '';
+      const issue = overlap ? t.overlap : '';
       return { jobs, issue, unknown, subtotal: issue ? null : sum(jobs.map(j => j.amount)) };
     });
     const jobs = devices.flatMap(d => d.jobs);
@@ -285,7 +282,7 @@
         if (order.labour) pair(lines, t.labour, display(order.labour));
         if (order.diagnosis) pair(lines, t.diagnostics, order.diagnosis.high ? display(order.diagnosis) : t.free);
         if (order.travel) pair(lines, t.travel, order.travel.amount ? money(order.travel.amount.low) : t.pending);
-        if (order.jobs.some(j => !j.rate.place)) lines.append(element('p', 'order-alert', t.verify));
+        if (order.jobs.some(j => !j.rate.diagnosis && j.rate.id !== 'maintenance')) lines.append(element('p', 'order-alert', t.verify));
         if (order.devices.some(d => d.jobs.length > 1)) lines.append(element('p', 'order-alert', t.together));
       }
       pair(lines, order.partial && !order.blocked ? t.partial : t.total, display(order.total), 'estimate');
@@ -330,7 +327,7 @@
     if (control === location && location.value === 'shop') km.value = '';
     if (control.matches('.order-service')) {
       const unit = control.closest('.order-unit');
-      if (diagnostics.has(control.value)) unit.querySelector('input[type=checkbox]').checked = false;
+      if (control.value === 'diagnostics') unit.querySelector('input[type=checkbox]').checked = false;
     }
     if (control.matches('select, input[type=checkbox]')) refresh();
   });

@@ -596,7 +596,7 @@ Every repair presents a different technical challenge. Explore real examples of 
 
 ![Laser with Quattro 3D interface](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
 
-Workshop serviceRepair completed
+On-site serviceRepair completed
 
 Combined cosmetic laser platform · Śmigiel, Poland
 
@@ -614,13 +614,13 @@ Service duration
 
 Warranty
 
-6 months on work · 6 months on parts
+6 months
 
 Service cost
 
-1200 PLN
+1 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)The cost applies to this repair only.
+[View case study](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)* The cost applies to this repair only.
 
 ![ESTETECH ARAGON PLUS diode laser during on-site servicing in Zielona Góra](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
 
@@ -648,7 +648,7 @@ Service cost
 
 1 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Apolo HS-810N — Front view](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
 
@@ -674,9 +674,9 @@ Warranty
 
 Service cost
 
-1500 PLN*
+1 500 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
@@ -890,7 +890,7 @@ Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczn
 
 ![Laser z interfejsem Quattro 3D](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
 
-Serwis stacjonarnyNaprawa zakończona
+Serwis mobilnyNaprawa zakończona
 
 Kombinowana platforma laserowa do zabiegów kosmetycznych · Śmigiel, Polska
 
@@ -908,13 +908,13 @@ Czas realizacji
 
 Gwarancja
 
-6 miesięcy na prace · 6 miesięcy na części
+6 miesięcy
 
 Koszt prac
 
-1200 PLN
+1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)Koszt dotyczy tej konkretnej naprawy.
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)* Koszt dotyczy tej konkretnej naprawy.
 
 ![Laser diodowy ESTETECH ARAGON PLUS podczas serwisu w Zielonej Górze](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
 
@@ -942,7 +942,7 @@ Koszt prac
 
 1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Apolo HS-810N — Widok z przodu](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
 
@@ -968,9 +968,9 @@ Gwarancja
 
 Koszt prac
 
-1500 PLN*
+1 500 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
@@ -1400,7 +1400,7 @@ Frontend Developer & SEO Engineer
 
 ![Лазер с интерфейсом Quattro 3D](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
 
-Ремонт в сервисеРемонт завершён
+Выездной сервисРемонт завершён
 
 Комбинированная косметологическая лазерная платформа · Śmigiel, Польша
 
@@ -1418,13 +1418,13 @@ Frontend Developer & SEO Engineer
 
 Гарантия
 
-6 месяцев на работы · 6 месяцев на запчасти
+6 месяцев
 
 Стоимость работ
 
-1200 PLN
+1 200 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)Стоимость указана для этого ремонта.
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)* Стоимость указана для этого ремонта.
 
 ![Диодный лазер ESTETECH ARAGON PLUS во время выездного обслуживания в Зелёна-Гуре](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
 
@@ -1478,7 +1478,7 @@ Apolo HS-810N · Мысленице (Myślenice), Польша
 
 Стоимость работ
 
-1500 PLN*
+1 500 PLN*
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
@@ -1627,9 +1627,8 @@ Choose an equipment category. We confirm the repair scope and parts costs indivi
 
 | Service | Price | Learn more |
 | --- | --- | --- |
-| Diode laser diagnostics | from EUR 165 | [Learn more](https://lasertechservice.pl/en/services/diode-laser-diagnostics/) |
-| On-site equipment diagnostics | EUR 165 + travel costs | [Learn more](https://lasertechservice.pl/en/services/diode-laser-diagnostics/) |
-| Travel to your premises | EUR 1/km | — |
+| Equipment diagnostics | EUR 165 | [Learn more](https://lasertechservice.pl/en/services/diode-laser-diagnostics/) |
+| On-site service travel | EUR 1/km | — |
 | Nd:YAG / IPL / BBL Handpiece / treatment head replacement | EUR 880 | [Learn more](https://lasertechservice.pl/en/services/laser-handpiece-repair/) |
 | Nd:YAG / IPL / BBL Handpiece refurbishment | EUR 605 | [Learn more](https://lasertechservice.pl/en/services/laser-handpiece-repair/) |
 | Diode lasers for hair removal Laser diode replacement labour | EUR 330 | [Learn more](https://lasertechservice.pl/en/services/laser-diode-replacement-calibration/) |
@@ -1637,10 +1636,9 @@ Choose an equipment category. We confirm the repair scope and parts costs indivi
 | Vacuum massage equipment Cleaning, maintenance and repair | EUR 413 | — |
 | Roller massage equipment Equipment repair | EUR 193–275 | — |
 | Roller massage equipment Handpiece roller replacement | EUR 83 | — |
-| CO₂ lasers and picosecond lasers Calibration | EUR 440 | [CO₂ laser servicing](https://lasertechservice.pl/en/services/co2-laser-service/) / [Picosecond laser servicing](https://lasertechservice.pl/en/services/picosecond-laser-service/) |
-| CO₂ lasers and picosecond lasers Repair | EUR 330–495 + parts costs | [CO₂ laser servicing](https://lasertechservice.pl/en/services/co2-laser-service/) / [Picosecond laser servicing](https://lasertechservice.pl/en/services/picosecond-laser-service/) |
-| Equipment inspection and maintenance Servicing at our workshop | EUR 220–358 | [Learn more](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/) |
-| Equipment inspection and maintenance On-site servicing | EUR 330–440 + travel costs | [Learn more](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/) |
+| CO₂ lasers and picosecond lasers Calibration | EUR 440 | [Learn more](https://lasertechservice.pl/en/services/#laser-services) |
+| CO₂ lasers and picosecond lasers Repair | EUR 330–495 + parts costs | [Learn more](https://lasertechservice.pl/en/services/#laser-services) |
+| Equipment maintenance and preventive servicing | EUR 220–358 | [Learn more](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/) |
 | Comprehensive water cooling system deep cleaning | EUR 358 | [Learn more](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/) |
 | Laser diode replacement and calibration | from EUR 220 | [Learn more](https://lasertechservice.pl/en/services/laser-diode-replacement-calibration/) |
 | Handpiece and applicator refurbishment | from EUR 220 | [Learn more](https://lasertechservice.pl/en/services/laser-handpiece-repair/) |
@@ -1658,7 +1656,7 @@ Choose an equipment category. We confirm the repair scope and parts costs indivi
 | Output checks and optimisation | Price on request | — |
 | Post-warranty servicing | Quoted individually after diagnostics | [Learn more](https://lasertechservice.pl/en/services/post-warranty-equipment-service/) |
 
-These are starting prices for servicing, not the cost of a complete replacement module, source or display. Parts and additional work are quoted individually. Travel and transport are charged separately. Diagnostics are free when you order repair or maintenance from Laser Tech Service. CO₂ laser calibration is listed separately at EUR 440 and is not automatically included in a repair from EUR 330. Final scope and cost are agreed after diagnostics.
+These are starting prices for servicing, not the cost of a complete replacement module, source or display. Parts and additional work are quoted individually. Travel and transport are charged separately. Diagnostics are free when you order repair from Laser Tech Service. CO₂ laser calibration is listed separately at EUR 440 and is not automatically included in a repair from EUR 330. Final scope and cost are agreed after diagnostics.
 
 Cannot see your equipment on the list? Contact us with the model and a description of the fault so we can confirm whether we can repair it.
 
@@ -1684,7 +1682,7 @@ The scope of work and any parts costs are agreed after assessing the device. The
 
 We confirm the repair scope and whether parts are included in each item in the quotation.
 
-##### [CO₂ lasers](https://lasertechservice.pl/en/services/co2-laser-service/) and picosecond lasers
+##### [CO₂ laser servicing](https://lasertechservice.pl/en/services/co2-laser-service/) / [Picosecond laser servicing](https://lasertechservice.pl/en/services/picosecond-laser-service/)
 
 This range is indicative. The upper figure is not a maximum price for every repair; the final quotation depends on diagnostics and the scope of work.
 
@@ -1700,17 +1698,9 @@ The price covers cleaning; replacement of damaged parts is quoted separately.
 
 [See laser handpiece repair costs and when refurbishment makes financial sense.](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
 
-##### Equipment inspection and maintenance
+##### Equipment maintenance and preventive servicing
 
 We adapt servicing to the design and condition of each device. Regular inspections help assess its condition but cannot guarantee that all future faults will be prevented.
-
-##### Servicing at our workshop
-
-The cost depends on the equipment type and technical condition.
-
-##### On-site servicing
-
-The cost depends on the equipment type and scope of work. Travel is quoted separately, taking distance into account.
 
 ##### What can an inspection include?
 
@@ -1736,7 +1726,7 @@ The price list gives indicative figures. The actual fault, equipment design, par
 
 ##### When are diagnostics carried out?
 
-Diagnostics take place before the repair scope and final quotation are established. On-site diagnostics are approximately EUR 165 plus travel. This does not mean that diagnostics are automatically included in the repair price. For diode lasers, the terms on the diagnostics page apply: from EUR 165 without a repair order, or free when you commission Laser Tech Service to carry out the repair. Travel remains separately chargeable.
+Equipment diagnostics helps identify the cause of a malfunction. Diagnostics is free of charge when you order a repair from Laser Tech Service. Specialist travel is charged separately.
 
 ##### Are replacement parts included?
 
@@ -1758,13 +1748,11 @@ Yes, workshop servicing is available. Contact us before bringing the equipment s
 
 Call us, contact us on WhatsApp or send an email. Include the equipment model, describe the symptoms and attach photographs if possible. We will agree the next steps.
 
-##### On-site equipment diagnostics
+##### Equipment diagnostics
 
-[Diode laser diagnostics: from EUR 165](https://lasertechservice.pl/en/services/diode-laser-diagnostics/). Diagnostics are free when you commission a repair. Engineer travel is charged separately, including when you commission a repair.
+EUR 165
 
-EUR 165 + travel costs
-
-Prices are indicative. We agree the final cost after diagnosing the device and confirming the scope of work.
+Equipment diagnostics helps identify the cause of a malfunction. Diagnostics is free of charge when you order a repair from Laser Tech Service.
 
 ##### Travel to your premises
 
@@ -1853,8 +1841,6 @@ ul. Rybacka 7
 - [Diode laser diagnostics](https://lasertechservice.pl/en/services/diode-laser-diagnostics/)
 - [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
 - [Laser diode replacement and calibration](https://lasertechservice.pl/en/services/laser-diode-replacement-calibration/)
-- [CO₂ laser servicing and repair](https://lasertechservice.pl/en/services/co2-laser-service/)
-- [Picosecond laser servicing and repair](https://lasertechservice.pl/en/services/picosecond-laser-service/)
 - [Aesthetic equipment cleaning and maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
 - [Comprehensive Water Cooling System Deep Cleaning](https://lasertechservice.pl/en/pricing/cooling-system-deep-cleaning/)
 - [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
@@ -1862,6 +1848,8 @@ ul. Rybacka 7
 - [Touchscreen and control panel repair](https://lasertechservice.pl/en/services/touchscreen-control-panel-repair/)
 - [IPL equipment servicing and repair](https://lasertechservice.pl/en/services/ipl-equipment-service/)
 - [Nd:YAG laser servicing and repair](https://lasertechservice.pl/en/services/nd-yag-laser-service/)
+- [CO₂ laser servicing and repair](https://lasertechservice.pl/en/services/co2-laser-service/)
+- [Picosecond laser servicing and repair](https://lasertechservice.pl/en/services/picosecond-laser-service/)
 - [RF equipment servicing and repair](https://lasertechservice.pl/en/services/rf-equipment-repair/)
 - [LPG endermology equipment servicing and repair](https://lasertechservice.pl/en/services/lpg-endermology-equipment-repair/)
 - [Cryotherapy and cryolipolysis equipment servicing](https://lasertechservice.pl/en/services/cryotherapy-cryolipolysis-equipment-service/)
@@ -2192,9 +2180,11 @@ Warranty
 
 Service cost
 
-2,200 PLN
+2 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)Parts delivery: approximately 14 daysThe price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
+
+Parts delivery: approximately 14 days* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![CO₂ in Poznań — handpiece cable diagnostics](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/manipula-lasera-diagnostyka-multimetrem.webp)
 
@@ -2226,7 +2216,7 @@ Estimated service cost
 
 1 500 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 #### Related services and reading
 
@@ -2621,7 +2611,7 @@ Estimated service cost
 
 2 600 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Module replacement after liquid ingress — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
@@ -2653,7 +2643,7 @@ Estimated service cost
 
 1 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Diode laser handpiece service — Poznań](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
@@ -2685,7 +2675,7 @@ Estimated service cost
 
 1 300 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Cooling fan replacement — Wrocław](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
@@ -2717,7 +2707,7 @@ Estimated service cost
 
 1 300 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 #### Diagnostic questions
 
@@ -3077,13 +3067,13 @@ Estimated duration
 
 Warranty
 
-3 months on labour
+3 months
 
 Estimated service cost
 
-from €220*
+from 800 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![ESTETECH and ARAGON PLUS Repair in Wrocław](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
@@ -3115,7 +3105,7 @@ Estimated service cost
 
 2 600 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Cooling fan replacement — Wrocław](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
@@ -3147,7 +3137,7 @@ Estimated service cost
 
 1 300 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 #### Related services and reading
 
@@ -3354,7 +3344,7 @@ Estimated service cost
 
 1 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Module replacement after liquid ingress — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
@@ -3386,7 +3376,7 @@ Estimated service cost
 
 1 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 #### Related services and reading
 
@@ -3625,9 +3615,9 @@ Warranty
 
 Service cost
 
-1500 PLN*
+1 500 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Laser handpiece refurbishment in Białystok](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
 
@@ -3653,13 +3643,13 @@ Estimated duration
 
 Warranty
 
-3 months on labour
+3 months
 
 Estimated service cost
 
-from €220*
+from 800 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Diode module replacement – Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
@@ -3691,7 +3681,7 @@ Estimated service cost
 
 1 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Module replacement after liquid ingress — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
@@ -3723,7 +3713,7 @@ Estimated service cost
 
 1 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![Diode laser handpiece service — Poznań](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
@@ -3755,7 +3745,7 @@ Estimated service cost
 
 1 300 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![ESTETECH cooling repair — Poznań](https://lasertechservice.pl/img/realizacje/estetech-peltier-poznan/estetech-rozebrana-manipula.webp)
 
@@ -3787,7 +3777,7 @@ Estimated service cost
 
 1 600 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/estetech-peltier-module-replacement-poznan/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 #### Technical information and related services
 
@@ -4144,7 +4134,7 @@ Estimated service cost
 
 2 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/peltier-replacement-nd-yag-laser-repair/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/peltier-replacement-nd-yag-laser-repair/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 #### Related services and reading
 
@@ -4490,7 +4480,7 @@ Estimated service cost
 
 1 200 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/flood-damaged-diode-module-replacement-poznan/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 #### Related services and reading
 
@@ -4718,7 +4708,7 @@ Estimated service cost
 
 1 300 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 ![RSL — cable repair and connector replacement](https://lasertechservice.pl/img/realizacje/rsl-warszawa/rsl-naprawa-zlacza-manipuly-warszawa.webp)
 
@@ -4750,7 +4740,7 @@ Estimated service cost
 
 1 000 PLN*
 
-[View case study](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)* The price excludes spare parts and [technician travel costs](https://lasertechservice.pl/en/services/#ceny).
+[View case study](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 #### Related services and technical information
 
@@ -5300,8 +5290,7 @@ Diagnostics are free when you commission repair or maintenance from Laser Tech S
 
 | Услуга | Цена | Подробнее |
 | --- | --- | --- |
-| Диагностика диодных лазеров | от 600 zł | [Подробнее](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/) |
-| Диагностика оборудования у клиента | 600 zł + стоимость выезда | [Подробнее](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/) |
+| Диагностика оборудования | 600 zł | [Подробнее](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/) |
 | Выезд к клиенту | 1,40 zł/км | — |
 | Nd:YAG / IPL / BBL Замена манипулы / головки | 3 200 zł | [Подробнее](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/) |
 | Nd:YAG / IPL / BBL Восстановление манипулы | 2 200 zł | [Подробнее](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/) |
@@ -5310,10 +5299,9 @@ Diagnostics are free when you commission repair or maintenance from Laser Tech S
 | Аппараты вакуумного массажа Чистка, обслуживание и ремонт | 1 500 zł | — |
 | Аппараты роликового массажа Ремонт аппарата | 700–1 000 zł | — |
 | Аппараты роликового массажа Замена роликов в манипуле | 300 zł | — |
-| Лазеры CO₂ и пикосекундные лазеры Калибровка | 1 600 zł | [Сервис лазеров CO2](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/) / [Сервис пикосекундных лазеров](https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/) |
-| Лазеры CO₂ и пикосекундные лазеры Ремонт | 1 200–1 800 zł + стоимость запчастей | [Сервис лазеров CO2](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/) / [Сервис пикосекундных лазеров](https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/) |
-| Техническое обслуживание и профилактика оборудования Обслуживание в нашем сервисе | 800–1 300 zł | [Подробнее](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/) |
-| Техническое обслуживание и профилактика оборудования Обслуживание у клиента | 1 200–1 600 zł + стоимость выезда | [Подробнее](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/) |
+| Лазеры CO₂ и пикосекундные лазеры Калибровка | 1 600 zł | [Подробнее](https://lasertechservice.pl/ru/uslugi/#laser-services) |
+| Лазеры CO₂ и пикосекундные лазеры Ремонт | 1 200–1 800 zł + стоимость запчастей | [Подробнее](https://lasertechservice.pl/ru/uslugi/#laser-services) |
+| Техническое обслуживание и профилактика оборудования | 800–1 300 zł | [Подробнее](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/) |
 | Комплексная глубокая очистка системы водяного охлаждения | 1 300 zł | [Подробнее](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/) |
 | Замена и калибровка лазерных диодов | от 800 zł | [Подробнее](https://lasertechservice.pl/ru/uslugi/zamena-i-kalibrovka-lazernyh-diodov/) |
 | Восстановление головок и манипул | от 800 zł | [Подробнее](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/) |
@@ -5355,7 +5343,7 @@ Diagnostics are free when you commission repair or maintenance from Laser Tech S
 
 Объём ремонта и включение деталей в конкретную позицию подтверждаем при расчёте стоимости.
 
-##### [Лазеры CO₂](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/) и пикосекундные лазеры
+##### [Сервис лазеров CO2](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/) / [Сервис пикосекундных лазеров](https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/)
 
 Диапазон ориентировочный. Его верхняя граница не является максимальной ценой любого ремонта: итог зависит от диагностики и объёма работ.
 
@@ -5374,14 +5362,6 @@ Diagnostics are free when you commission repair or maintenance from Laser Tech S
 ##### Техническое обслуживание и профилактика оборудования
 
 Подбираем обслуживание с учётом конструкции и состояния аппарата. Регулярный осмотр помогает оценить его состояние, но не гарантирует отсутствие любых будущих поломок.
-
-##### Обслуживание в нашем сервисе
-
-Стоимость зависит от типа и технического состояния оборудования.
-
-##### Обслуживание у клиента
-
-Стоимость зависит от типа аппарата и объёма работ. Выезд рассчитываем отдельно с учётом расстояния.
 
 ##### Что может входить в обслуживание?
 
@@ -5407,7 +5387,7 @@ Diagnostics are free when you commission repair or maintenance from Laser Tech S
 
 ##### Когда проводится диагностика?
 
-Диагностика предшествует определению объёма ремонта и окончательной стоимости. Диагностика у клиента стоит ориентировочно 600 zł плюс выезд. Это не означает автоматического включения диагностики в цену ремонта. Для диодных лазеров действуют условия страницы диагностики: от 600 zł без заказа ремонта, бесплатно при заказе ремонта в Laser Tech Service. Выезд остаётся платным отдельно.
+Диагностика оборудования позволяет определить причину неисправности. При заказе ремонта в Laser Tech Service диагностика проводится бесплатно. Выезд специалиста оплачивается отдельно.
 
 ##### Включены ли запасные части?
 
@@ -5429,13 +5409,11 @@ Diagnostics are free when you commission repair or maintenance from Laser Tech S
 
 Позвоните, напишите в WhatsApp или отправьте письмо. Укажите модель, опишите симптомы и по возможности приложите фотографии. Мы согласуем дальнейшие действия.
 
-##### Диагностика оборудования у клиента
+##### Диагностика оборудования
 
-[Диагностика диодных лазеров: от 600 zł](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/). Диагностика бесплатно при заказе ремонта. Выезд специалиста оплачивается отдельно — в том числе при заказе ремонта.
+600 zł
 
-600 zł + стоимость выезда
-
-Цены ориентировочные. Окончательную стоимость определяем после диагностики оборудования и согласования объёма работ.
+Диагностика оборудования позволяет определить причину неисправности. При заказе ремонта в Laser Tech Service диагностика проводится бесплатно.
 
 ##### Выезд к клиенту
 
@@ -5524,8 +5502,6 @@ ul. Rybacka 7
 - [Диагностика диодных лазеров](https://lasertechservice.pl/ru/uslugi/diagnostika-diodnyh-lazerov/)
 - [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
 - [Замена и калибровка лазерных диодов](https://lasertechservice.pl/ru/uslugi/zamena-i-kalibrovka-lazernyh-diodov/)
-- [Сервис и ремонт лазеров CO₂](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/)
-- [Сервис и ремонт пикосекундных лазеров](https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/)
 - [Чистка и техническое обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)
 - [Комплексная глубокая очистка системы водяного охлаждения](https://lasertechservice.pl/ru/uslugi/cennik/ochistka-sistemy-ohlazhdeniya/)
 - [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
@@ -5533,6 +5509,8 @@ ul. Rybacka 7
 - [Ремонт сенсорных экранов и панелей управления](https://lasertechservice.pl/ru/uslugi/remont-sensornyh-ekranov/)
 - [Сервис и ремонт оборудования IPL](https://lasertechservice.pl/ru/uslugi/servis-ipl/)
 - [Сервис и ремонт лазеров ND:YAG](https://lasertechservice.pl/ru/uslugi/servis-lazerov-nd-yag/)
+- [Сервис и ремонт лазеров CO₂](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/)
+- [Сервис и ремонт пикосекундных лазеров](https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/)
 - [Ремонт и сервис RF-оборудования](https://lasertechservice.pl/ru/uslugi/remont-oborudovaniya-rf/)
 - [Ремонт оборудования LPG и аппаратов для эндермологии](https://lasertechservice.pl/ru/uslugi/remont-oborudovaniya-lpg/)
 - [Сервис оборудования для криотерапии и криолиполиза](https://lasertechservice.pl/ru/uslugi/servis-oborudovaniya-dlya-krioterapii/)
@@ -6978,11 +6956,11 @@ Quattro 3D · Białystok, Польша
 
 Гарантия
 
-3 месяца на работы
+3 месяца
 
 Расчётная стоимость работ
 
-от 800 PLN
+от 800 PLN*
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
@@ -7579,9 +7557,11 @@ ADSS FG900B-S · Wrocław, Польша
 
 Стоимость работ
 
-2200 PLN
+2 200 PLN*
 
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Ожидание запчасти: около 14 днейВ стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
+
+Ожидание запчасти: около 14 дней* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 ![CO₂ в Познани — диагностика проводов манипулы](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/manipula-lasera-diagnostyka-multimetrem.webp)
 
@@ -8545,7 +8525,7 @@ Apolo HS-810N · Мысленице (Myślenice), Польша
 
 Стоимость работ
 
-1500 PLN*
+1 500 PLN*
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
@@ -8573,11 +8553,11 @@ Quattro 3D · Białystok, Польша
 
 Гарантия
 
-3 месяца на работы
+3 месяца
 
 Расчётная стоимость работ
 
-от 800 PLN
+от 800 PLN*
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
@@ -9048,8 +9028,7 @@ Wybierz kategorię urządzenia. Zakres naprawy i koszty części potwierdzamy in
 
 | Usługa | Cena | Szczegóły |
 | --- | --- | --- |
-| Diagnostyka laserów diodowych | od 600 zł | [Szczegóły](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/) |
-| Diagnostyka urządzenia u klienta | 600 zł + koszt dojazdu | [Szczegóły](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/) |
+| Diagnostyka urządzeń | 600 zł | [Szczegóły](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/) |
 | Dojazd do klienta | 1,40 zł/km | — |
 | Nd:YAG / IPL / BBL Wymiana manipuły / głowicy | 3 200 zł | [Szczegóły](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/) |
 | Nd:YAG / IPL / BBL Regeneracja manipuły | 2 200 zł | [Szczegóły](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/) |
@@ -9058,10 +9037,9 @@ Wybierz kategorię urządzenia. Zakres naprawy i koszty części potwierdzamy in
 | Urządzenia do masażu próżniowego Czyszczenie, konserwacja i naprawa | 1 500 zł | — |
 | Urządzenia do masażu rolkowego Naprawa urządzenia | 700–1 000 zł | — |
 | Urządzenia do masażu rolkowego Wymiana rolek w manipule | 300 zł | — |
-| Lasery CO₂ i pikosekundowe Kalibracja | 1 600 zł | [Serwis laserów CO2](https://lasertechservice.pl/uslugi/serwis-laserow-co2/) / [Serwis laserów pikosekundowych](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/) |
-| Lasery CO₂ i pikosekundowe Naprawa | 1 200–1 800 zł + koszt części | [Serwis laserów CO2](https://lasertechservice.pl/uslugi/serwis-laserow-co2/) / [Serwis laserów pikosekundowych](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/) |
-| Przegląd techniczny i konserwacja urządzeń Obsługa w naszym serwisie | 800–1 300 zł | [Szczegóły](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/) |
-| Przegląd techniczny i konserwacja urządzeń Obsługa u klienta | 1 200–1 600 zł + koszt dojazdu | [Szczegóły](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/) |
+| Lasery CO₂ i pikosekundowe Kalibracja | 1 600 zł | [Szczegóły](https://lasertechservice.pl/uslugi/#laser-services) |
+| Lasery CO₂ i pikosekundowe Naprawa | 1 200–1 800 zł + koszt części | [Szczegóły](https://lasertechservice.pl/uslugi/#laser-services) |
+| Konserwacja i profilaktyka urządzeń | 800–1 300 zł | [Szczegóły](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/) |
 | Kompleksowe czyszczenie układu chłodzenia wodnego | 1 300 zł | [Szczegóły](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/) |
 | Wymiana i kalibracja diod laserowych | od 800 zł | [Szczegóły](https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/) |
 | Regeneracja głowic i manipulatorów | od 800 zł | [Szczegóły](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/) |
@@ -9103,7 +9081,7 @@ Zakres prac i ewentualne koszty części ustalamy po ocenie urządzenia. Cena ni
 
 Zakres naprawy oraz to, czy dana pozycja obejmuje części, potwierdzamy w wycenie.
 
-##### [Lasery CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/) i [pikosekundowe](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/)
+##### [Serwis laserów CO2](https://lasertechservice.pl/uslugi/serwis-laserow-co2/) / [Serwis laserów pikosekundowych](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/)
 
 Przedział jest orientacyjny. Górna granica nie stanowi maksymalnej ceny każdej naprawy; ostateczna wycena zależy od diagnozy i zakresu prac.
 
@@ -9119,19 +9097,11 @@ Cena dotyczy czyszczenia; wymianę uszkodzonych części wyceniamy osobno.
 
 [Sprawdź, ile kosztuje naprawa głowicy lasera i kiedy regeneracja jest opłacalna.](https://lasertechservice.pl/blog/ile-kosztuje-naprawa-glowicy-lasera/)
 
-##### Przegląd techniczny i konserwacja urządzeń
+##### Konserwacja i profilaktyka urządzeń
 
 Zakres obsługi dobieramy do konstrukcji i stanu konkretnego aparatu. Regularny przegląd pomaga ocenić jego stan, ale nie gwarantuje wyeliminowania wszystkich przyszłych awarii.
 
 [Szczegóły planowego przeglądu i konserwacji urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/).
-
-##### Obsługa w naszym serwisie
-
-Koszt zależy od typu i stanu technicznego urządzenia.
-
-##### Obsługa u klienta
-
-Koszt zależy od rodzaju urządzenia i zakresu prac. Dojazd wyceniamy osobno z uwzględnieniem odległości.
 
 ##### Co może obejmować przegląd?
 
@@ -9157,7 +9127,7 @@ Cennik zawiera wartości orientacyjne. Rzeczywisty zakres usterki, konstrukcja u
 
 ##### Kiedy przeprowadzana jest diagnostyka?
 
-Diagnostyka poprzedza określenie zakresu naprawy i ostatecznej wyceny. Diagnostyka u klienta kosztuje orientacyjnie 600 zł plus dojazd. Nie oznacza to automatycznego wliczenia diagnostyki w cenę naprawy. Dla laserów diodowych obowiązują warunki opisane na stronie diagnostyki: od 600 zł bez zlecenia naprawy, bezpłatnie przy zleceniu naprawy w Laser Tech Service. Dojazd pozostaje osobno płatny.
+Diagnostyka urządzenia pozwala ustalić przyczynę usterki. W przypadku zlecenia naprawy w Laser Tech Service diagnostyka jest bezpłatna. Dojazd specjalisty jest płatny osobno.
 
 ##### Czy części zamienne są wliczone w cenę?
 
@@ -9179,13 +9149,11 @@ Tak, dostępna jest obsługa w naszym serwisie. Przed dostarczeniem sprzętu sko
 
 Zadzwoń, napisz przez WhatsApp albo wyślij e-mail. Podaj model urządzenia, opisz objawy i, jeśli możesz, dołącz zdjęcia. Ustalimy dalszy sposób działania.
 
-##### Diagnostyka urządzenia u klienta
+##### Diagnostyka urządzeń
 
-[Diagnostyka laserów diodowych: od 600 zł](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/). Diagnostyka bezpłatna przy zleceniu naprawy. Dojazd specjalisty płatny osobno — również przy zleceniu naprawy.
+600 zł
 
-600 zł + koszt dojazdu
-
-Podane ceny są orientacyjne. Ostateczny koszt ustalamy po diagnostyce urządzenia i uzgodnieniu zakresu prac.
+Diagnostyka urządzenia pozwala ustalić przyczynę usterki. W przypadku zlecenia naprawy w Laser Tech Service diagnostyka jest bezpłatna.
 
 ##### Dojazd do klienta
 
@@ -9274,8 +9242,6 @@ ul. Rybacka 7
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 - [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
 - [Wymiana i kalibracja diod laserowych](https://lasertechservice.pl/uslugi/wymiana-i-kalibracja-diod-laserowych/)
-- [Serwis i naprawa laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/)
-- [Serwis i naprawa laserów pikosekundowych](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/)
 - [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
 - [Kompleksowe czyszczenie układu chłodzenia wodnego](https://lasertechservice.pl/uslugi/cennik/czyszczenie-ukladu-chlodzenia/)
 - [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
@@ -9283,6 +9249,8 @@ ul. Rybacka 7
 - [Naprawa ekranów dotykowych i paneli sterowania](https://lasertechservice.pl/uslugi/naprawa-ekranow-dotykowych/)
 - [Serwis i naprawa urządzeń IPL](https://lasertechservice.pl/uslugi/serwis-ipl/)
 - [Serwis i naprawa laserów Nd:YAG](https://lasertechservice.pl/uslugi/serwis-laserow-nd-yag/)
+- [Serwis i naprawa laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/)
+- [Serwis i naprawa laserów pikosekundowych](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/)
 - [Serwis i naprawa urządzeń RF](https://lasertechservice.pl/uslugi/naprawa-urzadzen-rf/)
 - [Serwis i naprawa urządzeń LPG do endermologii](https://lasertechservice.pl/uslugi/naprawa-urzadzen-lpg/)
 - [Serwis urządzeń do krioterapii i kriolipolizy](https://lasertechservice.pl/uslugi/serwis-urzadzen-do-krioterapii/)
@@ -9509,7 +9477,7 @@ Szacowany koszt prac
 
 2 600 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Wymiana modułu po zalaniu — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
@@ -9541,7 +9509,7 @@ Szacowany koszt prac
 
 1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Serwis głowicy lasera diodowego — Poznań](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
@@ -9573,7 +9541,7 @@ Szacowany koszt prac
 
 1 300 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Wymiana wentylatorów chłodzenia — Wrocław](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
@@ -9605,7 +9573,7 @@ Szacowany koszt prac
 
 1 300 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 #### Pytania o diagnostykę
 
@@ -10095,13 +10063,13 @@ Szacowany czas
 
 Gwarancja
 
-3 miesiące na prace
+3 miesiące
 
 Szacowany koszt prac
 
-od 800 zł
+od 800 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Naprawa ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
@@ -10133,7 +10101,7 @@ Szacowany koszt prac
 
 2 600 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Wymiana wentylatorów chłodzenia — Wrocław](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
@@ -10165,7 +10133,7 @@ Szacowany koszt prac
 
 1 300 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 #### Powiązane usługi i materiały
 
@@ -10729,7 +10697,7 @@ Szacowany koszt prac
 
 1 300 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![RSL — naprawa kabla i wymiana złącza](https://lasertechservice.pl/img/realizacje/rsl-warszawa/rsl-naprawa-zlacza-manipuly-warszawa.webp)
 
@@ -10761,7 +10729,7 @@ Szacowany koszt prac
 
 1 000 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-rsl-masaz-warszawa/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-rsl-masaz-warszawa/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 #### Powiązane usługi i wiedza techniczna
 
@@ -11004,9 +10972,9 @@ Gwarancja
 
 Koszt prac
 
-1500 PLN*
+1 500 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Regeneracja głowicy lasera w Białymstoku](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
 
@@ -11032,13 +11000,13 @@ Szacowany czas
 
 Gwarancja
 
-3 miesiące na prace
+3 miesiące
 
 Szacowany koszt prac
 
-od 800 zł
+od 800 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Wymiana modułu diodowego – Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
@@ -11070,7 +11038,7 @@ Szacowany koszt prac
 
 1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Wymiana modułu po zalaniu — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
@@ -11102,7 +11070,7 @@ Szacowany koszt prac
 
 1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Serwis głowicy lasera diodowego — Poznań](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
@@ -11134,7 +11102,7 @@ Szacowany koszt prac
 
 1 300 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Naprawa chłodzenia ESTETECH — Poznań](https://lasertechservice.pl/img/realizacje/estetech-peltier-poznan/estetech-rozebrana-manipula.webp)
 
@@ -11166,7 +11134,7 @@ Szacowany koszt prac
 
 1 600 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-peltiera-estetech-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-peltiera-estetech-poznan/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 #### Wiedza techniczna i powiązane usługi
 
@@ -11708,9 +11676,11 @@ Gwarancja
 
 Koszt prac
 
-2200 zł
+2 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)Oczekiwanie na część: około 14 dniCena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
+
+Oczekiwanie na część: około 14 dni* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![CO₂ w Poznaniu — diagnostyka przewodów manipuły](https://lasertechservice.pl/img/realizacje/laser-co2-poznan/manipula-lasera-diagnostyka-multimetrem.webp)
 
@@ -11742,7 +11712,7 @@ Szacowany koszt prac
 
 1 500 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 #### Powiązane usługi i materiały
 
@@ -11949,7 +11919,7 @@ Szacowany koszt prac
 
 2 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-peltiera-naprawa-lasera-nd-yag/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-peltiera-naprawa-lasera-nd-yag/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 #### Powiązane usługi i materiały
 
@@ -12295,7 +12265,7 @@ Szacowany koszt prac
 
 1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 #### Powiązane usługi i materiały
 
@@ -12675,7 +12645,7 @@ Szacowany koszt prac
 
 1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 ![Wymiana modułu po zalaniu — Poznań](https://lasertechservice.pl/img/realizacje/wymiana-modulu-diodowego-poznan/uszkodzony-modul-diodowy-poznan.webp)
 
@@ -12707,7 +12677,7 @@ Szacowany koszt prac
 
 1 200 PLN*
 
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* Cena nie obejmuje kosztów części zamiennych ani [dojazdu serwisanta](https://lasertechservice.pl/uslugi/#ceny).
+[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-lasera-po-zalaniu-poznan/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 #### Powiązane usługi i materiały
 
@@ -17922,7 +17892,7 @@ The IPL machine started, emitted several pulses and then stopped working. The re
 
 - Repair warranty: 6 months
 
-- Actual repair cost: EUR 413
+- Actual repair cost: 1 500 PLN
 
 ![Hose interior](https://lasertechservice.pl/img/realizacje/hm-ipl-b3/hose-interior-closeup.webp)
 
@@ -17948,7 +17918,7 @@ Replacing coolant alone does not remove deposits attached to hose walls. Replaci
 
 #### Cost of completed repair
 
-EUR 413
+1 500 PLN
 
 #### Related resources
 
@@ -20114,7 +20084,7 @@ Author: Dmitry Zaytsev
 
 Publication date: 2026-12-22
 
-Case facts: {"country_code": "PL", "service_type": "workshop", "status": "repair", "service_date": "2026-12-22", "completion_date": "2026-12-22", "duration_days": 1, "duration_minutes": null, "duration_basis": "documented", "warranty_months": 6, "warranty_parts_months": 6, "warranty_status": "confirmed", "price_pln": 1200, "price_basis": "actual", "parts_included": true, "travel_included": false, "price_display": {"pl": "1200 PLN", "ru": "1200 PLN", "en": "1200 PLN"}, "brand": null, "model": null, "equipment_type": "Combined cosmetic laser platform", "service_city": "Śmigiel"}
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "service_date": "2026-12-22", "completion_date": "2026-12-22", "duration_days": 1, "duration_minutes": null, "duration_basis": "documented", "warranty_months": 6, "warranty_parts_months": 6, "warranty_status": "confirmed", "price_pln": 1200, "price_basis": "actual", "parts_included": true, "travel_included": false, "price_display": {"pl": "1200 PLN", "ru": "1200 PLN", "en": "1200 PLN"}, "brand": null, "model": null, "equipment_type": "Combined cosmetic laser platform", "service_city": "Śmigiel"}
 
 Same-day cosmetic laser repair in Śmigiel. Control board voltage regulator replacement for 1200 PLN, with a six-month warranty.
 
@@ -22364,7 +22334,7 @@ Autor: Dmitrij Zajcew
 
 Data publikacji: 2026-12-22
 
-Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "service_date": "2026-12-22", "completion_date": "2026-12-22", "duration_days": 1, "duration_minutes": null, "duration_basis": "documented", "warranty_months": 6, "warranty_parts_months": 6, "warranty_status": "confirmed", "price_pln": 1200, "price_basis": "actual", "parts_included": true, "travel_included": false, "price_display": {"pl": "1200 PLN", "ru": "1200 PLN", "en": "1200 PLN"}, "brand": null, "model": null, "equipment_type": "Combined cosmetic laser platform", "service_city": "Śmigiel"}
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "service_date": "2026-12-22", "completion_date": "2026-12-22", "duration_days": 1, "duration_minutes": null, "duration_basis": "documented", "warranty_months": 6, "warranty_parts_months": 6, "warranty_status": "confirmed", "price_pln": 1200, "price_basis": "actual", "parts_included": true, "travel_included": false, "price_display": {"pl": "1200 PLN", "ru": "1200 PLN", "en": "1200 PLN"}, "brand": null, "model": null, "equipment_type": "Combined cosmetic laser platform", "service_city": "Śmigiel"}
 
 Naprawa lasera kosmetycznego w Śmiglu w jeden dzień. Wymiana stabilizatora zasilania płyty sterującej. Koszt 1200 zł, gwarancja 6 miesięcy.
 
@@ -30714,7 +30684,7 @@ Laser Tech Service выполняет выездную диагностику и
 
 Дата публикации: 2026-12-22
 
-Данные реализации: {"country_code": "PL", "service_type": "workshop", "status": "repair", "service_date": "2026-12-22", "completion_date": "2026-12-22", "duration_days": 1, "duration_minutes": null, "duration_basis": "documented", "warranty_months": 6, "warranty_parts_months": 6, "warranty_status": "confirmed", "price_pln": 1200, "price_basis": "actual", "parts_included": true, "travel_included": false, "price_display": {"pl": "1200 PLN", "ru": "1200 PLN", "en": "1200 PLN"}, "brand": null, "model": null, "equipment_type": "Combined cosmetic laser platform", "service_city": "Śmigiel"}
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "service_date": "2026-12-22", "completion_date": "2026-12-22", "duration_days": 1, "duration_minutes": null, "duration_basis": "documented", "warranty_months": 6, "warranty_parts_months": 6, "warranty_status": "confirmed", "price_pln": 1200, "price_basis": "actual", "parts_included": true, "travel_included": false, "price_display": {"pl": "1200 PLN", "ru": "1200 PLN", "en": "1200 PLN"}, "brand": null, "model": null, "equipment_type": "Combined cosmetic laser platform", "service_city": "Śmigiel"}
 
 Ремонт косметологического лазера в Шмигеле за один день. Замена стабилизатора питания платы управления. Стоимость 1200 PLN, гарантия 6 месяцев.
 
