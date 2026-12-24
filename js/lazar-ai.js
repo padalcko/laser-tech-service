@@ -180,7 +180,7 @@
     const body = found && end > 0 ? lines.slice(0, end).join('\n').trim() : text.trim();
     return body;
   };
-  const addMessage = (text, who) => {
+  const addMessage = (text, who, showContacts = who === 'system') => {
     const row = make('div', 'lazar-message' + (who === 'user' ? ' lazar-message--user' : ''));
     row.setAttribute('aria-label', who === 'user' ? t.user : who === 'system' ? t.system : t.title);
     if (who === 'assistant') row.append(avatar());
@@ -192,7 +192,7 @@
     parts.forEach(part => bubble.append(part.startsWith('**') && part.endsWith('**')
       ? make('strong', '', part.slice(2, -2)) : document.createTextNode(part)));
     content.append(bubble);
-    if (who !== 'user') content.append(makeContacts());
+    if (showContacts && who !== 'user') content.append(makeContacts());
     row.append(content); log.append(row); log.scrollTop = log.scrollHeight;
     return row;
   };
@@ -222,7 +222,7 @@
     if (!panel.hidden) return;
     mobileLauncher.setAttribute('aria-expanded', 'true');
     panel.hidden = false; launcher.hidden = true; launcher.setAttribute('aria-expanded', 'true');
-    if (!greeted) { addMessage(t.greeting, 'assistant'); log.append(quick); greeted = true; }
+    if (!greeted) { addMessage(t.greeting, 'assistant', true); log.append(quick); greeted = true; }
     if (!sendingEnabled) blockedFallback();
     viewport(); close.focus({ preventScroll: true }); track('lazar_open');
   }
