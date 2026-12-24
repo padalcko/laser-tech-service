@@ -16,6 +16,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Ресепшен салона PURE STUDIO во Вроцлаве](https://lasertechservice.pl/img/realizacje/pure-studio/pure-studio-wroclaw-serwis-lasera.webp)
+
+Выездной сервисРемонт завершён
+
+Диодный лазер · Вроцлав, Польша
+
+### [PURE STUDIO — корпус манипулы и проверка мощности](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-diodnogo-lazera-pure-studio-vrotslav/)
+
+Замена корпуса манипулы, очистка оптики, герметизация и проверка мощности диодного лазера в PURE STUDIO, Вроцлав.
+
+Дата публикации
+
+10.11.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+6 месяцев
+
+Расчётная стоимость работ
+
+1 300 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-diodnogo-lazera-pure-studio-vrotslav/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Манипула smartPULS в руке с видимым оптическим окном](https://lasertechservice.pl/img/realizacje/smartpuls-swidnica/smartpuls-ipl-handpiece-lamp-repair-swidnica.webp)
 
 СервисРемонт завершён
@@ -324,34 +352,6 @@ Nd:YAG-лазер · Вроцлав, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/zamena-pelte-remont-lazera-nd-yag/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
-![Демонтированные детали узла контактного охлаждения манипулы ESTETECH](https://lasertechservice.pl/img/realizacje/estetech-peltier-poznan/estetech-demontaz-wezla-chlodzenia.webp)
-
-СервисРемонт завершён
-
-ESTETECH · Познань, Польша
-
-### [ESTETECH — замена Пельтье](https://lasertechservice.pl/ru/realizacje/zamena-modulya-pelte-estetech-poznan/)
-
-Выездной ремонт ESTETECH в Познани: замена модуля Пельтье, обновление термоинтерфейса и восстановление охлаждения манипулы. Фотографии и ход работ.
-
-Дата публикации
-
-15.10.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-6 месяцев
-
-Расчётная стоимость работ
-
-1 600 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/zamena-modulya-pelte-estetech-poznan/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
-
 ## Ремонтируем оборудование, не заменяя его без необходимости
 
 Каждый ремонт начинаем с технической диагностики. Она позволяет точно определить причину неисправности и объём необходимых работ.
@@ -373,6 +373,7 @@ ESTETECH · Познань, Польша
 
 ## Связанные работы
 
+- [Обслуживание диодного лазера в PURE STUDIO, Вроцлав — замена корпуса манипулы и проверка мощности](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-diodnogo-lazera-pure-studio-vrotslav/)
 - [smartPULS — восстановление работы IPL-манипулы в Свиднице](https://lasertechservice.pl/ru/realizacje/smartpuls-ipl-svidnica/)
 - [Полное техническое обслуживание диодного лазера 808 нм в Варшаве — охлаждение, очистка и герметизация манипулы](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-diodnogo-lazera-808nm-varshava/)
 - [Ремонт клапана сброса вакуума NUBWAY NBW-VSIII во Вроцлаве](https://lasertechservice.pl/ru/realizacje/nubway-nbw-vsiii-remont-klapana-vakuuma-vrotslav/)
@@ -384,4 +385,3 @@ ESTETECH · Познань, Польша
 - [Ремонт системы охлаждения Lumenis LightSheer DESIRE — замена трубок и восстановление циркуляции](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/)
 - [Замена сгоревшего лазерного диода — ремонт манипулы](https://lasertechservice.pl/ru/realizacje/zamena-sgorevshego-lazernogo-dioda/)
 - [Один аппарат — две неисправности: замена элемента Пельтье и ремонт лазера ND](https://lasertechservice.pl/ru/realizacje/zamena-pelte-remont-lazera-nd-yag/)
-- [Замена модуля Пельтье в манипуле лазера ESTETECH — ремонт системы охлаждения в Познани](https://lasertechservice.pl/ru/realizacje/zamena-modulya-pelte-estetech-poznan/)

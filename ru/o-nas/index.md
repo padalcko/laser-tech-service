@@ -156,6 +156,34 @@ Frontend Developer & SEO Engineer
 
 Каждый ремонт — отдельная техническая задача. Посмотрите реальные примеры неисправностей и выполненных работ.
 
+![Проверка рисунка сканирования CO₂-лазера](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
+
+Ремонт в сервисеРемонт завершён
+
+CO₂-лазер · Вроцлав, Польша
+
+### [Калибровка прицельного луча CO₂-лазера](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
+
+24 декабря 2026 года в сервисном центре Laser Tech Service во Вроцлаве была выполнена калибровка прицельного луча профессионального CO₂-лазера.
+
+Дата завершения
+
+24.12.2026
+
+Время выполнения
+
+2 часа
+
+Гарантия
+
+3 месяца
+
+Стоимость работ
+
+1 200 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Специалист Laser Tech Service во время ремонта лазера Ultimate в Варшаве.](https://lasertechservice.pl/img/realizacje/ultimate-warsaw/ultimate-warsaw-service-technician.webp)
 
 Выездной сервисРемонт завершён
@@ -212,34 +240,6 @@ Professional Beauty Ultimate · Варшава, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)* Стоимость указана для этого ремонта.
 
-![Диодный лазер ESTETECH ARAGON PLUS во время выездного обслуживания в Зелёна-Гуре](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
-
-Выездной сервисРемонт завершён
-
-ESTETECH ARAGON PLUS · Zielona Góra, Польша
-
-### [Ремонт ESTETECH ARAGON PLUS — Зелёна-Гура](https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/)
-
-Выездной ремонт диодного лазера. Диагностика помпы, очистка системы охлаждения, замена фильтров и восстановление потока воды.
-
-Дата завершения
-
-18.12.2026
-
-Время выполнения
-
-2 часа
-
-Гарантия
-
-3 месяца
-
-Стоимость работ
-
-1 200 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
-
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
 ![Награда Laser Tech Service — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -288,6 +288,6 @@ Polska
 
 ## Связанные работы
 
+- [Калибровка прицельного луча CO₂-лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
 - [Ремонт лазера Professional Beauty Ultimate в Варшаве — восстановление Android и программного обеспечения](https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/)
 - [Ремонт лазера Soprano Titanium Quattro 3D — Шмигель](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)
-- [Ремонт диодного лазера ESTETECH ARAGON PLUS в Зелёна-Гуре](https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/)

@@ -212,6 +212,10 @@ Szacowany koszt prac
 
 - [Nieprawidłowa naprawa lasera CO₂ — zagrożenia](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/)
 
+- [Dlaczego kalibracja wiązki celowniczej lasera CO₂ jest tak ważna?](https://lasertechservice.pl/blog/dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna/)
+
+- [Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
+
 ## Pytania o serwis laserów CO₂
 
 ### Ile kosztuje naprawa lasera CO₂?
@@ -262,8 +266,10 @@ Dojazd płatny osobno. Kalibracja według cennika: 1 600 zł — nie jest automa
 
 - [Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
 - [Pilna naprawa lasera CO₂ w Poznaniu — serwis u klienta](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)
+- [Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
 
 ## Powiązane artykuły
 
 - [Laser CO₂ nie reaguje na pedał? Objaw to jeszcze nie diagnoza](https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/)
 - [Nieprawidłowa naprawa lasera CO₂ może doprowadzić do urazu operatora. Prawdziwy przypadek z serwisu](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/)
+- [Dlaczego kalibracja wiązki celowniczej lasera CO₂ jest tak ważna?](https://lasertechservice.pl/blog/dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna/)

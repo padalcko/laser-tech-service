@@ -18,6 +18,34 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![CO₂ laser scanning pattern test](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
+
+Workshop serviceRepair completed
+
+CO₂ laser · Wrocław, Poland
+
+### [CO₂ Laser Aiming Beam Calibration](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
+
+On 24 December 2026, Laser Tech Service completed the aiming beam calibration of a professional CO₂ laser at its service centre in Wrocław.
+
+Completion date
+
+24.12.2026
+
+Service duration
+
+2 hours
+
+Warranty
+
+3 months
+
+Service cost
+
+1 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
+
 ![Laser Tech Service technician servicing an Ultimate laser in Warsaw.](https://lasertechservice.pl/img/realizacje/ultimate-warsaw/ultimate-warsaw-service-technician.webp)
 
 On-site serviceRepair completed
@@ -328,34 +356,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
-![ESTETECH laser with its enclosure open at the service centre](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
-
-Workshop serviceRepair completed
-
-ESTETECH / ARAGON PLUS · Wrocław, Poland
-
-### [ESTETECH and ARAGON PLUS Repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
-
-Same-day repair of two diode lasers in Wrocław with contaminated cooling circuits, clogged filters and one failed circulation pump.
-
-Completion date
-
-10.12.2026
-
-Service duration
-
-1 day
-
-Warranty
-
-6 months
-
-Estimated service cost
-
-2 600 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
-
 ## Frequently asked questions
 
 ### How much does cosmetic laser repair cost?
@@ -401,6 +401,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [CO₂ Laser Aiming Beam Calibration in Wrocław](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
 - [Professional Beauty Ultimate Laser Repair in Warsaw – Android and Software Recovery](https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/)
 - [Soprano Titanium Quattro 3D Laser Repair in Śmigiel](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
 - [ESTETECH ARAGON PLUS Diode Laser Repair in Zielona Góra](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)
@@ -412,4 +413,3 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [ADSS FG900B-S Fractional CO₂ Laser Repair After Incorrect Optical Component Replacement – Wrocław](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
 - [Technical inspection of aesthetic equipment: why we declined the repair](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
 - [Replacement of a burned diode laser module in a handpiece in Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
-- [ESTETECH and ARAGON PLUS diode laser repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)

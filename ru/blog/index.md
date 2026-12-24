@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Диагностика лазеров24.12.2026
+
+## [Почему калибровка прицельного луча CO₂-лазера так важна?](https://lasertechservice.pl/ru/blog/pochemu-vazhna-kalibrovka-pritselnogo-lucha-co2-lazera/)
+
+Почему важно совпадение прицельного и рабочего лучей CO₂-лазера? Признаки нарушения калибровки, диагностика и техническое обслуживание.
+
 Диагностика и ремонт24.12.2026
 
 ## [Программные неисправности лазерных аппаратов](https://lasertechservice.pl/ru/blog/programmnye-neispravnosti-lazernyh-apparatov/)
@@ -425,6 +431,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Почему калибровка прицельного луча CO₂-лазера так важна?](https://lasertechservice.pl/ru/blog/pochemu-vazhna-kalibrovka-pritselnogo-lucha-co2-lazera/)
 - [Программные неисправности лазерных аппаратов: почему самостоятельное обновление может превратить лазер в кирпич](https://lasertechservice.pl/ru/blog/programmnye-neispravnosti-lazernyh-apparatov/)
 - [Косметологический лазер включается, но не работает: неисправность стабилизатора питания платы управления](https://lasertechservice.pl/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/)
 - [Почему необходимо регулярное техническое обслуживание лазера? Как избежать поломок и простоев салона](https://lasertechservice.pl/ru/blog/zachem-nuzhno-regulyarnoe-tehnicheskoe-obsluzhivanie-lazera/)

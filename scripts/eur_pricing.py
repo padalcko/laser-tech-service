@@ -75,7 +75,7 @@ def bindings():
     pages = data['pages']
     for path, amount, source in completed_repair_pages(pages, data['historical_pages']):
         # Every currency mention must match the completed service, including metadata.
-        remainder = re.sub(rf'\bPLN {amount:,}(?![\d,]|\.\d)', '', source)
+        remainder = re.sub(rf'\bPLN {amount:,}(?![\d,]|\.\d)|(?<![\w.,]){amount} PLN\b', '', source)
         assert remainder != source and not re.search(r'\b(?:PLN|EUR|zł)\b|€', remainder), path
         data['historical_pages'].append(path)
     catalogue = pages['en/services/index.html']

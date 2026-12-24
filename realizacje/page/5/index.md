@@ -16,6 +16,34 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Laser ESTELASE POWER P-808L z włączonym panelem po planowym przeglądzie](https://lasertechservice.pl/img/realizacje/przeglad-estelase-power-p808l/estelase-power-p808l-wlaczony-panel.webp)
+
+SerwisPrzegląd zakończony
+
+ESTELASE POWER P-808L · Wrocław, Polska
+
+### [Przegląd ESTELASE POWER P-808L — wymiana filtra i wody](https://lasertechservice.pl/realizacje/przeglad-estelase-power-p808l/)
+
+Planowa obsługa lasera diodowego do depilacji. Wykonaliśmy przedmuch urządzenia, wymianę filtra i wody oraz sprawdzenie działania po zakończeniu prac. Realizację dokumentują zdjęcia i trzy nagrania wideo.
+
+Data publikacji
+
+12.09.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+3 miesiące
+
+Szacowany koszt prac
+
+1 000 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/przeglad-estelase-power-p808l/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
+
 ![Naprawa urządzenia Alma Accent w Görlitz](https://lasertechservice.pl/img/realizacje/alma-accent-gorlitz/alma-accent-serwis-gorlitz.webp)
 
 Serwis mobilnyNaprawa zakończona
@@ -261,6 +289,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Przegląd lasera ESTELASE POWER P-808L — wymiana filtra i wody](https://lasertechservice.pl/realizacje/przeglad-estelase-power-p808l/)
 - [Naprawa Alma Accent – wymiana przewodu układu chłodzenia głowicy RF](https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/)
 - [Serwis głowicy lasera diodowego – czyszczenie i przywrócenie szczelności](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
 - [Serwis Cavi Shape Advanced – naprawa RF, podczerwieni i ultradźwięków](https://lasertechservice.pl/realizacje/serwis-cavi-shape-advanced-wroclaw/)

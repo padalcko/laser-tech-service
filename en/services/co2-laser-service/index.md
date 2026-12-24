@@ -212,6 +212,10 @@ Estimated service cost
 
 - [Improper CO₂ laser repair — safety risks](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/)
 
+- [Why Is CO₂ Laser Aiming Beam Calibration Important?](https://lasertechservice.pl/en/blog/why-co2-laser-aiming-beam-calibration-is-important/)
+
+- [CO₂ Laser Aiming Beam Calibration in Wrocław](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
+
 ## CO₂ laser service questions
 
 ### How much does CO₂ laser repair cost?
@@ -262,8 +266,10 @@ Travel is charged separately. Calibration is listed at EUR 440 and is not automa
 
 - [ADSS FG900B-S Fractional CO₂ Laser Repair After Incorrect Optical Component Replacement – Wrocław](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
 - [Urgent CO₂ laser repair in Poznań — on-site service](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)
+- [CO₂ Laser Aiming Beam Calibration in Wrocław](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
 
 ## Related articles
 
 - [CO₂ laser not responding to the foot pedal? A symptom is not yet a diagnosis](https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/)
 - [How Improper CO₂ Laser Repair Can Injure an Operator: A Real Service Case](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/)
+- [Why Is CO₂ Laser Aiming Beam Calibration Important?](https://lasertechservice.pl/en/blog/why-co2-laser-aiming-beam-calibration-is-important/)

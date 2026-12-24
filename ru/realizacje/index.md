@@ -18,6 +18,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Проверка рисунка сканирования CO₂-лазера](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
+
+Ремонт в сервисеРемонт завершён
+
+CO₂-лазер · Вроцлав, Польша
+
+### [Калибровка прицельного луча CO₂-лазера](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
+
+24 декабря 2026 года в сервисном центре Laser Tech Service во Вроцлаве была выполнена калибровка прицельного луча профессионального CO₂-лазера.
+
+Дата завершения
+
+24.12.2026
+
+Время выполнения
+
+2 часа
+
+Гарантия
+
+3 месяца
+
+Стоимость работ
+
+1 200 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Специалист Laser Tech Service во время ремонта лазера Ultimate в Варшаве.](https://lasertechservice.pl/img/realizacje/ultimate-warsaw/ultimate-warsaw-service-technician.webp)
 
 Выездной сервисРемонт завершён
@@ -328,34 +356,6 @@ ADSS FG900B-S · Wrocław, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
-![Лазер ESTETECH с открытым корпусом в сервисе](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
-
-Ремонт в сервисеРемонт завершён
-
-ESTETECH / ARAGON PLUS · Вроцлав, Польша
-
-### [Ремонт ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
-
-Ремонт двух диодных лазеров во Вроцлаве за один день. Засорение фильтров, отсутствие потока воды и замена неисправной помпы.
-
-Дата завершения
-
-10.12.2026
-
-Время выполнения
-
-1 день
-
-Гарантия
-
-6 месяцев
-
-Расчётная стоимость работ
-
-2 600 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
-
 ## Частые вопросы
 
 ### Сколько стоит ремонт косметологического лазера?
@@ -401,6 +401,7 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 
 ## Связанные работы
 
+- [Калибровка прицельного луча CO₂-лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
 - [Ремонт лазера Professional Beauty Ultimate в Варшаве — восстановление Android и программного обеспечения](https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/)
 - [Ремонт лазера Soprano Titanium Quattro 3D — Шмигель](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)
 - [Ремонт диодного лазера ESTETECH ARAGON PLUS в Зелёна-Гуре](https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/)
@@ -412,4 +413,3 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 - [Ремонт фракционного CO₂-лазера ADSS FG900B-S после неправильной замены оптики — Вроцлав](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
 - [Технический осмотр косметологического аппарата — почему мы отказались от ремонта?](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
 - [Замена сгоревшего диодного модуля в манипуле лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
-- [Ремонт двух диодных лазеров ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)

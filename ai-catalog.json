@@ -1386,6 +1386,35 @@
       ]
     },
     {
+      "id": "article:blog:dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna",
+      "title": "Dlaczego kalibracja wiązki celowniczej lasera CO₂ jest tak ważna?",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna/",
+      "description": "Dlaczego kalibracja wiązki celowniczej lasera CO₂ jest ważna? Objawy rozbieżności wiązek, diagnostyka, serwis i przeglądy techniczne.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev"
+      },
+      "topics": [
+        "Diagnostyka laserów"
+      ],
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:serwis-laserow-co2"
+      ]
+    },
+    {
       "id": "article:blog:dlaczego-laser-diodowy-nie-pozwala-zwiekszyc-mocy",
       "title": "Dlaczego laser diodowy nie pozwala zwiększyć mocy? Diagnostyka i naprawa głowicy",
       "language": "pl",
@@ -4361,6 +4390,35 @@
       ]
     },
     {
+      "id": "article:en:blog:why-co2-laser-aiming-beam-calibration-is-important",
+      "title": "Why Is CO₂ Laser Aiming Beam Calibration Important?",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/why-co2-laser-aiming-beam-calibration-is-important/",
+      "description": "Learn why CO₂ laser aiming beam alignment matters, how misalignment affects treatment accuracy and when professional maintenance is needed.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev"
+      },
+      "topics": [
+        "Laser Diagnostics"
+      ],
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:serwis-laserow-co2"
+      ]
+    },
+    {
       "id": "article:en:blog:why-diode-laser-maintenance-every-six-months-matters",
       "title": "Why Regular Diode Laser Maintenance Matters: A Customer Who Services Their Equipment Every Six Months",
       "language": "en",
@@ -5474,6 +5532,35 @@
       "datePublished": "2026-09-08",
       "dateModified": "2026-09-08",
       "related_services": []
+    },
+    {
+      "id": "article:ru:blog:pochemu-vazhna-kalibrovka-pritselnogo-lucha-co2-lazera",
+      "title": "Почему калибровка прицельного луча CO₂-лазера так важна?",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/pochemu-vazhna-kalibrovka-pritselnogo-lucha-co2-lazera/",
+      "description": "Зачем нужна калибровка прицельного луча CO₂-лазера? Причины несовпадения лучей, признаки неисправностей, диагностика и обслуживание.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev"
+      },
+      "topics": [
+        "Диагностика лазеров"
+      ],
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:serwis-laserow-co2"
+      ]
     },
     {
       "id": "article:ru:blog:pochemu-vazhno-obsluzhivat-lazer-pure-studio",
@@ -6934,6 +7021,73 @@
         "model": "NBio B Class",
         "equipment_type": "Class B autoclave"
       }
+    },
+    {
+      "id": "case:en:case-studies:co2-laser-aiming-beam-calibration-wroclaw",
+      "title": "CO₂ Laser Aiming Beam Calibration in Wrocław",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/",
+      "description": "CO₂ laser aiming beam calibration at Laser Tech Service in Wrocław. Completed in 2 hours for 1200 PLN with a 3-month warranty.",
+      "author": {
+        "@id": "https://lasertechservice.pl/#organization"
+      },
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "city": "Wrocław",
+      "equipment_type": "CO₂ laser",
+      "equipment": {
+        "@type": "Thing",
+        "name": "CO₂ laser"
+      },
+      "country": "PL",
+      "service_date": "2026-12-24",
+      "service_type": "workshop",
+      "repair_status": "completed",
+      "completion_date": "2026-12-24",
+      "customer_feedback": "The customer was satisfied with the result.",
+      "service_provider": "Laser Tech Service",
+      "repair_cost": {
+        "amount": 1200,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "fault": [],
+      "performed_work": [
+        "CO₂ laser aiming beam calibration.",
+        "Work involving the optical system.",
+        "Operational checks following completion of the service."
+      ],
+      "result": [
+        "Following the service, the equipment was operating correctly. No further faults were identified within the scope of the completed work."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "service_date": "2026-12-24",
+        "completion_date": "2026-12-24",
+        "duration_minutes": 120,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "duration_display": {
+          "pl": "2 godziny",
+          "ru": "2 часа",
+          "en": "2 hours"
+        },
+        "warranty_status": "confirmed",
+        "warranty_months": 3,
+        "price_pln": 1200,
+        "price_basis": "actual",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null,
+        "equipment_type": "CO₂ laser"
+      },
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:serwis-laserow-co2"
+      ]
     },
     {
       "id": "case:en:case-studies:diode-laser-handpiece-module-replacement-wroclaw",
@@ -9167,6 +9321,73 @@
         "model": null,
         "equipment_type": "Laser plotter"
       }
+    },
+    {
+      "id": "case:realizacje:kalibracja-wiazki-celowniczej-lasera-co2-wroclaw",
+      "title": "Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/",
+      "description": "Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu. Realizacja Laser Tech Service: 2 godziny, 1200 PLN, 3 miesiące gwarancji.",
+      "author": {
+        "@id": "https://lasertechservice.pl/#organization"
+      },
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "city": "Wrocław",
+      "equipment_type": "Laser CO₂",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Laser CO₂"
+      },
+      "country": "PL",
+      "service_date": "2026-12-24",
+      "service_type": "workshop",
+      "repair_status": "completed",
+      "completion_date": "2026-12-24",
+      "customer_feedback": "Klient był zadowolony z rezultatu.",
+      "service_provider": "Laser Tech Service",
+      "repair_cost": {
+        "amount": 1200,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "fault": [],
+      "performed_work": [
+        "Kalibracja wiązki celowniczej lasera CO₂.",
+        "Prace związane z układem optycznym urządzenia.",
+        "Kontrola działania urządzenia po zakończeniu prac."
+      ],
+      "result": [
+        "Po zakończeniu prac urządzenie działa prawidłowo. Nie stwierdzono dalszych nieprawidłowości w zakresie zgłoszonej realizacji."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "service_date": "2026-12-24",
+        "completion_date": "2026-12-24",
+        "duration_minutes": 120,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "duration_display": {
+          "pl": "2 godziny",
+          "ru": "2 часа",
+          "en": "2 hours"
+        },
+        "warranty_status": "confirmed",
+        "warranty_months": 3,
+        "price_pln": 1200,
+        "price_basis": "actual",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null,
+        "equipment_type": "CO₂ laser"
+      },
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:serwis-laserow-co2"
+      ]
     },
     {
       "id": "case:realizacje:naprawa-3000-nain-bloku-zasilania",
@@ -12134,6 +12355,73 @@
         "model": null,
         "equipment_type": "Laser plotter"
       }
+    },
+    {
+      "id": "case:ru:realizacje:kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw",
+      "title": "Калибровка прицельного луча CO₂-лазера во Вроцлаве",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/",
+      "description": "Калибровка прицельного луча CO₂-лазера в Laser Tech Service. Вроцлав, 2 часа, стоимость 1200 PLN, гарантия 3 месяца.",
+      "author": {
+        "@id": "https://lasertechservice.pl/#organization"
+      },
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "city": "Вроцлав",
+      "equipment_type": "CO₂-лазер",
+      "equipment": {
+        "@type": "Thing",
+        "name": "CO₂-лазер"
+      },
+      "country": "PL",
+      "service_date": "2026-12-24",
+      "service_type": "workshop",
+      "repair_status": "completed",
+      "completion_date": "2026-12-24",
+      "customer_feedback": "Клиент остался доволен результатом.",
+      "service_provider": "Laser Tech Service",
+      "repair_cost": {
+        "amount": 1200,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "fault": [],
+      "performed_work": [
+        "Калибровка прицельного луча CO₂-лазера.",
+        "Работы с оптической системой аппарата.",
+        "Контроль работоспособности оборудования после завершения работ."
+      ],
+      "result": [
+        "После завершения работ аппарат функционирует исправно. В рамках выполненной реализации дальнейших неисправностей не выявлено."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "service_date": "2026-12-24",
+        "completion_date": "2026-12-24",
+        "duration_minutes": 120,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "duration_display": {
+          "pl": "2 godziny",
+          "ru": "2 часа",
+          "en": "2 hours"
+        },
+        "warranty_status": "confirmed",
+        "warranty_months": 3,
+        "price_pln": 1200,
+        "price_basis": "actual",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null,
+        "equipment_type": "CO₂ laser"
+      },
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:serwis-laserow-co2"
+      ]
     },
     {
       "id": "case:ru:realizacje:naprawa-3000-nain-bloku-zasilania",
@@ -15433,6 +15721,7 @@
       "https://lasertechservice.pl/blog/chlodzenie-lasera-a-skutecznosc-depilacji/": "https://lasertechservice.pl/blog/chlodzenie-lasera-a-skutecznosc-depilacji/index.md",
       "https://lasertechservice.pl/blog/czyszczenie-glowicy-lasera/": "https://lasertechservice.pl/blog/czyszczenie-glowicy-lasera/index.md",
       "https://lasertechservice.pl/blog/czyszczenie-ukladu-chlodzenia-lasera-wentylatory-przegrzanie/": "https://lasertechservice.pl/blog/czyszczenie-ukladu-chlodzenia-lasera-wentylatory-przegrzanie/index.md",
+      "https://lasertechservice.pl/blog/dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna/": "https://lasertechservice.pl/blog/dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna/index.md",
       "https://lasertechservice.pl/blog/dlaczego-laser-diodowy-nie-pozwala-zwiekszyc-mocy/": "https://lasertechservice.pl/blog/dlaczego-laser-diodowy-nie-pozwala-zwiekszyc-mocy/index.md",
       "https://lasertechservice.pl/blog/dlaczego-laser-pikosekundowy-traci-moc/": "https://lasertechservice.pl/blog/dlaczego-laser-pikosekundowy-traci-moc/index.md",
       "https://lasertechservice.pl/blog/dlaczego-maly-przewod-powoduje-duze-problemy/": "https://lasertechservice.pl/blog/dlaczego-maly-przewod-powoduje-duze-problemy/index.md",
@@ -15557,6 +15846,7 @@
       "https://lasertechservice.pl/en/blog/used-diode-laser-service-history/": "https://lasertechservice.pl/en/blog/used-diode-laser-service-history/index.md",
       "https://lasertechservice.pl/en/blog/water-filters-diode-laser-maintenance/": "https://lasertechservice.pl/en/blog/water-filters-diode-laser-maintenance/index.md",
       "https://lasertechservice.pl/en/blog/why-a-small-cable-causes-big-problems/": "https://lasertechservice.pl/en/blog/why-a-small-cable-causes-big-problems/index.md",
+      "https://lasertechservice.pl/en/blog/why-co2-laser-aiming-beam-calibration-is-important/": "https://lasertechservice.pl/en/blog/why-co2-laser-aiming-beam-calibration-is-important/index.md",
       "https://lasertechservice.pl/en/blog/why-diode-laser-maintenance-every-six-months-matters/": "https://lasertechservice.pl/en/blog/why-diode-laser-maintenance-every-six-months-matters/index.md",
       "https://lasertechservice.pl/en/blog/why-handpiece-cooling-tubes-leak/": "https://lasertechservice.pl/en/blog/why-handpiece-cooling-tubes-leak/index.md",
       "https://lasertechservice.pl/en/blog/why-laser-diode-modules-fail/": "https://lasertechservice.pl/en/blog/why-laser-diode-modules-fail/index.md",
@@ -15579,6 +15869,7 @@
       "https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/": "https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/index.md",
       "https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/": "https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/index.md",
+      "https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/": "https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/": "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/": "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-repair-poznan/index.md",
       "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/": "https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-replacement-wroclaw/index.md",
@@ -15655,6 +15946,7 @@
       "https://lasertechservice.pl/realizacje/": "https://lasertechservice.pl/realizacje/index.md",
       "https://lasertechservice.pl/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/": "https://lasertechservice.pl/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/": "https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/index.md",
+      "https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/": "https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/": "https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/": "https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/index.md",
@@ -15759,6 +16051,7 @@
       "https://lasertechservice.pl/ru/blog/pochemu-protekayut-trubki-ohlazhdeniya-manipuly/": "https://lasertechservice.pl/ru/blog/pochemu-protekayut-trubki-ohlazhdeniya-manipuly/index.md",
       "https://lasertechservice.pl/ru/blog/pochemu-sgorayut-diodnye-moduli-v-lazerah/": "https://lasertechservice.pl/ru/blog/pochemu-sgorayut-diodnye-moduli-v-lazerah/index.md",
       "https://lasertechservice.pl/ru/blog/pochemu-stoit-polzovatsya-professionalnym-servisom/": "https://lasertechservice.pl/ru/blog/pochemu-stoit-polzovatsya-professionalnym-servisom/index.md",
+      "https://lasertechservice.pl/ru/blog/pochemu-vazhna-kalibrovka-pritselnogo-lucha-co2-lazera/": "https://lasertechservice.pl/ru/blog/pochemu-vazhna-kalibrovka-pritselnogo-lucha-co2-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/pochemu-vazhno-obsluzhivat-lazer-pure-studio/": "https://lasertechservice.pl/ru/blog/pochemu-vazhno-obsluzhivat-lazer-pure-studio/index.md",
       "https://lasertechservice.pl/ru/blog/pochemu-vazhno-pokupat-lazer-s-istoriey-servisa/": "https://lasertechservice.pl/ru/blog/pochemu-vazhno-pokupat-lazer-s-istoriey-servisa/index.md",
       "https://lasertechservice.pl/ru/blog/podbor-diodnogo-modulya-dlya-manipuly-lazera/": "https://lasertechservice.pl/ru/blog/podbor-diodnogo-modulya-dlya-manipuly-lazera/index.md",
@@ -15791,6 +16084,7 @@
       "https://lasertechservice.pl/ru/realizacje/": "https://lasertechservice.pl/ru/realizacje/index.md",
       "https://lasertechservice.pl/ru/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/": "https://lasertechservice.pl/ru/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/": "https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/index.md",
+      "https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/": "https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/": "https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/index.md",
       "https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/": "https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/index.md",
       "https://lasertechservice.pl/ru/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/": "https://lasertechservice.pl/ru/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/index.md",
@@ -16467,5 +16761,5 @@
       }
     }
   },
-  "generated_at": "2026-12-24T10:25:28Z"
+  "generated_at": "2026-12-24T14:37:41Z"
 }

@@ -156,6 +156,34 @@ Wyjaśniamy zakres prac, możliwe rozwiązania i warunki gwarancji.
 
 Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczne. Zobacz wybrane realizacje Laser Tech Service.
 
+![Test wzoru skanowania lasera CO₂](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
+
+Serwis stacjonarnyNaprawa zakończona
+
+Laser CO₂ · Wrocław, Polska
+
+### [Kalibracja wiązki celowniczej lasera CO₂](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
+
+24 grudnia 2026 roku w centrum serwisowym Laser Tech Service we Wrocławiu wykonano kalibrację wiązki celowniczej profesjonalnego lasera CO₂.
+
+Data zakończenia
+
+24.12.2026
+
+Czas realizacji
+
+2 godziny
+
+Gwarancja
+
+3 miesiące
+
+Koszt prac
+
+1 200 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
+
 ![Specjalista Laser Tech Service podczas serwisu lasera Ultimate w Warszawie.](https://lasertechservice.pl/img/realizacje/ultimate-warsaw/ultimate-warsaw-service-technician.webp)
 
 Serwis mobilnyNaprawa zakończona
@@ -212,34 +240,6 @@ Koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)* Koszt dotyczy tej konkretnej naprawy.
 
-![Laser diodowy ESTETECH ARAGON PLUS podczas serwisu w Zielonej Górze](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
-
-Serwis mobilnyNaprawa zakończona
-
-ESTETECH ARAGON PLUS · Zielona Góra, Polska
-
-### [Naprawa ESTETECH ARAGON PLUS – Zielona Góra](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/)
-
-Wyjazdowy serwis lasera diodowego. Diagnostyka pompy, czyszczenie układu chłodzenia, wymiana filtrów i przywrócenie przepływu wody.
-
-Data zakończenia
-
-18.12.2026
-
-Czas realizacji
-
-2 godziny
-
-Gwarancja
-
-3 miesiące
-
-Koszt prac
-
-1 200 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
-
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
 ![Wyróżnienie Laser Tech Service — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -288,6 +288,6 @@ Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gw
 
 ## Powiązane realizacje
 
+- [Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
 - [Naprawa lasera Professional Beauty Ultimate w Warszawie – przywrócenie oprogramowania Android](https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/)
 - [Naprawa lasera Soprano Titanium Quattro 3D – Śmigiel](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)
-- [Naprawa lasera diodowego ESTETECH ARAGON PLUS w Zielonej Górze](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/)

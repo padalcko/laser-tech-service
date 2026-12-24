@@ -10,6 +10,12 @@ Other language version: [Polski](https://lasertechservice.pl/blog/), [Русск
 
 Practical knowledge about servicing, diagnostics, repairs and operation of laser and aesthetic equipment.
 
+Laser Diagnostics24.12.2026
+
+## [Why Is CO₂ Laser Aiming Beam Calibration Important?](https://lasertechservice.pl/en/blog/why-co2-laser-aiming-beam-calibration-is-important/)
+
+Why does CO₂ laser aiming beam alignment matter? Learn about misalignment symptoms, optical diagnostics, calibration and preventive maintenance.
+
 Diagnostics and repair24.12.2026
 
 ## [Aesthetic Laser Software Failures](https://lasertechservice.pl/en/blog/aesthetic-laser-software-failures/)
@@ -425,6 +431,7 @@ Warranty, work documentation, service history, prompt on-site visits and respons
 
 ## Related articles
 
+- [Why Is CO₂ Laser Aiming Beam Calibration Important?](https://lasertechservice.pl/en/blog/why-co2-laser-aiming-beam-calibration-is-important/)
 - [Aesthetic Laser Software Failures: Why an Unauthorised Update Can Brick Your Equipment](https://lasertechservice.pl/en/blog/aesthetic-laser-software-failures/)
 - [Cosmetic Laser Powers On but Does Not Work: Control Board Voltage Regulator Failure](https://lasertechservice.pl/en/blog/cosmetic-laser-voltage-regulator-failure/)
 - [Why Is Regular Laser Maintenance Important? Preventing Equipment Breakdowns and Salon Downtime](https://lasertechservice.pl/en/blog/why-regular-laser-maintenance-is-important/)

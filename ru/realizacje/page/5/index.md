@@ -16,6 +16,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Лазер ESTELASE POWER P-808L с включённой панелью после планового обслуживания](https://lasertechservice.pl/img/realizacje/przeglad-estelase-power-p808l/estelase-power-p808l-wlaczony-panel.webp)
+
+СервисОбслуживание завершено
+
+ESTELASE POWER P-808L · Вроцлав, Польша
+
+### [ESTELASE P-808L — замена фильтра и воды](https://lasertechservice.pl/ru/realizacje/przeglad-estelase-power-p808l/)
+
+Плановое обслуживание диодного лазера для эпиляции. Выполнены продувка аппарата, замена фильтра и воды, проверка работы после обслуживания. Работы представлены на фотографиях и трёх видеозаписях.
+
+Дата публикации
+
+12.09.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+3 месяца
+
+Расчётная стоимость работ
+
+1 000 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/przeglad-estelase-power-p808l/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Ремонт аппарата Alma Accent в Гёрлице](https://lasertechservice.pl/img/realizacje/alma-accent-gorlitz/alma-accent-serwis-gorlitz.webp)
 
 Выездной сервисРемонт завершён
@@ -261,6 +289,7 @@ ML-ND YAG LASER A1 · Легница, Польша
 
 ## Связанные работы
 
+- [Обслуживание лазера ESTELASE POWER P-808L — замена фильтра и воды](https://lasertechservice.pl/ru/realizacje/przeglad-estelase-power-p808l/)
 - [Ремонт Alma Accent — замена шланга системы охлаждения RF-манипулы](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/)
 - [Обслуживание манипулы диодного лазера — очистка и восстановление герметичности](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
 - [Обслуживание Cavi Shape Advanced — ремонт RF, инфракрасного излучения и ультразвука](https://lasertechservice.pl/ru/realizacje/serwis-cavi-shape-advanced-wroclaw/)

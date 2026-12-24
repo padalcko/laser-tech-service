@@ -291,5 +291,14 @@
   "blog:awarie-oprogramowania-laserow-kosmetycznych": {
     "author": "oleksandr",
     "profile_signature": true
+  },
+  "blog:dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna": {
+    "author": "dmytro",
+    "names": {
+      "pl": "Dmitrij Zajcew",
+      "ru": "Дмитрий Зайцев",
+      "en": "Dmitry Zaytsev"
+    },
+    "profile_slug": "dmytro-zaitsev"
   }
 }

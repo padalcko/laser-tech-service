@@ -156,6 +156,34 @@ We explain the proposed work, available solutions and applicable warranty condit
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![CO₂ laser scanning pattern test](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
+
+Workshop serviceRepair completed
+
+CO₂ laser · Wrocław, Poland
+
+### [CO₂ Laser Aiming Beam Calibration](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
+
+On 24 December 2026, Laser Tech Service completed the aiming beam calibration of a professional CO₂ laser at its service centre in Wrocław.
+
+Completion date
+
+24.12.2026
+
+Service duration
+
+2 hours
+
+Warranty
+
+3 months
+
+Service cost
+
+1 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
+
 ![Laser Tech Service technician servicing an Ultimate laser in Warsaw.](https://lasertechservice.pl/img/realizacje/ultimate-warsaw/ultimate-warsaw-service-technician.webp)
 
 On-site serviceRepair completed
@@ -212,34 +240,6 @@ Service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)* The cost applies to this repair only.
 
-![ESTETECH ARAGON PLUS diode laser during on-site servicing in Zielona Góra](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
-
-On-site serviceRepair completed
-
-ESTETECH ARAGON PLUS · Zielona Góra, Poland
-
-### [ESTETECH ARAGON PLUS Repair – Zielona Góra](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)
-
-On-site diode laser service, circulation pump diagnostics, cooling system cleaning, filter replacement and restored water flow.
-
-Completion date
-
-18.12.2026
-
-Service duration
-
-2 hours
-
-Warranty
-
-3 months
-
-Service cost
-
-1 200 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
-
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
 ![Laser Tech Service Recognition — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -288,6 +288,6 @@ Warranty terms depend on the work and parts involved. [Warranty Terms](https://l
 
 ## Related repairs
 
+- [CO₂ Laser Aiming Beam Calibration in Wrocław](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
 - [Professional Beauty Ultimate Laser Repair in Warsaw – Android and Software Recovery](https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/)
 - [Soprano Titanium Quattro 3D Laser Repair in Śmigiel](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
-- [ESTETECH ARAGON PLUS Diode Laser Repair in Zielona Góra](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)

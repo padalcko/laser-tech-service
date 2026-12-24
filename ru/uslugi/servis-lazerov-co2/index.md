@@ -212,6 +212,10 @@ CO₂-лазер · Познань, Польша
 
 - [Неправильный ремонт CO₂-лазера — риски](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/)
 
+- [Почему калибровка прицельного луча CO₂-лазера так важна?](https://lasertechservice.pl/ru/blog/pochemu-vazhna-kalibrovka-pritselnogo-lucha-co2-lazera/)
+
+- [Калибровка прицельного луча CO₂-лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
+
 ## Вопросы о сервисе лазеров CO₂
 
 ### Сколько стоит ремонт CO₂-лазера?
@@ -262,8 +266,10 @@ CO₂-лазер · Познань, Польша
 
 - [Ремонт фракционного CO₂-лазера ADSS FG900B-S после неправильной замены оптики — Вроцлав](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
 - [Срочный ремонт CO₂-аппарата в Познани с выездом к клиенту](https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/)
+- [Калибровка прицельного луча CO₂-лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
 
 ## Связанные статьи
 
 - [CO₂-лазер не реагирует на педаль: симптом — ещё не диагноз](https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/)
 - [Как неправильный ремонт CO₂-лазера может привести к травме оператора: реальный случай из практики сервиса](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/)
+- [Почему калибровка прицельного луча CO₂-лазера так важна?](https://lasertechservice.pl/ru/blog/pochemu-vazhna-kalibrovka-pritselnogo-lucha-co2-lazera/)

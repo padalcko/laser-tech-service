@@ -8,6 +8,80 @@
   },
   "pages": [
     {
+      "id": "realizacje:kalibracja-wiazki-celowniczej-lasera-co2-wroclaw",
+      "type": "case-study",
+      "x_default": "/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/",
+          "status": "published"
+        }
+      },
+      "include_publication_metadata": true,
+      "related_services": [
+        "uslugi:serwis-laserow-co2",
+        "uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "uslugi"
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "service_date": "2026-12-24",
+        "completion_date": "2026-12-24",
+        "duration_minutes": 120,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "duration_display": {
+          "pl": "2 godziny",
+          "ru": "2 часа",
+          "en": "2 hours"
+        },
+        "warranty_status": "confirmed",
+        "warranty_months": 3,
+        "price_pln": 1200,
+        "price_basis": "actual",
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null,
+        "equipment_type": "CO₂ laser"
+      }
+    },
+    {
+      "id": "blog:dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna",
+      "type": "article",
+      "x_default": "/blog/dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna/",
+      "routes": {
+        "pl": {
+          "url": "/blog/dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/pochemu-vazhna-kalibrovka-pritselnogo-lucha-co2-lazera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/why-co2-laser-aiming-beam-calibration-is-important/",
+          "status": "published"
+        }
+      },
+      "include_publication_metadata": true,
+      "related_services": [
+        "uslugi:serwis-laserow-co2",
+        "uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "uslugi"
+      ]
+    },
+    {
       "id": "realizacje:naprawa-lasera-professional-beauty-ultimate-warszawa",
       "type": "case-study",
       "x_default": "/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/",

@@ -10,6 +10,12 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/), [
 
 Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń laserowych oraz kosmetycznych.
 
+Diagnostyka laserów24.12.2026
+
+## [Dlaczego kalibracja wiązki celowniczej lasera CO₂ jest tak ważna?](https://lasertechservice.pl/blog/dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna/)
+
+Dlaczego zgodność wiązki celowniczej i roboczej lasera CO₂ jest ważna? Objawy rozbieżności, diagnostyka, kalibracja i przeglądy techniczne.
+
 Diagnostyka i naprawa24.12.2026
 
 ## [Awarie oprogramowania laserów kosmetycznych](https://lasertechservice.pl/blog/awarie-oprogramowania-laserow-kosmetycznych/)
@@ -425,6 +431,7 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [Dlaczego kalibracja wiązki celowniczej lasera CO₂ jest tak ważna?](https://lasertechservice.pl/blog/dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna/)
 - [Awarie oprogramowania laserów kosmetycznych: dlaczego samodzielna aktualizacja może unieruchomić urządzenie?](https://lasertechservice.pl/blog/awarie-oprogramowania-laserow-kosmetycznych/)
 - [Laser kosmetyczny włącza się, ale nie działa – awaria stabilizatora zasilania płyty sterującej](https://lasertechservice.pl/blog/laser-nie-dziala-stabilizator-zasilania/)
 - [Dlaczego regularny przegląd techniczny lasera jest tak ważny? Jak uniknąć awarii i przestojów w gabinecie](https://lasertechservice.pl/blog/dlaczego-regularny-przeglad-techniczny-lasera-jest-wazny/)

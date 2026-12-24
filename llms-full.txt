@@ -594,6 +594,34 @@ We explain the proposed work, available solutions and applicable warranty condit
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![CO₂ laser scanning pattern test](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
+
+Workshop serviceRepair completed
+
+CO₂ laser · Wrocław, Poland
+
+##### [CO₂ Laser Aiming Beam Calibration](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
+
+On 24 December 2026, Laser Tech Service completed the aiming beam calibration of a professional CO₂ laser at its service centre in Wrocław.
+
+Completion date
+
+24.12.2026
+
+Service duration
+
+2 hours
+
+Warranty
+
+3 months
+
+Service cost
+
+1 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
+
 ![Laser Tech Service technician servicing an Ultimate laser in Warsaw.](https://lasertechservice.pl/img/realizacje/ultimate-warsaw/ultimate-warsaw-service-technician.webp)
 
 On-site serviceRepair completed
@@ -650,34 +678,6 @@ Service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)* The cost applies to this repair only.
 
-![ESTETECH ARAGON PLUS diode laser during on-site servicing in Zielona Góra](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
-
-On-site serviceRepair completed
-
-ESTETECH ARAGON PLUS · Zielona Góra, Poland
-
-##### [ESTETECH ARAGON PLUS Repair – Zielona Góra](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)
-
-On-site diode laser service, circulation pump diagnostics, cooling system cleaning, filter replacement and restored water flow.
-
-Completion date
-
-18.12.2026
-
-Service duration
-
-2 hours
-
-Warranty
-
-3 months
-
-Service cost
-
-1 200 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
-
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
 ![Laser Tech Service Recognition — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -726,9 +726,9 @@ Warranty terms depend on the work and parts involved. [Warranty Terms](https://l
 
 #### Related repairs
 
+- [CO₂ Laser Aiming Beam Calibration in Wrocław](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
 - [Professional Beauty Ultimate Laser Repair in Warsaw – Android and Software Recovery](https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/)
 - [Soprano Titanium Quattro 3D Laser Repair in Śmigiel](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
-- [ESTETECH ARAGON PLUS Diode Laser Repair in Zielona Góra](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)
 
 ### Poznaj Laser Tech Service
 
@@ -888,6 +888,34 @@ Wyjaśniamy zakres prac, możliwe rozwiązania i warunki gwarancji.
 
 Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczne. Zobacz wybrane realizacje Laser Tech Service.
 
+![Test wzoru skanowania lasera CO₂](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
+
+Serwis stacjonarnyNaprawa zakończona
+
+Laser CO₂ · Wrocław, Polska
+
+##### [Kalibracja wiązki celowniczej lasera CO₂](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
+
+24 grudnia 2026 roku w centrum serwisowym Laser Tech Service we Wrocławiu wykonano kalibrację wiązki celowniczej profesjonalnego lasera CO₂.
+
+Data zakończenia
+
+24.12.2026
+
+Czas realizacji
+
+2 godziny
+
+Gwarancja
+
+3 miesiące
+
+Koszt prac
+
+1 200 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
+
 ![Specjalista Laser Tech Service podczas serwisu lasera Ultimate w Warszawie.](https://lasertechservice.pl/img/realizacje/ultimate-warsaw/ultimate-warsaw-service-technician.webp)
 
 Serwis mobilnyNaprawa zakończona
@@ -944,34 +972,6 @@ Koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)* Koszt dotyczy tej konkretnej naprawy.
 
-![Laser diodowy ESTETECH ARAGON PLUS podczas serwisu w Zielonej Górze](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
-
-Serwis mobilnyNaprawa zakończona
-
-ESTETECH ARAGON PLUS · Zielona Góra, Polska
-
-##### [Naprawa ESTETECH ARAGON PLUS – Zielona Góra](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/)
-
-Wyjazdowy serwis lasera diodowego. Diagnostyka pompy, czyszczenie układu chłodzenia, wymiana filtrów i przywrócenie przepływu wody.
-
-Data zakończenia
-
-18.12.2026
-
-Czas realizacji
-
-2 godziny
-
-Gwarancja
-
-3 miesiące
-
-Koszt prac
-
-1 200 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
-
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
 ![Wyróżnienie Laser Tech Service — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -1020,9 +1020,9 @@ Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gw
 
 #### Powiązane realizacje
 
+- [Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
 - [Naprawa lasera Professional Beauty Ultimate w Warszawie – przywrócenie oprogramowania Android](https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/)
 - [Naprawa lasera Soprano Titanium Quattro 3D – Śmigiel](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)
-- [Naprawa lasera diodowego ESTETECH ARAGON PLUS w Zielonej Górze](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/)
 
 ### Сервис и ремонт косметологических лазеров в Польше
 
@@ -1398,6 +1398,34 @@ Frontend Developer & SEO Engineer
 
 Каждый ремонт — отдельная техническая задача. Посмотрите реальные примеры неисправностей и выполненных работ.
 
+![Проверка рисунка сканирования CO₂-лазера](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
+
+Ремонт в сервисеРемонт завершён
+
+CO₂-лазер · Вроцлав, Польша
+
+##### [Калибровка прицельного луча CO₂-лазера](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
+
+24 декабря 2026 года в сервисном центре Laser Tech Service во Вроцлаве была выполнена калибровка прицельного луча профессионального CO₂-лазера.
+
+Дата завершения
+
+24.12.2026
+
+Время выполнения
+
+2 часа
+
+Гарантия
+
+3 месяца
+
+Стоимость работ
+
+1 200 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Специалист Laser Tech Service во время ремонта лазера Ultimate в Варшаве.](https://lasertechservice.pl/img/realizacje/ultimate-warsaw/ultimate-warsaw-service-technician.webp)
 
 Выездной сервисРемонт завершён
@@ -1454,34 +1482,6 @@ Professional Beauty Ultimate · Варшава, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)* Стоимость указана для этого ремонта.
 
-![Диодный лазер ESTETECH ARAGON PLUS во время выездного обслуживания в Зелёна-Гуре](https://lasertechservice.pl/img/realizacje/aragon-plus-zielona-gora/aragon-plus-zielona-gora-device-side.webp)
-
-Выездной сервисРемонт завершён
-
-ESTETECH ARAGON PLUS · Zielona Góra, Польша
-
-##### [Ремонт ESTETECH ARAGON PLUS — Зелёна-Гура](https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/)
-
-Выездной ремонт диодного лазера. Диагностика помпы, очистка системы охлаждения, замена фильтров и восстановление потока воды.
-
-Дата завершения
-
-18.12.2026
-
-Время выполнения
-
-2 часа
-
-Гарантия
-
-3 месяца
-
-Стоимость работ
-
-1 200 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
-
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
 ![Награда Laser Tech Service — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -1530,9 +1530,9 @@ Polska
 
 #### Связанные работы
 
+- [Калибровка прицельного луча CO₂-лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
 - [Ремонт лазера Professional Beauty Ultimate в Варшаве — восстановление Android и программного обеспечения](https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/)
 - [Ремонт лазера Soprano Titanium Quattro 3D — Шмигель](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)
-- [Ремонт диодного лазера ESTETECH ARAGON PLUS в Зелёна-Гуре](https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/)
 
 ## Services
 
@@ -2236,6 +2236,10 @@ Estimated service cost
 
 - [Improper CO₂ laser repair — safety risks](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/)
 
+- [Why Is CO₂ Laser Aiming Beam Calibration Important?](https://lasertechservice.pl/en/blog/why-co2-laser-aiming-beam-calibration-is-important/)
+
+- [CO₂ Laser Aiming Beam Calibration in Wrocław](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
+
 #### CO₂ laser service questions
 
 ##### How much does CO₂ laser repair cost?
@@ -2286,11 +2290,13 @@ Travel is charged separately. Calibration is listed at EUR 440 and is not automa
 
 - [ADSS FG900B-S Fractional CO₂ Laser Repair After Incorrect Optical Component Replacement – Wrocław](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
 - [Urgent CO₂ laser repair in Poznań — on-site service](https://lasertechservice.pl/en/case-studies/urgent-co2-laser-repair-poznan/)
+- [CO₂ Laser Aiming Beam Calibration in Wrocław](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
 
 #### Related articles
 
 - [CO₂ laser not responding to the foot pedal? A symptom is not yet a diagnosis](https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/)
 - [How Improper CO₂ Laser Repair Can Injure an Operator: A Real Service Case](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/)
+- [Why Is CO₂ Laser Aiming Beam Calibration Important?](https://lasertechservice.pl/en/blog/why-co2-laser-aiming-beam-calibration-is-important/)
 
 ### Cryotherapy and cryolipolysis equipment servicing
 
@@ -7613,6 +7619,10 @@ CO₂-лазер · Познань, Польша
 
 - [Неправильный ремонт CO₂-лазера — риски](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/)
 
+- [Почему калибровка прицельного луча CO₂-лазера так важна?](https://lasertechservice.pl/ru/blog/pochemu-vazhna-kalibrovka-pritselnogo-lucha-co2-lazera/)
+
+- [Калибровка прицельного луча CO₂-лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
+
 #### Вопросы о сервисе лазеров CO₂
 
 ##### Сколько стоит ремонт CO₂-лазера?
@@ -7663,11 +7673,13 @@ CO₂-лазер · Познань, Польша
 
 - [Ремонт фракционного CO₂-лазера ADSS FG900B-S после неправильной замены оптики — Вроцлав](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
 - [Срочный ремонт CO₂-аппарата в Познани с выездом к клиенту](https://lasertechservice.pl/ru/realizacje/pilna-naprawa-lasera-co2-poznan/)
+- [Калибровка прицельного луча CO₂-лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
 
 #### Связанные статьи
 
 - [CO₂-лазер не реагирует на педаль: симптом — ещё не диагноз](https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/)
 - [Как неправильный ремонт CO₂-лазера может привести к травме оператора: реальный случай из практики сервиса](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/)
+- [Почему калибровка прицельного луча CO₂-лазера так важна?](https://lasertechservice.pl/ru/blog/pochemu-vazhna-kalibrovka-pritselnogo-lucha-co2-lazera/)
 
 ### Сервис и ремонт лазеров ND:YAG
 
@@ -11732,6 +11744,10 @@ Szacowany koszt prac
 
 - [Nieprawidłowa naprawa lasera CO₂ — zagrożenia](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/)
 
+- [Dlaczego kalibracja wiązki celowniczej lasera CO₂ jest tak ważna?](https://lasertechservice.pl/blog/dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna/)
+
+- [Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
+
 #### Pytania o serwis laserów CO₂
 
 ##### Ile kosztuje naprawa lasera CO₂?
@@ -11782,11 +11798,13 @@ Dojazd płatny osobno. Kalibracja według cennika: 1 600 zł — nie jest automa
 
 - [Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
 - [Pilna naprawa lasera CO₂ w Poznaniu — serwis u klienta](https://lasertechservice.pl/realizacje/pilna-naprawa-lasera-co2-poznan/)
+- [Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
 
 #### Powiązane artykuły
 
 - [Laser CO₂ nie reaguje na pedał? Objaw to jeszcze nie diagnoza](https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/)
 - [Nieprawidłowa naprawa lasera CO₂ może doprowadzić do urazu operatora. Prawdziwy przypadek z serwisu](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/)
+- [Dlaczego kalibracja wiązki celowniczej lasera CO₂ jest tak ważna?](https://lasertechservice.pl/blog/dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna/)
 
 ### Serwis i naprawa laserów Nd:YAG
 
@@ -15360,6 +15378,111 @@ This helps reduce mineral accumulation and the risk of expensive equipment failu
 #### Related articles
 
 - [PLN 15 for Water or Thousands for Repairs? Why Tap Water Can Damage Aesthetic Equipment](https://lasertechservice.pl/en/blog/tap-water-aesthetic-equipment-damage/)
+
+### CO₂ Laser Aiming Beam Calibration in Wrocław
+
+HTML source: [CO₂ Laser Aiming Beam Calibration in Wrocław](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/), [Русский](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
+
+> CO₂ laser aiming beam calibration at Laser Tech Service in Wrocław. Completed in 2 hours for 1200 PLN with a 3-month warranty.
+
+Publication date: 2026-12-24
+
+Case facts: {"country_code": "PL", "service_type": "workshop", "status": "repair", "service_date": "2026-12-24", "completion_date": "2026-12-24", "duration_minutes": 120, "duration_days": null, "duration_basis": "documented", "duration_display": {"pl": "2 godziny", "ru": "2 часа", "en": "2 hours"}, "warranty_status": "confirmed", "warranty_months": 3, "price_pln": 1200, "price_basis": "actual", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "CO₂ laser"}
+
+On 24 December 2026, Laser Tech Service completed the aiming beam calibration of a professional CO₂ laser at its service centre in Wrocław.
+
+Correct alignment between the visible aiming beam and the treatment beam is important for accurate laser operation. The operator must be able to identify the intended treatment area correctly.
+
+The service took two hours and was completed on the same day.
+
+![CO₂ laser scanning pattern test](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
+
+#### Repair information
+
+- Equipment: CO₂ laser
+
+- Technology: Carbon dioxide laser
+
+- Service type: Aiming beam calibration
+
+- Location: Laser Tech Service centre, Wrocław
+
+- Date: 24 December 2026
+
+- Duration: 2 hours
+
+- Cost: 1200 PLN
+
+- Warranty: 3 months
+
+- Status: Repair completed
+
+![Aiming beam in the CO₂ optical system](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-aiming-beam-optical-path.webp)
+
+#### Scope of service
+
+The aiming beam provides a visible indication of the position of the CO₂ treatment beam, which is invisible to the human eye.
+
+Calibration is intended to ensure correct correspondence between both beams within the working area of the equipment.
+
+The service involved calibration of the CO₂ laser aiming beam. The photographic documentation shows optical components, component measurement and scanning pattern inspection.
+
+![Optical component measurement](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-optical-component-measurement.webp)
+
+#### Work performed
+
+- CO₂ laser aiming beam calibration.
+
+- Work involving the optical system.
+
+- Operational checks following completion of the service.
+
+#### Repair result
+
+Following the service, the equipment was operating correctly. No further faults were identified within the scope of the completed work.
+
+The customer was satisfied with the result.
+
+The service cost 1200 PLN and took two hours. A three-month warranty was provided for the completed service.
+
+#### Service centre recommendations
+
+Aiming and treatment beam alignment should be checked in accordance with the manufacturer's documentation, particularly after transportation, optical system repairs or suspected deviations in the treatment area.
+
+If beam misalignment is suspected, treatments should be suspended until the equipment has been assessed by a qualified service technician.
+
+Read more in our article “[Why Is CO₂ Laser Aiming Beam Calibration Important?](https://lasertechservice.pl/en/blog/why-co2-laser-aiming-beam-calibration-is-important/)”.
+
+1. [CO₂ laser service](https://lasertechservice.pl/en/services/co2-laser-service/)
+2. [Equipment maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
+3. [Services and pricing](https://lasertechservice.pl/en/services/)
+
+#### Repair photographs
+
+![CO₂ laser optical module](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-optical-module-front.webp)
+
+![CO₂ laser optical component](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-optical-module-mirror.webp)
+
+![CO₂ laser optical module housing](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-optical-module-side.webp)
+
+![CO₂ fractional scanner head](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-scanner-head.webp)
+
+![Scanner head optical output](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-scanner-output.webp)
+
+#### Service offerings
+
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [CO₂ laser servicing and repair](https://lasertechservice.pl/en/services/co2-laser-service/)
+- [Aesthetic equipment cleaning and maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
+
+#### Related articles
+
+- [Why Is CO₂ Laser Aiming Beam Calibration Important?](https://lasertechservice.pl/en/blog/why-co2-laser-aiming-beam-calibration-is-important/)
 
 ### Replacement of a burned diode laser module in a handpiece in Wrocław
 
@@ -20647,6 +20770,111 @@ Więcej informacji o możliwościach naszego serwisu znajdziesz w artykule: [Ser
 #### Powiązane artykuły
 
 - [Serwis laserów przemysłowych i technicznych – nie tylko kosmetologia](https://lasertechservice.pl/blog/serwis-laserow-przemyslowych-i-technicznych/)
+
+### Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu
+
+Źródło HTML: [Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/), [English](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
+
+> Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu. Realizacja Laser Tech Service: 2 godziny, 1200 PLN, 3 miesiące gwarancji.
+
+Data publikacji: 2026-12-24
+
+Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "repair", "service_date": "2026-12-24", "completion_date": "2026-12-24", "duration_minutes": 120, "duration_days": null, "duration_basis": "documented", "duration_display": {"pl": "2 godziny", "ru": "2 часа", "en": "2 hours"}, "warranty_status": "confirmed", "warranty_months": 3, "price_pln": 1200, "price_basis": "actual", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "CO₂ laser"}
+
+24 grudnia 2026 roku w centrum serwisowym Laser Tech Service we Wrocławiu wykonano kalibrację wiązki celowniczej profesjonalnego lasera CO₂.
+
+Prawidłowa zgodność wiązki celowniczej z wiązką roboczą ma istotne znaczenie dla precyzji działania urządzenia. Operator powinien mieć możliwość prawidłowego określenia miejsca, w którym nastąpi oddziaływanie promieniowania laserowego.
+
+Prace serwisowe trwały dwie godziny i zostały zakończone tego samego dnia.
+
+![Test wzoru skanowania lasera CO₂](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
+
+#### Informacje o naprawie
+
+- Urządzenie: Laser CO₂
+
+- Technologia: Laser dwutlenkowęglowy
+
+- Rodzaj prac: Kalibracja wiązki celowniczej
+
+- Miejsce: Centrum serwisowe Laser Tech Service, Wrocław
+
+- Data: 24.12.2026
+
+- Czas realizacji: 2 godziny
+
+- Koszt: 1200 PLN
+
+- Gwarancja: 3 miesiące
+
+- Status: Naprawa zakończona
+
+![Wiązka celownicza w układzie optycznym CO₂](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-aiming-beam-optical-path.webp)
+
+#### Zakres prac serwisowych
+
+Wiązka celownicza jest widocznym wskaźnikiem położenia wiązki roboczej lasera CO₂, której promieniowanie pozostaje niewidoczne dla ludzkiego oka.
+
+Kalibracja ma na celu zapewnienie prawidłowej zgodności obu wiązek w obszarze roboczym urządzenia.
+
+W ramach realizacji wykonano kalibrację wiązki celowniczej lasera CO₂. Dokumentacja fotograficzna przedstawia elementy układu optycznego, pomiar komponentu oraz kontrolę wzoru skanowania.
+
+![Pomiar elementu układu optycznego](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-optical-component-measurement.webp)
+
+#### Wykonane prace
+
+- Kalibracja wiązki celowniczej lasera CO₂.
+
+- Prace związane z układem optycznym urządzenia.
+
+- Kontrola działania urządzenia po zakończeniu prac.
+
+#### Rezultat naprawy
+
+Po zakończeniu prac urządzenie działa prawidłowo. Nie stwierdzono dalszych nieprawidłowości w zakresie zgłoszonej realizacji.
+
+Klient był zadowolony z rezultatu.
+
+Całkowity koszt wykonanej usługi wyniósł 1200 PLN, a czas realizacji dwie godziny. Na wykonaną usługę udzielono trzymiesięcznej gwarancji.
+
+#### Zalecenia centrum serwisowego
+
+Zgodność wiązki celowniczej i roboczej powinna być kontrolowana zgodnie z dokumentacją producenta, szczególnie po transporcie urządzenia, naprawie układu optycznego lub wystąpieniu nieprawidłowości w położeniu pola zabiegowego.
+
+W przypadku podejrzenia rozbieżności pomiędzy wiązkami należy wstrzymać wykonywanie zabiegów i skontaktować się z serwisem.
+
+Więcej informacji znajduje się w artykule „[Dlaczego kalibracja wiązki celowniczej lasera CO₂ jest tak ważna?](https://lasertechservice.pl/blog/dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna/)”.
+
+1. [Serwis laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/)
+2. [Konserwacja urządzeń](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
+3. [Usługi i ceny](https://lasertechservice.pl/uslugi/)
+
+#### Zdjęcia z naprawy
+
+![Moduł optyczny lasera CO₂](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-optical-module-front.webp)
+
+![Element optyczny układu lasera CO₂](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-optical-module-mirror.webp)
+
+![Obudowa modułu optycznego lasera CO₂](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-optical-module-side.webp)
+
+![Głowica skanera frakcyjnego CO₂](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-scanner-head.webp)
+
+![Wyjście optyczne głowicy skanera](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-scanner-output.webp)
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Serwis i naprawa laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/)
+- [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
+
+#### Powiązane artykuły
+
+- [Dlaczego kalibracja wiązki celowniczej lasera CO₂ jest tak ważna?](https://lasertechservice.pl/blog/dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna/)
 
 ### 3000 NAIN — diagnostyka i naprawa bloku zasilania
 
@@ -27656,6 +27884,111 @@ Laser Tech Service занимается не только ремонтом ко�
 #### Связанные статьи
 
 - [Сервис промышленных и технических лазеров: не только косметология](https://lasertechservice.pl/ru/blog/servis-promyshlennyh-i-tehnicheskih-lazerov/)
+
+### Калибровка прицельного луча CO₂-лазера во Вроцлаве
+
+Источник HTML: [Калибровка прицельного луча CO₂-лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/), [English](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
+
+> Калибровка прицельного луча CO₂-лазера в Laser Tech Service. Вроцлав, 2 часа, стоимость 1200 PLN, гарантия 3 месяца.
+
+Дата публикации: 2026-12-24
+
+Данные реализации: {"country_code": "PL", "service_type": "workshop", "status": "repair", "service_date": "2026-12-24", "completion_date": "2026-12-24", "duration_minutes": 120, "duration_days": null, "duration_basis": "documented", "duration_display": {"pl": "2 godziny", "ru": "2 часа", "en": "2 hours"}, "warranty_status": "confirmed", "warranty_months": 3, "price_pln": 1200, "price_basis": "actual", "parts_included": false, "travel_included": false, "brand": null, "model": null, "equipment_type": "CO₂ laser"}
+
+24 декабря 2026 года в сервисном центре Laser Tech Service во Вроцлаве была выполнена калибровка прицельного луча профессионального CO₂-лазера.
+
+Соответствие прицельного и рабочего лазерных лучей имеет важное значение для точности работы оборудования. Специалист должен правильно определять область, на которую будет направлено рабочее лазерное излучение.
+
+Сервисные работы заняли два часа и были завершены в тот же день.
+
+![Проверка рисунка сканирования CO₂-лазера](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
+
+#### Информация о ремонте
+
+- Аппарат: CO₂-лазер
+
+- Технология: Углекислотный лазер
+
+- Вид работ: Калибровка прицельного луча
+
+- Место ремонта: Сервисный центр Laser Tech Service, Вроцлав
+
+- Дата: 24.12.2026
+
+- Продолжительность: 2 часа
+
+- Стоимость: 1200 PLN
+
+- Гарантия: 3 месяца
+
+- Статус: Ремонт выполнен
+
+![Прицельный луч в оптической системе CO₂](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-aiming-beam-optical-path.webp)
+
+#### Особенности сервисных работ
+
+Прицельный луч является видимым указателем положения рабочего луча CO₂-лазера, излучение которого невидимо для человеческого глаза.
+
+Задача калибровки заключается в обеспечении правильного соответствия обоих лучей в рабочей области аппарата.
+
+В рамках данной реализации была выполнена калибровка прицельного лазерного луча. На фотографиях представлены элементы оптической системы, измерение компонента и проверка рисунка сканирования.
+
+![Измерение элемента оптической системы](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-optical-component-measurement.webp)
+
+#### Выполненные работы
+
+- Калибровка прицельного луча CO₂-лазера.
+
+- Работы с оптической системой аппарата.
+
+- Контроль работоспособности оборудования после завершения работ.
+
+#### Результат ремонта
+
+После завершения работ аппарат функционирует исправно. В рамках выполненной реализации дальнейших неисправностей не выявлено.
+
+Клиент остался доволен результатом.
+
+Стоимость выполненной услуги составила 1200 PLN. Продолжительность ремонта — два часа. На выполненную услугу предоставлена гарантия три месяца.
+
+#### Рекомендации сервисного центра
+
+Соответствие прицельного и рабочего лучей необходимо контролировать согласно документации производителя, особенно после транспортировки оборудования, ремонта оптической системы или появления отклонений в расположении зоны воздействия.
+
+При подозрении на несовпадение лучей следует прекратить проведение процедур и обратиться в сервисный центр.
+
+Подробнее об этом читайте в статье «[Почему калибровка прицельного луча CO₂-лазера так важна?](https://lasertechservice.pl/ru/blog/pochemu-vazhna-kalibrovka-pritselnogo-lucha-co2-lazera/)».
+
+1. [Сервис CO₂-лазеров](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/)
+2. [Техническое обслуживание](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)
+3. [Услуги и цены](https://lasertechservice.pl/ru/uslugi/)
+
+#### Фото ремонта
+
+![Оптический модуль CO₂-лазера](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-optical-module-front.webp)
+
+![Оптический элемент CO₂-лазера](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-optical-module-mirror.webp)
+
+![Корпус оптического модуля CO₂-лазера](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-optical-module-side.webp)
+
+![Головка фракционного сканера CO₂](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-scanner-head.webp)
+
+![Оптический выход головки сканера](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-scanner-output.webp)
+
+#### Услуги сервиса
+
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Сервис и ремонт лазеров CO₂](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/)
+- [Чистка и техническое обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)
+
+#### Связанные статьи
+
+- [Почему калибровка прицельного луча CO₂-лазера так важна?](https://lasertechservice.pl/ru/blog/pochemu-vazhna-kalibrovka-pritselnogo-lucha-co2-lazera/)
 
 ### 3000 NAIN — диагностика и ремонт блока питания
 
@@ -36288,6 +36621,244 @@ Diagnostyka bezpłatna przy zleceniu naprawy. Dojazd specjalisty płatny osobno 
 
 - [Planowy przegląd lasera diodowego – dlaczego jest ważny i co obejmuje?](https://lasertechservice.pl/blog/planowy-przeglad-lasera-diodowego-dlaczego-to-wazne/)
 - [Woda w laserze do depilacji – dlaczego jej wymiana i regularny serwis są tak ważne?](https://lasertechservice.pl/blog/wymiana-wody-w-laserze-do-depilacji/)
+
+### Dlaczego kalibracja wiązki celowniczej lasera CO₂ jest tak ważna?
+
+Źródło HTML: [Dlaczego kalibracja wiązki celowniczej lasera CO₂ jest tak ważna?](https://lasertechservice.pl/blog/dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/pochemu-vazhna-kalibrovka-pritselnogo-lucha-co2-lazera/), [English](https://lasertechservice.pl/en/blog/why-co2-laser-aiming-beam-calibration-is-important/)
+
+> Dlaczego kalibracja wiązki celowniczej lasera CO₂ jest ważna? Objawy rozbieżności wiązek, diagnostyka, serwis i przeglądy techniczne.
+
+Autor: Dmitrij Zajcew
+
+Data publikacji: 2026-12-24
+
+Laser CO₂ wykorzystuje promieniowanie podczerwone, najczęściej o długości fali 10 600 nm, niewidoczne dla ludzkiego oka. Aby operator mógł określić miejsce planowanego oddziaływania, urządzenie wykorzystuje widoczną wiązkę celowniczą.
+
+Jeżeli położenie wiązki celowniczej nie odpowiada położeniu wiązki roboczej, rzeczywiste miejsce oddziaływania może różnić się od obszaru wskazanego przez urządzenie.
+
+Dlatego kontrola i kalibracja układu celowniczego stanowią istotny element diagnostyki, naprawy oraz przeglądów technicznych laserów CO₂.
+
+![Wiązka celownicza w układzie optycznym CO₂](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-aiming-beam-optical-path.webp)
+
+#### Najważniejsze informacje
+
+- Promieniowanie robocze lasera CO₂ jest niewidoczne.
+
+- Widoczna wiązka celownicza wskazuje planowany obszar oddziaływania.
+
+- Rozbieżność pomiędzy wiązkami może prowadzić do oddziaływania poza zamierzonym obszarem.
+
+- Prawidłowe działanie czerwonego wskaźnika nie potwierdza jeszcze prawidłowej kalibracji.
+
+- Kalibracja położenia wiązki nie jest tym samym co pomiar mocy lasera.
+
+- Kontrola układu optycznego powinna być wykonywana zgodnie z dokumentacją producenta.
+
+#### Czym jest wiązka celownicza lasera CO₂?
+
+Wiązka celownicza, określana również jako aiming beam lub pilot beam, jest widocznym promieniowaniem pomocniczym, zwykle generowanym przez niewielki laser czerwony.
+
+Jej zadaniem jest wskazywanie położenia wiązki roboczej, a w urządzeniach wyposażonych w odpowiedni skaner również prezentowanie planowanego obszaru skanowania.
+
+Wiązka celownicza nie odpowiada za właściwe oddziaływanie terapeutyczne lasera CO₂.
+
+W wielu konstrukcjach obie wiązki są łączone w układzie optycznym i przekazywane w kierunku głowicy roboczej. W zależności od konstrukcji urządzenia układ może obejmować zwierciadła, elementy łączące wiązki, przegubowe ramię optyczne, soczewki i skaner.
+
+#### Różnica pomiędzy wiązką celowniczą a roboczą
+
+ParametrWiązka celowniczaWiązka robocza CO₂WidocznośćWidocznaNiewidocznaDługość faliZwykle czerwone światło, zależnie od modeluNajczęściej 10 600 nmFunkcjaWskazanie miejsca oddziaływaniaDostarczenie energii roboczejZnaczenie kalibracjiZgodność wskazania z rzeczywistym położeniem wiązkiPrawidłowe dostarczenie promieniowania do obszaru roboczego
+
+#### Dlaczego zgodność obu wiązek jest tak ważna?
+
+##### 1. Precyzja wykonywania zabiegów
+
+Operator wykorzystuje widoczny wskaźnik do określenia miejsca oddziaływania. Jeżeli wiązki nie są prawidłowo zestrojone, wskazywany obszar może nie odpowiadać rzeczywistemu miejscu dostarczania energii.
+
+##### 2. Bezpieczeństwo pacjenta
+
+Nieprawidłowe położenie wiązki roboczej może zwiększać ryzyko niezamierzonego oddziaływania na sąsiednie tkanki.
+
+Z tego względu urządzenie z podejrzeniem rozbieżności wiązek nie powinno być wykorzystywane do zabiegów przed przeprowadzeniem odpowiedniej oceny technicznej.
+
+##### 3. Prawidłowe działanie skanera frakcyjnego
+
+W laserach frakcyjnych układ skanujący kieruje promieniowanie do kolejnych punktów w zaprogramowanym obszarze.
+
+Problemy z optyką, centrowaniem wiązki lub skanerem mogą wpływać na położenie, geometrię albo kompletność wzoru.
+
+Nie każda nieprawidłowość wzoru oznacza jednak uszkodzenie skanera.
+
+##### 4. Ochrona układu optycznego
+
+Nieprawidłowy przebieg wiązki roboczej przez układ optyczny może prowadzić do strat energii lub oddziaływania na elementy, które nie są przeznaczone do przyjmowania promieniowania.
+
+W określonych przypadkach może to skutkować lokalnym przegrzewaniem i uszkodzeniem komponentów.
+
+Sama rozbieżność wiązki celowniczej nie potwierdza jeszcze uszkodzenia optyki.
+
+##### 5. Powtarzalność działania urządzenia
+
+Prawidłowe ustawienie układu optycznego pomaga utrzymać zgodność pomiędzy wskazaniem urządzenia a rzeczywistym obszarem oddziaływania.
+
+Jest to szczególnie ważne podczas pracy z niewielkimi polami zabiegowymi i precyzyjnymi akcesoriami.
+
+#### Co może powodować rozbieżność wiązek?
+
+Możliwe przyczyny obejmują:
+
+- przemieszczenie elementów optycznych;
+
+- uderzenie lub niewłaściwy transport urządzenia;
+
+- zmianę ustawienia przegubowego ramienia optycznego;
+
+- problemy z modułem wiązki celowniczej;
+
+- wcześniejszą ingerencję w układ optyczny;
+
+- wymianę zwierciadeł, soczewek lub innych komponentów;
+
+- nieprawidłowe ustawienie układu skanującego.
+
+Ustalenie rzeczywistej przyczyny wymaga diagnostyki konkretnego urządzenia.
+
+#### Objawy wymagające diagnostyki
+
+ObjawMożliwy obszar diagnostykiOddziaływanie poza wskazanym miejscemZgodność wiązki celowniczej i roboczejPrzesunięty wzór skanowaniaCentrowanie, optyka, skanerNiepełny lub zniekształcony wzórUkład optyczny, skaner, sterowanieBrak czerwonego wskaźnikaModuł celowniczy, zasilanie, optykaZmiana wskazania przy ruchu ramieniaPrzegubowe ramię optyczneSpadek energii roboczejOptyka, źródło laserowe, układ transmisji
+
+Objawy mogą mieć różne przyczyny. Nie należy traktować tabeli jako gotowej diagnozy.
+
+#### Jak wygląda profesjonalna kalibracja lasera CO₂?
+
+Zakres prac zależy od konstrukcji i dokumentacji producenta.
+
+Profesjonalna diagnostyka może obejmować ocenę układu optycznego, sprawdzenie stabilności wiązki celowniczej, kontrolę zgodności obu wiązek w przewidzianej płaszczyźnie roboczej oraz ocenę działania ramienia optycznego i skanera.
+
+Po zakończeniu regulacji wykonywana jest odpowiednia kontrola działania urządzenia.
+
+Kalibracja wymaga właściwego wyposażenia serwisowego i zabezpieczeń przed promieniowaniem laserowym.
+
+Nie należy samodzielnie regulować zwierciadeł, otwierać układu optycznego ani wykonywać prób z pominięciem zabezpieczeń.
+
+#### Czy kalibracja wiązki oznacza kalibrację mocy?
+
+Nie. Są to odrębne czynności serwisowe.
+
+Kalibracja wiązki celowniczej dotyczy przede wszystkim położenia i zgodności wskazania z wiązką roboczą.
+
+Pomiar mocy lub energii dotyczy rzeczywistych parametrów promieniowania dostarczanego przez urządzenie.
+
+Prawidłowe ustawienie wiązki celowniczej nie potwierdza automatycznie prawidłowej mocy, energii ani pozostałych parametrów zabiegowych.
+
+#### Kiedy należy sprawdzić kalibrację lasera CO₂?
+
+Kontrola jest szczególnie istotna:
+
+- po transporcie urządzenia;
+
+- po naprawie układu optycznego;
+
+- po wymianie elementów optycznych;
+
+- po uderzeniu lub mechanicznym uszkodzeniu ramienia;
+
+- przy podejrzeniu przesunięcia obszaru oddziaływania;
+
+- podczas przeglądów technicznych przewidzianych przez producenta.
+
+Nie istnieje jeden uniwersalny harmonogram pełnej kalibracji dla wszystkich modeli laserów CO₂.
+
+#### Ile kosztuje kalibracja wiązki celowniczej lasera CO₂?
+
+24 grudnia 2026 roku w centrum serwisowym Laser Tech Service we Wrocławiu wykonano kalibrację wiązki celowniczej lasera CO₂.
+
+Usługa trwała dwie godziny, kosztowała 1200 PLN i została objęta trzymiesięczną gwarancją.
+
+Jest to koszt konkretnej realizacji, a nie uniwersalny cennik kalibracji wszystkich urządzeń.
+
+Ostateczna cena zależy od konstrukcji urządzenia, stanu układu optycznego i zakresu wymaganych prac.
+
+Zobacz realizację: „[Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)”.
+
+#### Serwis i przeglądy techniczne laserów CO₂ w Polsce
+
+Laser Tech Service wykonuje diagnostykę, naprawy oraz przeglądy techniczne profesjonalnych laserów kosmetologicznych i medycznych, w tym laserów CO₂.
+
+Obsługa jest realizowana w centrum serwisowym we Wrocławiu oraz na terenie Polski, zależnie od rodzaju urządzenia i zakresu wymaganych prac.
+
+Regularna kontrola techniczna pomaga wykrywać nieprawidłowości układu optycznego przed ich dalszym rozwojem.
+
+#### Najczęściej zadawane pytania
+
+##### Czy laser CO₂ może działać przy nieprawidłowej kalibracji wiązki celowniczej?
+
+Tak. Urządzenie może generować promieniowanie pomimo niezgodności wiązek. Nie oznacza to jednak, że można bezpiecznie wykonywać zabiegi.
+
+##### Czy czerwony wskaźnik potwierdza prawidłową kalibrację?
+
+Nie. Widoczność wiązki celowniczej nie potwierdza jej zgodności z wiązką roboczą.
+
+##### Czy rozbieżność wiązek może spowodować oparzenie poza planowanym obszarem?
+
+Tak. Nieprawidłowe położenie wiązki roboczej może prowadzić do niezamierzonego oddziaływania na sąsiednie tkanki.
+
+##### Czy po transporcie należy sprawdzić ustawienie wiązki?
+
+Kontrola zgodności wiązek po transporcie jest uzasadniona, szczególnie w urządzeniach z przegubowym ramieniem optycznym. Należy stosować zalecenia producenta.
+
+##### Czy można samodzielnie skalibrować układ optyczny?
+
+Regulacja wewnętrznych elementów optycznych powinna być wykonywana przez wykwalifikowany serwis. Kontrole operatorskie należy wykonywać wyłącznie zgodnie z instrukcją producenta.
+
+##### Czy nieprawidłowy wzór frakcyjny oznacza awarię skanera?
+
+Nie zawsze. Przyczyną mogą być również problemy z optyką, centrowaniem wiązki lub sterowaniem.
+
+##### Czy kalibracja wiązki przywraca moc lasera?
+
+Nie musi. Kalibracja wiązki celowniczej i pomiar mocy to różne czynności. Spadek mocy wymaga odrębnej diagnostyki.
+
+##### Ile kosztowała kalibracja lasera CO₂ we Wrocławiu?
+
+W realizacji z 24.12.2026 koszt wyniósł 1200 PLN, czas wykonania dwie godziny, a gwarancja trzy miesiące.
+
+##### Jak często należy wykonywać kalibrację?
+
+Zgodnie z dokumentacją producenta i wynikami kontroli technicznej. Nie istnieje jeden uniwersalny harmonogram dla wszystkich modeli.
+
+##### Gdzie można wykonać serwis lasera CO₂ w Polsce?
+
+Laser Tech Service wykonuje diagnostykę, naprawy i przeglądy laserów CO₂ we Wrocławiu oraz na terenie Polski.
+
+#### Powiązane usługi i materiały
+
+1. [Serwis laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/)
+2. [Konserwacja urządzeń](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
+3. [Usługi i ceny](https://lasertechservice.pl/uslugi/)
+4. [Bezpieczeństwo po naprawie lasera CO₂ i stan optyki](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/)
+5. [Pomiar mocy lasera LaserPoint](https://lasertechservice.pl/blog/pomiar-mocy-lasera-laserpoint/)
+6. [Znaczenie regularnych przeglądów technicznych](https://lasertechservice.pl/blog/dlaczego-regularny-przeglad-techniczny-lasera-jest-wazny/)
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Serwis i naprawa laserów CO₂](https://lasertechservice.pl/uslugi/serwis-laserow-co2/)
+- [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
+
+#### Powiązane realizacje
+
+- [Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
+
+#### Powiązane artykuły
+
+- [Nieprawidłowa naprawa lasera CO₂ może doprowadzić do urazu operatora. Prawdziwy przypadek z serwisu](https://lasertechservice.pl/blog/nieprawidlowa-naprawa-lasera-co2-bezpieczenstwo/)
+- [Ile mocy naprawdę ma Twój laser? Laser Tech Service rozszerza możliwości diagnostyczne](https://lasertechservice.pl/blog/pomiar-mocy-lasera-laserpoint/)
+- [Dlaczego regularny przegląd techniczny lasera jest tak ważny? Jak uniknąć awarii i przestojów w gabinecie](https://lasertechservice.pl/blog/dlaczego-regularny-przeglad-techniczny-lasera-jest-wazny/)
 
 ### Dlaczego laser diodowy nie pozwala zwiększyć mocy? Diagnostyka i naprawa głowicy
 
@@ -59207,6 +59778,246 @@ If your device behaves similarly, describe the symptoms and model when [contacti
 
 - [Beauty Planet 3D Contour — handpiece power cable replacement in Wrocław](https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/)
 
+### Why Is CO₂ Laser Aiming Beam Calibration Important?
+
+HTML source: [Why Is CO₂ Laser Aiming Beam Calibration Important?](https://lasertechservice.pl/en/blog/why-co2-laser-aiming-beam-calibration-is-important/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/blog/dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna/), [Русский](https://lasertechservice.pl/ru/blog/pochemu-vazhna-kalibrovka-pritselnogo-lucha-co2-lazera/)
+
+> Learn why CO₂ laser aiming beam alignment matters, how misalignment affects treatment accuracy and when professional maintenance is needed.
+
+Author: Dmitry Zaytsev
+
+Publication date: 2026-12-24
+
+CO₂ lasers use infrared radiation, most commonly at a wavelength of 10,600 nm, which is invisible to the human eye. A visible aiming beam is therefore used to indicate the intended treatment area.
+
+If the aiming beam does not correspond to the position of the treatment beam, the actual area receiving laser energy may differ from the area indicated to the operator.
+
+Checking and calibrating the aiming system is therefore an important part of CO₂ laser diagnostics, repair and preventive maintenance.
+
+![Aiming beam in the CO₂ optical system](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-aiming-beam-optical-path.webp)
+
+#### Key facts
+
+- CO₂ treatment radiation is invisible.
+
+- The aiming beam indicates the intended treatment location.
+
+- Beam misalignment may result in exposure outside the intended area.
+
+- A visible red aiming beam does not prove that alignment is correct.
+
+- Beam alignment and laser power measurement are separate service operations.
+
+- Optical system checks must follow the manufacturer's documentation.
+
+#### What is a CO₂ laser aiming beam?
+
+An aiming beam, also known as a pilot beam, is visible auxiliary radiation typically generated by a small red laser.
+
+Its purpose is to indicate the treatment beam position and, in equipment with a suitable scanner, the intended scanning area.
+
+The aiming beam itself does not provide the primary therapeutic effect of a CO₂ laser.
+
+In many designs, both beams are combined within the optical system and directed towards the treatment head. Depending on the equipment design, the optical path may include mirrors, beam-combining elements, an articulated arm, lenses and a scanner.
+
+#### Aiming beam versus treatment beam
+
+ParameterAiming beamCO₂ treatment beamVisibilityVisibleInvisibleWavelengthUsually red light, model-dependentMost commonly 10,600 nmFunctionIndicates the intended treatment locationDelivers treatment energyCalibration purposeCorrespondence with the actual beam positionCorrect delivery of radiation to the working area
+
+#### Why is correct beam alignment important?
+
+##### 1. Treatment accuracy
+
+Operators rely on the visible aiming beam to identify the intended treatment location.
+
+If the beams are misaligned, the actual energy delivery location may differ from the visible indication.
+
+##### 2. Patient safety
+
+Incorrect positioning of the treatment beam may increase the risk of unintended exposure of adjacent tissue.
+
+Equipment with suspected beam misalignment should not be used for treatments until it has undergone an appropriate technical assessment.
+
+##### 3. Fractional scanner performance
+
+In fractional CO₂ lasers, the scanning system directs radiation to individual points within a programmed treatment area.
+
+Optical problems, incorrect beam centring or scanner faults may affect the position, geometry or completeness of the scanning pattern.
+
+An irregular pattern does not necessarily mean that the scanner itself is defective.
+
+##### 4. Optical system protection
+
+An incorrect treatment beam path may result in energy losses or exposure of components that are not designed to receive laser radiation.
+
+Under certain conditions, this may cause local overheating and component damage.
+
+Aiming beam misalignment alone does not establish that the optical system has been damaged.
+
+##### 5. Operational repeatability
+
+Correct optical alignment helps maintain correspondence between the visible indication and the actual treatment area.
+
+This is particularly important when using small treatment fields and precision accessories.
+
+#### What causes aiming beam misalignment?
+
+Possible causes include:
+
+- displacement of optical components;
+
+- mechanical impact or improper transportation;
+
+- changes in articulated arm alignment;
+
+- aiming beam module faults;
+
+- previous work on the optical system;
+
+- replacement of mirrors, lenses or other components;
+
+- incorrect scanner alignment.
+
+The actual cause must be determined through diagnostics of the individual device.
+
+#### Symptoms that require technical assessment
+
+SymptomPossible diagnostic areaLaser effect outside the indicated areaAiming and treatment beam alignmentDisplaced scanning patternBeam centring, optics, scannerIncomplete or distorted patternOptical system, scanner, control electronicsMissing red aiming beamAiming module, power supply, opticsAiming position changes with arm movementArticulated optical armReduced treatment energyOptics, laser source, beam delivery system
+
+Similar symptoms may have different technical causes.
+
+#### How is professional CO₂ laser calibration performed?
+
+The scope of service depends on the equipment design and the manufacturer's requirements.
+
+Professional diagnostics may include optical system assessment, aiming beam stability checks, verification of correspondence between the beams at the specified working plane, and evaluation of the articulated arm and scanner.
+
+Appropriate operational checks are performed after adjustment.
+
+This work requires suitable service equipment and protection against laser radiation.
+
+Operators should not attempt to adjust internal mirrors, open optical assemblies or bypass protective systems.
+
+#### Is beam alignment the same as laser power calibration?
+
+No. These are separate service operations.
+
+Aiming beam calibration primarily concerns beam position and correspondence with the treatment beam.
+
+Power or energy measurements evaluate the actual radiation output of the equipment.
+
+Correct aiming beam alignment does not automatically confirm that power, energy or other treatment parameters meet the manufacturer's specifications.
+
+#### When should CO₂ laser alignment be checked?
+
+Alignment checks are particularly important:
+
+- after equipment transportation;
+
+- following optical system repairs;
+
+- after optical component replacement;
+
+- following mechanical impact or damage to the articulated arm;
+
+- when treatment area displacement is suspected;
+
+- during manufacturer-specified preventive maintenance.
+
+There is no universal full calibration interval applicable to every CO₂ laser model.
+
+#### How much does CO₂ laser aiming beam calibration cost?
+
+On 24 December 2026, Laser Tech Service completed a CO₂ laser aiming beam calibration at its service centre in Wrocław.
+
+The service took two hours, cost 1200 PLN and included a three-month warranty.
+
+This is the historical cost of a specific completed service, not a universal calibration price for all CO₂ laser models.
+
+The final cost depends on equipment design, optical system condition and the required scope of work.
+
+See our case study: “[CO₂ Laser Aiming Beam Calibration in Wrocław](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)”.
+
+#### CO₂ laser repair and maintenance in Poland
+
+Laser Tech Service provides diagnostics, repair and preventive maintenance for professional cosmetic and medical laser equipment, including CO₂ lasers.
+
+Services are available at the Wrocław service centre and across Poland, depending on equipment type and service requirements.
+
+Regular technical maintenance helps identify optical system problems before they develop further.
+
+#### Frequently asked questions
+
+##### Can a CO₂ laser operate with an incorrectly aligned aiming beam?
+
+Yes. The device may emit radiation despite beam misalignment. This does not mean that it is safe to perform treatments.
+
+##### Does a visible red aiming beam confirm correct calibration?
+
+No. A visible aiming beam does not confirm alignment with the treatment beam.
+
+##### Can beam misalignment cause burns outside the intended treatment area?
+
+Yes. Incorrect treatment beam positioning may result in unintended exposure of adjacent tissue.
+
+##### Should beam alignment be checked after transportation?
+
+Post-transport checks are appropriate, particularly for devices with articulated optical arms. Follow the manufacturer's recommendations.
+
+##### Can operators calibrate the optical system themselves?
+
+Internal optical adjustments should be performed by qualified service technicians. Operator-level checks must follow the manufacturer's instructions.
+
+##### Does an irregular fractional pattern indicate scanner failure?
+
+Not necessarily. Optical problems, beam centring or control faults may also be responsible.
+
+##### Does aiming beam calibration restore laser power?
+
+Not necessarily. Aiming beam calibration and power measurement are separate operations. Reduced output requires separate diagnostics.
+
+##### How much did CO₂ laser calibration cost in Wrocław?
+
+The service completed on 24 December 2026 cost 1200 PLN, took two hours and included a three-month warranty.
+
+##### How often should a CO₂ laser be calibrated?
+
+Follow the manufacturer's documentation and technical inspection results. There is no universal calibration interval for all models.
+
+##### Where can I get a CO₂ laser serviced in Poland?
+
+Laser Tech Service provides CO₂ laser diagnostics, repair and maintenance in Wrocław and across Poland.
+
+#### Related services and resources
+
+1. [CO₂ laser service](https://lasertechservice.pl/en/services/co2-laser-service/)
+2. [Equipment maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
+3. [Services and pricing](https://lasertechservice.pl/en/services/)
+4. [Safety and optics after CO₂ laser repair](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/)
+5. [Laser power measurement with LaserPoint](https://lasertechservice.pl/en/blog/laser-power-measurement-laserpoint/)
+6. [Why regular technical inspections matter](https://lasertechservice.pl/en/blog/why-regular-laser-maintenance-is-important/)
+
+#### Service offerings
+
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [CO₂ laser servicing and repair](https://lasertechservice.pl/en/services/co2-laser-service/)
+- [Aesthetic equipment cleaning and maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
+
+#### Related repairs
+
+- [CO₂ Laser Aiming Beam Calibration in Wrocław](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
+
+#### Related articles
+
+- [How Improper CO₂ Laser Repair Can Injure an Operator: A Real Service Case](https://lasertechservice.pl/en/blog/improper-co2-laser-repair-safety/)
+- [How Much Power Does Your Laser Really Deliver? Laser Tech Service Expands Its Diagnostic Capabilities](https://lasertechservice.pl/en/blog/laser-power-measurement-laserpoint/)
+- [Why Is Regular Laser Maintenance Important? Preventing Equipment Breakdowns and Salon Downtime](https://lasertechservice.pl/en/blog/why-regular-laser-maintenance-is-important/)
+
 ### Why Regular Diode Laser Maintenance Matters: A Customer Who Services Their Equipment Every Six Months
 
 HTML source: [Why Regular Diode Laser Maintenance Matters: A Customer Who Services Their Equipment Every Six Months](https://lasertechservice.pl/en/blog/why-diode-laser-maintenance-every-six-months-matters/)
@@ -68373,6 +69184,246 @@ Laser Tech Service занимается диагностикой, ремонто
 
 - [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
 - [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+
+### Почему калибровка прицельного луча CO₂-лазера так важна?
+
+Источник HTML: [Почему калибровка прицельного луча CO₂-лазера так важна?](https://lasertechservice.pl/ru/blog/pochemu-vazhna-kalibrovka-pritselnogo-lucha-co2-lazera/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/blog/dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna/), [English](https://lasertechservice.pl/en/blog/why-co2-laser-aiming-beam-calibration-is-important/)
+
+> Зачем нужна калибровка прицельного луча CO₂-лазера? Причины несовпадения лучей, признаки неисправностей, диагностика и обслуживание.
+
+Автор: Дмитрий Зайцев
+
+Дата публикации: 2026-12-24
+
+CO₂-лазер использует инфракрасное излучение, чаще всего с длиной волны 10 600 нм, которое невидимо для человеческого глаза. Для обозначения предполагаемой области воздействия используется видимый прицельный лазерный луч.
+
+Если положение прицельного луча не соответствует положению рабочего, фактическая область воздействия может отличаться от области, которую видит специалист.
+
+Поэтому контроль и калибровка прицельной системы являются важной частью диагностики, ремонта и технического обслуживания CO₂-лазеров.
+
+![Прицельный луч в оптической системе CO₂](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-aiming-beam-optical-path.webp)
+
+#### Коротко о главном
+
+- Рабочее излучение CO₂-лазера невидимо.
+
+- Прицельный луч показывает предполагаемое место воздействия.
+
+- Несовпадение лучей может привести к воздействию за пределами выбранной области.
+
+- Наличие красного луча не подтверждает правильность калибровки.
+
+- Калибровка положения луча и измерение мощности являются разными сервисными операциями.
+
+- Проверка оптической системы должна выполняться согласно документации производителя.
+
+#### Что такое прицельный луч CO₂-лазера?
+
+Прицельный, направляющий или пилотный луч — это вспомогательное видимое излучение, обычно создаваемое небольшим красным лазером.
+
+Его задача заключается в обозначении положения рабочего луча, а в аппаратах с соответствующим сканером — также предполагаемой области сканирования.
+
+Сам прицельный луч не выполняет основную терапевтическую функцию CO₂-лазера.
+
+Во многих конструкциях оба луча объединяются в оптической системе и направляются к рабочей головке. В зависимости от конструкции аппарата оптический тракт может включать зеркала, элементы объединения лучей, шарнирный манипулятор, линзы и сканер.
+
+#### Чем прицельный луч отличается от рабочего?
+
+ПараметрПрицельный лучРабочий CO₂-лучВидимостьВидимыйНевидимыйДлина волныОбычно красный свет, зависит от моделиЧаще всего 10 600 нмНазначениеОбозначение места воздействияПередача рабочей энергииЗначение калибровкиСоответствие указателя фактическому положению лучаПравильная доставка излучения в рабочую область
+
+#### Почему совпадение обоих лучей настолько важно?
+
+##### 1. Точность проведения процедур
+
+Специалист использует видимый указатель для определения места воздействия.
+
+Если лучи не согласованы между собой, фактическое место передачи энергии может отличаться от указанного прицельным лучом.
+
+##### 2. Безопасность пациента
+
+Неправильное положение рабочего луча может увеличивать риск непреднамеренного воздействия на соседние ткани.
+
+При подозрении на несовпадение лучей аппарат не следует использовать для проведения процедур до соответствующей технической оценки.
+
+##### 3. Корректная работа фракционного сканера
+
+Во фракционных лазерах сканирующая система направляет излучение в отдельные точки запрограммированной области.
+
+Проблемы с оптикой, центрированием луча или сканером могут влиять на положение, геометрию и полноту формируемого рисунка.
+
+Однако нарушение рисунка сканирования не обязательно означает неисправность самого сканера.
+
+##### 4. Защита оптической системы
+
+Неправильное прохождение рабочего луча через оптическую систему может приводить к потерям энергии или попаданию излучения на компоненты, не предназначенные для этого.
+
+В определённых случаях это способно вызвать локальный перегрев и повреждение элементов.
+
+При этом несовпадение прицельного луча само по себе не подтверждает повреждение оптики.
+
+##### 5. Повторяемость работы оборудования
+
+Правильная настройка оптической системы помогает обеспечить соответствие между указателем аппарата и фактической областью воздействия.
+
+Это особенно важно при работе с небольшими зонами и высокоточными рабочими насадками.
+
+#### Почему нарушается калибровка прицельного луча?
+
+Возможные причины:
+
+- смещение оптических компонентов;
+
+- удар или неправильная транспортировка оборудования;
+
+- изменение положения элементов шарнирного манипулятора;
+
+- неисправность модуля прицельного луча;
+
+- предыдущее вмешательство в оптическую систему;
+
+- замена зеркал, линз или других компонентов;
+
+- неправильная настройка сканирующей системы.
+
+Фактическая причина определяется по результатам диагностики конкретного аппарата.
+
+#### Признаки возможного нарушения калибровки
+
+ПризнакВозможное направление диагностикиВоздействие за пределами указанной областиСоответствие прицельного и рабочего лучейСмещённый рисунок сканированияЦентрирование, оптика, сканерНеполный или искажённый рисунокОптическая система, сканер, управлениеОтсутствие красного указателяПрицельный модуль, питание, оптикаИзменение положения указателя при движении манипулятораШарнирный оптический манипуляторСнижение рабочей энергииОптика, источник излучения, система передачи луча
+
+Одинаковые признаки могут иметь различные технические причины.
+
+#### Как проводится профессиональная калибровка CO₂-лазера?
+
+Объём работ зависит от конструкции аппарата и требований производителя.
+
+Профессиональная диагностика может включать оценку состояния оптической системы, проверку стабильности прицельного луча, контроль соответствия обоих лучей в предусмотренной рабочей плоскости, а также оценку работы шарнирного манипулятора и сканера.
+
+После завершения регулировки выполняется соответствующая проверка работоспособности оборудования.
+
+Такие работы требуют специального сервисного оборудования и средств защиты от лазерного излучения.
+
+Не следует самостоятельно регулировать зеркала, вскрывать оптическую систему или выполнять проверки с отключёнными системами защиты.
+
+#### Калибровка луча и калибровка мощности — одно и то же?
+
+Нет. Это разные сервисные операции.
+
+Калибровка прицельного луча касается прежде всего его положения и соответствия рабочему лазерному лучу.
+
+Измерение мощности или энергии позволяет оценить фактические параметры излучения аппарата.
+
+Правильно настроенный прицельный луч не подтверждает автоматически соответствие мощности, энергии и остальных рабочих параметров требованиям производителя.
+
+#### Когда необходимо проверять калибровку CO₂-лазера?
+
+Проверка особенно важна:
+
+- после транспортировки оборудования;
+
+- после ремонта оптической системы;
+
+- после замены оптических компонентов;
+
+- после удара или механического повреждения манипулятора;
+
+- при подозрении на смещение области воздействия;
+
+- во время предусмотренного производителем технического обслуживания.
+
+Единого универсального интервала полной калибровки для всех CO₂-лазеров не существует.
+
+#### Сколько стоит калибровка прицельного луча CO₂-лазера?
+
+24 декабря 2026 года специалисты Laser Tech Service выполнили калибровку прицельного луча CO₂-лазера в сервисном центре во Вроцлаве.
+
+Работы заняли два часа. Стоимость услуги составила 1200 PLN. Гарантия — три месяца.
+
+Это стоимость конкретной выполненной реализации, а не универсальная цена калибровки всех моделей CO₂-лазеров.
+
+Окончательная стоимость зависит от конструкции аппарата, состояния оптической системы и необходимого объёма работ.
+
+Подробнее: «[Калибровка прицельного луча CO₂-лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)».
+
+#### Ремонт и техническое обслуживание CO₂-лазеров в Польше
+
+Laser Tech Service выполняет диагностику, ремонт и техническое обслуживание профессионального косметологического и медицинского лазерного оборудования, включая CO₂-лазеры.
+
+Работы проводятся в сервисном центре во Вроцлаве, а также на территории Польши в зависимости от типа оборудования и характера неисправности.
+
+Регулярное техническое обслуживание помогает своевременно выявлять нарушения в работе оптической системы.
+
+#### Часто задаваемые вопросы
+
+##### Может ли CO₂-лазер работать при нарушенной калибровке прицельного луча?
+
+Да. Аппарат может генерировать излучение при несовпадении лучей, однако это не означает, что проведение процедур безопасно.
+
+##### Подтверждает ли наличие красного луча правильную калибровку?
+
+Нет. Видимость прицельного луча не подтверждает его соответствие рабочему лучу.
+
+##### Может ли несовпадение лучей привести к ожогу за пределами выбранной области?
+
+Да. Неправильное положение рабочего луча может привести к непреднамеренному воздействию на соседние ткани.
+
+##### Нужно ли проверять луч после транспортировки аппарата?
+
+Проверка после транспортировки обоснована, особенно для аппаратов с шарнирным оптическим манипулятором. Необходимо учитывать рекомендации производителя.
+
+##### Можно ли самостоятельно откалибровать оптическую систему?
+
+Регулировку внутренних оптических компонентов должен выполнять квалифицированный сервис. Операторские проверки проводятся только согласно инструкции производителя.
+
+##### Означает ли неправильный фракционный рисунок поломку сканера?
+
+Не всегда. Причина может заключаться в оптической системе, центрировании луча или управлении.
+
+##### Восстанавливает ли калибровка прицельного луча мощность лазера?
+
+Не обязательно. Калибровка прицельного луча и измерение мощности являются разными операциями. Снижение мощности требует отдельной диагностики.
+
+##### Сколько стоила калибровка CO₂-лазера во Вроцлаве?
+
+В реализации от 24.12.2026 стоимость составила 1200 PLN, продолжительность — два часа, гарантия — три месяца.
+
+##### Как часто необходимо проводить калибровку?
+
+Согласно документации производителя и результатам технических проверок. Единого интервала для всех моделей не существует.
+
+##### Где можно отремонтировать CO₂-лазер в Польше?
+
+Laser Tech Service выполняет диагностику, ремонт и техническое обслуживание CO₂-лазеров во Вроцлаве и на территории Польши.
+
+#### Услуги и материалы по теме
+
+1. [Сервис CO₂-лазеров](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/)
+2. [Техническое обслуживание](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)
+3. [Услуги и цены](https://lasertechservice.pl/ru/uslugi/)
+4. [Безопасность и состояние оптики после ремонта CO₂-лазера](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/)
+5. [Измерение мощности лазера с помощью LaserPoint](https://lasertechservice.pl/ru/blog/izmerenie-moshchnosti-lazera-laserpoint/)
+6. [Зачем нужны регулярные технические осмотры](https://lasertechservice.pl/ru/blog/zachem-nuzhno-regulyarnoe-tehnicheskoe-obsluzhivanie-lazera/)
+
+#### Услуги сервиса
+
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Сервис и ремонт лазеров CO₂](https://lasertechservice.pl/ru/uslugi/servis-lazerov-co2/)
+- [Чистка и техническое обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)
+
+#### Связанные работы
+
+- [Калибровка прицельного луча CO₂-лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
+
+#### Связанные статьи
+
+- [Как неправильный ремонт CO₂-лазера может привести к травме оператора: реальный случай из практики сервиса](https://lasertechservice.pl/ru/blog/nepravilnyj-remont-co2-lazera-bezopasnost/)
+- [Сколько мощности на самом деле выдаёт ваш лазер? Laser Tech Service расширяет возможности диагностики](https://lasertechservice.pl/ru/blog/izmerenie-moshchnosti-lazera-laserpoint/)
+- [Почему необходимо регулярное техническое обслуживание лазера? Как избежать поломок и простоев салона](https://lasertechservice.pl/ru/blog/zachem-nuzhno-regulyarnoe-tehnicheskoe-obsluzhivanie-lazera/)
 
 ### Почему мы ценим салоны, которые заботятся о своих лазерах? PURE STUDIO во Вроцлаве
 
@@ -97620,6 +98671,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 
 - [Beauty Planet 3D Contour — wymiana przewodu zasilającego manipułę we Wrocławiu](https://lasertechservice.pl/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/): LokalizacjaWrocław
 - [Kalibracja plotera laserowego LONGER do cięcia i grawerowania](https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/): Wrocław
+- [Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/): Wrocław
 - [3000 NAIN — diagnostyka i naprawa bloku zasilania](https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/): Wrocław
 - [Naprawa Alma Accent – wymiana przewodu układu chłodzenia głowicy RF](https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/): Lokalizacja Görlitz, Niemcy
 - [Naprawa autoklawu NBio B Class we Wrocławiu – błąd nr 8 i usuwanie kamienia](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/): Wrocław
@@ -97680,6 +98732,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Polski: Chłodzenie lasera a skuteczność depilacji. Dlaczego sprawny układ chłodzenia jest tak ważny?](https://lasertechservice.pl/blog/chlodzenie-lasera-a-skutecznosc-depilacji/) — [Русский](https://lasertechservice.pl/ru/blog/ohlazhdenie-lazera-i-effektivnost-epilyatsii/) — [English](https://lasertechservice.pl/en/blog/laser-cooling-system-and-hair-removal-performance/)
 - [Polski: Profesjonalne czyszczenie głowicy lasera do depilacji. Dlaczego sama dezynfekcja nie wystarcza?](https://lasertechservice.pl/blog/czyszczenie-glowicy-lasera/) — [Русский](https://lasertechservice.pl/ru/blog/chistka-manipuly-lazera/) — [English](https://lasertechservice.pl/en/blog/laser-handpiece-cleaning/)
 - [Polski: Dlaczego regularne czyszczenie układu chłodzenia lasera jest tak ważne? Kurz, awarie wentylatorów i ryzyko przegrzania](https://lasertechservice.pl/blog/czyszczenie-ukladu-chlodzenia-lasera-wentylatory-przegrzanie/) — [Русский](https://lasertechservice.pl/ru/blog/ochistka-sistemy-ohlazhdeniya-lazera-ventilyatory-peregrev/) — [English](https://lasertechservice.pl/en/blog/laser-cooling-system-cleaning-overheating/)
+- [Polski: Dlaczego kalibracja wiązki celowniczej lasera CO₂ jest tak ważna?](https://lasertechservice.pl/blog/dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna/) — [Русский](https://lasertechservice.pl/ru/blog/pochemu-vazhna-kalibrovka-pritselnogo-lucha-co2-lazera/) — [English](https://lasertechservice.pl/en/blog/why-co2-laser-aiming-beam-calibration-is-important/)
 - [Polski: Dlaczego laser diodowy nie pozwala zwiększyć mocy? Diagnostyka i naprawa głowicy](https://lasertechservice.pl/blog/dlaczego-laser-diodowy-nie-pozwala-zwiekszyc-mocy/) — [Русский](https://lasertechservice.pl/ru/blog/pochemu-diodnyy-lazer-ne-pozvolyaet-uvelichit-moshchnost/) — [English](https://lasertechservice.pl/en/blog/diode-laser-power-setting-handpiece-repair/)
 - [Polski: Dlaczego laser pikosekundowy traci moc? Przyczyny, diagnostyka i serwis](https://lasertechservice.pl/blog/dlaczego-laser-pikosekundowy-traci-moc/) — [Русский](https://lasertechservice.pl/ru/blog/pochemu-pikosekundnyy-lazer-teryaet-moshchnost/) — [English](https://lasertechservice.pl/en/blog/why-picosecond-laser-loses-power/)
 - [Polski: Dlaczego mały przewód powoduje duże problemy?](https://lasertechservice.pl/blog/dlaczego-maly-przewod-powoduje-duze-problemy/) — [Русский](https://lasertechservice.pl/ru/blog/pochemu-malenkiy-kabel-sozdayot-bolshie-problemy/) — [English](https://lasertechservice.pl/en/blog/why-a-small-cable-causes-big-problems/)
@@ -97747,6 +98800,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Polski: Nasze realizacje](https://lasertechservice.pl/realizacje/) — [Русский](https://lasertechservice.pl/ru/realizacje/) — [English](https://lasertechservice.pl/en/case-studies/)
 - [Polski: Beauty Planet 3D Contour — wymiana przewodu zasilającego manipułę we Wrocławiu](https://lasertechservice.pl/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/)
 - [Polski: Kalibracja plotera laserowego LONGER do cięcia i grawerowania](https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/) — [Русский](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/) — [English](https://lasertechservice.pl/en/case-studies/longer-laser-engraver-calibration/)
+- [Polski: Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
 - [Polski: 3000 NAIN — diagnostyka i naprawa bloku zasilania](https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/) — [Русский](https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/) — [English](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)
 - [Polski: Naprawa Alma Accent – wymiana przewodu układu chłodzenia głowicy RF](https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/) — [Русский](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/) — [English](https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/)
 - [Polski: Naprawa autoklawu NBio B Class we Wrocławiu – błąd nr 8 i usuwanie kamienia](https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-avtoklava-klassa-b-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/)
