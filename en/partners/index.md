@@ -16,6 +16,26 @@ We know the equipment they use because we maintain and repair it. This gives us 
 
 > Laser Tech Service recommends businesses whose work and equipment we know first-hand.
 
+![LS Beauty — beauty salon in Śmigiel, Poland.](https://lasertechservice.pl/img/partnerzy/ls-beauty.webp)
+
+## LS Beauty
+
+Śmigiel
+
+## LS Beauty
+
+LS Beauty is a beauty salon in Śmigiel, Poland, offering a wide range of beauty and aesthetic treatments. Its services include manicures, pedicures, eyelash extensions, permanent makeup, laser hair removal and piercing.
+
+Beauty salon
+Manicure · Pedicure · Eyelash extensions · Permanent makeup · Laser hair removal · Piercing
+
++48 667 327 224
+@lutsyksplawska
+
+[Call](tel:+48667327224)[Instagram](https://www.instagram.com/lutsyksplawska/)
+
+Laser Tech Service partner
+
 ![In Shine — Depilacja laserowa logo](https://lasertechservice.pl/img/partnerzy/in-shine.webp)
 
 ## In Shine — Depilacja laserowa

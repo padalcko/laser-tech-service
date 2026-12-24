@@ -16,6 +16,26 @@
 
 > Laser Tech Service рекомендует тех, чью работу и оборудование знает изнутри.
 
+![LS Beauty — салон красоты в Шмигеле.](https://lasertechservice.pl/img/partnerzy/ls-beauty.webp)
+
+## LS Beauty
+
+Шмигель
+
+## LS Beauty
+
+LS Beauty — салон красоты в городе Шмигель, предлагающий широкий спектр косметических и эстетических процедур. В перечень услуг салона входят маникюр, педикюр, наращивание ресниц, перманентный макияж, лазерная эпиляция и пирсинг.
+
+Салон красоты
+Маникюр · Педикюр · Наращивание ресниц · Перманентный макияж · Лазерная эпиляция · Пирсинг
+
++48 667 327 224
+@lutsyksplawska
+
+[Позвонить](tel:+48667327224)[Instagram](https://www.instagram.com/lutsyksplawska/)
+
+Партнёр Laser Tech Service
+
 ![Логотип In Shine — Depilacja laserowa](https://lasertechservice.pl/img/partnerzy/in-shine.webp)
 
 ## In Shine — Depilacja laserowa

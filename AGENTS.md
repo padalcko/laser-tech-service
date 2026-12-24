@@ -280,6 +280,10 @@ These rules are mandatory and must be followed whenever new editorial content is
 
 For ordinary implementation tasks, report only what was implemented, new or modified public URLs if applicable, and actual blockers or unresolved errors. Report the mandatory final production build status and whether additional tests were run. Do not launch additional tests to prepare the final response. Keep the response concise. Do not provide extensive file inventories, audit tables, implementation reports or repeated summaries of mandatory requirements unless explicitly requested. Do not claim remote deployment or indexing unless confirmed.
 
+## Порядок партнерів
+
+Кожного нового партнера розміщуйте першим у PL/RU/EN, якщо користувач прямо не вказав інше місце. У `scripts/partners.json` задавайте йому `priority` вище за поточний максимум. Зберігайте взаємний порядок решти партнерів.
+
 ## Approved global components
 
 Header і Footer є затвердженими глобальними компонентами сайту. Заборонено самовільно змінювати їхню структуру, дизайн, геометрію, навігацію, кількість колонок, додавати або видаляти посилання, заголовки чи інші елементи. Будь-які зміни цих компонентів дозволені виключно за прямою вказівкою власника завдання. Створення нових сторінок, послуг, каталогів, статей та реалізацій не є підставою для зміни Header або Footer.

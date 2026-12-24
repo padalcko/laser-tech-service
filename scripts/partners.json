@@ -716,7 +716,54 @@
         "streetAddress": "Psie Budy 18/19",
         "postalCode": "53-600"
       }
+    },
+    {
+      "id": "ls-beauty",
+      "priority": 170,
+      "url": "https://www.instagram.com/lutsyksplawska/",
+      "category": "salons",
+      "city": "Śmigiel",
+      "city_localized": {
+        "ru": "Шмигель"
+      },
+      "phone": "+48667327224",
+      "schema_type": "BeautySalon",
+      "postal_address": {
+        "addressRegion": "Wielkopolskie"
+      },
+      "content": {
+        "pl": {
+          "title": "LS Beauty",
+          "image_html": "<img src=\"/img/partnerzy/ls-beauty.webp\" alt=\"LS Beauty — salon kosmetyczny w Śmiglu.\" width=\"1312\" height=\"1199\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "LS Beauty to salon kosmetyczny w Śmiglu, oferujący szeroki zakres zabiegów pielęgnacyjnych i estetycznych. W ofercie salonu znajdują się manicure, pedicure, przedłużanie rzęs, makijaż permanentny, depilacja laserowa oraz piercing.",
+            "Salon kosmetyczny<br />Manicure · Pedicure · Przedłużanie rzęs · Makijaż permanentny · Depilacja laserowa · Piercing",
+            "+48 667 327 224<br />@lutsyksplawska"
+          ],
+          "badge": "Partner Laser Tech Service"
+        },
+        "ru": {
+          "title": "LS Beauty",
+          "image_html": "<img src=\"/img/partnerzy/ls-beauty.webp\" alt=\"LS Beauty — салон красоты в Шмигеле.\" width=\"1312\" height=\"1199\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "LS Beauty — салон красоты в городе Шмигель, предлагающий широкий спектр косметических и эстетических процедур. В перечень услуг салона входят маникюр, педикюр, наращивание ресниц, перманентный макияж, лазерная эпиляция и пирсинг.",
+            "Салон красоты<br />Маникюр · Педикюр · Наращивание ресниц · Перманентный макияж · Лазерная эпиляция · Пирсинг",
+            "+48 667 327 224<br />@lutsyksplawska"
+          ],
+          "badge": "Партнёр Laser Tech Service"
+        },
+        "en": {
+          "title": "LS Beauty",
+          "image_html": "<img src=\"/img/partnerzy/ls-beauty.webp\" alt=\"LS Beauty — beauty salon in Śmigiel, Poland.\" width=\"1312\" height=\"1199\" loading=\"lazy\" decoding=\"async\" />",
+          "descriptions_html": [
+            "LS Beauty is a beauty salon in Śmigiel, Poland, offering a wide range of beauty and aesthetic treatments. Its services include manicures, pedicures, eyelash extensions, permanent makeup, laser hair removal and piercing.",
+            "Beauty salon<br />Manicure · Pedicure · Eyelash extensions · Permanent makeup · Laser hair removal · Piercing",
+            "+48 667 327 224<br />@lutsyksplawska"
+          ],
+          "badge": "Laser Tech Service partner"
+        }
+      }
     }
   ],
-  "date_modified": "2026-12-19"
+  "date_modified": "2026-12-24"
 }

@@ -16,6 +16,26 @@ Znamy urządzenia, na których pracują — dbamy o ich serwis i naprawy. Dzięk
 
 > Laser Tech Service poleca tych, których pracę i sprzęt zna od podszewki.
 
+![LS Beauty — salon kosmetyczny w Śmiglu.](https://lasertechservice.pl/img/partnerzy/ls-beauty.webp)
+
+## LS Beauty
+
+Śmigiel
+
+## LS Beauty
+
+LS Beauty to salon kosmetyczny w Śmiglu, oferujący szeroki zakres zabiegów pielęgnacyjnych i estetycznych. W ofercie salonu znajdują się manicure, pedicure, przedłużanie rzęs, makijaż permanentny, depilacja laserowa oraz piercing.
+
+Salon kosmetyczny
+Manicure · Pedicure · Przedłużanie rzęs · Makijaż permanentny · Depilacja laserowa · Piercing
+
++48 667 327 224
+@lutsyksplawska
+
+[Zadzwoń](tel:+48667327224)[Instagram](https://www.instagram.com/lutsyksplawska/)
+
+Partner Laser Tech Service
+
 ![Logo In Shine — Depilacja laserowa](https://lasertechservice.pl/img/partnerzy/in-shine.webp)
 
 ## In Shine — Depilacja laserowa
