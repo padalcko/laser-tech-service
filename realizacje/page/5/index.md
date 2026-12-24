@@ -16,6 +16,34 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Naprawa urządzenia Alma Accent w Görlitz](https://lasertechservice.pl/img/realizacje/alma-accent-gorlitz/alma-accent-serwis-gorlitz.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+Alma Accent · Görlitz, Niemcy
+
+### [Naprawa Alma Accent – wymiana przewodu układu chłodzenia RF](https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/)
+
+Serwis urządzenia Alma Accent w Görlitz. Uszkodzony w trzech miejscach przewód doprowadzający wodę do głowicy RF został wymieniony, a obieg chłodzenia przywrócony do prawidłowego działania.
+
+Data publikacji
+
+11.09.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+6 miesięcy
+
+Szacowany koszt prac
+
+1 600 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
+
 ![Kontrola połączenia obudowy nieszczelnej głowicy lasera](https://lasertechservice.pl/img/blog/serwis-glowicy-lasera/nieszczelnosc-manipuly-lasera.webp)
 
 SerwisPrzegląd zakończony
@@ -233,6 +261,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Naprawa Alma Accent – wymiana przewodu układu chłodzenia głowicy RF](https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/)
 - [Serwis głowicy lasera diodowego – czyszczenie i przywrócenie szczelności](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)
 - [Serwis Cavi Shape Advanced – naprawa RF, podczerwieni i ultradźwięków](https://lasertechservice.pl/realizacje/serwis-cavi-shape-advanced-wroclaw/)
 - [Serwis lasera diodowego — naprawa okablowania głowicy](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-wymiana-glowicy-wroclaw/)

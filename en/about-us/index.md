@@ -156,6 +156,34 @@ We explain the proposed work, available solutions and applicable warranty condit
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![Laser Tech Service technician servicing an Ultimate laser in Warsaw.](https://lasertechservice.pl/img/realizacje/ultimate-warsaw/ultimate-warsaw-service-technician.webp)
+
+On-site serviceRepair completed
+
+Professional Beauty Ultimate · Warsaw, Poland
+
+### [Professional Beauty Ultimate Repair – Warsaw](https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/)
+
+On-site diode laser service. Android and dedicated laser software recovery following an unsuccessful update.
+
+Completion date
+
+23.12.2026
+
+Service duration
+
+2 hours
+
+Warranty
+
+No warranty
+
+Service cost
+
+PLN 1,000*
+
+[View case study](https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/)* The cost applies to this repair only.
+
 ![Laser with Quattro 3D interface](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
 
 On-site serviceRepair completed
@@ -212,34 +240,6 @@ Service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
-![Apolo HS-810N — Front view](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
-
-Workshop serviceRepair completed
-
-Apolo HS-810N · Myślenice, Poland
-
-### [Apolo HS-810N Handpiece Repair – Myślenice](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)
-
-Restoration of electrical connections inside an Apolo HS-810N diode laser handpiece. On-site diagnostics in Myślenice and workshop repair in Wrocław.
-
-Publication date
-
-18.12.2026
-
-Service duration
-
-4 hours
-
-Warranty
-
-3 months
-
-Service cost
-
-1 500 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
-
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
 ![Laser Tech Service Recognition — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -288,6 +288,6 @@ Warranty terms depend on the work and parts involved. [Warranty Terms](https://l
 
 ## Related repairs
 
+- [Professional Beauty Ultimate Laser Repair in Warsaw – Android and Software Recovery](https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/)
 - [Soprano Titanium Quattro 3D Laser Repair in Śmigiel](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
 - [ESTETECH ARAGON PLUS Diode Laser Repair in Zielona Góra](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)
-- [Apolo HS-810N Diode Laser Handpiece Repair in Myślenice](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)

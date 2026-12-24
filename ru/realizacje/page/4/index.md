@@ -16,6 +16,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Lumenis LightSheer DESIRE с экраном входа в кабинете в Олеснице](https://lasertechservice.pl/img/realizacje/lightsheer-desire-olesnica/lumenis-lightsheer-desire-aparat-olesnica.webp)
+
+Выездной сервисРемонт завершён
+
+Lumenis LightSheer DESIRE · Олесница, Польша
+
+### [LightSheer DESIRE — утечка охлаждения в Олеснице](https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/)
+
+Выездной ремонт Lumenis LightSheer DESIRE в Олеснице: загрязнение фильтра и обратного клапана, уплотнения O-ring и восстановление охлаждения.
+
+Дата публикации
+
+14.10.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+3 месяца
+
+Расчётная стоимость работ
+
+1 600 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Специалист Laser Tech Service у открытого корпуса лазерного аппарата во Вроцлаве](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
 СервисРемонт завершён
@@ -324,34 +352,6 @@ ESTELASE POWER P-808L · Вроцлав, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/przeglad-estelase-power-p808l/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
-![Ремонт аппарата Alma Accent в Гёрлице](https://lasertechservice.pl/img/realizacje/alma-accent-gorlitz/alma-accent-serwis-gorlitz.webp)
-
-Выездной сервисРемонт завершён
-
-Alma Accent · Гёрлиц, Германия
-
-### [Alma Accent — замена шланга охлаждения RF](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/)
-
-Обслуживание Alma Accent в Гёрлице. Шланг подачи воды к RF-манипуле, повреждённый в трёх местах, заменён. Нормальная циркуляция охлаждающей жидкости восстановлена.
-
-Дата публикации
-
-11.09.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-6 месяцев
-
-Расчётная стоимость работ
-
-1 600 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
-
 ## Ремонтируем оборудование, не заменяя его без необходимости
 
 Каждый ремонт начинаем с технической диагностики. Она позволяет точно определить причину неисправности и объём необходимых работ.
@@ -373,6 +373,7 @@ Alma Accent · Гёрлиц, Германия
 
 ## Связанные работы
 
+- [Ремонт Lumenis LightSheer DESIRE в Олеснице — утечка жидкости и неисправность системы охлаждения](https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/)
 - [Замена вентиляторов охлаждения лазерного аппарата и техническое обслуживание во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/)
 - [Срочный ремонт аппарата для RSL-массажа в Варшаве — ремонт кабеля и замена разъёма](https://lasertechservice.pl/ru/realizacje/naprawa-rsl-masaz-warszawa/)
 - [Ремонт питания и техническое обслуживание лазера для эпиляции в Варшаве](https://lasertechservice.pl/ru/realizacje/przeglad-techniczny-lasera-do-depilacji/)
@@ -384,4 +385,3 @@ Alma Accent · Гёрлиц, Германия
 - [3000 NAIN — диагностика и ремонт блока питания](https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/)
 - [Ремонт Beauty Planet 3D Contour — вакуум и RF](https://lasertechservice.pl/ru/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/)
 - [Обслуживание лазера ESTELASE POWER P-808L — замена фильтра и воды](https://lasertechservice.pl/ru/realizacje/przeglad-estelase-power-p808l/)
-- [Ремонт Alma Accent — замена шланга системы охлаждения RF-манипулы](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/)

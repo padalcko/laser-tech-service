@@ -10,6 +10,12 @@ Other language version: [Polski](https://lasertechservice.pl/blog/), [Русск
 
 Practical knowledge about servicing, diagnostics, repairs and operation of laser and aesthetic equipment.
 
+Diagnostics and repair24.12.2026
+
+## [Aesthetic Laser Software Failures](https://lasertechservice.pl/en/blog/aesthetic-laser-software-failures/)
+
+Why an incompatible Android update can brick a laser and how software failures differ from hardware faults.
+
 Diagnostics and repair22.12.2026
 
 ## [Laser not firing – voltage regulator failure](https://lasertechservice.pl/en/blog/cosmetic-laser-voltage-regulator-failure/)
@@ -419,6 +425,7 @@ Warranty, work documentation, service history, prompt on-site visits and respons
 
 ## Related articles
 
+- [Aesthetic Laser Software Failures: Why an Unauthorised Update Can Brick Your Equipment](https://lasertechservice.pl/en/blog/aesthetic-laser-software-failures/)
 - [Cosmetic Laser Powers On but Does Not Work: Control Board Voltage Regulator Failure](https://lasertechservice.pl/en/blog/cosmetic-laser-voltage-regulator-failure/)
 - [Why Is Regular Laser Maintenance Important? Preventing Equipment Breakdowns and Salon Downtime](https://lasertechservice.pl/en/blog/why-regular-laser-maintenance-is-important/)
 - [Why Won't a Diode Laser Increase Its Power Setting? Handpiece Diagnostics and Repair](https://lasertechservice.pl/en/blog/diode-laser-power-setting-handpiece-repair/)

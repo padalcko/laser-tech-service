@@ -8,6 +8,93 @@
   },
   "pages": [
     {
+      "id": "realizacje:naprawa-lasera-professional-beauty-ultimate-warszawa",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/",
+          "status": "published"
+        }
+      },
+      "include_publication_metadata": true,
+      "related_services": [
+        "uslugi:wymiana-i-kalibracja-diod-laserowych",
+        "uslugi:diagnostyka-laserow-diodowych",
+        "uslugi:naprawa-zasilaczy-i-elektroniki",
+        "uslugi:naprawa-ekranow-dotykowych",
+        "uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "uslugi"
+      ],
+      "card_equipment": "Professional Beauty Ultimate",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "service_date": "2026-12-23",
+        "completion_date": "2026-12-23",
+        "duration_minutes": 120,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "duration_display": {
+          "pl": "2 godziny",
+          "ru": "2 часа",
+          "en": "2 hours"
+        },
+        "warranty_status": "none",
+        "warranty_months": null,
+        "warranty_parts_months": null,
+        "price_pln": 1000,
+        "price_display": {
+          "pl": "1000 PLN",
+          "ru": "1000 PLN",
+          "en": "PLN 1,000"
+        },
+        "price_basis": "actual",
+        "parts_included": null,
+        "travel_included": null,
+        "brand": "Professional Beauty",
+        "model": "Ultimate",
+        "equipment_type": "Diode hair removal laser"
+      }
+    },
+    {
+      "id": "blog:awarie-oprogramowania-laserow-kosmetycznych",
+      "type": "article",
+      "x_default": "/blog/awarie-oprogramowania-laserow-kosmetycznych/",
+      "routes": {
+        "pl": {
+          "url": "/blog/awarie-oprogramowania-laserow-kosmetycznych/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/programmnye-neispravnosti-lazernyh-apparatov/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/aesthetic-laser-software-failures/",
+          "status": "published"
+        }
+      },
+      "include_publication_metadata": true,
+      "related_services": [
+        "uslugi:wymiana-i-kalibracja-diod-laserowych",
+        "uslugi:diagnostyka-laserow-diodowych",
+        "uslugi:naprawa-zasilaczy-i-elektroniki",
+        "uslugi:naprawa-ekranow-dotykowych",
+        "uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "uslugi"
+      ]
+    },
+    {
       "id": "realizacje:naprawa-lasera-soprano-titanium-smigiel",
       "type": "case-study",
       "x_default": "/realizacje/naprawa-lasera-soprano-titanium-smigiel/",

@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Диагностика и ремонт24.12.2026
+
+## [Программные неисправности лазерных аппаратов](https://lasertechservice.pl/ru/blog/programmnye-neispravnosti-lazernyh-apparatov/)
+
+Почему самостоятельное обновление Android может вывести лазер из строя и чем программные неисправности отличаются от аппаратных?
+
 Диагностика и ремонт22.12.2026
 
 ## [Лазер не даёт импульсов — стабилизатор питания](https://lasertechservice.pl/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/)
@@ -419,6 +425,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Программные неисправности лазерных аппаратов: почему самостоятельное обновление может превратить лазер в кирпич](https://lasertechservice.pl/ru/blog/programmnye-neispravnosti-lazernyh-apparatov/)
 - [Косметологический лазер включается, но не работает: неисправность стабилизатора питания платы управления](https://lasertechservice.pl/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/)
 - [Почему необходимо регулярное техническое обслуживание лазера? Как избежать поломок и простоев салона](https://lasertechservice.pl/ru/blog/zachem-nuzhno-regulyarnoe-tehnicheskoe-obsluzhivanie-lazera/)
 - [Почему диодный лазер не позволяет увеличить мощность? Диагностика и ремонт манипулы](https://lasertechservice.pl/ru/blog/pochemu-diodnyy-lazer-ne-pozvolyaet-uvelichit-moshchnost/)

@@ -16,6 +16,34 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![Lumenis LightSheer DESIRE showing the login screen at a clinic in Oleśnica](https://lasertechservice.pl/img/realizacje/lightsheer-desire-olesnica/lumenis-lightsheer-desire-aparat-olesnica.webp)
+
+On-site serviceRepair completed
+
+Lumenis LightSheer DESIRE · Oleśnica, Poland
+
+### [LightSheer DESIRE — cooling leak in Oleśnica](https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/)
+
+On-site Lumenis LightSheer DESIRE servicing in Oleśnica: contaminated filter and non-return valve, leaking O-rings, cleaning and restoration of cooling.
+
+Publication date
+
+14.10.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+3 months
+
+Estimated service cost
+
+1 600 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
+
 ![Laser Tech Service technician beside the open laser device housing in Wrocław](https://lasertechservice.pl/img/realizacje/wentylatory-wroclaw/technik-serwisu-laserowego-wroclaw.webp)
 
 ServiceRepair completed
@@ -324,34 +352,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/estelase-power-p808l-maintenance/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
-![Alma Accent repair in Görlitz](https://lasertechservice.pl/img/realizacje/alma-accent-gorlitz/alma-accent-serwis-gorlitz.webp)
-
-On-site serviceRepair completed
-
-Alma Accent · Görlitz, Germany
-
-### [Alma Accent repair – RF cooling hose replacement](https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/)
-
-Alma Accent servicing in Görlitz. The water hose feeding the RF handpiece was damaged in three places. Replacement restored correct cooling circulation.
-
-Publication date
-
-11.09.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-6 months
-
-Estimated service cost
-
-1 600 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
-
 ## We repair equipment rather than replace it unnecessarily
 
 Every repair begins with technical diagnostics to identify the cause precisely and establish the necessary work.
@@ -373,6 +373,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [Lumenis LightSheer DESIRE repair in Oleśnica — coolant leak and cooling system failure](https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/)
 - [Laser cooling fan replacement and device maintenance — Wrocław](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)
 - [Urgent RSL massage device repair in Warsaw — cable repair and connector replacement](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)
 - [Hair removal laser power supply repair and maintenance in Warsaw](https://lasertechservice.pl/en/case-studies/hair-removal-laser-maintenance/)
@@ -384,4 +385,3 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [3000 NAIN — power supply diagnostics and repair](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)
 - [Beauty Planet 3D Contour repair — vacuum and RF](https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/)
 - [ESTELASE POWER P-808L maintenance — filter and water replacement](https://lasertechservice.pl/en/case-studies/estelase-power-p808l-maintenance/)
-- [Alma Accent repair — RF handpiece cooling hose replacement](https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/)

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Split the existing ordered case catalogs; recover all cards on subsequent builds."""
 import json, re, math, unicodedata, importlib.util
+from hashlib import sha256
 from html import escape
 from public_site import ROOT, BASE, public_files
 from pathlib import Path
@@ -42,6 +43,9 @@ def set_card_filters(card,category,city):
         else: attrs=attrs[:-1]+' '+name+'="'+encoded+'">'
     return attrs+card[opening.end():]
 def run():
+    map_path = 'img/case-map.svg'
+    map_version = sha256((ROOT / map_path).read_bytes()).hexdigest()[:16]
+    map_url = f'/{map_path}?v={map_version}'
     regpath=ROOT/'scripts/site-locales.json'; reg=json.loads(regpath.read_text()); reg['pages']=[g for g in reg['pages'] if not g['id'].startswith('case-catalog-page-')]
     spec=importlib.util.spec_from_file_location('publication_cards',ROOT/'scripts/build-publication-cards.py');publication_cards=importlib.util.module_from_spec(spec);spec.loader.exec_module(publication_cards)
     details_for=publication_cards.case_details(public_files(ROOT))
@@ -106,8 +110,7 @@ def run():
                     'ru':'Карта сервисных работ Laser Tech Service в Польше с центром во Вроцлаве',
                     'en':'Laser Tech Service work across Poland, with Wrocław as the service hub',
                 }[lang]
-                fragment = "#ru" if lang == "ru" else ""
-                image=f'<!-- case-catalog-extra:start --><img class="case-map" src="/img/case-map.svg{fragment}" width="540" height="510" alt="{alt}"><!-- case-catalog-extra:end -->'
+                image=f'<!-- case-catalog-extra:start --><img class="case-map" src="{map_url}" width="540" height="510" alt="{alt}"><!-- case-catalog-extra:end -->'
                 hero=re.sub(r'(<header class="realizacje-hero">.*?</div>)(\s*</div>\s*</header>)',
                             lambda m:m[1]+image+m[2],prefix,count=1,flags=re.S)
             text=hero+'\n'+'\n'.join(subset)+tail

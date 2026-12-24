@@ -1218,6 +1218,35 @@
       ]
     },
     {
+      "id": "article:blog:awarie-oprogramowania-laserow-kosmetycznych",
+      "title": "Awarie oprogramowania laserów kosmetycznych: dlaczego samodzielna aktualizacja może unieruchomić urządzenie?",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/awarie-oprogramowania-laserow-kosmetycznych/",
+      "description": "Dlaczego laser kosmetyczny może przestać działać po aktualizacji? Awarie Androida, biały ekran, problemy z dotykiem i profesjonalne odzyskiwanie oprogramowania.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "url": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "topics": [
+        "Diagnostyka i naprawa"
+      ],
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ekranow-dotykowych",
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki",
+        "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ]
+    },
+    {
       "id": "article:blog:beauty-planet-3d-contour-mozliwosci-serwis",
       "title": "Beauty Planet 3D Contour – co potrafi, jak działa i czy warto mieć go w gabinecie?",
       "language": "pl",
@@ -2840,6 +2869,35 @@
         "service:uslugi:naprawa-zasilaczy-i-elektroniki",
         "service:uslugi:regeneracja-glowic-i-manipulatorow",
         "service:uslugi:serwis-pogwarancyjny",
+        "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ]
+    },
+    {
+      "id": "article:en:blog:aesthetic-laser-software-failures",
+      "title": "Aesthetic Laser Software Failures: Why an Unauthorised Update Can Brick Your Equipment",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/aesthetic-laser-software-failures/",
+      "description": "Why can an aesthetic laser stop working after an update? Learn about Android failures, touchscreen faults, white screens and professional software recovery.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "url": "https://lasertechservice.pl/en/about-us/#oleksandr-padalko",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "topics": [
+        "Diagnostics and repair"
+      ],
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ekranow-dotykowych",
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki",
         "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
       ]
     },
@@ -5511,6 +5569,35 @@
       "related_services": [
         "service:uslugi:naprawa-urzadzen-lpg",
         "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
+      "id": "article:ru:blog:programmnye-neispravnosti-lazernyh-apparatov",
+      "title": "Программные неисправности лазерных аппаратов: почему самостоятельное обновление может превратить лазер в кирпич",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/programmnye-neispravnosti-lazernyh-apparatov/",
+      "description": "Почему лазер перестаёт работать после обновления? Программные неисправности, белый экран, проблемы тачскрина и восстановление Android.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+        "name": "Александр Падалко",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "url": "https://lasertechservice.pl/ru/o-nas/#oleksandr-padalko",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "topics": [
+        "Диагностика и ремонт"
+      ],
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ekranow-dotykowych",
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki",
+        "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
       ]
     },
     {
@@ -8658,6 +8745,105 @@
       }
     },
     {
+      "id": "case:en:case-studies:professional-beauty-ultimate-laser-repair-warsaw",
+      "title": "Professional Beauty Ultimate Laser Repair in Warsaw – Android and Software Recovery",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/",
+      "description": "On-site Professional Beauty Ultimate laser repair in Warsaw. White screen after an update, Android recovery and software restoration. 2 hours, PLN 1,000.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "url": "https://lasertechservice.pl/en/about-us/#oleksandr-padalko",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "city": "Warsaw",
+      "equipment_type": "Diode hair removal laser",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Professional Beauty Ultimate",
+        "brand": {
+          "@type": "Brand",
+          "name": "Professional Beauty"
+        }
+      },
+      "country": "PL",
+      "service_date": "2026-12-23",
+      "brand": "Professional Beauty",
+      "region": "Mazowieckie",
+      "service_type": "onsite",
+      "repair_status": "completed",
+      "completion_date": "2026-12-23",
+      "model": "Ultimate",
+      "cause": "The observations made after software recovery suggest that the original touchscreen problem was probably not directly related to Android or the laser control application.. Further diagnostics would be required to determine the exact cause of the remaining issues.",
+      "service_provider": "Laser Tech Service",
+      "repair_cost": {
+        "amount": 1000,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "fault": [
+        "Following the unsuccessful software update attempt, the equipment could no longer load its user interface correctly.",
+        "The white screen prevented access to the laser control functions."
+      ],
+      "performed_work": [
+        "Startup fault diagnostics.",
+        "Android operating system recovery.",
+        "Installation of an up-to-date version of the dedicated laser hair removal software.",
+        "User interface restoration.",
+        "Software functionality checks.",
+        "Touchscreen assessment following system recovery."
+      ],
+      "result": [
+        "Following Android recovery and installation of the updated application, some touchscreen-related issues were resolved.",
+        "However, certain touchscreen irregularities remained.",
+        "Within two hours, Laser Tech Service restored the Android operating system and the dedicated software of the Professional Beauty Ultimate laser.",
+        "The equipment was once again able to load its control interface."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "service_date": "2026-12-23",
+        "completion_date": "2026-12-23",
+        "duration_minutes": 120,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "duration_display": {
+          "pl": "2 godziny",
+          "ru": "2 часа",
+          "en": "2 hours"
+        },
+        "warranty_status": "none",
+        "warranty_months": null,
+        "warranty_parts_months": null,
+        "price_pln": 1000,
+        "price_display": {
+          "pl": "1000 PLN",
+          "ru": "1000 PLN",
+          "en": "PLN 1,000"
+        },
+        "price_basis": "actual",
+        "parts_included": null,
+        "travel_included": null,
+        "brand": "Professional Beauty",
+        "model": "Ultimate",
+        "equipment_type": "Diode hair removal laser"
+      },
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ekranow-dotykowych",
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki",
+        "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ]
+    },
+    {
       "id": "case:en:case-studies:rsl-massage-device-repair-warsaw",
       "title": "Urgent RSL massage device repair in Warsaw — cable repair and connector replacement",
       "language": "en",
@@ -9908,6 +10094,105 @@
         "service:uslugi:diagnostyka-laserow-diodowych",
         "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
         "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
+      "id": "case:realizacje:naprawa-lasera-professional-beauty-ultimate-warszawa",
+      "title": "Naprawa lasera Professional Beauty Ultimate w Warszawie – przywrócenie oprogramowania Android",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/",
+      "description": "Naprawa lasera Professional Beauty Ultimate w Warszawie. Biały ekran po aktualizacji, przywrócenie Androida i oprogramowania. 2 godziny, 1000 PLN.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "url": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "city": "Warszawa",
+      "equipment_type": "Laser diodowy do depilacji",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Professional Beauty Ultimate",
+        "brand": {
+          "@type": "Brand",
+          "name": "Professional Beauty"
+        }
+      },
+      "country": "PL",
+      "service_date": "2026-12-23",
+      "brand": "Professional Beauty",
+      "region": "Mazowieckie",
+      "service_type": "onsite",
+      "repair_status": "completed",
+      "completion_date": "2026-12-23",
+      "model": "Ultimate",
+      "cause": "Obserwacje po wykonaniu prac wskazują, że pierwotny problem z ekranem dotykowym prawdopodobnie nie wynikał bezpośrednio z systemu Android ani z aplikacji sterującej laserem.. Dokładne ustalenie przyczyny pozostałych nieprawidłowości wymaga odrębnej diagnostyki.",
+      "service_provider": "Laser Tech Service",
+      "repair_cost": {
+        "amount": 1000,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "fault": [
+        "Po nieudanej aktualizacji oprogramowania laser utracił możliwość prawidłowego uruchomienia interfejsu użytkownika.",
+        "Biały ekran uniemożliwiał dostęp do funkcji sterowania urządzeniem."
+      ],
+      "performed_work": [
+        "Diagnostyka problemu z uruchamianiem urządzenia.",
+        "Przywrócenie systemu operacyjnego Android.",
+        "Instalacja aktualnej wersji dedykowanego oprogramowania do depilacji laserowej.",
+        "Przywrócenie interfejsu użytkownika.",
+        "Sprawdzenie działania funkcji programowych.",
+        "Ocena działania ekranu dotykowego po przywróceniu systemu."
+      ],
+      "result": [
+        "Po przywróceniu systemu Android oraz instalacji aktualnego oprogramowania część problemów związanych z obsługą dotykową ustąpiła.",
+        "Nie wszystkie nieprawidłowości zostały jednak wyeliminowane.",
+        "W ciągu dwóch godzin przywrócono system operacyjny Android oraz działanie specjalistycznego oprogramowania lasera Professional Beauty Ultimate.",
+        "Urządzenie ponownie uruchamiało interfejs sterowania."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "service_date": "2026-12-23",
+        "completion_date": "2026-12-23",
+        "duration_minutes": 120,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "duration_display": {
+          "pl": "2 godziny",
+          "ru": "2 часа",
+          "en": "2 hours"
+        },
+        "warranty_status": "none",
+        "warranty_months": null,
+        "warranty_parts_months": null,
+        "price_pln": 1000,
+        "price_display": {
+          "pl": "1000 PLN",
+          "ru": "1000 PLN",
+          "en": "PLN 1,000"
+        },
+        "price_basis": "actual",
+        "parts_included": null,
+        "travel_included": null,
+        "brand": "Professional Beauty",
+        "model": "Ultimate",
+        "equipment_type": "Diode hair removal laser"
+      },
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ekranow-dotykowych",
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki",
+        "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
       ]
     },
     {
@@ -13222,6 +13507,105 @@
       ]
     },
     {
+      "id": "case:ru:realizacje:remont-lazera-professional-beauty-ultimate-warszawa",
+      "title": "Ремонт лазера Professional Beauty Ultimate в Варшаве — восстановление Android и программного обеспечения",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/",
+      "description": "Выездной ремонт Professional Beauty Ultimate в Варшаве. Белый экран после обновления, восстановление Android и программы лазера. 2 часа, 1000 PLN.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+        "name": "Александр Падалко",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "url": "https://lasertechservice.pl/ru/o-nas/#oleksandr-padalko",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "city": "Варшава",
+      "equipment_type": "Диодный лазер для эпиляции",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Professional Beauty Ultimate",
+        "brand": {
+          "@type": "Brand",
+          "name": "Professional Beauty"
+        }
+      },
+      "country": "PL",
+      "service_date": "2026-12-23",
+      "brand": "Professional Beauty",
+      "region": "Mazowieckie",
+      "service_type": "onsite",
+      "repair_status": "completed",
+      "completion_date": "2026-12-23",
+      "model": "Ultimate",
+      "cause": "По результатам выполненных работ можно предположить, что первоначальная проблема сенсорного экрана не была непосредственно связана с операционной системой Android или приложением для управления лазером.. Для установления точной причины оставшихся нарушений необходима отдельная диагностика.",
+      "service_provider": "Laser Tech Service",
+      "repair_cost": {
+        "amount": 1000,
+        "currency": "PLN",
+        "status": "actual_completed_repair"
+      },
+      "fault": [
+        "После неудачной попытки обновления программного обеспечения аппарат утратил возможность нормально загружать пользовательский интерфейс.",
+        "Белый экран не позволял получить доступ к функциям управления лазером."
+      ],
+      "performed_work": [
+        "Диагностика проблемы загрузки аппарата.",
+        "Восстановление операционной системы Android.",
+        "Установка актуальной версии специализированного программного обеспечения для лазерной эпиляции.",
+        "Восстановление пользовательского интерфейса.",
+        "Проверка работы программных функций.",
+        "Оценка работы сенсорного экрана после восстановления системы."
+      ],
+      "result": [
+        "После восстановления Android и установки актуального программного обеспечения часть проблем с сенсорным управлением была устранена.",
+        "Однако некоторые нарушения работы тачскрина сохранились.",
+        "За два часа специалисты Laser Tech Service восстановили операционную систему Android и специализированное программное обеспечение лазера Professional Beauty Ultimate.",
+        "Аппарат снова начал загружать интерфейс управления."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "service_date": "2026-12-23",
+        "completion_date": "2026-12-23",
+        "duration_minutes": 120,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "duration_display": {
+          "pl": "2 godziny",
+          "ru": "2 часа",
+          "en": "2 hours"
+        },
+        "warranty_status": "none",
+        "warranty_months": null,
+        "warranty_parts_months": null,
+        "price_pln": 1000,
+        "price_display": {
+          "pl": "1000 PLN",
+          "ru": "1000 PLN",
+          "en": "PLN 1,000"
+        },
+        "price_basis": "actual",
+        "parts_included": null,
+        "travel_included": null,
+        "brand": "Professional Beauty",
+        "model": "Ultimate",
+        "equipment_type": "Diode hair removal laser"
+      },
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ekranow-dotykowych",
+        "service:uslugi:naprawa-zasilaczy-i-elektroniki",
+        "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ]
+    },
+    {
       "id": "case:ru:realizacje:remont-lazera-soprano-titanium-smigiel",
       "title": "Ремонт лазера Soprano Titanium Quattro 3D — Шмигель",
       "language": "ru",
@@ -15042,6 +15426,7 @@
       "https://lasertechservice.pl/blog/": "https://lasertechservice.pl/blog/index.md",
       "https://lasertechservice.pl/blog/3000-nain-laser-historia-konstrukcja-serwis/": "https://lasertechservice.pl/blog/3000-nain-laser-historia-konstrukcja-serwis/index.md",
       "https://lasertechservice.pl/blog/5-oznak-wymiany-diody-w-laserze/": "https://lasertechservice.pl/blog/5-oznak-wymiany-diody-w-laserze/index.md",
+      "https://lasertechservice.pl/blog/awarie-oprogramowania-laserow-kosmetycznych/": "https://lasertechservice.pl/blog/awarie-oprogramowania-laserow-kosmetycznych/index.md",
       "https://lasertechservice.pl/blog/beauty-planet-3d-contour-mozliwosci-serwis/": "https://lasertechservice.pl/blog/beauty-planet-3d-contour-mozliwosci-serwis/index.md",
       "https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/": "https://lasertechservice.pl/blog/biofilm-brak-przeplywu-wody-laser-diodowy/index.md",
       "https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/": "https://lasertechservice.pl/blog/biofilm-w-ukladzie-chlodzenia/index.md",
@@ -15112,6 +15497,7 @@
       "https://lasertechservice.pl/en/blog/": "https://lasertechservice.pl/en/blog/index.md",
       "https://lasertechservice.pl/en/blog/3000-nain-laser-history-design-service/": "https://lasertechservice.pl/en/blog/3000-nain-laser-history-design-service/index.md",
       "https://lasertechservice.pl/en/blog/aesthetic-laser-maintenance/": "https://lasertechservice.pl/en/blog/aesthetic-laser-maintenance/index.md",
+      "https://lasertechservice.pl/en/blog/aesthetic-laser-software-failures/": "https://lasertechservice.pl/en/blog/aesthetic-laser-software-failures/index.md",
       "https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/": "https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/index.md",
       "https://lasertechservice.pl/en/blog/beauty-planet-3d-contour-features-service/": "https://lasertechservice.pl/en/blog/beauty-planet-3d-contour-features-service/index.md",
       "https://lasertechservice.pl/en/blog/biofilm-in-cooling-systems/": "https://lasertechservice.pl/en/blog/biofilm-in-cooling-systems/index.md",
@@ -15233,6 +15619,7 @@
       "https://lasertechservice.pl/en/case-studies/peltier-replacement-nd-yag-laser-repair/": "https://lasertechservice.pl/en/case-studies/peltier-replacement-nd-yag-laser-repair/index.md",
       "https://lasertechservice.pl/en/case-studies/pharaon-1470-maintenance-wroclaw/": "https://lasertechservice.pl/en/case-studies/pharaon-1470-maintenance-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/primelase-hr-excellence-fan-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/primelase-hr-excellence-fan-repair-wroclaw/index.md",
+      "https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/": "https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/index.md",
       "https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/": "https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/index.md",
       "https://lasertechservice.pl/en/case-studies/sapphire-coolant-replacement-maintenance/": "https://lasertechservice.pl/en/case-studies/sapphire-coolant-replacement-maintenance/index.md",
       "https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/": "https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/index.md",
@@ -15282,6 +15669,7 @@
       "https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/": "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/": "https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/index.md",
+      "https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/": "https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/": "https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/index.md",
@@ -15376,6 +15764,7 @@
       "https://lasertechservice.pl/ru/blog/podbor-diodnogo-modulya-dlya-manipuly-lazera/": "https://lasertechservice.pl/ru/blog/podbor-diodnogo-modulya-dlya-manipuly-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/podklyuchenie-manipul-peregrev-kalibrovka-nd-yag/": "https://lasertechservice.pl/ru/blog/podklyuchenie-manipul-peregrev-kalibrovka-nd-yag/index.md",
       "https://lasertechservice.pl/ru/blog/povrezhdennyj-kabel-manipuly/": "https://lasertechservice.pl/ru/blog/povrezhdennyj-kabel-manipuly/index.md",
+      "https://lasertechservice.pl/ru/blog/programmnye-neispravnosti-lazernyh-apparatov/": "https://lasertechservice.pl/ru/blog/programmnye-neispravnosti-lazernyh-apparatov/index.md",
       "https://lasertechservice.pl/ru/blog/proverka-bu-lazera-pered-pokupkoy/": "https://lasertechservice.pl/ru/blog/proverka-bu-lazera-pered-pokupkoy/index.md",
       "https://lasertechservice.pl/ru/blog/remont-manipuly-geneo-plus-pollogen/": "https://lasertechservice.pl/ru/blog/remont-manipuly-geneo-plus-pollogen/index.md",
       "https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/": "https://lasertechservice.pl/ru/blog/remont-starogo-kosmetologicheskogo-apparata-ili-pokupka-novogo/index.md",
@@ -15432,6 +15821,7 @@
       "https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-adonyss-fg2000b-bielsko-biala/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/index.md",
+      "https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/index.md",
@@ -16077,5 +16467,5 @@
       }
     }
   },
-  "generated_at": "2026-12-23T08:58:15Z"
+  "generated_at": "2026-12-24T10:25:28Z"
 }

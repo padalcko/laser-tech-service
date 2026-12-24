@@ -12,11 +12,39 @@
 
 Показываем реальные сервисные работы: задачу, выполненные операции, фото и видео.
 
-![Карта сервисных работ Laser Tech Service в Польше с центром во Вроцлаве](https://lasertechservice.pl/img/case-map.svg#ru)
+![Карта сервисных работ Laser Tech Service в Польше с центром во Вроцлаве](https://lasertechservice.pl/img/case-map.svg?v=93c4e37bec1d0b0b)
 
 ## Последние работы
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
+
+![Специалист Laser Tech Service во время ремонта лазера Ultimate в Варшаве.](https://lasertechservice.pl/img/realizacje/ultimate-warsaw/ultimate-warsaw-service-technician.webp)
+
+Выездной сервисРемонт завершён
+
+Professional Beauty Ultimate · Варшава, Польша
+
+### [Ремонт Professional Beauty Ultimate — Варшава](https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/)
+
+Выездной ремонт диодного лазера. Восстановление Android и специализированного программного обеспечения после неудачного обновления.
+
+Дата завершения
+
+23.12.2026
+
+Время выполнения
+
+2 часа
+
+Гарантия
+
+Без гарантии
+
+Стоимость работ
+
+1000 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/)* Стоимость указана для этого ремонта.
 
 ![Лазер с интерфейсом Quattro 3D](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
 
@@ -328,34 +356,6 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
-![Диодный лазер LUMENIX PRO Very Beauty в мастерской Laser Tech Service во Вроцлаве](https://lasertechservice.pl/img/realizacje/lumenix-pro/lumenix-pro-front.webp)
-
-Ремонт в сервисеРемонт завершён
-
-Very Beauty LUMENIX PRO P-808 · Вроцлав, Польша
-
-### [Ремонт LUMENIX PRO во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/)
-
-Ремонт диодного лазера LUMENIX PRO Very Beauty во Вроцлаве. Замена датчика потока воды и фильтров системы охлаждения.
-
-Дата завершения
-
-08.12.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-6 месяцев
-
-Расчётная стоимость работ
-
-1 300 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
-
 ## Частые вопросы
 
 ### Сколько стоит ремонт косметологического лазера?
@@ -401,6 +401,7 @@ Very Beauty LUMENIX PRO P-808 · Вроцлав, Польша
 
 ## Связанные работы
 
+- [Ремонт лазера Professional Beauty Ultimate в Варшаве — восстановление Android и программного обеспечения](https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/)
 - [Ремонт лазера Soprano Titanium Quattro 3D — Шмигель](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)
 - [Ремонт диодного лазера ESTETECH ARAGON PLUS в Зелёна-Гуре](https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/)
 - [Ремонт манипулы диодного лазера Apolo HS-810N — Мысленице](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)
@@ -412,4 +413,3 @@ Very Beauty LUMENIX PRO P-808 · Вроцлав, Польша
 - [Технический осмотр косметологического аппарата — почему мы отказались от ремонта?](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
 - [Замена сгоревшего диодного модуля в манипуле лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
 - [Ремонт двух диодных лазеров ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
-- [Ремонт диодного лазера LUMENIX PRO Very Beauty во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/)

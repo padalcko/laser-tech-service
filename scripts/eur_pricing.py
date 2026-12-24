@@ -36,9 +36,48 @@ def amount(ref, c=None):
 def render(refs, c=None):
     return 'EUR ' + '–'.join(format(amount(ref, c), ',') for ref in refs)
 
+def completed_repair_pages(commercial, legacy):
+    """Recognize documented PLN repair costs and articles citing those repairs."""
+    registry = json.loads((ROOT / 'scripts/site-locales.json').read_text())
+    cases = {}
+    articles = []
+    for group in registry['pages']:
+        route = group['routes'].get('en', {})
+        if route.get('status') != 'published':
+            continue
+        url = route['url']
+        path = url.lstrip('/') + 'index.html'
+        if path in commercial or path in legacy:
+            continue
+        facts = group.get('case_facts', {})
+        if group['type'] == 'article':
+            articles.append(path)
+        elif (group['type'] == 'case-study' and facts.get('status') == 'repair'
+              and facts.get('price_basis') in ('actual', 'actual_invoice')
+              and facts.get('completion_date') and facts.get('price_pln') is not None):
+            source = (ROOT / path).read_text()
+            amount = facts['price_pln']
+            if f'data-case-cost="repair_cost" value="{amount}"' in source:
+                cases[url] = amount
+                yield path, amount, source
+    for path in articles:
+        source = (ROOT / path).read_text()
+        if 'PLN' not in source:
+            continue
+        for url, amount in cases.items():
+            if f'href="{url}"' in source and registry['base_url'] + url + '#article' in source:
+                yield path, amount, source
+                break
+
+
 def bindings():
     data = json.loads((ROOT / 'scripts/en-price-bindings.json').read_text())
     pages = data['pages']
+    for path, amount, source in completed_repair_pages(pages, data['historical_pages']):
+        # Every currency mention must match the completed service, including metadata.
+        remainder = re.sub(rf'\bPLN {amount:,}(?![\d,]|\.\d)', '', source)
+        assert remainder != source and not re.search(r'\b(?:PLN|EUR|zł)\b|€', remainder), path
+        data['historical_pages'].append(path)
     catalogue = pages['en/services/index.html']
     tariff = data['tariff_template']['en/pricing/index.html']
     # Preserve the original bindings for category rates. Reuse the price-list

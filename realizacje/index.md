@@ -12,11 +12,39 @@ Zobacz przykłady napraw, przeglądów i regeneracji urządzeń laserowych oraz 
 
 Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace oraz dokumentację zdjęciową i wideo.
 
-![Mapa prac serwisowych Laser Tech Service w Polsce z centrum we Wrocławiu](https://lasertechservice.pl/img/case-map.svg)
+![Mapa prac serwisowych Laser Tech Service w Polsce z centrum we Wrocławiu](https://lasertechservice.pl/img/case-map.svg?v=93c4e37bec1d0b0b)
 
 ## Ostatnie realizacje
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
+
+![Specjalista Laser Tech Service podczas serwisu lasera Ultimate w Warszawie.](https://lasertechservice.pl/img/realizacje/ultimate-warsaw/ultimate-warsaw-service-technician.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+Professional Beauty Ultimate · Warszawa, Polska
+
+### [Naprawa Professional Beauty Ultimate – Warszawa](https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/)
+
+Wyjazdowy serwis lasera diodowego. Przywrócenie Androida i dedykowanego oprogramowania po nieudanej aktualizacji.
+
+Data zakończenia
+
+23.12.2026
+
+Czas realizacji
+
+2 godziny
+
+Gwarancja
+
+Brak gwarancji
+
+Koszt prac
+
+1000 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/)* Koszt dotyczy tej konkretnej naprawy.
 
 ![Laser z interfejsem Quattro 3D](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
 
@@ -328,34 +356,6 @@ Szacowany koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
-![Laser diodowy LUMENIX PRO Very Beauty w warsztacie Laser Tech Service we Wrocławiu](https://lasertechservice.pl/img/realizacje/lumenix-pro/lumenix-pro-front.webp)
-
-Serwis stacjonarnyNaprawa zakończona
-
-Very Beauty LUMENIX PRO P-808 · Wrocław, Polska
-
-### [Naprawa LUMENIX PRO we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/)
-
-Naprawa lasera diodowego LUMENIX PRO Very Beauty we Wrocławiu. Wymiana czujnika przepływu wody i filtrów układu chłodzenia.
-
-Data zakończenia
-
-08.12.2026
-
-Szacowany czas
-
-1 dzień
-
-Gwarancja
-
-6 miesięcy
-
-Szacowany koszt prac
-
-1 300 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
-
 ## Najczęściej zadawane pytania
 
 ### Ile kosztuje naprawa lasera kosmetycznego?
@@ -401,6 +401,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Naprawa lasera Professional Beauty Ultimate w Warszawie – przywrócenie oprogramowania Android](https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/)
 - [Naprawa lasera Soprano Titanium Quattro 3D – Śmigiel](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)
 - [Naprawa lasera diodowego ESTETECH ARAGON PLUS w Zielonej Górze](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/)
 - [Naprawa głowicy lasera diodowego Apolo HS-810N – Myślenice](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)
@@ -412,4 +413,3 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 - [Przegląd techniczny urządzenia kosmetycznego – dlaczego odmówiliśmy naprawy?](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)
 - [Wymiana spalonego modułu diodowego w głowicy lasera – Wrocław](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)
 - [Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)
-- [Naprawa lasera diodowego LUMENIX PRO Very Beauty we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/)

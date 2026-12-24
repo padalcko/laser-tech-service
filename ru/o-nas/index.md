@@ -156,6 +156,34 @@ Frontend Developer & SEO Engineer
 
 Каждый ремонт — отдельная техническая задача. Посмотрите реальные примеры неисправностей и выполненных работ.
 
+![Специалист Laser Tech Service во время ремонта лазера Ultimate в Варшаве.](https://lasertechservice.pl/img/realizacje/ultimate-warsaw/ultimate-warsaw-service-technician.webp)
+
+Выездной сервисРемонт завершён
+
+Professional Beauty Ultimate · Варшава, Польша
+
+### [Ремонт Professional Beauty Ultimate — Варшава](https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/)
+
+Выездной ремонт диодного лазера. Восстановление Android и специализированного программного обеспечения после неудачного обновления.
+
+Дата завершения
+
+23.12.2026
+
+Время выполнения
+
+2 часа
+
+Гарантия
+
+Без гарантии
+
+Стоимость работ
+
+1000 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/)* Стоимость указана для этого ремонта.
+
 ![Лазер с интерфейсом Quattro 3D](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
 
 Выездной сервисРемонт завершён
@@ -212,34 +240,6 @@ ESTETECH ARAGON PLUS · Zielona Góra, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
-![Apolo HS-810N — Вид спереди](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
-
-Ремонт в сервисеРемонт завершён
-
-Apolo HS-810N · Мысленице (Myślenice), Польша
-
-### [Ремонт манипулы Apolo HS-810N — Мысленице](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)
-
-Восстановление электрических соединений манипулы диодного лазера Apolo HS-810N. Диагностика в Мысленице, ремонт во Вроцлаве.
-
-Дата публикации
-
-18.12.2026
-
-Время выполнения
-
-4 часа
-
-Гарантия
-
-3 месяца
-
-Стоимость работ
-
-1 500 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
-
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
 ![Награда Laser Tech Service — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
@@ -288,6 +288,6 @@ Polska
 
 ## Связанные работы
 
+- [Ремонт лазера Professional Beauty Ultimate в Варшаве — восстановление Android и программного обеспечения](https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/)
 - [Ремонт лазера Soprano Titanium Quattro 3D — Шмигель](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)
 - [Ремонт диодного лазера ESTETECH ARAGON PLUS в Зелёна-Гуре](https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/)
-- [Ремонт манипулы диодного лазера Apolo HS-810N — Мысленице](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)

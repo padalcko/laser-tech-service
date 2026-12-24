@@ -123,6 +123,8 @@ def case_card(card, heading, service, details, lang, href):
     status = statuses[('repair','maintenance','declined','in_progress').index(f['status'])]
     months = max((m for m in (f.get('warranty_months'), f.get('warranty_parts_months')) if m is not None), default=None)
     warranty = labels[7]
+    if f.get('warranty_status') == 'none':
+        warranty = {'pl':'Brak gwarancji', 'ru':'Без гарантии', 'en':'No warranty'}[lang]
     if months is not None:
         few = months % 10 in (2, 3, 4) and months % 100 not in (12, 13, 14)
         unit = {
@@ -144,8 +146,13 @@ def case_card(card, heading, service, details, lang, href):
     included = f.get('parts_included') or f.get('travel_included')
     if f.get('price_pln') is not None:
         price = f"{f['price_pln']:,}".replace(',', ' ') + ' PLN*'
-        if isinstance(f.get('price_display'), dict) and f['price_display'].get('pl', '').startswith('od '):
-            price = {'pl':'od ', 'ru':'от ', 'en':'from '}[lang] + price
+        display = f.get('price_display')
+        if isinstance(display, dict):
+            if display.get('pl', '').startswith('od '):
+                price = {'pl':'od ', 'ru':'от ', 'en':'from '}[lang] + price
+            elif (display.get('pl') == display.get('ru') == f"{f['price_pln']} PLN"
+                  and display.get('en') == f"PLN {f['price_pln']:,}"):
+                price = display[lang] + '*'
     else:
         price = {'pl':'Wycena indywidualna','ru':'Индивидуальный расчёт','en':'Individual estimate'}[lang]
     completion_labels = {'pl':'Data zakończenia','ru':'Дата завершения','en':'Completion date'}
@@ -172,7 +179,7 @@ def case_card(card, heading, service, details, lang, href):
     card.classes('service-case' if service else 'realizacja-card','lts-card','lts-card--case','lts-case-card')
     waiting = f.get('parts_waiting_display')
     waiting_note = f'<small class="lts-case-note">{escape(waiting[lang])}</small>' if isinstance(waiting, dict) and waiting.get(lang) else ''
-    if included:
+    if included or ('travel_included' in f and f['travel_included'] is None):
         note = {'pl': 'Koszt dotyczy tej konkretnej naprawy.', 'ru': 'Стоимость указана для этого ремонта.', 'en': 'The cost applies to this repair only.'}[lang]
         price_note = f'<small class="lts-case-note">* {note}</small>'
     else:

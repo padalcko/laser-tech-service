@@ -12,11 +12,39 @@ Examples of laser and aesthetic equipment repairs, inspections and refurbishment
 
 Actual service work: the job scope, completed repairs and photographic and video documentation.
 
-![Laser Tech Service work across Poland, with Wrocław as the service hub](https://lasertechservice.pl/img/case-map.svg)
+![Laser Tech Service work across Poland, with Wrocław as the service hub](https://lasertechservice.pl/img/case-map.svg?v=93c4e37bec1d0b0b)
 
 ## Recent case studies
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
+
+![Laser Tech Service technician servicing an Ultimate laser in Warsaw.](https://lasertechservice.pl/img/realizacje/ultimate-warsaw/ultimate-warsaw-service-technician.webp)
+
+On-site serviceRepair completed
+
+Professional Beauty Ultimate · Warsaw, Poland
+
+### [Professional Beauty Ultimate Repair – Warsaw](https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/)
+
+On-site diode laser service. Android and dedicated laser software recovery following an unsuccessful update.
+
+Completion date
+
+23.12.2026
+
+Service duration
+
+2 hours
+
+Warranty
+
+No warranty
+
+Service cost
+
+PLN 1,000*
+
+[View case study](https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/)* The cost applies to this repair only.
 
 ![Laser with Quattro 3D interface](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
 
@@ -328,34 +356,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
-![LUMENIX PRO Very Beauty diode laser at the Laser Tech Service workshop in Wrocław](https://lasertechservice.pl/img/realizacje/lumenix-pro/lumenix-pro-front.webp)
-
-Workshop serviceRepair completed
-
-Very Beauty LUMENIX PRO P-808 · Wrocław, Poland
-
-### [LUMENIX PRO Repair in Wrocław](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)
-
-LUMENIX PRO Very Beauty diode laser repair in Wrocław, Poland. Water flow sensor and cooling system filter replacement.
-
-Completion date
-
-08.12.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-6 months
-
-Estimated service cost
-
-1 300 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
-
 ## Frequently asked questions
 
 ### How much does cosmetic laser repair cost?
@@ -401,6 +401,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [Professional Beauty Ultimate Laser Repair in Warsaw – Android and Software Recovery](https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/)
 - [Soprano Titanium Quattro 3D Laser Repair in Śmigiel](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
 - [ESTETECH ARAGON PLUS Diode Laser Repair in Zielona Góra](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)
 - [Apolo HS-810N Diode Laser Handpiece Repair in Myślenice](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)
@@ -412,4 +413,3 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [Technical inspection of aesthetic equipment: why we declined the repair](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
 - [Replacement of a burned diode laser module in a handpiece in Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
 - [ESTETECH and ARAGON PLUS diode laser repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
-- [LUMENIX PRO Very Beauty Diode Laser Repair in Wrocław](https://lasertechservice.pl/en/case-studies/lumenix-pro-very-beauty-repair-wroclaw/)
