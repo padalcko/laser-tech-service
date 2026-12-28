@@ -108,7 +108,7 @@ Laser handpiece · Wrocław, Poland
 
 ### [Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)
 
-No cooling at the handpiece contact surface. A detached wire on the Peltier module responsible for contact cooling. After repair, the handpiece functioned correctly. Contact cooling was restored.
+No cooling at the handpiece contact surface. A burnt-out Peltier module responsible for contact cooling. After repair, the handpiece functioned correctly. Contact cooling was restored.
 
 Completion date
 

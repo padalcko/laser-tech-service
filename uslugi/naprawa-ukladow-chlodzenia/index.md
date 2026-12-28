@@ -109,7 +109,7 @@ Głowica laserowa · Wrocław, Polska
 
 **Objaw:** Brak chłodzenia powierzchni kontaktowej głowicy.
 
-**Przyczyna:** Oderwany przewód od modułu Peltiera odpowiedzialnego za chłodzenie kontaktowe.
+**Przyczyna:** Przepalony moduł Peltiera odpowiedzialny za chłodzenie kontaktowe.
 
 **Rezultat:** Po naprawie głowica pracowała prawidłowo. Przywrócono funkcję chłodzenia kontaktowego.
 

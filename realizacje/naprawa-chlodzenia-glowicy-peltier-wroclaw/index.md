@@ -6,7 +6,7 @@ Język: Polski
 
 Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/), [English](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)
 
-> Głowica laserowa nie chłodziła powierzchni kontaktowej. W serwisie we Wrocławiu przywrócono połączenie modułu Peltiera bez wymiany. 2 godziny, 3 miesiące gwarancji.
+> Głowica laserowa nie chłodziła powierzchni kontaktowej. W serwisie we Wrocławiu wymieniono przepalony moduł Peltiera. 2 godziny, 3 miesiące gwarancji.
 
 Data publikacji: 2026-12-28
 
@@ -24,7 +24,7 @@ Brak chłodzenia powierzchni kontaktowej głowicy.
 
 - Urządzenie: Głowica laserowa
 
-- Rodzaj prac: Naprawa połączenia modułu Peltiera
+- Rodzaj prac: Wymiana modułu Peltiera
 
 - Miejsce: Centrum serwisowe Laser Tech Service, Wrocław
 
@@ -38,21 +38,21 @@ Brak chłodzenia powierzchni kontaktowej głowicy.
 
 - Status: Naprawa zakończona
 
-![Moduł Peltiera z odłączonym przewodem na stanowisku serwisowym](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/peltier-odlaczony-przewod.webp)
+![Moduł Peltiera na stanowisku serwisowym](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/peltier-odlaczony-przewod.webp)
 
 ## Dlaczego głowica przestała chłodzić?
 
-Oderwany przewód od modułu Peltiera odpowiedzialnego za chłodzenie kontaktowe.
+Przepalony moduł Peltiera odpowiedzialny za chłodzenie kontaktowe.
 
-Chłodzenie kontaktowe ogranicza nagrzewanie powierzchni stykającej się ze skórą. Sam brak chłodzenia nie przesądza o uszkodzeniu całego modułu: w tym przypadku przyczyną było przerwanie jego połączenia elektrycznego.
+Chłodzenie kontaktowe ogranicza nagrzewanie powierzchni stykającej się ze skórą. Sam brak chłodzenia nie przesądza o przyczynie awarii. W tym przypadku diagnostyka wykazała przepalenie modułu Peltiera.
 
 ![Widok powierzchni kontaktowej głowicy laserowej](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/powierzchnia-kontaktowa-glowicy.webp)
 
-## Regeneracja zamiast wymiany elementu
+## Wymiana uszkodzonego modułu Peltiera
 
-Przywrócono połączenie elektryczne istniejącego modułu Peltiera i sprawność chłodzenia bez wymiany modułu.
+Wymieniono przepalony moduł Peltiera na nowy, przywracając działanie chłodzenia kontaktowego.
 
-Naprawa polegała na przywróceniu sprawności istniejącego elementu. Nie było konieczności wymiany modułu Peltiera ani kupowania nowej głowicy.
+Wymiana uszkodzonego elementu pozwoliła zachować dotychczasową głowicę bez konieczności zakupu nowej.
 
 ## Rezultat naprawy
 

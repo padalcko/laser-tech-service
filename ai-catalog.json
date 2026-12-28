@@ -8235,7 +8235,7 @@
       "title": "Laser handpiece cooling repair in Wrocław",
       "language": "en",
       "canonical_url": "https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/",
-      "description": "A laser handpiece lost contact cooling. Laser Tech Service in Wrocław restored the Peltier module connection without replacement. 2 hours, 3-month warranty.",
+      "description": "A laser handpiece lost contact cooling. Laser Tech Service in Wrocław replaced the burnt-out Peltier module. 2 hours, 3-month warranty.",
       "author": {
         "@id": "https://lasertechservice.pl/#organization"
       },
@@ -8253,12 +8253,12 @@
       "repair_status": "completed",
       "completion_date": "2026-12-24",
       "customer_feedback": "The customer was satisfied with the result.",
-      "cause": "A detached wire on the Peltier module responsible for contact cooling.",
+      "cause": "A burnt-out Peltier module responsible for contact cooling.",
       "fault": [
         "No cooling at the handpiece contact surface."
       ],
       "performed_work": [
-        "The electrical connection to the existing Peltier module was restored, bringing back contact cooling without replacing the module."
+        "The burnt-out Peltier module was replaced with a new one, restoring contact cooling."
       ],
       "result": [
         "After repair, the handpiece functioned correctly. Contact cooling was restored."
@@ -9672,7 +9672,7 @@
       "title": "Naprawa chłodzenia głowicy laserowej we Wrocławiu",
       "language": "pl",
       "canonical_url": "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/",
-      "description": "Głowica laserowa nie chłodziła powierzchni kontaktowej. W serwisie we Wrocławiu przywrócono połączenie modułu Peltiera bez wymiany. 2 godziny, 3 miesiące gwarancji.",
+      "description": "Głowica laserowa nie chłodziła powierzchni kontaktowej. W serwisie we Wrocławiu wymieniono przepalony moduł Peltiera. 2 godziny, 3 miesiące gwarancji.",
       "author": {
         "@id": "https://lasertechservice.pl/#organization"
       },
@@ -9690,12 +9690,12 @@
       "repair_status": "completed",
       "completion_date": "2026-12-24",
       "customer_feedback": "Klient był zadowolony z rezultatu.",
-      "cause": "Oderwany przewód od modułu Peltiera odpowiedzialnego za chłodzenie kontaktowe.",
+      "cause": "Przepalony moduł Peltiera odpowiedzialny za chłodzenie kontaktowe.",
       "fault": [
         "Brak chłodzenia powierzchni kontaktowej głowicy."
       ],
       "performed_work": [
-        "Przywrócono połączenie elektryczne istniejącego modułu Peltiera i sprawność chłodzenia bez wymiany modułu."
+        "Wymieniono przepalony moduł Peltiera na nowy, przywracając działanie chłodzenia kontaktowego."
       ],
       "result": [
         "Po naprawie głowica pracowała prawidłowo. Przywrócono funkcję chłodzenia kontaktowego."
@@ -14510,7 +14510,7 @@
       "title": "Ремонт охлаждения манипулы лазера во Вроцлаве",
       "language": "ru",
       "canonical_url": "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/",
-      "description": "Манипула лазера не охлаждала контактную поверхность. В сервисе во Вроцлаве восстановили соединение элемента Пельтье без замены. 2 часа, гарантия 3 месяца.",
+      "description": "Манипула лазера не охлаждала контактную поверхность. В сервисе во Вроцлаве заменили перегоревший элемент Пельтье. 2 часа, гарантия 3 месяца.",
       "author": {
         "@id": "https://lasertechservice.pl/#organization"
       },
@@ -14528,12 +14528,12 @@
       "repair_status": "completed",
       "completion_date": "2026-12-24",
       "customer_feedback": "Клиент остался доволен результатом.",
-      "cause": "Оторванный провод элемента Пельтье, отвечающего за контактное охлаждение.",
+      "cause": "Перегоревший элемент Пельтье, отвечающий за контактное охлаждение.",
       "fault": [
         "Отсутствие охлаждения контактной поверхности манипулы."
       ],
       "performed_work": [
-        "Восстановлено электрическое соединение имеющегося элемента Пельтье и работа охлаждения без замены элемента."
+        "Перегоревший элемент Пельтье заменили новым, восстановив контактное охлаждение."
       ],
       "result": [
         "После ремонта манипула работала исправно. Функция контактного охлаждения восстановлена."
@@ -16965,5 +16965,5 @@
       }
     }
   },
-  "generated_at": "2026-12-28T16:14:10Z"
+  "generated_at": "2026-12-28T16:35:31Z"
 }

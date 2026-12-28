@@ -148,7 +148,7 @@ Laser handpiece · Wrocław, Poland
 
 **Symptom:** No cooling at the handpiece contact surface.
 
-**Cause:** A detached wire on the Peltier module responsible for contact cooling.
+**Cause:** A burnt-out Peltier module responsible for contact cooling.
 
 **Result:** After repair, the handpiece functioned correctly. Contact cooling was restored.
 

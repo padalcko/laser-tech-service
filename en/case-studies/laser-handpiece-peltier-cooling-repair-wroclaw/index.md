@@ -6,7 +6,7 @@ Language: English
 
 Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/), [Русский](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)
 
-> A laser handpiece lost contact cooling. Laser Tech Service in Wrocław restored the Peltier module connection without replacement. 2 hours, 3-month warranty.
+> A laser handpiece lost contact cooling. Laser Tech Service in Wrocław replaced the burnt-out Peltier module. 2 hours, 3-month warranty.
 
 Publication date: 2026-12-28
 
@@ -24,7 +24,7 @@ No cooling at the handpiece contact surface.
 
 - Equipment: Laser handpiece
 
-- Work performed: Restoration of the Peltier module connection
+- Work performed: Peltier module replacement
 
 - Location: Laser Tech Service workshop, Wrocław
 
@@ -38,21 +38,21 @@ No cooling at the handpiece contact surface.
 
 - Status: Repair completed
 
-![Peltier module with a detached wire on the service bench](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/peltier-odlaczony-przewod.webp)
+![Peltier module on the service bench](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/peltier-odlaczony-przewod.webp)
 
 ## Why did the handpiece stop cooling?
 
-A detached wire on the Peltier module responsible for contact cooling.
+A burnt-out Peltier module responsible for contact cooling.
 
-Contact cooling limits heating of the surface touching the skin. A loss of cooling does not by itself prove that the entire module has failed: in this particular case, the electrical connection had been interrupted.
+Contact cooling limits heating of the surface touching the skin. A loss of cooling alone does not establish the cause. In this case, diagnostics identified a burnt-out Peltier module.
 
 ![Close-up of the laser handpiece contact surface](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/powierzchnia-kontaktowa-glowicy.webp)
 
-## Restoration rather than replacement
+## Replacement of the faulty Peltier module
 
-The electrical connection to the existing Peltier module was restored, bringing back contact cooling without replacing the module.
+The burnt-out Peltier module was replaced with a new one, restoring contact cooling.
 
-The repair restored the functionality of the existing component. Neither replacement of the Peltier module nor purchase of a new handpiece was required.
+Replacing the faulty component allowed the existing handpiece to be retained without purchasing a new one.
 
 ## Repair result
 

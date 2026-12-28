@@ -546,7 +546,7 @@ Laser handpiece · Wrocław, Poland
 
 ##### [Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)
 
-No cooling at the handpiece contact surface. A detached wire on the Peltier module responsible for contact cooling. After repair, the handpiece functioned correctly. Contact cooling was restored.
+No cooling at the handpiece contact surface. A burnt-out Peltier module responsible for contact cooling. After repair, the handpiece functioned correctly. Contact cooling was restored.
 
 Completion date
 
@@ -843,7 +843,7 @@ Głowica laserowa · Wrocław, Polska
 
 ##### [Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)
 
-Brak chłodzenia powierzchni kontaktowej głowicy. Oderwany przewód od modułu Peltiera odpowiedzialnego za chłodzenie kontaktowe. Po naprawie głowica pracowała prawidłowo. Przywrócono funkcję chłodzenia kontaktowego.
+Brak chłodzenia powierzchni kontaktowej głowicy. Przepalony moduł Peltiera odpowiedzialny za chłodzenie kontaktowe. Po naprawie głowica pracowała prawidłowo. Przywrócono funkcję chłodzenia kontaktowego.
 
 Data zakończenia
 
@@ -1356,7 +1356,7 @@ Laser Tech Service появился в 2024 году благодаря опыт
 
 ##### [Ремонт охлаждения манипулы лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)
 
-Отсутствие охлаждения контактной поверхности манипулы. Оторванный провод элемента Пельтье, отвечающего за контактное охлаждение. После ремонта манипула работала исправно. Функция контактного охлаждения восстановлена.
+Отсутствие охлаждения контактной поверхности манипулы. Перегоревший элемент Пельтье, отвечающий за контактное охлаждение. После ремонта манипула работала исправно. Функция контактного охлаждения восстановлена.
 
 Дата завершения
 
@@ -3068,7 +3068,7 @@ Laser handpiece · Wrocław, Poland
 
 **Symptom:** No cooling at the handpiece contact surface.
 
-**Cause:** A detached wire on the Peltier module responsible for contact cooling.
+**Cause:** A burnt-out Peltier module responsible for contact cooling.
 
 **Result:** After repair, the handpiece functioned correctly. Contact cooling was restored.
 
@@ -3645,7 +3645,7 @@ Laser handpiece · Wrocław, Poland
 
 **Symptom:** No cooling at the handpiece contact surface.
 
-**Cause:** A detached wire on the Peltier module responsible for contact cooling.
+**Cause:** A burnt-out Peltier module responsible for contact cooling.
 
 **Result:** After repair, the handpiece functioned correctly. Contact cooling was restored.
 
@@ -7023,7 +7023,7 @@ Laser Tech Service выполняет профессиональную диаг�
 
 **Симптом:** Отсутствие охлаждения контактной поверхности манипулы.
 
-**Причина:** Оторванный провод элемента Пельтье, отвечающего за контактное охлаждение.
+**Причина:** Перегоревший элемент Пельтье, отвечающий за контактное охлаждение.
 
 **Результат:** После ремонта манипула работала исправно. Функция контактного охлаждения восстановлена.
 
@@ -8627,7 +8627,7 @@ Nd:YAG-лазер · Вроцлав, Польша
 
 **Симптом:** Отсутствие охлаждения контактной поверхности манипулы.
 
-**Причина:** Оторванный провод элемента Пельтье, отвечающего за контактное охлаждение.
+**Причина:** Перегоревший элемент Пельтье, отвечающий за контактное охлаждение.
 
 **Результат:** После ремонта манипула работала исправно. Функция контактного охлаждения восстановлена.
 
@@ -10202,7 +10202,7 @@ Głowica laserowa · Wrocław, Polska
 
 **Objaw:** Brak chłodzenia powierzchni kontaktowej głowicy.
 
-**Przyczyna:** Oderwany przewód od modułu Peltiera odpowiedzialnego za chłodzenie kontaktowe.
+**Przyczyna:** Przepalony moduł Peltiera odpowiedzialny za chłodzenie kontaktowe.
 
 **Rezultat:** Po naprawie głowica pracowała prawidłowo. Przywrócono funkcję chłodzenia kontaktowego.
 
@@ -11140,7 +11140,7 @@ Głowica laserowa · Wrocław, Polska
 
 **Objaw:** Brak chłodzenia powierzchni kontaktowej głowicy.
 
-**Przyczyna:** Oderwany przewód od modułu Peltiera odpowiedzialnego za chłodzenie kontaktowe.
+**Przyczyna:** Przepalony moduł Peltiera odpowiedzialny za chłodzenie kontaktowe.
 
 **Rezultat:** Po naprawie głowica pracowała prawidłowo. Przywrócono funkcję chłodzenia kontaktowego.
 
@@ -18400,7 +18400,7 @@ Language: English
 
 Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/), [Русский](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)
 
-> A laser handpiece lost contact cooling. Laser Tech Service in Wrocław restored the Peltier module connection without replacement. 2 hours, 3-month warranty.
+> A laser handpiece lost contact cooling. Laser Tech Service in Wrocław replaced the burnt-out Peltier module. 2 hours, 3-month warranty.
 
 Publication date: 2026-12-28
 
@@ -18418,7 +18418,7 @@ No cooling at the handpiece contact surface.
 
 - Equipment: Laser handpiece
 
-- Work performed: Restoration of the Peltier module connection
+- Work performed: Peltier module replacement
 
 - Location: Laser Tech Service workshop, Wrocław
 
@@ -18432,21 +18432,21 @@ No cooling at the handpiece contact surface.
 
 - Status: Repair completed
 
-![Peltier module with a detached wire on the service bench](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/peltier-odlaczony-przewod.webp)
+![Peltier module on the service bench](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/peltier-odlaczony-przewod.webp)
 
 #### Why did the handpiece stop cooling?
 
-A detached wire on the Peltier module responsible for contact cooling.
+A burnt-out Peltier module responsible for contact cooling.
 
-Contact cooling limits heating of the surface touching the skin. A loss of cooling does not by itself prove that the entire module has failed: in this particular case, the electrical connection had been interrupted.
+Contact cooling limits heating of the surface touching the skin. A loss of cooling alone does not establish the cause. In this case, diagnostics identified a burnt-out Peltier module.
 
 ![Close-up of the laser handpiece contact surface](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/powierzchnia-kontaktowa-glowicy.webp)
 
-#### Restoration rather than replacement
+#### Replacement of the faulty Peltier module
 
-The electrical connection to the existing Peltier module was restored, bringing back contact cooling without replacing the module.
+The burnt-out Peltier module was replaced with a new one, restoring contact cooling.
 
-The repair restored the functionality of the existing component. Neither replacement of the Peltier module nor purchase of a new handpiece was required.
+Replacing the faulty component allowed the existing handpiece to be retained without purchasing a new one.
 
 #### Repair result
 
@@ -21736,7 +21736,7 @@ Język: Polski
 
 Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/), [English](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)
 
-> Głowica laserowa nie chłodziła powierzchni kontaktowej. W serwisie we Wrocławiu przywrócono połączenie modułu Peltiera bez wymiany. 2 godziny, 3 miesiące gwarancji.
+> Głowica laserowa nie chłodziła powierzchni kontaktowej. W serwisie we Wrocławiu wymieniono przepalony moduł Peltiera. 2 godziny, 3 miesiące gwarancji.
 
 Data publikacji: 2026-12-28
 
@@ -21754,7 +21754,7 @@ Brak chłodzenia powierzchni kontaktowej głowicy.
 
 - Urządzenie: Głowica laserowa
 
-- Rodzaj prac: Naprawa połączenia modułu Peltiera
+- Rodzaj prac: Wymiana modułu Peltiera
 
 - Miejsce: Centrum serwisowe Laser Tech Service, Wrocław
 
@@ -21768,21 +21768,21 @@ Brak chłodzenia powierzchni kontaktowej głowicy.
 
 - Status: Naprawa zakończona
 
-![Moduł Peltiera z odłączonym przewodem na stanowisku serwisowym](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/peltier-odlaczony-przewod.webp)
+![Moduł Peltiera na stanowisku serwisowym](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/peltier-odlaczony-przewod.webp)
 
 #### Dlaczego głowica przestała chłodzić?
 
-Oderwany przewód od modułu Peltiera odpowiedzialnego za chłodzenie kontaktowe.
+Przepalony moduł Peltiera odpowiedzialny za chłodzenie kontaktowe.
 
-Chłodzenie kontaktowe ogranicza nagrzewanie powierzchni stykającej się ze skórą. Sam brak chłodzenia nie przesądza o uszkodzeniu całego modułu: w tym przypadku przyczyną było przerwanie jego połączenia elektrycznego.
+Chłodzenie kontaktowe ogranicza nagrzewanie powierzchni stykającej się ze skórą. Sam brak chłodzenia nie przesądza o przyczynie awarii. W tym przypadku diagnostyka wykazała przepalenie modułu Peltiera.
 
 ![Widok powierzchni kontaktowej głowicy laserowej](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/powierzchnia-kontaktowa-glowicy.webp)
 
-#### Regeneracja zamiast wymiany elementu
+#### Wymiana uszkodzonego modułu Peltiera
 
-Przywrócono połączenie elektryczne istniejącego modułu Peltiera i sprawność chłodzenia bez wymiany modułu.
+Wymieniono przepalony moduł Peltiera na nowy, przywracając działanie chłodzenia kontaktowego.
 
-Naprawa polegała na przywróceniu sprawności istniejącego elementu. Nie było konieczności wymiany modułu Peltiera ani kupowania nowej głowicy.
+Wymiana uszkodzonego elementu pozwoliła zachować dotychczasową głowicę bez konieczności zakupu nowej.
 
 #### Rezultat naprawy
 
@@ -32697,7 +32697,7 @@ Lumenis LightSheer DESIRE имеет компактную внутреннюю �
 
 Версия на другом языке: [Polski](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/), [English](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)
 
-> Манипула лазера не охлаждала контактную поверхность. В сервисе во Вроцлаве восстановили соединение элемента Пельтье без замены. 2 часа, гарантия 3 месяца.
+> Манипула лазера не охлаждала контактную поверхность. В сервисе во Вроцлаве заменили перегоревший элемент Пельтье. 2 часа, гарантия 3 месяца.
 
 Дата публикации: 2026-12-28
 
@@ -32715,7 +32715,7 @@ Lumenis LightSheer DESIRE имеет компактную внутреннюю �
 
 - Оборудование: Лазерная манипула
 
-- Вид работ: Восстановление соединения элемента Пельтье
+- Вид работ: Замена элемента Пельтье
 
 - Место: Сервисный центр Laser Tech Service, Вроцлав
 
@@ -32729,21 +32729,21 @@ Lumenis LightSheer DESIRE имеет компактную внутреннюю �
 
 - Статус: Ремонт завершён
 
-![Элемент Пельтье с отсоединённым проводом на сервисном столе](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/peltier-odlaczony-przewod.webp)
+![Элемент Пельтье на сервисном столе](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/peltier-odlaczony-przewod.webp)
 
 #### Почему манипула перестала охлаждать?
 
-Оторванный провод элемента Пельтье, отвечающего за контактное охлаждение.
+Перегоревший элемент Пельтье, отвечающий за контактное охлаждение.
 
-Контактное охлаждение ограничивает нагрев поверхности, соприкасающейся с кожей. Отсутствие охлаждения само по себе не означает неисправность всего элемента: в данном случае причиной было нарушение электрического соединения.
+Контактное охлаждение ограничивает нагрев поверхности, соприкасающейся с кожей. Само по себе отсутствие охлаждения не позволяет определить причину неисправности. В данном случае диагностика показала, что элемент Пельтье перегорел.
 
 ![Вид контактной поверхности лазерной манипулы](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/powierzchnia-kontaktowa-glowicy.webp)
 
-#### Восстановление вместо замены элемента
+#### Замена неисправного элемента Пельтье
 
-Восстановлено электрическое соединение имеющегося элемента Пельтье и работа охлаждения без замены элемента.
+Перегоревший элемент Пельтье заменили новым, восстановив контактное охлаждение.
 
-Ремонт заключался в восстановлении работоспособности имеющегося элемента. Замена элемента Пельтье или покупка новой манипулы не потребовалась.
+Замена неисправного элемента позволила сохранить существующую манипулу без покупки новой.
 
 #### Результат ремонта
 

@@ -108,7 +108,7 @@ Głowica laserowa · Wrocław, Polska
 
 ### [Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)
 
-Brak chłodzenia powierzchni kontaktowej głowicy. Oderwany przewód od modułu Peltiera odpowiedzialnego za chłodzenie kontaktowe. Po naprawie głowica pracowała prawidłowo. Przywrócono funkcję chłodzenia kontaktowego.
+Brak chłodzenia powierzchni kontaktowej głowicy. Przepalony moduł Peltiera odpowiedzialny za chłodzenie kontaktowe. Po naprawie głowica pracowała prawidłowo. Przywrócono funkcję chłodzenia kontaktowego.
 
 Data zakończenia
 
