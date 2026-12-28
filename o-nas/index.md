@@ -1,6 +1,6 @@
-# Poznaj Laser Tech Service
+# Naprawiamy urządzenia. Przywracamy możliwości.
 
-Źródło HTML: [Poznaj Laser Tech Service](https://lasertechservice.pl/o-nas/)
+Źródło HTML: [Naprawiamy urządzenia. Przywracamy możliwości.](https://lasertechservice.pl/o-nas/)
 
 Język: Polski
 
@@ -8,65 +8,25 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/o-nas/), 
 
 > Poznaj Laser Tech Service, nasz zespół i historię. Serwis laserów, naprawa laserów i regeneracja laserów we Wrocławiu i całej Polsce.
 
-O NAS
+LASER TECH SERVICE · WROCŁAW
 
-Profesjonalny serwis, naprawa i regeneracja urządzeń laserowych oraz kosmetologicznych we Wrocławiu i całej Polsce.
+Diagnostyka, naprawa i regeneracja laserów oraz urządzeń kosmetologicznych. W naszym serwisie we Wrocławiu i bezpośrednio u klientów.
 
-Jesteśmy zespołem, który wierzy, że dobra diagnostyka i uczciwe podejście do klienta są równie ważne jak umiejętność naprawy urządzenia. Szukamy rzeczywistych przyczyn usterek i rozwiązań, które mają techniczny oraz ekonomiczny sens.
+Szukamy rzeczywistej przyczyny usterki oraz rozwiązania, które ma sens techniczny i ekonomiczny.
 
-[Poznaj nasze realizacje](https://lasertechservice.pl/realizacje/)[Skontaktuj się z nami](https://lasertechservice.pl/kontakt/)
+[Zobacz nasze realizacje](https://lasertechservice.pl/o-nas/#work)[Poznaj zespół](https://lasertechservice.pl/o-nas/#team)
 
-## Nasza historia
+![Specjalista Laser Tech Service podczas naprawy w Warszawie](https://lasertechservice.pl/img/realizacje/ultimate-warsaw/ultimate-warsaw-service-technician.webp)
 
-Laser Tech Service powstał w 2024 roku z przekonania, że serwis urządzeń może działać inaczej.
+Autentyczna realizacja serwisowa: Professional Beauty Ultimate, Warszawa, 23.12.2026
 
-Historia naszej firmy zaczyna się od doświadczenia jej założyciela, Dmytra Zaitseva, który od ponad pięciu lat zajmuje się naprawą urządzeń laserowych oraz kosmetologicznych.
+**2024**Początek Laser Tech Service
 
-Pracując wcześniej w branży serwisowej, dostrzegł, jak duże znaczenie dla klientów ma nie tylko skuteczność naprawy, lecz także sposób podejścia do problemu.
+**57**Opublikowane realizacje
 
-W niektórych przypadkach zamiast poszukiwania przyczyny awarii i możliwości naprawy wybierano wymianę całego podzespołu. Dla klienta mogło to oznaczać wyższe koszty, nawet jeśli naprawa uszkodzonego elementu była możliwa.
+**69**Artykuły eksperckie
 
-To doświadczenie stało się impulsem do stworzenia własnej firmy, opartej na innych zasadach.
-
-Tak w 2024 roku powstał Laser Tech Service.
-
-Od początku naszym celem było budowanie serwisu, który najpierw szuka przyczyny usterki, a następnie proponuje rozwiązanie dopasowane do rzeczywistego stanu urządzenia.
-
-Nie wymieniamy części wyłącznie dlatego, że jest to prostsze. Sprawdzamy możliwości naprawy i regeneracji, zawsze uwzględniając bezpieczeństwo, trwałość rozwiązania oraz koszty ponoszone przez klienta.
-
-Dziś pomagamy właścicielom salonów, gabinetów i klinik przywracać sprawność ich urządzeń, zarówno w naszym serwisie we Wrocławiu, jak i podczas wizyt u klientów.
-
-> Najpierw szukamy rozwiązania. Wymieniamy tylko wtedy, gdy jest to naprawdę potrzebne.
-
-## Czym się zajmujemy
-
-Specjalizujemy się w diagnostyce, naprawie, regeneracji i konserwacji urządzeń wykorzystywanych w branży beauty oraz medycynie estetycznej.
-
-### [Serwis laserów](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
-
-Naprawiamy i diagnozujemy lasery diodowe, IPL, ND:YAG, CO₂ oraz urządzenia pikosekundowe. Analizujemy przyczyny awarii i przywracamy prawidłowe działanie sprzętu.
-
-### [Regeneracja głowic i manipuł](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
-
-Zajmujemy się naprawą i regeneracją głowic laserowych, wymianą uszkodzonych elementów, uszczelnianiem oraz przywracaniem sprawności układów chłodzenia.
-
-### [Naprawa elektroniki](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)
-
-Diagnozujemy i naprawiamy zasilacze, układy sterowania, połączenia elektryczne oraz inne podzespoły elektroniczne urządzeń.
-
-### [Systemy chłodzenia](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
-
-Naprawiamy układy obiegu cieczy, pompy, przewody, czujniki i elementy odpowiedzialne za prawidłową temperaturę pracy urządzenia.
-
-### [Konserwacja i przeglądy](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
-
-Wykonujemy czyszczenie, wymianę płynów eksploatacyjnych, kontrolę parametrów pracy i kompleksową konserwację urządzeń.
-
-### [Serwis mobilny](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
-
-Dojeżdżamy do salonów, gabinetów i klinik w różnych miastach Polski. Realizujemy również uzgodnione zlecenia poza granicami kraju.
-
-[Zobacz wszystkie usługi](https://lasertechservice.pl/uslugi/)
+**PL + UE**Serwis stacjonarny i wyjazdowy
 
 ## Poznaj nasz zespół
 
@@ -96,15 +56,23 @@ Client Manager
 
 Odpowiada za kontakt z klientami, obsługę zapytań oraz koordynację komunikacji z serwisem. Pomaga klientom uzyskać informacje o diagnostyce, naprawach i obsłudze urządzeń.
 
+![Pomiar elementu optycznego podczas kalibracji lasera CO₂](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-optical-component-measurement.webp)
+
+Dokumentacja kalibracji lasera CO₂ we Wrocławiu
+
+## Najpierw diagnoza. Potem właściwe rozwiązanie.
+
+Laser Tech Service powstał w 2024 roku z doświadczenia Dmytra Zaitseva w naprawie laserów i urządzeń kosmetologicznych.
+
+Założyciel dostrzegł, że wymiana całego podzespołu nie zawsze jest konieczna. Dlatego oceniamy możliwości naprawy i regeneracji z uwzględnieniem bezpieczeństwa, trwałości rozwiązania i kosztów klienta.
+
+> Naprawa ma mieć sens techniczny i ekonomiczny, z uwzględnieniem bezpieczeństwa.
+
 ## Nasza misja
 
-Naprawiamy urządzenia. Przywracamy możliwości.
+Naprawa ma mieć sens techniczny i ekonomiczny, z uwzględnieniem bezpieczeństwa.
 
 Naszą misją jest przedłużanie żywotności urządzeń laserowych i kosmetologicznych poprzez rzetelną diagnostykę, profesjonalną naprawę i regularną konserwację.
-
-Wierzymy, że awaria nie zawsze musi oznaczać kosztowną wymianę całego podzespołu.
-
-Szukamy rozwiązań, które są technicznie uzasadnione, bezpieczne i ekonomicznie korzystne dla naszych klientów.
 
 Zależy nam na długoterminowych relacjach, przejrzystej komunikacji i odpowiedzialności za wykonywaną pracę.
 
@@ -126,33 +94,9 @@ Naprawiamy lub wymieniamy niezbędne elementy, a następnie sprawdzamy działani
 
 Informujemy klienta o wykonanych pracach oraz warunkach gwarancji właściwych dla danego zlecenia.
 
-## Dlaczego warto nam zaufać
+[Sprawdź warunki gwarancji](https://lasertechservice.pl/warunki-gwarancji/)
 
-- ### Rzetelna diagnostyka
-
-Szukamy rzeczywistej przyczyny awarii, zamiast ograniczać się do wymiany podzespołów.
-
-- ### Naprawa, gdy jest możliwa
-
-Rozważamy regenerację i naprawę elementów, jeśli jest to technicznie uzasadnione i bezpieczne.
-
-- ### Indywidualne podejście
-
-Każde urządzenie i każdą usterkę analizujemy osobno.
-
-- ### Realne doświadczenie
-
-Nasz założyciel ma ponad pięć lat praktycznego doświadczenia w serwisowaniu urządzeń.
-
-- ### Serwis we Wrocławiu i wyjazdy
-
-Obsługujemy klientów lokalnie oraz realizujemy zlecenia w różnych miastach Polski i poza jej granicami.
-
-- ### Jasne warunki współpracy
-
-Wyjaśniamy zakres prac, możliwe rozwiązania i warunki gwarancji.
-
-## Zobacz, jak pracujemy
+## Realne urządzenia. Realne naprawy.
 
 Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczne. Zobacz wybrane realizacje Laser Tech Service.
 
@@ -183,8 +127,6 @@ Koszt prac
 1 200 PLN*
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
-
-![Specjalista Laser Tech Service podczas serwisu lasera Ultimate w Warszawie.](https://lasertechservice.pl/img/realizacje/ultimate-warsaw/ultimate-warsaw-service-technician.webp)
 
 Serwis mobilnyNaprawa zakończona
 
@@ -242,9 +184,67 @@ Koszt prac
 
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
+## Dlaczego warto nam zaufać
+
+- ### Rzetelna diagnostyka
+
+Szukamy rzeczywistej przyczyny awarii, zamiast ograniczać się do wymiany podzespołów.
+
+- ### Naprawa, gdy jest możliwa
+
+Rozważamy regenerację i naprawę elementów, jeśli jest to technicznie uzasadnione i bezpieczne.
+
+- ### Indywidualne podejście
+
+Każde urządzenie i każdą usterkę analizujemy osobno.
+
+- ### Realne doświadczenie
+
+Nasz założyciel ma ponad pięć lat praktycznego doświadczenia w serwisowaniu urządzeń.
+
+- ### Serwis we Wrocławiu i wyjazdy
+
+Obsługujemy klientów lokalnie oraz realizujemy zlecenia w różnych miastach Polski i poza jej granicami.
+
+- ### Jasne warunki współpracy
+
+Wyjaśniamy zakres prac, możliwe rozwiązania i warunki gwarancji.
+
 ![Wyróżnienie Laser Tech Service — 2026](https://lasertechservice.pl/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service-responsive-640w.webp)
 
-Wyróżnienie Laser Tech Service — 2026Złota Firma
+Wyróżnienie Laser Tech Service — 2026Złota Firma[Przeczytaj o wyróżnieniu](https://lasertechservice.pl/blog/laser-tech-service-zlota-firma-2026/)
+
+[Nasi partnerzy](https://lasertechservice.pl/partnerzy/)
+
+## Czym się zajmujemy
+
+Specjalizujemy się w diagnostyce, naprawie, regeneracji i konserwacji urządzeń wykorzystywanych w branży beauty oraz medycynie estetycznej.
+
+### [Serwis laserów](https://lasertechservice.pl/uslugi/)
+
+Naprawiamy i diagnozujemy lasery diodowe, IPL, ND:YAG, CO₂ oraz urządzenia pikosekundowe. Analizujemy przyczyny awarii i przywracamy prawidłowe działanie sprzętu.
+
+### [Regeneracja głowic i manipuł](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+
+Zajmujemy się naprawą i regeneracją głowic laserowych, wymianą uszkodzonych elementów, uszczelnianiem oraz przywracaniem sprawności układów chłodzenia.
+
+### [Naprawa elektroniki](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)
+
+Diagnozujemy i naprawiamy zasilacze, układy sterowania, połączenia elektryczne oraz inne podzespoły elektroniczne urządzeń.
+
+### [Systemy chłodzenia](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
+
+Naprawiamy układy obiegu cieczy, pompy, przewody, czujniki i elementy odpowiedzialne za prawidłową temperaturę pracy urządzenia.
+
+### [Konserwacja i przeglądy](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
+
+Wykonujemy czyszczenie, wymianę płynów eksploatacyjnych, kontrolę parametrów pracy i kompleksową konserwację urządzeń.
+
+### [Serwis mobilny](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+
+Dojeżdżamy do salonów, gabinetów i klinik w różnych miastach Polski. Realizujemy również uzgodnione zlecenia poza granicami kraju.
+
+[Zobacz wszystkie usługi](https://lasertechservice.pl/uslugi/)[Obsługiwane marki](https://lasertechservice.pl/marki/)[Baza kodów błędów](https://lasertechservice.pl/kody-bledow/)
 
 ## Działamy we Wrocławiu i poza nim
 
@@ -280,7 +280,6 @@ Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gw
 
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
-- [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
 - [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
 - [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/)
 - [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
@@ -291,3 +290,7 @@ Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gw
 - [Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
 - [Naprawa lasera Professional Beauty Ultimate w Warszawie – przywrócenie oprogramowania Android](https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/)
 - [Naprawa lasera Soprano Titanium Quattro 3D – Śmigiel](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)
+
+## Powiązane artykuły
+
+- [Laser Tech Service z nagrodą Złota Firma 2026](https://lasertechservice.pl/blog/laser-tech-service-zlota-firma-2026/)

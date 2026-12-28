@@ -29,29 +29,42 @@ def field(blocks,name):
 def photo(asset,name):
  v=asset['variants'];src=v[1]
  return f'<img src="/{src["file"]}" srcset="'+', '.join(f'/{x["file"]} {x["width"]}w' for x in v)+f'" sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) 44vw, 360px" width="{src["width"]}" height="{src["height"]}" alt="{e(name)}" loading="lazy" decoding="async" />'
+DESIGN = {
+ 'pl': {'hero_alt':'Specjalista Laser Tech Service podczas naprawy w Warszawie','hero_caption':'Autentyczna realizacja serwisowa: Professional Beauty Ultimate, Warszawa, 23.12.2026','story_alt':'Pomiar elementu optycznego podczas kalibracji lasera CO₂','story_caption':'Dokumentacja kalibracji lasera CO₂ we Wrocławiu','stats':['Początek Laser Tech Service','Opublikowane realizacje','Artykuły eksperckie','Serwis stacjonarny i wyjazdowy'],'area':'PL + UE','award':'Przeczytaj o wyróżnieniu','partners':'Nasi partnerzy','tech':'Wiedza techniczna','team_contact':'Kontakt z serwisem','warranty':'Sprawdź warunki gwarancji','brands':'Obsługiwane marki','errors':'Baza kodów błędów'},
+ 'ru': {'hero_alt':'Специалист Laser Tech Service во время ремонта в Варшаве','hero_caption':'Реальная работа сервиса: Professional Beauty Ultimate, Варшава, 23.12.2026','story_alt':'Измерение оптического элемента при калибровке CO₂-лазера','story_caption':'Документация калибровки CO₂-лазера во Вроцлаве','stats':['Основание Laser Tech Service','Опубликованные реализации','Экспертные статьи','Стационарный и выездной сервис'],'area':'PL + ЕС','award':'Подробнее о награде','partners':'Наши партнёры','tech':'Технические статьи','team_contact':'Связь с сервисом','warranty':'Условия гарантии','brands':'Обслуживаемые бренды','errors':'База кодов ошибок'},
+ 'en': {'hero_alt':'Laser Tech Service technician during a repair in Warsaw','hero_caption':'Real service case: Professional Beauty Ultimate, Warsaw, 23.12.2026','story_alt':'Optical component measurement during CO₂ laser calibration','story_caption':'CO₂ laser calibration documentation in Wrocław','stats':['Laser Tech Service founded','Published case studies','Expert articles','Workshop and on-site service'],'area':'PL + EU','award':'Read about the recognition','partners':'Our partners','tech':'Technical articles','team_contact':'Contact our service team','warranty':'Warranty terms','brands':'Supported brands','errors':'Error code knowledge base'},
+}
+def proof(lang):
+ d=DESIGN[lang]
+ vals=['2024',str(sum(g.get('type')=='case-study' and g.get('routes',{}).get(lang,{}).get('status')=='published' for g in REG['pages'])),str(sum(g.get('type')=='article' and g.get('routes',{}).get(lang,{}).get('status')=='published' for g in REG['pages'])),d['area']]
+ return '<div class="about-proof"><div class="container about-proof__grid">'+''.join(f'<div class="about-metric"><strong>{e(v)}</strong><span>{e(label)}</span></div>' for v,label in zip(vals,d['stats']))+'</div></div>'
+def case_photo(path,alt,caption,width,height,hero=False):
+ load='fetchpriority="high" loading="eager"' if hero else 'loading="lazy"'
+ return f'<figure class="about-feature-photo"><img src="{path}" srcset="{path} {width}w" width="{width}" height="{height}" alt="{e(alt)}" {load} decoding="async" /><figcaption>{e(caption)}</figcaption></figure>'
 def render_main(lang):
  sections=COPY[lang]['sections'];out=[];titles=[]
  ids=['hero','history','services','team','mission','process','trust','work','geography','contact']
- for i,section in enumerate(sections):
-  b=section['blocks'];heading=field(b,'H1' if i==0 else 'H2');titles.append(heading)
+ for i in (0,3,1,4,5,7,6,2,8,9):
+  section=sections[i];d=DESIGN[lang];b=section['blocks'];heading=field(b,'H1' if i==0 else 'H2');titles.append(heading)
   body=''
   if i==0:
    home=route('home',lang)
    body=f'<nav class="breadcrumbs" aria-label="{ {"pl":"Ścieżka nawigacji","ru":"Навигационная цепочка","en":"Breadcrumbs"}[lang] }">{link(home,LABELS[lang][1])}<span aria-hidden="true">/</span><span aria-current="page">{LABELS[lang][0]}</span></nav>'
-   body+=f'<span class="section-kicker">{e(field(b,"Eyebrow"))}</span><h1>{e(heading)}</h1><p class="about-lead">{e(field(b,"Subtitle"))}</p>'+paras([field(b,'Intro')])
-   cta=field(b,'CTA').splitlines();body+='<div class="about-actions">'+link(route('realizacje',lang),cta[0],'btn btn-primary')+link(route('kontakt',lang),cta[1],'btn btn-outline')+'</div>'
+   first,second=heading.split('. ',1)
+   body+='<div class="about-feature about-feature--hero"><div><span class="section-kicker">'+e(field(b,'Eyebrow'))+'</span><h1>'+e(first)+'. <span>'+e(second)+'</span></h1><p class="about-lead">'+e(field(b,'Subtitle'))+'</p>'+paras([field(b,'Intro')])
+   cta=field(b,'CTA').splitlines();body+='<div class="about-actions">'+link('#work',cta[0],'btn btn-primary')+link('#team',cta[1],'btn btn-outline')+'</div></div>'+case_photo('/img/realizacje/ultimate-warsaw/ultimate-warsaw-service-technician.webp',d['hero_alt'],d['hero_caption'],1143,1376,True)+'</div>'
   else:
    body=f'<h2>{e(heading)}</h2>'
    if i==1:
     start=b.index('Body:')+1;end=b.index('Highlight:')
-    body+=f'<p class="about-lead">{e(field(b,"Lead"))}</p><div class="about-prose">'+paras(b[start:end])+f'</div><blockquote>{e(field(b,"Highlight"))}</blockquote>'
+    body='<div class="about-feature about-feature--story">'+case_photo('/img/realizacje/co2-calibration-wroclaw/co2-optical-component-measurement.webp',d['story_alt'],d['story_caption'],1600,900)+'<div>'+body+f'<p class="about-lead">{e(field(b,"Lead"))}</p><div class="about-prose">'+paras(b[start:end])+f'</div><blockquote>{e(field(b,"Highlight"))}</blockquote></div></div>'
    elif i==2:
     body+=paras([field(b,'Intro')])+'<div class="about-grid">'
-    keys=['uslugi:diagnostyka-laserow-diodowych','uslugi:regeneracja-glowic-i-manipulatorow','uslugi:naprawa-zasilaczy-i-elektroniki','uslugi:naprawa-ukladow-chlodzenia','uslugi:konserwacja-urzadzen-kosmetologicznych','uslugi:serwis-dla-sieci-salonow']
+    keys=['uslugi','uslugi:regeneracja-glowic-i-manipulatorow','uslugi:naprawa-zasilaczy-i-elektroniki','uslugi:naprawa-ukladow-chlodzenia','uslugi:konserwacja-urzadzen-kosmetologicznych','uslugi:serwis-dla-sieci-salonow']
     for j,match in enumerate(k for k in range(len(b)) if b[k].startswith('Card ')):
      name=b[match].split(' — ',1)[1].removesuffix(':')
      body+=f'<article class="about-card"><h3>{link(route(keys[j],lang),name)}</h3>{paras([b[match+1]])}</article>'
-    body+='</div><div class="about-actions">'+link(route('uslugi',lang),field(b,'CTA'),'btn btn-primary')+'</div>'
+    body+='</div><div class="about-actions">'+link(route('uslugi',lang),field(b,'CTA'),'btn btn-primary')+link(route('brands',lang),d['brands'],'btn btn-outline')+link(route('error-codes',lang),d['errors'],'btn btn-outline')+'</div>'
    elif i==3:
     body+=paras([field(b,'Intro')])+'<div class="about-team">'
     assets = {asset['slug']: asset for asset in IMAGES}
@@ -68,6 +81,11 @@ def render_main(lang):
      title,description=re.sub(r'^(?:\d+\. |\- )','',line).split(' — ',1)
      body+=f'<li><h3>{e(title)}</h3><p>{e(description)}</p></li>'
     body+=f'</{tag}>'
+    if i==5:body+='<div class="about-actions">'+link(route('warranty-policy',lang),d['warranty'],'btn btn-outline')+'</div>'
+    if i==6:
+     stem='/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service'
+     body+=f'<figure class="about-award"><img src="{stem}-responsive-640w.webp" srcset="{stem}-responsive-320w.webp 320w, {stem}-responsive-640w.webp 640w, {stem}-responsive-960w.webp 960w" sizes="(max-width: 767px) calc(100vw - 40px), 360px" width="640" height="512" loading="lazy" decoding="async" alt="{e(LABELS[lang][2])}" /><figcaption>{e(LABELS[lang][2])}<span>Złota Firma</span>'+link(route('blog:laser-tech-service-zlota-firma-2026',lang),d['award'],'lts-inline-link')+'</figcaption></figure>'
+     body+='<div class="about-actions">'+link(route('partnerzy',lang),d['partners'],'btn btn-outline')+'</div>'
    elif i==7:
     body+=paras([b[1]])
     listing=(ROOT/route('realizacje',lang).lstrip('/')/'index.html').read_text()
@@ -75,8 +93,7 @@ def render_main(lang):
     assert len(cards)==3
     body+='<div class="about-cases">'+''.join(c.replace('<h2','<h3').replace('</h2>','</h3>') for c in cards)+'</div>'
     body+='<div class="about-actions">'+link(route('realizacje',lang),field(b,'CTA'),'btn btn-primary')+link(route('blog',lang),LABELS[lang][4],'btn btn-outline')+'</div>'
-    stem='/img/blog/laser-tech-service-zlota-firma-2026/nagroda-zlota-firma-2026-laser-tech-service'
-    body+=f'<figure class="about-award"><img src="{stem}-responsive-640w.webp" srcset="{stem}-responsive-320w.webp 320w, {stem}-responsive-640w.webp 640w, {stem}-responsive-960w.webp 960w" sizes="(max-width: 767px) calc(100vw - 40px), 360px" width="640" height="512" loading="lazy" decoding="async" alt="{e(LABELS[lang][2])}" /><figcaption>{e(LABELS[lang][2])}<span>Złota Firma</span></figcaption></figure>'
+
    elif i==8:
     body+=paras(b[1:])+'<div class="about-actions">'+link(route('uslugi:serwis-dla-sieci-salonow',lang),LABELS[lang][3],'btn btn-outline')+'</div>'
    elif i==9:
@@ -93,6 +110,7 @@ def render_main(lang):
     warranty_label={'pl':'Warunki gwarancji','ru':'Условия гарантии','en':'Warranty Terms'}
     body+=f'<p>{e(warranty[lang])} {link(route("warranty-policy",lang),warranty_label[lang])}</p>'
   out.append(f'<section class="about-section'+(' about-hero' if i==0 else '')+f'" id="{ids[i]}" aria-labelledby="about-{ids[i]}-title"><div class="container">'+body.replace('<h1>','<h1 id="about-hero-title">',1).replace('<h2>',f'<h2 id="about-{ids[i]}-title">',1)+'</div></section>')
+  if i==0:out.append(proof(lang))
  return '<main class="about-page">\n'+'\n'.join(out)+'\n</main>',titles[0]
 def build(check=False):
  changed=[]
