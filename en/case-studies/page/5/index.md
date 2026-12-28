@@ -16,6 +16,34 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![Beauty Planet 3D Contour repair — vacuum and RF in Wrocław](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-wroclaw/beauty-planet-3d-contour-serwis-wroclaw.webp)
+
+ServiceRepair completed
+
+Beauty Planet 3D Contour · Wrocław, Poland
+
+### [Beauty Planet 3D Contour repair — vacuum and RF](https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/)
+
+Beauty Planet 3D Contour handpiece diagnostics and repair. Missing power disabled vacuum and RF. Both functions were restored after repair.
+
+Publication date
+
+14.09.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+3 months
+
+Estimated service cost
+
+1 500 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
+
 ![ESTELASE POWER P-808L laser with its panel switched on after scheduled maintenance](https://lasertechservice.pl/img/realizacje/przeglad-estelase-power-p808l/estelase-power-p808l-wlaczony-panel.webp)
 
 ServiceMaintenance completed
@@ -289,6 +317,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [Beauty Planet 3D Contour repair — vacuum and RF](https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/)
 - [ESTELASE POWER P-808L maintenance — filter and water replacement](https://lasertechservice.pl/en/case-studies/estelase-power-p808l-maintenance/)
 - [Alma Accent repair — RF handpiece cooling hose replacement](https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/)
 - [Diode laser handpiece servicing — cleaning and resealing](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-service-poznan/)

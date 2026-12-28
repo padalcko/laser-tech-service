@@ -16,6 +16,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Специалист Laser Tech Service во время ремонта лазерной манипулы во Вроцлаве](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
+
+Ремонт в сервисеРемонт завершён
+
+Диодный лазер · Вроцлав, Польша
+
+### [Замена диодного модуля — Вроцлав](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
+
+Замена сгоревшего диодного модуля в манипуле лазера для эпиляции. Ремонт выполнен за один день в сервисном центре Laser Tech Service.
+
+Дата завершения
+
+10.12.2026
+
+Время выполнения
+
+1 день
+
+Гарантия
+
+12 месяцев
+
+Расчётная стоимость работ
+
+1 200 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Лазер ESTETECH с открытым корпусом в сервисе](https://lasertechservice.pl/img/realizacje/estetech-aragon-plus-wroclaw/03-estetech-widok-przedni.webp)
 
 Ремонт в сервисеРемонт завершён
@@ -324,34 +352,6 @@ Beauty Planet Aragon · Вроцлав, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-lasera-aragon-vrotslav/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
-![Диодный лазер спереди во время ремонта в Зелёна-Гуре](https://lasertechservice.pl/img/realizacje/zielona-gora-czujnik-przeplywu/laser-diodowy-naprawa-zielona-gora.webp)
-
-Выездной сервисРемонт завершён
-
-Диодный лазер · Зелёна-Гура, Польша
-
-### [Зелёна-Гура — замена датчика потока лазера](https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/)
-
-Выездной ремонт диодного лазера в Зелёна-Гуре. Замена датчика потока воды, обслуживание системы охлаждения и очистка манипулы.
-
-Дата публикации
-
-20.11.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-6 месяцев
-
-Расчётная стоимость работ
-
-1 600 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
-
 ## Ремонтируем оборудование, не заменяя его без необходимости
 
 Каждый ремонт начинаем с технической диагностики. Она позволяет точно определить причину неисправности и объём необходимых работ.
@@ -373,6 +373,7 @@ Beauty Planet Aragon · Вроцлав, Польша
 
 ## Связанные работы
 
+- [Замена сгоревшего диодного модуля в манипуле лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
 - [Ремонт двух диодных лазеров ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
 - [Ремонт диодного лазера LUMENIX PRO Very Beauty во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/)
 - [Ремонт системы охлаждения диодного лазера ML в Ополе](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/)
@@ -384,4 +385,3 @@ Beauty Planet Aragon · Вроцлав, Польша
 - [Калибровка лазерного гравера LONGER для резки и гравировки](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/)
 - [Ремонт вентилятора Primelase HR Excellence и замена подшипника во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ventilyatora-primelase-hr-excellence-wroclaw/)
 - [Техническое обслуживание диодного лазера Aragon во Вроцлаве. Замена фильтра и охлаждающей жидкости](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-lasera-aragon-vrotslav/)
-- [Ремонт диодного лазера в Зелёна-Гуре. Замена датчика потока воды](https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/)

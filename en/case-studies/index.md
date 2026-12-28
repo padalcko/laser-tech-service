@@ -18,6 +18,34 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![Laser handpiece on the service bench in Wrocław](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
+
+Workshop serviceRepair completed
+
+Laser handpiece · Wrocław, Poland
+
+### [Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)
+
+No cooling at the handpiece contact surface. A detached wire on the Peltier module responsible for contact cooling. After repair, the handpiece functioned correctly. Contact cooling was restored.
+
+Completion date
+
+24.12.2026
+
+Service duration
+
+2 hours
+
+Warranty
+
+3 months
+
+Estimated service cost
+
+from 800 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
+
 ![CO₂ laser scanning pattern test](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
 
 Workshop serviceRepair completed
@@ -328,34 +356,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
-![Laser Tech Service technician repairing a laser handpiece in Wrocław](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
-
-Workshop serviceRepair completed
-
-Diode laser · Wrocław, Poland
-
-### [Diode module replacement – Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)
-
-Replacement of a burned diode module in a laser hair removal handpiece. Same-day repair at the Laser Tech Service centre in Wrocław, Poland.
-
-Completion date
-
-10.12.2026
-
-Service duration
-
-1 day
-
-Warranty
-
-12 months
-
-Estimated service cost
-
-1 200 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
-
 ## Frequently asked questions
 
 ### How much does cosmetic laser repair cost?
@@ -401,6 +401,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)
 - [CO₂ Laser Aiming Beam Calibration in Wrocław](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
 - [Professional Beauty Ultimate Laser Repair in Warsaw – Android and Software Recovery](https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/)
 - [Soprano Titanium Quattro 3D Laser Repair in Śmigiel](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
@@ -412,4 +413,3 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [ADSS FG2000B diode laser repair in Katowice: power supply diagnostics](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
 - [ADSS FG900B-S Fractional CO₂ Laser Repair After Incorrect Optical Component Replacement – Wrocław](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
 - [Technical inspection of aesthetic equipment: why we declined the repair](https://lasertechservice.pl/en/case-studies/aesthetic-equipment-inspection-repair-declined/)
-- [Replacement of a burned diode laser module in a handpiece in Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)

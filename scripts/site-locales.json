@@ -8,6 +8,60 @@
   },
   "pages": [
     {
+      "id": "realizacje:naprawa-chlodzenia-glowicy-peltier-wroclaw",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/",
+          "status": "published"
+        }
+      },
+      "include_publication_metadata": true,
+      "related_services": [
+        "uslugi:regeneracja-glowic-i-manipulatorow",
+        "uslugi:naprawa-ukladow-chlodzenia",
+        "uslugi"
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "service_date": "2026-12-24",
+        "completion_date": "2026-12-24",
+        "duration_minutes": 120,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "duration_display": {
+          "pl": "2 godziny",
+          "ru": "2 часа",
+          "en": "2 hours"
+        },
+        "warranty_status": "confirmed",
+        "warranty_months": 3,
+        "price_pln": 800,
+        "price_basis": "price_list_estimate",
+        "price_display": {
+          "pl": "od 800 PLN",
+          "ru": "от 800 PLN",
+          "en": "from PLN 800"
+        },
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null,
+        "equipment_type": "Laser handpiece"
+      }
+    },
+    {
       "id": "realizacje:kalibracja-wiazki-celowniczej-lasera-co2-wroclaw",
       "type": "case-study",
       "x_default": "/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/",

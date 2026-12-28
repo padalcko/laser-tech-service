@@ -22,7 +22,7 @@ Autentyczna realizacja serwisowa: Professional Beauty Ultimate, Warszawa, 23.12.
 
 **2024**Początek Laser Tech Service
 
-**57**Opublikowane realizacje
+**58**Opublikowane realizacje
 
 **69**Artykuły eksperckie
 
@@ -100,6 +100,34 @@ Informujemy klienta o wykonanych pracach oraz warunkach gwarancji właściwych d
 
 Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczne. Zobacz wybrane realizacje Laser Tech Service.
 
+![Głowica laserowa na stanowisku serwisowym we Wrocławiu](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
+
+Serwis stacjonarnyNaprawa zakończona
+
+Głowica laserowa · Wrocław, Polska
+
+### [Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)
+
+Brak chłodzenia powierzchni kontaktowej głowicy. Oderwany przewód od modułu Peltiera odpowiedzialnego za chłodzenie kontaktowe. Po naprawie głowica pracowała prawidłowo. Przywrócono funkcję chłodzenia kontaktowego.
+
+Data zakończenia
+
+24.12.2026
+
+Czas realizacji
+
+2 godziny
+
+Gwarancja
+
+3 miesiące
+
+Szacowany koszt prac
+
+od 800 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
+
 ![Test wzoru skanowania lasera CO₂](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
 
 Serwis stacjonarnyNaprawa zakończona
@@ -153,34 +181,6 @@ Koszt prac
 1000 PLN*
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/)* Koszt dotyczy tej konkretnej naprawy.
-
-![Laser z interfejsem Quattro 3D](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
-
-Serwis mobilnyNaprawa zakończona
-
-Kombinowana platforma laserowa do zabiegów kosmetycznych · Śmigiel, Polska
-
-### [Naprawa płyty sterującej w Śmiglu](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)
-
-Naprawa lasera kosmetycznego w Śmiglu w jeden dzień. Wymiana stabilizatora zasilania płyty sterującej. Koszt 1200 zł, gwarancja 6 miesięcy.
-
-Data zakończenia
-
-22.12.2026
-
-Czas realizacji
-
-1 dzień
-
-Gwarancja
-
-6 miesięcy
-
-Koszt prac
-
-1 200 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)* Koszt dotyczy tej konkretnej naprawy.
 
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
@@ -287,9 +287,9 @@ Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gw
 
 ## Powiązane realizacje
 
+- [Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)
 - [Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
 - [Naprawa lasera Professional Beauty Ultimate w Warszawie – przywrócenie oprogramowania Android](https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/)
-- [Naprawa lasera Soprano Titanium Quattro 3D – Śmigiel](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)
 
 ## Powiązane artykuły
 

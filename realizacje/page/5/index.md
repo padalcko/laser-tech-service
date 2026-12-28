@@ -16,6 +16,34 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Naprawa Beauty Planet 3D Contour – vacuum i RF we Wrocławiu](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-wroclaw/beauty-planet-3d-contour-serwis-wroclaw.webp)
+
+SerwisNaprawa zakończona
+
+Beauty Planet 3D Contour · Wrocław, Polska
+
+### [Naprawa Beauty Planet 3D Contour – vacuum i RF](https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/)
+
+Diagnostyka i naprawa manipuły urządzenia Beauty Planet 3D Contour. Brak prawidłowego zasilania powodował niesprawność systemu vacuum oraz funkcji RF. Po naprawie działanie obu funkcji zostało przywrócone.
+
+Data publikacji
+
+14.09.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+3 miesiące
+
+Szacowany koszt prac
+
+1 500 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
+
 ![Laser ESTELASE POWER P-808L z włączonym panelem po planowym przeglądzie](https://lasertechservice.pl/img/realizacje/przeglad-estelase-power-p808l/estelase-power-p808l-wlaczony-panel.webp)
 
 SerwisPrzegląd zakończony
@@ -289,6 +317,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Naprawa Beauty Planet 3D Contour – vacuum i RF](https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/)
 - [Przegląd lasera ESTELASE POWER P-808L — wymiana filtra i wody](https://lasertechservice.pl/realizacje/przeglad-estelase-power-p808l/)
 - [Naprawa Alma Accent – wymiana przewodu układu chłodzenia głowicy RF](https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/)
 - [Serwis głowicy lasera diodowego – czyszczenie i przywrócenie szczelności](https://lasertechservice.pl/realizacje/serwis-glowicy-lasera-diodowego-poznan/)

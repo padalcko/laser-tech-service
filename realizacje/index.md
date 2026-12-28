@@ -18,6 +18,34 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Głowica laserowa na stanowisku serwisowym we Wrocławiu](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
+
+Serwis stacjonarnyNaprawa zakończona
+
+Głowica laserowa · Wrocław, Polska
+
+### [Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)
+
+Brak chłodzenia powierzchni kontaktowej głowicy. Oderwany przewód od modułu Peltiera odpowiedzialnego za chłodzenie kontaktowe. Po naprawie głowica pracowała prawidłowo. Przywrócono funkcję chłodzenia kontaktowego.
+
+Data zakończenia
+
+24.12.2026
+
+Czas realizacji
+
+2 godziny
+
+Gwarancja
+
+3 miesiące
+
+Szacowany koszt prac
+
+od 800 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
+
 ![Test wzoru skanowania lasera CO₂](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
 
 Serwis stacjonarnyNaprawa zakończona
@@ -328,34 +356,6 @@ Szacowany koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
-![Technik Laser Tech Service podczas naprawy głowicy laserowej we Wrocławiu](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
-
-Serwis stacjonarnyNaprawa zakończona
-
-Laser diodowy · Wrocław, Polska
-
-### [Wymiana modułu diodowego – Wrocław](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)
-
-Wymiana spalonego modułu diodowego w głowicy lasera do depilacji. Naprawa wykonana w jeden dzień w centrum Laser Tech Service we Wrocławiu.
-
-Data zakończenia
-
-10.12.2026
-
-Czas realizacji
-
-1 dzień
-
-Gwarancja
-
-12 miesięcy
-
-Szacowany koszt prac
-
-1 200 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
-
 ## Najczęściej zadawane pytania
 
 ### Ile kosztuje naprawa lasera kosmetycznego?
@@ -401,6 +401,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)
 - [Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
 - [Naprawa lasera Professional Beauty Ultimate w Warszawie – przywrócenie oprogramowania Android](https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/)
 - [Naprawa lasera Soprano Titanium Quattro 3D – Śmigiel](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/)
@@ -412,4 +413,3 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 - [Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
 - [Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
 - [Przegląd techniczny urządzenia kosmetycznego – dlaczego odmówiliśmy naprawy?](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)
-- [Wymiana spalonego modułu diodowego w głowicy lasera – Wrocław](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)

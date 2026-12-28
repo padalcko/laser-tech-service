@@ -99,6 +99,38 @@ Flow, leak and temperature checks after repair.
 
 ## An example of our work
 
+![Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
+
+Workshop serviceRepair completed
+
+Laser handpiece · Wrocław, Poland
+
+### Laser handpiece cooling repair in Wrocław
+
+**Symptom:** No cooling at the handpiece contact surface.
+
+**Cause:** A detached wire on the Peltier module responsible for contact cooling.
+
+**Result:** After repair, the handpiece functioned correctly. Contact cooling was restored.
+
+Completion date
+
+24.12.2026
+
+Service duration
+
+2 hours
+
+Warranty
+
+3 months
+
+Estimated service cost
+
+from 800 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
+
 ![Laser handpiece refurbishment in Białystok](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
 
 On-site serviceRepair completed
@@ -253,6 +285,7 @@ Diagnostics are free when you commission repair or maintenance from Laser Tech S
 ## Related repairs
 
 - [ML Diode Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)
+- [Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)
 - [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
 - [ESTETECH and ARAGON PLUS diode laser repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
 - [Laser cooling fan replacement and device maintenance — Wrocław](https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/)

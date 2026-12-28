@@ -138,6 +138,38 @@ We check the repaired systems before returning the equipment.
 
 [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/) — repair terms from EUR 165.
 
+![Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
+
+Workshop serviceRepair completed
+
+Laser handpiece · Wrocław, Poland
+
+### Laser handpiece cooling repair in Wrocław
+
+**Symptom:** No cooling at the handpiece contact surface.
+
+**Cause:** A detached wire on the Peltier module responsible for contact cooling.
+
+**Result:** After repair, the handpiece functioned correctly. Contact cooling was restored.
+
+Completion date
+
+24.12.2026
+
+Service duration
+
+2 hours
+
+Warranty
+
+3 months
+
+Estimated service cost
+
+from 800 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
+
 ![Apolo HS-810N Handpiece Repair – Myślenice](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
 
 Workshop serviceRepair completed
@@ -389,6 +421,7 @@ Diagnostic findings, the extent of damage, compatible parts availability and req
 
 ## Related repairs
 
+- [Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)
 - [Apolo HS-810N Diode Laser Handpiece Repair in Myślenice](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)
 - [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
 - [Replacement of a burned diode laser module in a handpiece in Wrocław](https://lasertechservice.pl/en/case-studies/diode-laser-handpiece-module-replacement-wroclaw/)

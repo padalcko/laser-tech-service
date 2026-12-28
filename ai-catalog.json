@@ -8231,6 +8231,73 @@
       }
     },
     {
+      "id": "case:en:case-studies:laser-handpiece-peltier-cooling-repair-wroclaw",
+      "title": "Laser handpiece cooling repair in Wrocław",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/",
+      "description": "A laser handpiece lost contact cooling. Laser Tech Service in Wrocław restored the Peltier module connection without replacement. 2 hours, 3-month warranty.",
+      "author": {
+        "@id": "https://lasertechservice.pl/#organization"
+      },
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "city": "Wrocław",
+      "equipment_type": "Laser handpiece",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Laser handpiece"
+      },
+      "country": "PL",
+      "service_date": "2026-12-24",
+      "service_type": "workshop",
+      "repair_status": "completed",
+      "completion_date": "2026-12-24",
+      "customer_feedback": "The customer was satisfied with the result.",
+      "cause": "A detached wire on the Peltier module responsible for contact cooling.",
+      "fault": [
+        "No cooling at the handpiece contact surface."
+      ],
+      "performed_work": [
+        "The electrical connection to the existing Peltier module was restored, bringing back contact cooling without replacing the module."
+      ],
+      "result": [
+        "After repair, the handpiece functioned correctly. Contact cooling was restored."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "service_date": "2026-12-24",
+        "completion_date": "2026-12-24",
+        "duration_minutes": 120,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "duration_display": {
+          "pl": "2 godziny",
+          "ru": "2 часа",
+          "en": "2 hours"
+        },
+        "warranty_status": "confirmed",
+        "warranty_months": 3,
+        "price_pln": 800,
+        "price_basis": "price_list_estimate",
+        "price_display": {
+          "pl": "od 800 PLN",
+          "ru": "от 800 PLN",
+          "en": "from PLN 800"
+        },
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null,
+        "equipment_type": "Laser handpiece"
+      },
+      "related_services": [
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
       "id": "case:en:case-studies:laser-handpiece-refurbishment-bialystok",
       "title": "Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour",
       "language": "en",
@@ -9599,6 +9666,73 @@
         "model": "3D Contour",
         "equipment_type": "RF / vacuum aesthetic system"
       }
+    },
+    {
+      "id": "case:realizacje:naprawa-chlodzenia-glowicy-peltier-wroclaw",
+      "title": "Naprawa chłodzenia głowicy laserowej we Wrocławiu",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/",
+      "description": "Głowica laserowa nie chłodziła powierzchni kontaktowej. W serwisie we Wrocławiu przywrócono połączenie modułu Peltiera bez wymiany. 2 godziny, 3 miesiące gwarancji.",
+      "author": {
+        "@id": "https://lasertechservice.pl/#organization"
+      },
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "city": "Wrocław",
+      "equipment_type": "Głowica laserowa",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Głowica laserowa"
+      },
+      "country": "PL",
+      "service_date": "2026-12-24",
+      "service_type": "workshop",
+      "repair_status": "completed",
+      "completion_date": "2026-12-24",
+      "customer_feedback": "Klient był zadowolony z rezultatu.",
+      "cause": "Oderwany przewód od modułu Peltiera odpowiedzialnego za chłodzenie kontaktowe.",
+      "fault": [
+        "Brak chłodzenia powierzchni kontaktowej głowicy."
+      ],
+      "performed_work": [
+        "Przywrócono połączenie elektryczne istniejącego modułu Peltiera i sprawność chłodzenia bez wymiany modułu."
+      ],
+      "result": [
+        "Po naprawie głowica pracowała prawidłowo. Przywrócono funkcję chłodzenia kontaktowego."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "service_date": "2026-12-24",
+        "completion_date": "2026-12-24",
+        "duration_minutes": 120,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "duration_display": {
+          "pl": "2 godziny",
+          "ru": "2 часа",
+          "en": "2 hours"
+        },
+        "warranty_status": "confirmed",
+        "warranty_months": 3,
+        "price_pln": 800,
+        "price_basis": "price_list_estimate",
+        "price_display": {
+          "pl": "od 800 PLN",
+          "ru": "от 800 PLN",
+          "en": "from PLN 800"
+        },
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null,
+        "equipment_type": "Laser handpiece"
+      },
+      "related_services": [
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
     },
     {
       "id": "case:realizacje:naprawa-chlodzenia-lightsheer-desire-wroclaw",
@@ -14372,6 +14506,73 @@
       }
     },
     {
+      "id": "case:ru:realizacje:remont-ohlazhdeniya-manipuly-pelte-wroclaw",
+      "title": "Ремонт охлаждения манипулы лазера во Вроцлаве",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/",
+      "description": "Манипула лазера не охлаждала контактную поверхность. В сервисе во Вроцлаве восстановили соединение элемента Пельтье без замены. 2 часа, гарантия 3 месяца.",
+      "author": {
+        "@id": "https://lasertechservice.pl/#organization"
+      },
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "city": "Вроцлав",
+      "equipment_type": "Лазерная манипула",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Лазерная манипула"
+      },
+      "country": "PL",
+      "service_date": "2026-12-24",
+      "service_type": "workshop",
+      "repair_status": "completed",
+      "completion_date": "2026-12-24",
+      "customer_feedback": "Клиент остался доволен результатом.",
+      "cause": "Оторванный провод элемента Пельтье, отвечающего за контактное охлаждение.",
+      "fault": [
+        "Отсутствие охлаждения контактной поверхности манипулы."
+      ],
+      "performed_work": [
+        "Восстановлено электрическое соединение имеющегося элемента Пельтье и работа охлаждения без замены элемента."
+      ],
+      "result": [
+        "После ремонта манипула работала исправно. Функция контактного охлаждения восстановлена."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "repair",
+        "service_date": "2026-12-24",
+        "completion_date": "2026-12-24",
+        "duration_minutes": 120,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "duration_display": {
+          "pl": "2 godziny",
+          "ru": "2 часа",
+          "en": "2 hours"
+        },
+        "warranty_status": "confirmed",
+        "warranty_months": 3,
+        "price_pln": 800,
+        "price_basis": "price_list_estimate",
+        "price_display": {
+          "pl": "od 800 PLN",
+          "ru": "от 800 PLN",
+          "en": "from PLN 800"
+        },
+        "parts_included": false,
+        "travel_included": false,
+        "brand": null,
+        "model": null,
+        "equipment_type": "Laser handpiece"
+      },
+      "related_services": [
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
       "id": "case:ru:realizacje:remont-pompy-bloka-pitaniya-lazera-opole",
       "title": "Ремонт системы охлаждения диодного лазера ML в Ополе",
       "language": "ru",
@@ -15892,6 +16093,7 @@
       "https://lasertechservice.pl/en/case-studies/hifu-kimed-k1-w1601-service-gorlitz/": "https://lasertechservice.pl/en/case-studies/hifu-kimed-k1-w1601-service-gorlitz/index.md",
       "https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/": "https://lasertechservice.pl/en/case-studies/laser-cooling-fan-replacement-wroclaw/index.md",
+      "https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/": "https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/index.md",
       "https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/longer-laser-engraver-calibration/": "https://lasertechservice.pl/en/case-studies/longer-laser-engraver-calibration/index.md",
@@ -15951,6 +16153,7 @@
       "https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/": "https://lasertechservice.pl/realizacje/naprawa-alma-accent-gorlitz/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-autoklawu-klasy-b-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/index.md",
+      "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-glowicy-geneo-plus-pollogen-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/": "https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/index.md",
@@ -16123,6 +16326,7 @@
       "https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-manipuly-geneo-plus-pollogen-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/": "https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/": "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/index.md",
+      "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/": "https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-pompy-lazera-e808-praga/": "https://lasertechservice.pl/ru/realizacje/remont-pompy-lazera-e808-praga/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-protechki-ohlazhdeniya-manipuly-klient-praga/": "https://lasertechservice.pl/ru/realizacje/remont-protechki-ohlazhdeniya-manipuly-klient-praga/index.md",
@@ -16761,5 +16965,5 @@
       }
     }
   },
-  "generated_at": "2026-12-24T14:37:41Z"
+  "generated_at": "2026-12-28T16:14:10Z"
 }

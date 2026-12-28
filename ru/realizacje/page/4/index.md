@@ -16,6 +16,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Специалист в футболке Laser Tech Service работает с разобранной манипулой Nd:YAG](https://lasertechservice.pl/img/realizacje/peltier-nd-yag/specjalista-laser-tech-service-naprawa-nd-yag.webp)
+
+СервисРемонт завершён
+
+Nd:YAG-лазер · Вроцлав, Польша
+
+### [Замена Пельтье и ремонт Nd:YAG](https://lasertechservice.pl/ru/realizacje/zamena-pelte-remont-lazera-nd-yag/)
+
+Две независимые неисправности одного аппарата: замена элемента Пельтье, ремонт манипулы ND:YAG и калибровка. Работы Laser Tech Service.
+
+Дата публикации
+
+19.10.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+6 месяцев
+
+Расчётная стоимость работ
+
+2 200 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/zamena-pelte-remont-lazera-nd-yag/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Демонтированные детали узла контактного охлаждения манипулы ESTETECH](https://lasertechservice.pl/img/realizacje/estetech-peltier-poznan/estetech-demontaz-wezla-chlodzenia.webp)
 
 СервисРемонт завершён
@@ -324,34 +352,6 @@ Beauty Planet 3D Contour · Вроцлав, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
-![Ремонт Beauty Planet 3D Contour — вакуум и RF во Вроцлаве](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-wroclaw/beauty-planet-3d-contour-serwis-wroclaw.webp)
-
-СервисРемонт завершён
-
-Beauty Planet 3D Contour · Вроцлав, Польша
-
-### [Ремонт Beauty Planet 3D Contour — вакуум и RF](https://lasertechservice.pl/ru/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/)
-
-Диагностика и ремонт манипулы Beauty Planet 3D Contour. Нарушение электропитания привело к отказу вакуумной системы и функции RF. После ремонта работа обеих функций восстановлена.
-
-Дата публикации
-
-14.09.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-3 месяца
-
-Расчётная стоимость работ
-
-1 500 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
-
 ## Ремонтируем оборудование, не заменяя его без необходимости
 
 Каждый ремонт начинаем с технической диагностики. Она позволяет точно определить причину неисправности и объём необходимых работ.
@@ -373,6 +373,7 @@ Beauty Planet 3D Contour · Вроцлав, Польша
 
 ## Связанные работы
 
+- [Один аппарат — две неисправности: замена элемента Пельтье и ремонт лазера ND](https://lasertechservice.pl/ru/realizacje/zamena-pelte-remont-lazera-nd-yag/)
 - [Замена модуля Пельтье в манипуле лазера ESTETECH — ремонт системы охлаждения в Познани](https://lasertechservice.pl/ru/realizacje/zamena-modulya-pelte-estetech-poznan/)
 - [Ремонт Lumenis LightSheer DESIRE в Олеснице — утечка жидкости и неисправность системы охлаждения](https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/)
 - [Замена вентиляторов охлаждения лазерного аппарата и техническое обслуживание во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/)
@@ -384,4 +385,3 @@ Beauty Planet 3D Contour · Вроцлав, Польша
 - [Pharaon 1470 — диагностика и обслуживание во Вроцлаве](https://lasertechservice.pl/ru/realizacje/przeglad-serwis-pharaon-1470-wroclaw/)
 - [Beauty Planet 3D Contour — замена кабеля питания манипулы во Вроцлаве](https://lasertechservice.pl/ru/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/)
 - [3000 NAIN — диагностика и ремонт блока питания](https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/)
-- [Ремонт Beauty Planet 3D Contour — вакуум и RF](https://lasertechservice.pl/ru/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/)

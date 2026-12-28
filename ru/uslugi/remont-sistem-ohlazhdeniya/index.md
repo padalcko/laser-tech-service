@@ -99,6 +99,38 @@
 
 ## Пример выполненных работ
 
+![Ремонт охлаждения манипулы лазера во Вроцлаве](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
+
+Ремонт в сервисеРемонт завершён
+
+Лазерная манипула · Вроцлав, Польша
+
+### Ремонт охлаждения манипулы лазера во Вроцлаве
+
+**Симптом:** Отсутствие охлаждения контактной поверхности манипулы.
+
+**Причина:** Оторванный провод элемента Пельтье, отвечающего за контактное охлаждение.
+
+**Результат:** После ремонта манипула работала исправно. Функция контактного охлаждения восстановлена.
+
+Дата завершения
+
+24.12.2026
+
+Время выполнения
+
+2 часа
+
+Гарантия
+
+3 месяца
+
+Расчётная стоимость работ
+
+от 800 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Регенерация манипулы лазера в Белостоке](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
 
 Выездной сервисРемонт завершён
@@ -253,6 +285,7 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 ## Связанные работы
 
 - [Ремонт системы охлаждения диодного лазера ML в Ополе](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/)
+- [Ремонт охлаждения манипулы лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)
 - [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
 - [Ремонт двух диодных лазеров ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
 - [Замена вентиляторов охлаждения лазерного аппарата и техническое обслуживание во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-ventilyatorov-ohlazhdeniya-lazera-vrotslav/)

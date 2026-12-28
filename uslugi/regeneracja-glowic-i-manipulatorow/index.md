@@ -138,6 +138,38 @@ Weryfikujemy działanie naprawionych układów przed przekazaniem sprzętu.
 
 [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/) — warunki naprawy od 600 zł.
 
+![Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
+
+Serwis stacjonarnyNaprawa zakończona
+
+Głowica laserowa · Wrocław, Polska
+
+### Naprawa chłodzenia głowicy laserowej we Wrocławiu
+
+**Objaw:** Brak chłodzenia powierzchni kontaktowej głowicy.
+
+**Przyczyna:** Oderwany przewód od modułu Peltiera odpowiedzialnego za chłodzenie kontaktowe.
+
+**Rezultat:** Po naprawie głowica pracowała prawidłowo. Przywrócono funkcję chłodzenia kontaktowego.
+
+Data zakończenia
+
+24.12.2026
+
+Czas realizacji
+
+2 godziny
+
+Gwarancja
+
+3 miesiące
+
+Szacowany koszt prac
+
+od 800 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
+
 ![Naprawa głowicy lasera Apolo HS-810N – Myślenice](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
 
 Serwis stacjonarnyNaprawa zakończona
@@ -389,6 +421,7 @@ Od wyniku diagnostyki, zakresu uszkodzeń, dostępności kompatybilnych części
 
 ## Powiązane realizacje
 
+- [Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)
 - [Naprawa głowicy lasera diodowego Apolo HS-810N – Myślenice](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)
 - [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
 - [Wymiana spalonego modułu diodowego w głowicy lasera – Wrocław](https://lasertechservice.pl/realizacje/wymiana-modulu-diodowego-glowicy-lasera-wroclaw/)

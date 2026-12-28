@@ -22,7 +22,7 @@ Real service case: Professional Beauty Ultimate, Warsaw, 23.12.2026
 
 **2024**Laser Tech Service founded
 
-**57**Published case studies
+**58**Published case studies
 
 **69**Expert articles
 
@@ -100,6 +100,34 @@ We explain the work performed and the warranty conditions applicable to the spec
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![Laser handpiece on the service bench in Wrocław](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
+
+Workshop serviceRepair completed
+
+Laser handpiece · Wrocław, Poland
+
+### [Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)
+
+No cooling at the handpiece contact surface. A detached wire on the Peltier module responsible for contact cooling. After repair, the handpiece functioned correctly. Contact cooling was restored.
+
+Completion date
+
+24.12.2026
+
+Service duration
+
+2 hours
+
+Warranty
+
+3 months
+
+Estimated service cost
+
+from 800 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
+
 ![CO₂ laser scanning pattern test](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
 
 Workshop serviceRepair completed
@@ -153,34 +181,6 @@ Service cost
 PLN 1,000*
 
 [View case study](https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/)* The cost applies to this repair only.
-
-![Laser with Quattro 3D interface](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
-
-On-site serviceRepair completed
-
-Combined cosmetic laser platform · Śmigiel, Poland
-
-### [Control board repair in Śmigiel](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
-
-Same-day cosmetic laser repair in Śmigiel. Control board voltage regulator replacement for 1200 PLN, with a six-month warranty.
-
-Completion date
-
-22.12.2026
-
-Service duration
-
-1 day
-
-Warranty
-
-6 months
-
-Service cost
-
-1 200 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)* The cost applies to this repair only.
 
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
@@ -287,9 +287,9 @@ Warranty terms depend on the work and parts involved. [Warranty Terms](https://l
 
 ## Related repairs
 
+- [Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)
 - [CO₂ Laser Aiming Beam Calibration in Wrocław](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
 - [Professional Beauty Ultimate Laser Repair in Warsaw – Android and Software Recovery](https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/)
-- [Soprano Titanium Quattro 3D Laser Repair in Śmigiel](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
 
 ## Related articles
 

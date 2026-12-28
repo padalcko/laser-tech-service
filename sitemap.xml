@@ -1154,7 +1154,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/" />
@@ -1457,6 +1457,14 @@
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/" />
   </url>
   <url>
+    <loc>https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/" />
+  </url>
+  <url>
     <loc>https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/</loc>
     <lastmod>2026-12-17</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/" />
@@ -1546,7 +1554,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/2/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/2/" />
@@ -1554,7 +1562,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/3/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/3/" />
@@ -1562,7 +1570,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/4/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/4/" />
@@ -1570,7 +1578,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/5/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/5/" />
@@ -1866,7 +1874,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/" />
@@ -1927,6 +1935,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/</loc>
@@ -2114,7 +2130,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/2/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/2/" />
@@ -2122,7 +2138,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/3/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/3/" />
@@ -2130,7 +2146,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/4/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/4/" />
@@ -2138,7 +2154,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/5/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/5/" />
@@ -2970,7 +2986,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/" />
@@ -3090,7 +3106,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/2/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/2/" />
@@ -3098,7 +3114,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/3/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/3/" />
@@ -3106,7 +3122,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/4/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/4/" />
@@ -3114,7 +3130,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/5/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/5/" />
@@ -3303,6 +3319,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-lightsheer-desire-vrotslav/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/</loc>

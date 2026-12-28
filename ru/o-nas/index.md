@@ -22,7 +22,7 @@ LASER TECH SERVICE · ВРОЦЛАВ
 
 **2024**Основание Laser Tech Service
 
-**57**Опубликованные реализации
+**58**Опубликованные реализации
 
 **69**Экспертные статьи
 
@@ -100,6 +100,34 @@ Laser Tech Service появился в 2024 году благодаря опыт
 
 Каждый ремонт — отдельная техническая задача. Посмотрите реальные примеры неисправностей и выполненных работ.
 
+![Лазерная манипула на сервисном столе во Вроцлаве](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
+
+Ремонт в сервисеРемонт завершён
+
+Лазерная манипула · Вроцлав, Польша
+
+### [Ремонт охлаждения манипулы лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)
+
+Отсутствие охлаждения контактной поверхности манипулы. Оторванный провод элемента Пельтье, отвечающего за контактное охлаждение. После ремонта манипула работала исправно. Функция контактного охлаждения восстановлена.
+
+Дата завершения
+
+24.12.2026
+
+Время выполнения
+
+2 часа
+
+Гарантия
+
+3 месяца
+
+Расчётная стоимость работ
+
+от 800 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Проверка рисунка сканирования CO₂-лазера](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
 
 Ремонт в сервисеРемонт завершён
@@ -153,34 +181,6 @@ Professional Beauty Ultimate · Варшава, Польша
 1000 PLN*
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/)* Стоимость указана для этого ремонта.
-
-![Лазер с интерфейсом Quattro 3D](https://lasertechservice.pl/img/realizacje/smigiel/smigiel-laser-01.webp)
-
-Выездной сервисРемонт завершён
-
-Комбинированная косметологическая лазерная платформа · Śmigiel, Польша
-
-### [Ремонт платы управления в Шмигеле (Śmigiel)](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)
-
-Ремонт косметологического лазера в Шмигеле за один день. Замена стабилизатора питания платы управления. Стоимость 1200 PLN, гарантия 6 месяцев.
-
-Дата завершения
-
-22.12.2026
-
-Время выполнения
-
-1 день
-
-Гарантия
-
-6 месяцев
-
-Стоимость работ
-
-1 200 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)* Стоимость указана для этого ремонта.
 
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
@@ -287,9 +287,9 @@ Polska
 
 ## Связанные работы
 
+- [Ремонт охлаждения манипулы лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)
 - [Калибровка прицельного луча CO₂-лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
 - [Ремонт лазера Professional Beauty Ultimate в Варшаве — восстановление Android и программного обеспечения](https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/)
-- [Ремонт лазера Soprano Titanium Quattro 3D — Шмигель](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/)
 
 ## Связанные статьи
 

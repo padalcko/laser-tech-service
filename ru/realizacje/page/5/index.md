@@ -16,6 +16,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Ремонт Beauty Planet 3D Contour — вакуум и RF во Вроцлаве](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-wroclaw/beauty-planet-3d-contour-serwis-wroclaw.webp)
+
+СервисРемонт завершён
+
+Beauty Planet 3D Contour · Вроцлав, Польша
+
+### [Ремонт Beauty Planet 3D Contour — вакуум и RF](https://lasertechservice.pl/ru/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/)
+
+Диагностика и ремонт манипулы Beauty Planet 3D Contour. Нарушение электропитания привело к отказу вакуумной системы и функции RF. После ремонта работа обеих функций восстановлена.
+
+Дата публикации
+
+14.09.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+3 месяца
+
+Расчётная стоимость работ
+
+1 500 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Лазер ESTELASE POWER P-808L с включённой панелью после планового обслуживания](https://lasertechservice.pl/img/realizacje/przeglad-estelase-power-p808l/estelase-power-p808l-wlaczony-panel.webp)
 
 СервисОбслуживание завершено
@@ -289,6 +317,7 @@ ML-ND YAG LASER A1 · Легница, Польша
 
 ## Связанные работы
 
+- [Ремонт Beauty Planet 3D Contour — вакуум и RF](https://lasertechservice.pl/ru/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/)
 - [Обслуживание лазера ESTELASE POWER P-808L — замена фильтра и воды](https://lasertechservice.pl/ru/realizacje/przeglad-estelase-power-p808l/)
 - [Ремонт Alma Accent — замена шланга системы охлаждения RF-манипулы](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/)
 - [Обслуживание манипулы диодного лазера — очистка и восстановление герметичности](https://lasertechservice.pl/ru/realizacje/serwis-glowicy-lasera-diodowego-poznan/)

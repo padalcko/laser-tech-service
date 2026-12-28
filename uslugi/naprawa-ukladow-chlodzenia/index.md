@@ -99,6 +99,38 @@ Kontrola przepływu, szczelności i temperatury po naprawie.
 
 ## Przykład wykonanych prac
 
+![Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
+
+Serwis stacjonarnyNaprawa zakończona
+
+Głowica laserowa · Wrocław, Polska
+
+### Naprawa chłodzenia głowicy laserowej we Wrocławiu
+
+**Objaw:** Brak chłodzenia powierzchni kontaktowej głowicy.
+
+**Przyczyna:** Oderwany przewód od modułu Peltiera odpowiedzialnego za chłodzenie kontaktowe.
+
+**Rezultat:** Po naprawie głowica pracowała prawidłowo. Przywrócono funkcję chłodzenia kontaktowego.
+
+Data zakończenia
+
+24.12.2026
+
+Czas realizacji
+
+2 godziny
+
+Gwarancja
+
+3 miesiące
+
+Szacowany koszt prac
+
+od 800 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
+
 ![Regeneracja głowicy lasera w Białymstoku](https://lasertechservice.pl/img/realizacje/bialystok-handpiece/bialystok-onsite-diagnostics.webp)
 
 Serwis mobilnyNaprawa zakończona
@@ -253,6 +285,7 @@ Diagnostyka jest bezpłatna przy zleceniu naprawy lub obsługi przez specjalist�
 ## Powiązane realizacje
 
 - [Naprawa układu chłodzenia lasera diodowego ML w Opolu](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/)
+- [Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)
 - [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
 - [Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)
 - [Wymiana wentylatorów chłodzenia lasera i konserwacja urządzenia — Wrocław](https://lasertechservice.pl/realizacje/wymiana-wentylatorow-chlodzenia-lasera-wroclaw/)

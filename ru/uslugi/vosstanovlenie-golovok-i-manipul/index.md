@@ -138,6 +138,38 @@
 
 [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/) — условия ремонта от 600 zł.
 
+![Ремонт охлаждения манипулы лазера во Вроцлаве](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
+
+Ремонт в сервисеРемонт завершён
+
+Лазерная манипула · Вроцлав, Польша
+
+### Ремонт охлаждения манипулы лазера во Вроцлаве
+
+**Симптом:** Отсутствие охлаждения контактной поверхности манипулы.
+
+**Причина:** Оторванный провод элемента Пельтье, отвечающего за контактное охлаждение.
+
+**Результат:** После ремонта манипула работала исправно. Функция контактного охлаждения восстановлена.
+
+Дата завершения
+
+24.12.2026
+
+Время выполнения
+
+2 часа
+
+Гарантия
+
+3 месяца
+
+Расчётная стоимость работ
+
+от 800 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Ремонт манипулы Apolo HS-810N — Мысленице](https://lasertechservice.pl/img/realizacje/apolo-hs-810n/apolo-hs-810n-device-front-view.webp)
 
 Ремонт в сервисеРемонт завершён
@@ -389,6 +421,7 @@ ESTETECH · Познань, Польша
 
 ## Связанные работы
 
+- [Ремонт охлаждения манипулы лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)
 - [Ремонт манипулы диодного лазера Apolo HS-810N — Мысленице](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)
 - [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
 - [Замена сгоревшего диодного модуля в манипуле лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)

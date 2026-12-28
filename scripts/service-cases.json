@@ -145,6 +145,38 @@
     "cases": [
       {
         "pages": {
+          "pl": "/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/",
+          "ru": "/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/",
+          "en": "/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/"
+        },
+        "image": {
+          "src": "/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp",
+          "width": "1200",
+          "height": "1600"
+        },
+        "content": {
+          "pl": {
+            "title": "Naprawa chłodzenia głowicy laserowej we Wrocławiu",
+            "symptom": "Brak chłodzenia powierzchni kontaktowej głowicy.",
+            "cause": "Oderwany przewód od modułu Peltiera odpowiedzialnego za chłodzenie kontaktowe.",
+            "result": "Po naprawie głowica pracowała prawidłowo. Przywrócono funkcję chłodzenia kontaktowego."
+          },
+          "ru": {
+            "title": "Ремонт охлаждения манипулы лазера во Вроцлаве",
+            "symptom": "Отсутствие охлаждения контактной поверхности манипулы.",
+            "cause": "Оторванный провод элемента Пельтье, отвечающего за контактное охлаждение.",
+            "result": "После ремонта манипула работала исправно. Функция контактного охлаждения восстановлена."
+          },
+          "en": {
+            "title": "Laser handpiece cooling repair in Wrocław",
+            "symptom": "No cooling at the handpiece contact surface.",
+            "cause": "A detached wire on the Peltier module responsible for contact cooling.",
+            "result": "After repair, the handpiece functioned correctly. Contact cooling was restored."
+          }
+        }
+      },
+      {
+        "pages": {
           "pl": "/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/",
           "ru": "/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/",
           "en": "/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/"
@@ -570,6 +602,38 @@
       "ru": "/ru/uslugi/remont-sistem-ohlazhdeniya/"
     },
     "cases": [
+      {
+        "pages": {
+          "pl": "/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/",
+          "ru": "/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/",
+          "en": "/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/"
+        },
+        "image": {
+          "src": "/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp",
+          "width": "1200",
+          "height": "1600"
+        },
+        "content": {
+          "pl": {
+            "title": "Naprawa chłodzenia głowicy laserowej we Wrocławiu",
+            "symptom": "Brak chłodzenia powierzchni kontaktowej głowicy.",
+            "cause": "Oderwany przewód od modułu Peltiera odpowiedzialnego za chłodzenie kontaktowe.",
+            "result": "Po naprawie głowica pracowała prawidłowo. Przywrócono funkcję chłodzenia kontaktowego."
+          },
+          "ru": {
+            "title": "Ремонт охлаждения манипулы лазера во Вроцлаве",
+            "symptom": "Отсутствие охлаждения контактной поверхности манипулы.",
+            "cause": "Оторванный провод элемента Пельтье, отвечающего за контактное охлаждение.",
+            "result": "После ремонта манипула работала исправно. Функция контактного охлаждения восстановлена."
+          },
+          "en": {
+            "title": "Laser handpiece cooling repair in Wrocław",
+            "symptom": "No cooling at the handpiece contact surface.",
+            "cause": "A detached wire on the Peltier module responsible for contact cooling.",
+            "result": "After repair, the handpiece functioned correctly. Contact cooling was restored."
+          }
+        }
+      },
       {
         "pages": {
           "pl": "/realizacje/regeneracja-glowicy-lasera-bialystok/",
