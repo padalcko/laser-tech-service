@@ -166,6 +166,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/blog/kontrola-uzywanego-lasera-przed-zakupem/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/blog/korozja-zlaczy-chlodzenia-glowicy-lasera/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/blog/korozja-zlaczy-chlodzenia-glowicy-lasera/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /blog/koszt-przestoju-lasera-serwis-z-dojazdem/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -555,6 +560,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/blog/laser-handpiece-cleaning/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/en/blog/laser-handpiece-cooling-fitting-corrosion/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/blog/laser-handpiece-cooling-fitting-corrosion/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /en/blog/laser-handpiece-optics-maintenance/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -1011,6 +1021,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/en/case-studies/radiant-plus-diode-laser-repair-warsaw/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /en/case-studies/rsl-massage-device-repair-warsaw/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -1270,6 +1285,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/realizacje/naprawa-lasera-radiant-plus-warszawa/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /realizacje/naprawa-lasera-soprano-titanium-smigiel/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -1585,6 +1605,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/ru/blog/kogda-menyat-vodyanoy-filtr-diodnogo-lazera/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/ru/blog/korroziya-soedineniy-ohlazhdeniya-manipuly-lazera/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/ru/blog/korroziya-soedineniy-ohlazhdeniya-manipuly-lazera/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /ru/blog/laser-tech-service-zlota-firma-2026/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -2040,6 +2065,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/ru/realizacje/remont-lazera-radiant-plus-warszawa/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /ru/realizacje/remont-lazera-soprano-titanium-smigiel/index.md
   Content-Type: text/markdown; charset=utf-8

@@ -16,6 +16,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Внутренние компоненты косметологического аппарата при оценке состояния](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
+
+Выездной сервисОтказ от ремонта
+
+Аппарат с IPL-манипулой · Вроцлав, Польша
+
+### [Осмотр аппарата — отказ от ремонта](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
+
+Выездной осмотр аппарата в салоне клиента во Вроцлаве, Польша. Загрязнение, изношенные манипулы и неудовлетворительное состояние: причины отказа от ремонта.
+
+Дата публикации
+
+10.12.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+Не применяется
+
+Расчётная стоимость работ
+
+600 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Специалист Laser Tech Service во время ремонта лазерной манипулы во Вроцлаве](https://lasertechservice.pl/img/realizacje/diode-module-replacement-wroclaw/05-technik-podczas-wymiany-modulu.webp)
 
 Ремонт в сервисеРемонт завершён
@@ -324,34 +352,6 @@ Primelase HR Excellence · Вроцлав, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-ventilyatora-primelase-hr-excellence-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
-![Манипула и экран лазера Aragon Beauty Planet во время обслуживания](https://lasertechservice.pl/img/realizacje/aragon-wroclaw/laser-aragon-beauty-planet-diagnostyka.webp)
-
-Выездной сервисОбслуживание завершено
-
-Beauty Planet Aragon · Вроцлав, Польша
-
-### [Aragon — сервис охлаждения во Вроцлаве](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-lasera-aragon-vrotslav/)
-
-Обслуживание диодного лазера Aragon Beauty Planet во Вроцлаве. Замена фильтра, охлаждающей воды и проверка системы охлаждения.
-
-Дата публикации
-
-21.11.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-3 месяца
-
-Расчётная стоимость работ
-
-1 200 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-lasera-aragon-vrotslav/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
-
 ## Ремонтируем оборудование, не заменяя его без необходимости
 
 Каждый ремонт начинаем с технической диагностики. Она позволяет точно определить причину неисправности и объём необходимых работ.
@@ -373,6 +373,7 @@ Beauty Planet Aragon · Вроцлав, Польша
 
 ## Связанные работы
 
+- [Технический осмотр косметологического аппарата — почему мы отказались от ремонта?](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
 - [Замена сгоревшего диодного модуля в манипуле лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
 - [Ремонт двух диодных лазеров ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
 - [Ремонт диодного лазера LUMENIX PRO Very Beauty во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/)
@@ -384,4 +385,3 @@ Beauty Planet Aragon · Вроцлав, Польша
 - [Ремонт манипулы диодного лазера 1200 Вт в Познани](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)
 - [Калибровка лазерного гравера LONGER для резки и гравировки](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/)
 - [Ремонт вентилятора Primelase HR Excellence и замена подшипника во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ventilyatora-primelase-hr-excellence-wroclaw/)
-- [Техническое обслуживание диодного лазера Aragon во Вроцлаве. Замена фильтра и охлаждающей жидкости](https://lasertechservice.pl/ru/realizacje/obsluzhivanie-lasera-aragon-vrotslav/)

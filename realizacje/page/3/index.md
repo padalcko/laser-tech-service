@@ -16,6 +16,34 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Głowica i ekran lasera Aragon Beauty Planet podczas serwisu](https://lasertechservice.pl/img/realizacje/aragon-wroclaw/laser-aragon-beauty-planet-diagnostyka.webp)
+
+Serwis mobilnyPrzegląd zakończony
+
+Beauty Planet Aragon · Wrocław, Polska
+
+### [Aragon — serwis chłodzenia we Wrocławiu](https://lasertechservice.pl/realizacje/serwis-lasera-aragon-wroclaw/)
+
+Serwis lasera diodowego Aragon Beauty Planet we Wrocławiu. Wymiana filtra, wody chłodzącej i kontrola układu chłodzenia. Laser Tech Service.
+
+Data publikacji
+
+21.11.2026
+
+Szacowany czas
+
+1 dzień
+
+Gwarancja
+
+3 miesiące
+
+Szacowany koszt prac
+
+1 200 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/serwis-lasera-aragon-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
+
 ![Przód lasera diodowego podczas serwisu w Zielonej Górze](https://lasertechservice.pl/img/realizacje/zielona-gora-czujnik-przeplywu/laser-diodowy-naprawa-zielona-gora.webp)
 
 Serwis mobilnyNaprawa zakończona
@@ -324,34 +352,6 @@ Szacowany koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
-![Specjalista Laser Tech Service przy rozebranej manipule laserowej](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/serwis-laserow-wymiana-diody-laserowej.webp)
-
-SerwisNaprawa zakończona
-
-Laser diodowy · Poznań, Polska
-
-### [Wymiana spalonej diody laserowej — naprawa głowicy lasera](https://lasertechservice.pl/realizacje/wymiana-spalonej-diody-laserowej/)
-
-Wymiana spalonej diody laserowej w Laser Tech Service: rozmontowanie głowicy, demontaż uszkodzonego elementu i montaż sprawnej diody. Głowica ponownie działa.
-
-Data publikacji
-
-26.10.2026
-
-Szacowany czas
-
-1 dzień
-
-Gwarancja
-
-6 miesięcy
-
-Szacowany koszt prac
-
-1 200 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/wymiana-spalonej-diody-laserowej/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
-
 ## Naprawiamy urządzenia, zamiast wymieniać je bez potrzeby
 
 Każdą naprawę rozpoczynamy od diagnostyki technicznej. Pozwala nam to dokładnie określić przyczynę problemu oraz zakres niezbędnych prac.
@@ -373,6 +373,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Serwis lasera diodowego Aragon we Wrocławiu. Wymiana filtra i konserwacja układu chłodzenia](https://lasertechservice.pl/realizacje/serwis-lasera-aragon-wroclaw/)
 - [Naprawa lasera diodowego w Zielonej Górze. Wymiana czujnika przepływu wody](https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/)
 - [Serwis lasera diodowego w PURE STUDIO Wrocław – wymiana obudowy głowicy i kontrola mocy](https://lasertechservice.pl/realizacje/serwis-lasera-diodowego-pure-studio-wroclaw/)
 - [smartPULS – przywrócenie działania głowicy IPL w Świdnicy](https://lasertechservice.pl/realizacje/smartpuls-ipl-swidnica/)
@@ -384,4 +385,3 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 - [Przegrzewanie lasera diodowego w Gliwicach — pilna wymiana filtra wody](https://lasertechservice.pl/realizacje/przegrzewanie-lasera-diodowego-gliwice-wymiana-filtra/)
 - [Serwis lasera Sapphire – wymiana płynu chłodzącego i konserwacja urządzenia](https://lasertechservice.pl/realizacje/serwis-lasera-sapphire-wymiana-plynu/)
 - [Naprawa układu chłodzenia Lumenis LightSheer DESIRE – wymiana przewodów i przywrócenie cyrkulacji](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-lightsheer-desire-wroclaw/)
-- [Wymiana spalonej diody laserowej — naprawa głowicy lasera](https://lasertechservice.pl/realizacje/wymiana-spalonej-diody-laserowej/)

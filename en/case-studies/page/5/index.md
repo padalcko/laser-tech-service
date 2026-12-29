@@ -16,6 +16,34 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![A team member beside a 3000 NAIN with its side cover removed](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-3000-nain-laser-tech-service-karta.webp)
+
+ServiceRepair completed
+
+3000 NAIN · Wrocław, Poland
+
+### [3000 NAIN — power supply diagnostics and repair](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)
+
+3000 NAIN power supply diagnostics and repair. See dismantling, electronics work, reinstallation and start-up in photographs and videos.
+
+Publication date
+
+19.09.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+6 months
+
+Estimated service cost
+
+1 300 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
+
 ![Beauty Planet 3D Contour repair — vacuum and RF in Wrocław](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-wroclaw/beauty-planet-3d-contour-serwis-wroclaw.webp)
 
 ServiceRepair completed
@@ -317,6 +345,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [3000 NAIN — power supply diagnostics and repair](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)
 - [Beauty Planet 3D Contour repair — vacuum and RF](https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/)
 - [ESTELASE POWER P-808L maintenance — filter and water replacement](https://lasertechservice.pl/en/case-studies/estelase-power-p808l-maintenance/)
 - [Alma Accent repair — RF handpiece cooling hose replacement](https://lasertechservice.pl/en/case-studies/alma-accent-cooling-hose-repair-gorlitz/)

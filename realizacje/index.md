@@ -18,6 +18,34 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Urządzenie RADIANT+ podczas wizyty serwisowej w Warszawie](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+RADIANT+ · Warszawa, Polska
+
+### [RADIANT+ — naprawa chłodzenia w Warszawie](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)
+
+Niesprawne chłodzenie, samoczynne wyłączanie się lasera oraz okresowo niedziałający przycisk głowicy. Wewnątrz głowicy stwierdzono silną korozję złączy przewodów chłodzących przy module laserowym. Po wykonaniu prac urządzenie ponownie działało; naprawę zakończono. 1 500 PLN + koszt dojazdu.
+
+Data zakończenia
+
+29.12.2026
+
+Czas realizacji
+
+2 godziny
+
+Gwarancja
+
+3 miesiące
+
+Koszt prac
+
+1 500 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)* Koszt dotyczy tej konkretnej naprawy.
+
 ![Głowica laserowa na stanowisku serwisowym we Wrocławiu](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
 
 Serwis stacjonarnyNaprawa zakończona
@@ -328,34 +356,6 @@ Koszt prac
 
 Oczekiwanie na część: około 14 dni* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
-![Wnętrze urządzenia kosmetycznego podczas oceny stanu technicznego](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
-
-Serwis mobilnyOdmowa naprawy
-
-Urządzenie z głowicą IPL · Wrocław, Polska
-
-### [Przegląd urządzenia – odmowa naprawy](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)
-
-Wyjazdowy przegląd urządzenia kosmetycznego w salonie klienta we Wrocławiu. Zużycie, zabrudzone głowice i chłodzenie — dlaczego odmówiliśmy naprawy?
-
-Data publikacji
-
-10.12.2026
-
-Szacowany czas
-
-1 dzień
-
-Gwarancja
-
-Nie dotyczy
-
-Szacowany koszt prac
-
-600 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
-
 ## Najczęściej zadawane pytania
 
 ### Ile kosztuje naprawa lasera kosmetycznego?
@@ -401,6 +401,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)
 - [Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)
 - [Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
 - [Naprawa lasera Professional Beauty Ultimate w Warszawie – przywrócenie oprogramowania Android](https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/)
@@ -412,4 +413,3 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 - [Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)
 - [Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
 - [Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
-- [Przegląd techniczny urządzenia kosmetycznego – dlaczego odmówiliśmy naprawy?](https://lasertechservice.pl/realizacje/przeglad-techniczny-urzadzenia-kosmetycznego-odmowa-naprawy/)

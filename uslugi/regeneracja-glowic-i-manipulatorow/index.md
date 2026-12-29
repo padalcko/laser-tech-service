@@ -138,6 +138,38 @@ Weryfikujemy działanie naprawionych układów przed przekazaniem sprzętu.
 
 [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/) — warunki naprawy od 600 zł.
 
+![Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+RADIANT+ · Warszawa, Polska
+
+### RADIANT+ — naprawa chłodzenia w Warszawie
+
+**Objaw:** Niesprawne chłodzenie, samoczynne wyłączanie się lasera oraz okresowo niedziałający przycisk głowicy.
+
+**Przyczyna:** Wewnątrz głowicy stwierdzono silną korozję złączy przewodów chłodzących przy module laserowym.
+
+**Rezultat:** Po wykonaniu prac urządzenie ponownie działało; naprawę zakończono.
+
+Data zakończenia
+
+29.12.2026
+
+Czas realizacji
+
+2 godziny
+
+Gwarancja
+
+3 miesiące
+
+Koszt prac
+
+1 500 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)* Koszt dotyczy tej konkretnej naprawy.
+
 ![Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
 
 Serwis stacjonarnyNaprawa zakończona
@@ -421,6 +453,7 @@ Od wyniku diagnostyki, zakresu uszkodzeń, dostępności kompatybilnych części
 
 ## Powiązane realizacje
 
+- [Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)
 - [Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)
 - [Naprawa głowicy lasera diodowego Apolo HS-810N – Myślenice](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)
 - [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)

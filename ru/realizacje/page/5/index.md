@@ -16,6 +16,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Участник команды рядом с аппаратом 3000 NAIN со снятой боковой панелью](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-3000-nain-laser-tech-service-karta.webp)
+
+СервисРемонт завершён
+
+3000 NAIN · Вроцлав, Польша
+
+### [3000 NAIN — диагностика и ремонт блока питания](https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/)
+
+Диагностика и ремонт блока питания 3000 NAIN: разборка, работа с электроникой, установка блока и проверка аппарата. Фотографии и видео этапов ремонта.
+
+Дата публикации
+
+19.09.2026
+
+Ориентировочное время
+
+1 день
+
+Гарантия
+
+6 месяцев
+
+Расчётная стоимость работ
+
+1 300 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Ремонт Beauty Planet 3D Contour — вакуум и RF во Вроцлаве](https://lasertechservice.pl/img/realizacje/beauty-planet-3d-contour-wroclaw/beauty-planet-3d-contour-serwis-wroclaw.webp)
 
 СервисРемонт завершён
@@ -317,6 +345,7 @@ ML-ND YAG LASER A1 · Легница, Польша
 
 ## Связанные работы
 
+- [3000 NAIN — диагностика и ремонт блока питания](https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/)
 - [Ремонт Beauty Planet 3D Contour — вакуум и RF](https://lasertechservice.pl/ru/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/)
 - [Обслуживание лазера ESTELASE POWER P-808L — замена фильтра и воды](https://lasertechservice.pl/ru/realizacje/przeglad-estelase-power-p808l/)
 - [Ремонт Alma Accent — замена шланга системы охлаждения RF-манипулы](https://lasertechservice.pl/ru/realizacje/naprawa-alma-accent-gorlitz/)

@@ -16,6 +16,34 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![Aragon Beauty Planet laser handpiece and display during servicing](https://lasertechservice.pl/img/realizacje/aragon-wroclaw/laser-aragon-beauty-planet-diagnostyka.webp)
+
+On-site serviceMaintenance completed
+
+Beauty Planet Aragon · Wrocław, Poland
+
+### [Aragon — cooling maintenance in Wrocław](https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/)
+
+Aragon Beauty Planet diode laser maintenance in Wrocław. Cooling filter replacement, coolant renewal and cooling system inspection.
+
+Publication date
+
+21.11.2026
+
+Estimated duration
+
+1 day
+
+Warranty
+
+3 months
+
+Estimated service cost
+
+1 200 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
+
 ![Front of the diode laser during servicing in Zielona Góra](https://lasertechservice.pl/img/realizacje/zielona-gora-czujnik-przeplywu/laser-diodowy-naprawa-zielona-gora.webp)
 
 On-site serviceRepair completed
@@ -324,34 +352,6 @@ Estimated service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
-![Laser Tech Service technician working on an open laser handpiece](https://lasertechservice.pl/img/realizacje/wymiana-spalonej-diody-laserowej/serwis-laserow-wymiana-diody-laserowej.webp)
-
-ServiceRepair completed
-
-Diode laser · Poznań, Poland
-
-### [Burned-Out Laser Diode Replacement — Laser Handpiece Repair](https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/)
-
-Laser Tech Service replaced a burned-out diode: the handpiece was disassembled, the failed diode removed and a working replacement installed. It works again.
-
-Publication date
-
-26.10.2026
-
-Estimated duration
-
-1 day
-
-Warranty
-
-6 months
-
-Estimated service cost
-
-1 200 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
-
 ## We repair equipment rather than replace it unnecessarily
 
 Every repair begins with technical diagnostics to identify the cause precisely and establish the necessary work.
@@ -373,6 +373,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [Aragon Diode Laser Maintenance in Wrocław — Cooling Filter and Water Replacement](https://lasertechservice.pl/en/case-studies/aragon-diode-laser-service-wroclaw/)
 - [Diode Laser Repair in Zielona Góra. Water Flow Sensor Replacement](https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/)
 - [Diode Laser Servicing at PURE STUDIO Wrocław – Handpiece Housing Replacement and Power Verification](https://lasertechservice.pl/en/case-studies/diode-laser-service-pure-studio-wroclaw/)
 - [smartPULS IPL Handpiece Repair in Świdnica](https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/)
@@ -384,4 +385,3 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [Diode laser overheating in Gliwice — emergency water filter replacement](https://lasertechservice.pl/en/case-studies/diode-laser-overheating-gliwice-water-filter/)
 - [Sapphire Laser Service — Coolant Replacement and Equipment Maintenance](https://lasertechservice.pl/en/case-studies/sapphire-coolant-replacement-maintenance/)
 - [Lumenis LightSheer DESIRE Cooling System Repair – Tubing Replacement and Coolant Circulation Restoration](https://lasertechservice.pl/en/case-studies/lightsheer-desire-cooling-tubing-repair-wroclaw/)
-- [Burned-Out Laser Diode Replacement — Laser Handpiece Repair](https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/)

@@ -18,6 +18,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Аппарат RADIANT+ во время выездного ремонта в Варшаве](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+Выездной сервисРемонт завершён
+
+RADIANT+ · Варшава, Польша
+
+### [RADIANT+ — ремонт охлаждения в Варшаве](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)
+
+Нарушение охлаждения, самопроизвольное отключение лазера и периодически неработающая кнопка манипулы. Внутри манипулы обнаружена выраженная коррозия соединений шлангов охлаждения у лазерного модуля. После выполнения работ аппарат снова функционировал; ремонт завершён. 1 500 PLN + стоимость выезда.
+
+Дата завершения
+
+29.12.2026
+
+Время выполнения
+
+2 часа
+
+Гарантия
+
+3 месяца
+
+Стоимость работ
+
+1 500 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)* Стоимость указана для этого ремонта.
+
 ![Лазерная манипула на сервисном столе во Вроцлаве](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
 
 Ремонт в сервисеРемонт завершён
@@ -328,34 +356,6 @@ ADSS FG900B-S · Wrocław, Польша
 
 Ожидание запчасти: около 14 дней* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
-![Внутренние компоненты косметологического аппарата при оценке состояния](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
-
-Выездной сервисОтказ от ремонта
-
-Аппарат с IPL-манипулой · Вроцлав, Польша
-
-### [Осмотр аппарата — отказ от ремонта](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
-
-Выездной осмотр аппарата в салоне клиента во Вроцлаве, Польша. Загрязнение, изношенные манипулы и неудовлетворительное состояние: причины отказа от ремонта.
-
-Дата публикации
-
-10.12.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-Не применяется
-
-Расчётная стоимость работ
-
-600 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
-
 ## Частые вопросы
 
 ### Сколько стоит ремонт косметологического лазера?
@@ -401,6 +401,7 @@ ADSS FG900B-S · Wrocław, Польша
 
 ## Связанные работы
 
+- [Ремонт системы охлаждения диодного лазера RADIANT+ в Варшаве](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)
 - [Ремонт охлаждения манипулы лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)
 - [Калибровка прицельного луча CO₂-лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
 - [Ремонт лазера Professional Beauty Ultimate в Варшаве — восстановление Android и программного обеспечения](https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/)
@@ -412,4 +413,3 @@ ADSS FG900B-S · Wrocław, Польша
 - [Ремонт IPL HM-IPL-B3 во Вроцлаве: очистка охлаждения и замена датчика потока](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)
 - [Ремонт диодного лазера ADSS FG2000B в Катовице — диагностика блока питания](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)
 - [Ремонт фракционного CO₂-лазера ADSS FG900B-S после неправильной замены оптики — Вроцлав](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
-- [Технический осмотр косметологического аппарата — почему мы отказались от ремонта?](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)

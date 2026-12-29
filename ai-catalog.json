@@ -2000,6 +2000,37 @@
       ]
     },
     {
+      "id": "article:blog:korozja-zlaczy-chlodzenia-glowicy-lasera",
+      "title": "Korozja złączy chłodzenia w głowicy lasera diodowego – objawy, ryzyko i diagnostyka",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/korozja-zlaczy-chlodzenia-glowicy-lasera/",
+      "description": "Dlaczego korodują złącza chłodzenia lasera diodowego? Objawy: przegrzewanie, wyłączenia, nieszczelność. Diagnostyka i profilaktyka na przykładzie RADIANT+.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitrij Zajcew",
+        "jobTitle": "Główny specjalista techniczny",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev"
+      },
+      "topics": [
+        "Układ chłodzenia"
+      ],
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-29",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
       "id": "article:blog:koszt-przestoju-lasera-serwis-z-dojazdem",
       "title": "Ile kosztuje przestój lasera kosmetycznego? Kiedy serwis z dojazdem jest bardziej opłacalny?",
       "language": "pl",
@@ -3751,6 +3782,37 @@
       ]
     },
     {
+      "id": "article:en:blog:laser-handpiece-cooling-fitting-corrosion",
+      "title": "Corroded cooling fittings in diode laser handpieces: symptoms, risks and diagnostics",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/laser-handpiece-cooling-fitting-corrosion/",
+      "description": "Why do diode laser cooling fittings corrode? Overheating, shutdowns and leaks, plus professional diagnostics and prevention illustrated by a RADIANT+ repair.",
+      "author": {
+        "@type": "Person",
+        "name": "Dmitry Zaytsev",
+        "jobTitle": "Chief Technical Specialist",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/en/about-us/#dmytro-zaitsev"
+      },
+      "topics": [
+        "Cooling systems"
+      ],
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-29",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
       "id": "article:en:blog:laser-handpiece-optics-maintenance",
       "title": "Laser Handpiece Optics: Cleaning, Inspection and Protective Window Replacement",
       "language": "en",
@@ -4943,6 +5005,37 @@
         "service:uslugi:diagnostyka-laserow-diodowych",
         "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
         "service:uslugi:naprawa-ukladow-chlodzenia"
+      ]
+    },
+    {
+      "id": "article:ru:blog:korroziya-soedineniy-ohlazhdeniya-manipuly-lazera",
+      "title": "Коррозия соединений охлаждения в манипуле диодного лазера: симптомы, риски и диагностика",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/korroziya-soedineniy-ohlazhdeniya-manipuly-lazera/",
+      "description": "Почему корродируют соединения охлаждения диодного лазера? Перегрев, отключения и протечки. Диагностика и профилактика на примере ремонта RADIANT+.",
+      "author": {
+        "@type": "Person",
+        "name": "Дмитрий Зайцев",
+        "jobTitle": "Главный технический специалист",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://lasertechservice.pl/#organization",
+          "name": "Laser Tech Service",
+          "url": "https://lasertechservice.pl/"
+        },
+        "@id": "https://lasertechservice.pl/o-nas/#dmytro-zaitsev",
+        "url": "https://lasertechservice.pl/ru/o-nas/#dmytro-zaitsev"
+      },
+      "topics": [
+        "Система охлаждения"
+      ],
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-29",
+      "related_services": [
+        "service:uslugi:diagnostyka-laserow-diodowych",
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
       ]
     },
     {
@@ -9065,6 +9158,75 @@
       ]
     },
     {
+      "id": "case:en:case-studies:radiant-plus-diode-laser-repair-warsaw",
+      "title": "RADIANT+ diode laser cooling system repair in Warsaw",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/",
+      "description": "On-site RADIANT+ diode laser repair in Warsaw: corroded cooling fittings, hose, thermal paste and button replacement. PLN 1,500 plus travel.",
+      "author": {
+        "@id": "https://lasertechservice.pl/#organization"
+      },
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-29",
+      "city": "Warsaw",
+      "equipment_type": "RADIANT+ diode laser",
+      "equipment": {
+        "@type": "Thing",
+        "name": "RADIANT+ diode laser"
+      },
+      "country": "PL",
+      "service_date": "2026-12-29",
+      "brand": "RADIANT+",
+      "region": "Mazowieckie",
+      "service_type": "onsite",
+      "repair_status": "completed",
+      "completion_date": "2026-12-29",
+      "cause": "Corroded cooling hose fittings at the laser module were found inside the handpiece.",
+      "fault": [
+        "Poor cooling, unexpected laser shutdowns and an intermittently unresponsive handpiece button."
+      ],
+      "performed_work": [
+        "The cooling connections were restored, and the hoses, thermal paste and handpiece button were replaced."
+      ],
+      "result": [
+        "The device operated again after the work; the repair was completed."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "service_date": "2026-12-29",
+        "completion_date": "2026-12-29",
+        "duration_minutes": 120,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "duration_display": {
+          "pl": "2 godziny",
+          "ru": "2 часа",
+          "en": "2 hours"
+        },
+        "warranty_status": "confirmed",
+        "warranty_months": 3,
+        "price_pln": 1500,
+        "price_basis": "actual",
+        "price_display": {
+          "pl": "1500 PLN",
+          "ru": "1500 PLN",
+          "en": "1 500 PLN"
+        },
+        "parts_included": true,
+        "travel_included": false,
+        "brand": "RADIANT+",
+        "model": null,
+        "equipment_type": "Diode laser"
+      },
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
       "id": "case:en:case-studies:rsl-massage-device-repair-warsaw",
       "title": "Urgent RSL massage device repair in Warsaw — cable repair and connector replacement",
       "language": "en",
@@ -10548,6 +10710,75 @@
         "service:uslugi:naprawa-ekranow-dotykowych",
         "service:uslugi:naprawa-zasilaczy-i-elektroniki",
         "service:uslugi:wymiana-i-kalibracja-diod-laserowych"
+      ]
+    },
+    {
+      "id": "case:realizacje:naprawa-lasera-radiant-plus-warszawa",
+      "title": "Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/",
+      "description": "Naprawa lasera RADIANT+ z dojazdem do Warszawy: uszkodzone złącza obiegu chłodzenia, wymiana przewodów, pasty termoprzewodzącej i przycisku. Koszt 1500 PLN + dojazd.",
+      "author": {
+        "@id": "https://lasertechservice.pl/#organization"
+      },
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-29",
+      "city": "Warszawa",
+      "equipment_type": "Laser diodowy RADIANT+",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Laser diodowy RADIANT+"
+      },
+      "country": "PL",
+      "service_date": "2026-12-29",
+      "brand": "RADIANT+",
+      "region": "Mazowieckie",
+      "service_type": "onsite",
+      "repair_status": "completed",
+      "completion_date": "2026-12-29",
+      "cause": "Wewnątrz głowicy stwierdzono silną korozję złączy przewodów chłodzących przy module laserowym.",
+      "fault": [
+        "Niesprawne chłodzenie, samoczynne wyłączanie się lasera oraz okresowo niedziałający przycisk głowicy."
+      ],
+      "performed_work": [
+        "Zregenerowano złącza obiegu chłodzenia, wymieniono przewody, pastę termoprzewodzącą oraz przycisk głowicy."
+      ],
+      "result": [
+        "Po wykonaniu prac urządzenie ponownie działało; naprawę zakończono."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "service_date": "2026-12-29",
+        "completion_date": "2026-12-29",
+        "duration_minutes": 120,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "duration_display": {
+          "pl": "2 godziny",
+          "ru": "2 часа",
+          "en": "2 hours"
+        },
+        "warranty_status": "confirmed",
+        "warranty_months": 3,
+        "price_pln": 1500,
+        "price_basis": "actual",
+        "price_display": {
+          "pl": "1500 PLN",
+          "ru": "1500 PLN",
+          "en": "1 500 PLN"
+        },
+        "parts_included": true,
+        "travel_included": false,
+        "brand": "RADIANT+",
+        "model": null,
+        "equipment_type": "Diode laser"
+      },
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
       ]
     },
     {
@@ -14028,6 +14259,75 @@
       ]
     },
     {
+      "id": "case:ru:realizacje:remont-lazera-radiant-plus-warszawa",
+      "title": "Ремонт системы охлаждения диодного лазера RADIANT+ в Варшаве",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/",
+      "description": "Выездной ремонт лазера RADIANT+ в Варшаве: коррозия соединений охлаждения, замена шлангов, термопасты и кнопки. Стоимость 1500 PLN + выезд.",
+      "author": {
+        "@id": "https://lasertechservice.pl/#organization"
+      },
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-29",
+      "city": "Варшава",
+      "equipment_type": "Диодный лазер RADIANT+",
+      "equipment": {
+        "@type": "Thing",
+        "name": "Диодный лазер RADIANT+"
+      },
+      "country": "PL",
+      "service_date": "2026-12-29",
+      "brand": "RADIANT+",
+      "region": "Mazowieckie",
+      "service_type": "onsite",
+      "repair_status": "completed",
+      "completion_date": "2026-12-29",
+      "cause": "Внутри манипулы обнаружена выраженная коррозия соединений шлангов охлаждения у лазерного модуля.",
+      "fault": [
+        "Нарушение охлаждения, самопроизвольное отключение лазера и периодически неработающая кнопка манипулы."
+      ],
+      "performed_work": [
+        "Восстановлены соединения контура охлаждения, заменены шланги, термопаста и кнопка манипулы."
+      ],
+      "result": [
+        "После выполнения работ аппарат снова функционировал; ремонт завершён."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "service_date": "2026-12-29",
+        "completion_date": "2026-12-29",
+        "duration_minutes": 120,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "duration_display": {
+          "pl": "2 godziny",
+          "ru": "2 часа",
+          "en": "2 hours"
+        },
+        "warranty_status": "confirmed",
+        "warranty_months": 3,
+        "price_pln": 1500,
+        "price_basis": "actual",
+        "price_display": {
+          "pl": "1500 PLN",
+          "ru": "1500 PLN",
+          "en": "1 500 PLN"
+        },
+        "parts_included": true,
+        "travel_included": false,
+        "brand": "RADIANT+",
+        "model": null,
+        "equipment_type": "Diode laser"
+      },
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:naprawa-ukladow-chlodzenia",
+        "service:uslugi:regeneracja-glowic-i-manipulatorow"
+      ]
+    },
+    {
       "id": "case:ru:realizacje:remont-lazera-soprano-titanium-smigiel",
       "title": "Ремонт лазера Soprano Titanium Quattro 3D — Шмигель",
       "language": "ru",
@@ -15944,6 +16244,7 @@
       "https://lasertechservice.pl/blog/jaka-woda-do-lasera-diodowego/": "https://lasertechservice.pl/blog/jaka-woda-do-lasera-diodowego/index.md",
       "https://lasertechservice.pl/blog/konserwacja-laserow-kosmetycznych/": "https://lasertechservice.pl/blog/konserwacja-laserow-kosmetycznych/index.md",
       "https://lasertechservice.pl/blog/kontrola-uzywanego-lasera-przed-zakupem/": "https://lasertechservice.pl/blog/kontrola-uzywanego-lasera-przed-zakupem/index.md",
+      "https://lasertechservice.pl/blog/korozja-zlaczy-chlodzenia-glowicy-lasera/": "https://lasertechservice.pl/blog/korozja-zlaczy-chlodzenia-glowicy-lasera/index.md",
       "https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/": "https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/index.md",
       "https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/": "https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/index.md",
       "https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/": "https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/index.md",
@@ -16022,6 +16323,7 @@
       "https://lasertechservice.pl/en/blog/laser-cooling-system-cleaning-overheating/": "https://lasertechservice.pl/en/blog/laser-cooling-system-cleaning-overheating/index.md",
       "https://lasertechservice.pl/en/blog/laser-hair-removal-maintenance-schedule/": "https://lasertechservice.pl/en/blog/laser-hair-removal-maintenance-schedule/index.md",
       "https://lasertechservice.pl/en/blog/laser-handpiece-cleaning/": "https://lasertechservice.pl/en/blog/laser-handpiece-cleaning/index.md",
+      "https://lasertechservice.pl/en/blog/laser-handpiece-cooling-fitting-corrosion/": "https://lasertechservice.pl/en/blog/laser-handpiece-cooling-fitting-corrosion/index.md",
       "https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/": "https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/index.md",
       "https://lasertechservice.pl/en/blog/laser-handpiece-overheating-long-wires/": "https://lasertechservice.pl/en/blog/laser-handpiece-overheating-long-wires/index.md",
       "https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/": "https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/index.md",
@@ -16113,6 +16415,7 @@
       "https://lasertechservice.pl/en/case-studies/pharaon-1470-maintenance-wroclaw/": "https://lasertechservice.pl/en/case-studies/pharaon-1470-maintenance-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/primelase-hr-excellence-fan-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/primelase-hr-excellence-fan-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/": "https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/index.md",
+      "https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/": "https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/index.md",
       "https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/": "https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/index.md",
       "https://lasertechservice.pl/en/case-studies/sapphire-coolant-replacement-maintenance/": "https://lasertechservice.pl/en/case-studies/sapphire-coolant-replacement-maintenance/index.md",
       "https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/": "https://lasertechservice.pl/en/case-studies/smartpuls-ipl-swidnica/index.md",
@@ -16165,6 +16468,7 @@
       "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/": "https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/": "https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/": "https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/index.md",
+      "https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/": "https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/": "https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/": "https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/index.md",
@@ -16228,6 +16532,7 @@
       "https://lasertechservice.pl/ru/blog/kak-kupit-bu-lazer-dlya-epilyacii/": "https://lasertechservice.pl/ru/blog/kak-kupit-bu-lazer-dlya-epilyacii/index.md",
       "https://lasertechservice.pl/ru/blog/kakuyu-vodu-zalivat-v-diodnyy-lazer/": "https://lasertechservice.pl/ru/blog/kakuyu-vodu-zalivat-v-diodnyy-lazer/index.md",
       "https://lasertechservice.pl/ru/blog/kogda-menyat-vodyanoy-filtr-diodnogo-lazera/": "https://lasertechservice.pl/ru/blog/kogda-menyat-vodyanoy-filtr-diodnogo-lazera/index.md",
+      "https://lasertechservice.pl/ru/blog/korroziya-soedineniy-ohlazhdeniya-manipuly-lazera/": "https://lasertechservice.pl/ru/blog/korroziya-soedineniy-ohlazhdeniya-manipuly-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/laser-tech-service-zlota-firma-2026/": "https://lasertechservice.pl/ru/blog/laser-tech-service-zlota-firma-2026/index.md",
       "https://lasertechservice.pl/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/": "https://lasertechservice.pl/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/index.md",
       "https://lasertechservice.pl/ru/blog/lazer-ne-zapuskaetsya-datchik-potoka-vody/": "https://lasertechservice.pl/ru/blog/lazer-ne-zapuskaetsya-datchik-potoka-vody/index.md",
@@ -16319,6 +16624,7 @@
       "https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/index.md",
+      "https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/": "https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/": "https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/index.md",
       "https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/": "https://lasertechservice.pl/ru/realizacje/remont-lumenix-pro-very-beauty-wroclaw/index.md",
@@ -16965,5 +17271,5 @@
       }
     }
   },
-  "generated_at": "2026-12-28T16:35:31Z"
+  "generated_at": "2026-12-29T13:32:38Z"
 }

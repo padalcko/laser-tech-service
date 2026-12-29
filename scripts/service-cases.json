@@ -145,6 +145,38 @@
     "cases": [
       {
         "pages": {
+          "pl": "/realizacje/naprawa-lasera-radiant-plus-warszawa/",
+          "ru": "/ru/realizacje/remont-lazera-radiant-plus-warszawa/",
+          "en": "/en/case-studies/radiant-plus-diode-laser-repair-warsaw/"
+        },
+        "image": {
+          "src": "/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp",
+          "width": "900",
+          "height": "1600"
+        },
+        "content": {
+          "pl": {
+            "title": "Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie",
+            "symptom": "Niesprawne chłodzenie, samoczynne wyłączanie się lasera oraz okresowo niedziałający przycisk głowicy.",
+            "cause": "Wewnątrz głowicy stwierdzono silną korozję złączy przewodów chłodzących przy module laserowym.",
+            "result": "Po wykonaniu prac urządzenie ponownie działało; naprawę zakończono."
+          },
+          "ru": {
+            "title": "Ремонт системы охлаждения диодного лазера RADIANT+ в Варшаве",
+            "symptom": "Нарушение охлаждения, самопроизвольное отключение лазера и периодически неработающая кнопка манипулы.",
+            "cause": "Внутри манипулы обнаружена выраженная коррозия соединений шлангов охлаждения у лазерного модуля.",
+            "result": "После выполнения работ аппарат снова функционировал; ремонт завершён."
+          },
+          "en": {
+            "title": "RADIANT+ diode laser cooling system repair in Warsaw",
+            "symptom": "Poor cooling, unexpected laser shutdowns and an intermittently unresponsive handpiece button.",
+            "cause": "Corroded cooling hose fittings at the laser module were found inside the handpiece.",
+            "result": "The device operated again after the work; the repair was completed."
+          }
+        }
+      },
+      {
+        "pages": {
           "pl": "/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/",
           "ru": "/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/",
           "en": "/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/"
@@ -602,6 +634,38 @@
       "ru": "/ru/uslugi/remont-sistem-ohlazhdeniya/"
     },
     "cases": [
+      {
+        "pages": {
+          "pl": "/realizacje/naprawa-lasera-radiant-plus-warszawa/",
+          "ru": "/ru/realizacje/remont-lazera-radiant-plus-warszawa/",
+          "en": "/en/case-studies/radiant-plus-diode-laser-repair-warsaw/"
+        },
+        "image": {
+          "src": "/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp",
+          "width": "900",
+          "height": "1600"
+        },
+        "content": {
+          "pl": {
+            "title": "Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie",
+            "symptom": "Niesprawne chłodzenie, samoczynne wyłączanie się lasera oraz okresowo niedziałający przycisk głowicy.",
+            "cause": "Wewnątrz głowicy stwierdzono silną korozję złączy przewodów chłodzących przy module laserowym.",
+            "result": "Po wykonaniu prac urządzenie ponownie działało; naprawę zakończono."
+          },
+          "ru": {
+            "title": "Ремонт системы охлаждения диодного лазера RADIANT+ в Варшаве",
+            "symptom": "Нарушение охлаждения, самопроизвольное отключение лазера и периодически неработающая кнопка манипулы.",
+            "cause": "Внутри манипулы обнаружена выраженная коррозия соединений шлангов охлаждения у лазерного модуля.",
+            "result": "После выполнения работ аппарат снова функционировал; ремонт завершён."
+          },
+          "en": {
+            "title": "RADIANT+ diode laser cooling system repair in Warsaw",
+            "symptom": "Poor cooling, unexpected laser shutdowns and an intermittently unresponsive handpiece button.",
+            "cause": "Corroded cooling hose fittings at the laser module were found inside the handpiece.",
+            "result": "The device operated again after the work; the repair was completed."
+          }
+        }
+      },
       {
         "pages": {
           "pl": "/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/",

@@ -8,6 +8,88 @@
   },
   "pages": [
     {
+      "id": "realizacje:naprawa-lasera-radiant-plus-warszawa",
+      "type": "case-study",
+      "x_default": "/realizacje/naprawa-lasera-radiant-plus-warszawa/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/naprawa-lasera-radiant-plus-warszawa/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/remont-lazera-radiant-plus-warszawa/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/radiant-plus-diode-laser-repair-warsaw/",
+          "status": "published"
+        }
+      },
+      "include_publication_metadata": true,
+      "related_services": [
+        "uslugi:naprawa-ukladow-chlodzenia",
+        "uslugi:regeneracja-glowic-i-manipulatorow",
+        "uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "uslugi"
+      ],
+      "card_equipment": "RADIANT+",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "onsite",
+        "status": "repair",
+        "service_date": "2026-12-29",
+        "completion_date": "2026-12-29",
+        "duration_minutes": 120,
+        "duration_days": null,
+        "duration_basis": "documented",
+        "duration_display": {
+          "pl": "2 godziny",
+          "ru": "2 часа",
+          "en": "2 hours"
+        },
+        "warranty_status": "confirmed",
+        "warranty_months": 3,
+        "price_pln": 1500,
+        "price_basis": "actual",
+        "price_display": {
+          "pl": "1500 PLN",
+          "ru": "1500 PLN",
+          "en": "1 500 PLN"
+        },
+        "parts_included": true,
+        "travel_included": false,
+        "brand": "RADIANT+",
+        "model": null,
+        "equipment_type": "Diode laser"
+      }
+    },
+    {
+      "id": "blog:korozja-zlaczy-chlodzenia-glowicy-lasera",
+      "type": "article",
+      "x_default": "/blog/korozja-zlaczy-chlodzenia-glowicy-lasera/",
+      "routes": {
+        "pl": {
+          "url": "/blog/korozja-zlaczy-chlodzenia-glowicy-lasera/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/korroziya-soedineniy-ohlazhdeniya-manipuly-lazera/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/laser-handpiece-cooling-fitting-corrosion/",
+          "status": "published"
+        }
+      },
+      "include_publication_metadata": true,
+      "related_services": [
+        "uslugi:naprawa-ukladow-chlodzenia",
+        "uslugi:regeneracja-glowic-i-manipulatorow",
+        "uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "uslugi"
+      ]
+    },
+    {
       "id": "realizacje:naprawa-chlodzenia-glowicy-peltier-wroclaw",
       "type": "case-study",
       "x_default": "/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/",

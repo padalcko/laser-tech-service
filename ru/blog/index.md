@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Система охлаждения29.12.2026
+
+## [Коррозия соединений охлаждения манипулы](https://lasertechservice.pl/ru/blog/korroziya-soedineniy-ohlazhdeniya-manipuly-lazera/)
+
+Почему корродируют соединения охлаждения диодного лазера? Перегрев, отключения и протечки. Диагностика и профилактика на примере ремонта RADIANT+.
+
 Диагностика лазеров24.12.2026
 
 ## [Почему калибровка прицельного луча CO₂-лазера так важна?](https://lasertechservice.pl/ru/blog/pochemu-vazhna-kalibrovka-pritselnogo-lucha-co2-lazera/)
@@ -431,6 +437,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [Коррозия соединений охлаждения в манипуле диодного лазера: симптомы, риски и диагностика](https://lasertechservice.pl/ru/blog/korroziya-soedineniy-ohlazhdeniya-manipuly-lazera/)
 - [Почему калибровка прицельного луча CO₂-лазера так важна?](https://lasertechservice.pl/ru/blog/pochemu-vazhna-kalibrovka-pritselnogo-lucha-co2-lazera/)
 - [Программные неисправности лазерных аппаратов: почему самостоятельное обновление может превратить лазер в кирпич](https://lasertechservice.pl/ru/blog/programmnye-neispravnosti-lazernyh-apparatov/)
 - [Косметологический лазер включается, но не работает: неисправность стабилизатора питания платы управления](https://lasertechservice.pl/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/)

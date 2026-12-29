@@ -99,6 +99,38 @@ Kontrola przepływu, szczelności i temperatury po naprawie.
 
 ## Przykład wykonanych prac
 
+![Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+RADIANT+ · Warszawa, Polska
+
+### RADIANT+ — naprawa chłodzenia w Warszawie
+
+**Objaw:** Niesprawne chłodzenie, samoczynne wyłączanie się lasera oraz okresowo niedziałający przycisk głowicy.
+
+**Przyczyna:** Wewnątrz głowicy stwierdzono silną korozję złączy przewodów chłodzących przy module laserowym.
+
+**Rezultat:** Po wykonaniu prac urządzenie ponownie działało; naprawę zakończono.
+
+Data zakończenia
+
+29.12.2026
+
+Czas realizacji
+
+2 godziny
+
+Gwarancja
+
+3 miesiące
+
+Koszt prac
+
+1 500 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)* Koszt dotyczy tej konkretnej naprawy.
+
 ![Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
 
 Serwis stacjonarnyNaprawa zakończona
@@ -285,6 +317,7 @@ Diagnostyka jest bezpłatna przy zleceniu naprawy lub obsługi przez specjalist�
 ## Powiązane realizacje
 
 - [Naprawa układu chłodzenia lasera diodowego ML w Opolu](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/)
+- [Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)
 - [Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)
 - [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
 - [Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)

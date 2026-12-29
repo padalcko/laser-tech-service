@@ -22,9 +22,9 @@ Autentyczna realizacja serwisowa: Professional Beauty Ultimate, Warszawa, 23.12.
 
 **2024**Początek Laser Tech Service
 
-**58**Opublikowane realizacje
+**59**Opublikowane realizacje
 
-**69**Artykuły eksperckie
+**70**Artykuły eksperckie
 
 **PL + UE**Serwis stacjonarny i wyjazdowy
 
@@ -100,6 +100,34 @@ Informujemy klienta o wykonanych pracach oraz warunkach gwarancji właściwych d
 
 Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczne. Zobacz wybrane realizacje Laser Tech Service.
 
+![Urządzenie RADIANT+ podczas wizyty serwisowej w Warszawie](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+RADIANT+ · Warszawa, Polska
+
+### [RADIANT+ — naprawa chłodzenia w Warszawie](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)
+
+Niesprawne chłodzenie, samoczynne wyłączanie się lasera oraz okresowo niedziałający przycisk głowicy. Wewnątrz głowicy stwierdzono silną korozję złączy przewodów chłodzących przy module laserowym. Po wykonaniu prac urządzenie ponownie działało; naprawę zakończono. 1 500 PLN + koszt dojazdu.
+
+Data zakończenia
+
+29.12.2026
+
+Czas realizacji
+
+2 godziny
+
+Gwarancja
+
+3 miesiące
+
+Koszt prac
+
+1 500 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)* Koszt dotyczy tej konkretnej naprawy.
+
 ![Głowica laserowa na stanowisku serwisowym we Wrocławiu](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
 
 Serwis stacjonarnyNaprawa zakończona
@@ -155,32 +183,6 @@ Koszt prac
 1 200 PLN*
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
-
-Serwis mobilnyNaprawa zakończona
-
-Professional Beauty Ultimate · Warszawa, Polska
-
-### [Naprawa Professional Beauty Ultimate – Warszawa](https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/)
-
-Wyjazdowy serwis lasera diodowego. Przywrócenie Androida i dedykowanego oprogramowania po nieudanej aktualizacji.
-
-Data zakończenia
-
-23.12.2026
-
-Czas realizacji
-
-2 godziny
-
-Gwarancja
-
-Brak gwarancji
-
-Koszt prac
-
-1000 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/)* Koszt dotyczy tej konkretnej naprawy.
 
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
@@ -287,9 +289,9 @@ Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gw
 
 ## Powiązane realizacje
 
+- [Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)
 - [Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)
 - [Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
-- [Naprawa lasera Professional Beauty Ultimate w Warszawie – przywrócenie oprogramowania Android](https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/)
 
 ## Powiązane artykuły
 

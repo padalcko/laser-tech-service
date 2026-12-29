@@ -138,6 +138,38 @@
 
 [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/) — условия ремонта от 600 zł.
 
+![Ремонт системы охлаждения диодного лазера RADIANT+ в Варшаве](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+Выездной сервисРемонт завершён
+
+RADIANT+ · Варшава, Польша
+
+### RADIANT+ — ремонт охлаждения в Варшаве
+
+**Симптом:** Нарушение охлаждения, самопроизвольное отключение лазера и периодически неработающая кнопка манипулы.
+
+**Причина:** Внутри манипулы обнаружена выраженная коррозия соединений шлангов охлаждения у лазерного модуля.
+
+**Результат:** После выполнения работ аппарат снова функционировал; ремонт завершён.
+
+Дата завершения
+
+29.12.2026
+
+Время выполнения
+
+2 часа
+
+Гарантия
+
+3 месяца
+
+Стоимость работ
+
+1 500 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)* Стоимость указана для этого ремонта.
+
 ![Ремонт охлаждения манипулы лазера во Вроцлаве](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
 
 Ремонт в сервисеРемонт завершён
@@ -421,6 +453,7 @@ ESTETECH · Познань, Польша
 
 ## Связанные работы
 
+- [Ремонт системы охлаждения диодного лазера RADIANT+ в Варшаве](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)
 - [Ремонт охлаждения манипулы лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)
 - [Ремонт манипулы диодного лазера Apolo HS-810N — Мысленице](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)
 - [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)

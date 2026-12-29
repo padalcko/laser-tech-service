@@ -138,6 +138,38 @@ We check the repaired systems before returning the equipment.
 
 [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/) — repair terms from EUR 165.
 
+![RADIANT+ diode laser cooling system repair in Warsaw](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+On-site serviceRepair completed
+
+RADIANT+ · Warsaw, Poland
+
+### RADIANT+ — cooling repair in Warsaw
+
+**Symptom:** Poor cooling, unexpected laser shutdowns and an intermittently unresponsive handpiece button.
+
+**Cause:** Corroded cooling hose fittings at the laser module were found inside the handpiece.
+
+**Result:** The device operated again after the work; the repair was completed.
+
+Completion date
+
+29.12.2026
+
+Service duration
+
+2 hours
+
+Warranty
+
+3 months
+
+Service cost
+
+1 500 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)* The cost applies to this repair only.
+
 ![Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
 
 Workshop serviceRepair completed
@@ -421,6 +453,7 @@ Diagnostic findings, the extent of damage, compatible parts availability and req
 
 ## Related repairs
 
+- [RADIANT+ diode laser cooling system repair in Warsaw](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)
 - [Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)
 - [Apolo HS-810N Diode Laser Handpiece Repair in Myślenice](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)
 - [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)

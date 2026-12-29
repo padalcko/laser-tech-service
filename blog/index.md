@@ -10,6 +10,12 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/), [
 
 Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń laserowych oraz kosmetycznych.
 
+Układ chłodzenia29.12.2026
+
+## [Korozja złączy chłodzenia w głowicy lasera](https://lasertechservice.pl/blog/korozja-zlaczy-chlodzenia-glowicy-lasera/)
+
+Dlaczego korodują złącza chłodzenia lasera diodowego? Objawy: przegrzewanie, wyłączenia, nieszczelność. Diagnostyka i profilaktyka na przykładzie RADIANT+.
+
 Diagnostyka laserów24.12.2026
 
 ## [Dlaczego kalibracja wiązki celowniczej lasera CO₂ jest tak ważna?](https://lasertechservice.pl/blog/dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna/)
@@ -431,6 +437,7 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [Korozja złączy chłodzenia w głowicy lasera diodowego – objawy, ryzyko i diagnostyka](https://lasertechservice.pl/blog/korozja-zlaczy-chlodzenia-glowicy-lasera/)
 - [Dlaczego kalibracja wiązki celowniczej lasera CO₂ jest tak ważna?](https://lasertechservice.pl/blog/dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna/)
 - [Awarie oprogramowania laserów kosmetycznych: dlaczego samodzielna aktualizacja może unieruchomić urządzenie?](https://lasertechservice.pl/blog/awarie-oprogramowania-laserow-kosmetycznych/)
 - [Laser kosmetyczny włącza się, ale nie działa – awaria stabilizatora zasilania płyty sterującej](https://lasertechservice.pl/blog/laser-nie-dziala-stabilizator-zasilania/)

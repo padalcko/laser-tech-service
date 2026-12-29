@@ -22,9 +22,9 @@ Real service case: Professional Beauty Ultimate, Warsaw, 23.12.2026
 
 **2024**Laser Tech Service founded
 
-**58**Published case studies
+**59**Published case studies
 
-**69**Expert articles
+**70**Expert articles
 
 **PL + EU**Workshop and on-site service
 
@@ -100,6 +100,34 @@ We explain the work performed and the warranty conditions applicable to the spec
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![RADIANT+ unit during an on-site service visit in Warsaw](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+On-site serviceRepair completed
+
+RADIANT+ · Warsaw, Poland
+
+### [RADIANT+ — cooling repair in Warsaw](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)
+
+Poor cooling, unexpected laser shutdowns and an intermittently unresponsive handpiece button. Corroded cooling hose fittings at the laser module were found inside the handpiece. The device operated again after the work; the repair was completed. PLN 1,500 + travel.
+
+Completion date
+
+29.12.2026
+
+Service duration
+
+2 hours
+
+Warranty
+
+3 months
+
+Service cost
+
+1 500 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)* The cost applies to this repair only.
+
 ![Laser handpiece on the service bench in Wrocław](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
 
 Workshop serviceRepair completed
@@ -155,32 +183,6 @@ Service cost
 1 200 PLN*
 
 [View case study](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
-
-On-site serviceRepair completed
-
-Professional Beauty Ultimate · Warsaw, Poland
-
-### [Professional Beauty Ultimate Repair – Warsaw](https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/)
-
-On-site diode laser service. Android and dedicated laser software recovery following an unsuccessful update.
-
-Completion date
-
-23.12.2026
-
-Service duration
-
-2 hours
-
-Warranty
-
-No warranty
-
-Service cost
-
-PLN 1,000*
-
-[View case study](https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/)* The cost applies to this repair only.
 
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
@@ -287,9 +289,9 @@ Warranty terms depend on the work and parts involved. [Warranty Terms](https://l
 
 ## Related repairs
 
+- [RADIANT+ diode laser cooling system repair in Warsaw](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)
 - [Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)
 - [CO₂ Laser Aiming Beam Calibration in Wrocław](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
-- [Professional Beauty Ultimate Laser Repair in Warsaw – Android and Software Recovery](https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/)
 
 ## Related articles
 

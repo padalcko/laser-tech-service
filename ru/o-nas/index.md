@@ -22,9 +22,9 @@ LASER TECH SERVICE · ВРОЦЛАВ
 
 **2024**Основание Laser Tech Service
 
-**58**Опубликованные реализации
+**59**Опубликованные реализации
 
-**69**Экспертные статьи
+**70**Экспертные статьи
 
 **PL + ЕС**Стационарный и выездной сервис
 
@@ -100,6 +100,34 @@ Laser Tech Service появился в 2024 году благодаря опыт
 
 Каждый ремонт — отдельная техническая задача. Посмотрите реальные примеры неисправностей и выполненных работ.
 
+![Аппарат RADIANT+ во время выездного ремонта в Варшаве](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+Выездной сервисРемонт завершён
+
+RADIANT+ · Варшава, Польша
+
+### [RADIANT+ — ремонт охлаждения в Варшаве](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)
+
+Нарушение охлаждения, самопроизвольное отключение лазера и периодически неработающая кнопка манипулы. Внутри манипулы обнаружена выраженная коррозия соединений шлангов охлаждения у лазерного модуля. После выполнения работ аппарат снова функционировал; ремонт завершён. 1 500 PLN + стоимость выезда.
+
+Дата завершения
+
+29.12.2026
+
+Время выполнения
+
+2 часа
+
+Гарантия
+
+3 месяца
+
+Стоимость работ
+
+1 500 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)* Стоимость указана для этого ремонта.
+
 ![Лазерная манипула на сервисном столе во Вроцлаве](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
 
 Ремонт в сервисеРемонт завершён
@@ -155,32 +183,6 @@ CO₂-лазер · Вроцлав, Польша
 1 200 PLN*
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
-
-Выездной сервисРемонт завершён
-
-Professional Beauty Ultimate · Варшава, Польша
-
-### [Ремонт Professional Beauty Ultimate — Варшава](https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/)
-
-Выездной ремонт диодного лазера. Восстановление Android и специализированного программного обеспечения после неудачного обновления.
-
-Дата завершения
-
-23.12.2026
-
-Время выполнения
-
-2 часа
-
-Гарантия
-
-Без гарантии
-
-Стоимость работ
-
-1000 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/)* Стоимость указана для этого ремонта.
 
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
@@ -287,9 +289,9 @@ Polska
 
 ## Связанные работы
 
+- [Ремонт системы охлаждения диодного лазера RADIANT+ в Варшаве](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)
 - [Ремонт охлаждения манипулы лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)
 - [Калибровка прицельного луча CO₂-лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
-- [Ремонт лазера Professional Beauty Ultimate в Варшаве — восстановление Android и программного обеспечения](https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/)
 
 ## Связанные статьи
 

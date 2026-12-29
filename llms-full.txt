@@ -460,9 +460,9 @@ Real service case: Professional Beauty Ultimate, Warsaw, 23.12.2026
 
 **2024**Laser Tech Service founded
 
-**58**Published case studies
+**59**Published case studies
 
-**69**Expert articles
+**70**Expert articles
 
 **PL + EU**Workshop and on-site service
 
@@ -538,6 +538,34 @@ We explain the work performed and the warranty conditions applicable to the spec
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![RADIANT+ unit during an on-site service visit in Warsaw](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+On-site serviceRepair completed
+
+RADIANT+ · Warsaw, Poland
+
+##### [RADIANT+ — cooling repair in Warsaw](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)
+
+Poor cooling, unexpected laser shutdowns and an intermittently unresponsive handpiece button. Corroded cooling hose fittings at the laser module were found inside the handpiece. The device operated again after the work; the repair was completed. PLN 1,500 + travel.
+
+Completion date
+
+29.12.2026
+
+Service duration
+
+2 hours
+
+Warranty
+
+3 months
+
+Service cost
+
+1 500 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)* The cost applies to this repair only.
+
 ![Laser handpiece on the service bench in Wrocław](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
 
 Workshop serviceRepair completed
@@ -593,32 +621,6 @@ Service cost
 1 200 PLN*
 
 [View case study](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
-
-On-site serviceRepair completed
-
-Professional Beauty Ultimate · Warsaw, Poland
-
-##### [Professional Beauty Ultimate Repair – Warsaw](https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/)
-
-On-site diode laser service. Android and dedicated laser software recovery following an unsuccessful update.
-
-Completion date
-
-23.12.2026
-
-Service duration
-
-2 hours
-
-Warranty
-
-No warranty
-
-Service cost
-
-PLN 1,000*
-
-[View case study](https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/)* The cost applies to this repair only.
 
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
@@ -725,9 +727,9 @@ Warranty terms depend on the work and parts involved. [Warranty Terms](https://l
 
 #### Related repairs
 
+- [RADIANT+ diode laser cooling system repair in Warsaw](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)
 - [Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)
 - [CO₂ Laser Aiming Beam Calibration in Wrocław](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
-- [Professional Beauty Ultimate Laser Repair in Warsaw – Android and Software Recovery](https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/)
 
 #### Related articles
 
@@ -757,9 +759,9 @@ Autentyczna realizacja serwisowa: Professional Beauty Ultimate, Warszawa, 23.12.
 
 **2024**Początek Laser Tech Service
 
-**58**Opublikowane realizacje
+**59**Opublikowane realizacje
 
-**69**Artykuły eksperckie
+**70**Artykuły eksperckie
 
 **PL + UE**Serwis stacjonarny i wyjazdowy
 
@@ -835,6 +837,34 @@ Informujemy klienta o wykonanych pracach oraz warunkach gwarancji właściwych d
 
 Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczne. Zobacz wybrane realizacje Laser Tech Service.
 
+![Urządzenie RADIANT+ podczas wizyty serwisowej w Warszawie](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+RADIANT+ · Warszawa, Polska
+
+##### [RADIANT+ — naprawa chłodzenia w Warszawie](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)
+
+Niesprawne chłodzenie, samoczynne wyłączanie się lasera oraz okresowo niedziałający przycisk głowicy. Wewnątrz głowicy stwierdzono silną korozję złączy przewodów chłodzących przy module laserowym. Po wykonaniu prac urządzenie ponownie działało; naprawę zakończono. 1 500 PLN + koszt dojazdu.
+
+Data zakończenia
+
+29.12.2026
+
+Czas realizacji
+
+2 godziny
+
+Gwarancja
+
+3 miesiące
+
+Koszt prac
+
+1 500 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)* Koszt dotyczy tej konkretnej naprawy.
+
 ![Głowica laserowa na stanowisku serwisowym we Wrocławiu](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
 
 Serwis stacjonarnyNaprawa zakończona
@@ -890,32 +920,6 @@ Koszt prac
 1 200 PLN*
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
-
-Serwis mobilnyNaprawa zakończona
-
-Professional Beauty Ultimate · Warszawa, Polska
-
-##### [Naprawa Professional Beauty Ultimate – Warszawa](https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/)
-
-Wyjazdowy serwis lasera diodowego. Przywrócenie Androida i dedykowanego oprogramowania po nieudanej aktualizacji.
-
-Data zakończenia
-
-23.12.2026
-
-Czas realizacji
-
-2 godziny
-
-Gwarancja
-
-Brak gwarancji
-
-Koszt prac
-
-1000 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/)* Koszt dotyczy tej konkretnej naprawy.
 
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
@@ -1022,9 +1026,9 @@ Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gw
 
 #### Powiązane realizacje
 
+- [Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)
 - [Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)
 - [Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
-- [Naprawa lasera Professional Beauty Ultimate w Warszawie – przywrócenie oprogramowania Android](https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/)
 
 #### Powiązane artykuły
 
@@ -1270,9 +1274,9 @@ LASER TECH SERVICE · ВРОЦЛАВ
 
 **2024**Основание Laser Tech Service
 
-**58**Опубликованные реализации
+**59**Опубликованные реализации
 
-**69**Экспертные статьи
+**70**Экспертные статьи
 
 **PL + ЕС**Стационарный и выездной сервис
 
@@ -1348,6 +1352,34 @@ Laser Tech Service появился в 2024 году благодаря опыт
 
 Каждый ремонт — отдельная техническая задача. Посмотрите реальные примеры неисправностей и выполненных работ.
 
+![Аппарат RADIANT+ во время выездного ремонта в Варшаве](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+Выездной сервисРемонт завершён
+
+RADIANT+ · Варшава, Польша
+
+##### [RADIANT+ — ремонт охлаждения в Варшаве](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)
+
+Нарушение охлаждения, самопроизвольное отключение лазера и периодически неработающая кнопка манипулы. Внутри манипулы обнаружена выраженная коррозия соединений шлангов охлаждения у лазерного модуля. После выполнения работ аппарат снова функционировал; ремонт завершён. 1 500 PLN + стоимость выезда.
+
+Дата завершения
+
+29.12.2026
+
+Время выполнения
+
+2 часа
+
+Гарантия
+
+3 месяца
+
+Стоимость работ
+
+1 500 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)* Стоимость указана для этого ремонта.
+
 ![Лазерная манипула на сервисном столе во Вроцлаве](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
 
 Ремонт в сервисеРемонт завершён
@@ -1403,32 +1435,6 @@ CO₂-лазер · Вроцлав, Польша
 1 200 PLN*
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
-
-Выездной сервисРемонт завершён
-
-Professional Beauty Ultimate · Варшава, Польша
-
-##### [Ремонт Professional Beauty Ultimate — Варшава](https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/)
-
-Выездной ремонт диодного лазера. Восстановление Android и специализированного программного обеспечения после неудачного обновления.
-
-Дата завершения
-
-23.12.2026
-
-Время выполнения
-
-2 часа
-
-Гарантия
-
-Без гарантии
-
-Стоимость работ
-
-1000 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/)* Стоимость указана для этого ремонта.
 
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
@@ -1535,9 +1541,9 @@ Polska
 
 #### Связанные работы
 
+- [Ремонт системы охлаждения диодного лазера RADIANT+ в Варшаве](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)
 - [Ремонт охлаждения манипулы лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)
 - [Калибровка прицельного луча CO₂-лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
-- [Ремонт лазера Professional Beauty Ultimate в Варшаве — восстановление Android и программного обеспечения](https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/)
 
 #### Связанные статьи
 
@@ -3058,6 +3064,38 @@ Flow, leak and temperature checks after repair.
 
 #### An example of our work
 
+![RADIANT+ diode laser cooling system repair in Warsaw](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+On-site serviceRepair completed
+
+RADIANT+ · Warsaw, Poland
+
+##### RADIANT+ — cooling repair in Warsaw
+
+**Symptom:** Poor cooling, unexpected laser shutdowns and an intermittently unresponsive handpiece button.
+
+**Cause:** Corroded cooling hose fittings at the laser module were found inside the handpiece.
+
+**Result:** The device operated again after the work; the repair was completed.
+
+Completion date
+
+29.12.2026
+
+Service duration
+
+2 hours
+
+Warranty
+
+3 months
+
+Service cost
+
+1 500 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)* The cost applies to this repair only.
+
 ![Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
 
 Workshop serviceRepair completed
@@ -3244,6 +3282,7 @@ Diagnostics are free when you commission repair or maintenance from Laser Tech S
 #### Related repairs
 
 - [ML Diode Laser Cooling System Repair in Opole](https://lasertechservice.pl/en/case-studies/diode-laser-pump-power-supply-repair-opole/)
+- [RADIANT+ diode laser cooling system repair in Warsaw](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)
 - [Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)
 - [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
 - [ESTETECH and ARAGON PLUS diode laser repair in Wrocław](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
@@ -3635,6 +3674,38 @@ We check the repaired systems before returning the equipment.
 
 [Laser power supply and electronics repair](https://lasertechservice.pl/en/services/power-supply-electronics-repair/) — repair terms from EUR 165.
 
+![RADIANT+ diode laser cooling system repair in Warsaw](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+On-site serviceRepair completed
+
+RADIANT+ · Warsaw, Poland
+
+##### RADIANT+ — cooling repair in Warsaw
+
+**Symptom:** Poor cooling, unexpected laser shutdowns and an intermittently unresponsive handpiece button.
+
+**Cause:** Corroded cooling hose fittings at the laser module were found inside the handpiece.
+
+**Result:** The device operated again after the work; the repair was completed.
+
+Completion date
+
+29.12.2026
+
+Service duration
+
+2 hours
+
+Warranty
+
+3 months
+
+Service cost
+
+1 500 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)* The cost applies to this repair only.
+
 ![Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
 
 Workshop serviceRepair completed
@@ -3918,6 +3989,7 @@ Diagnostic findings, the extent of damage, compatible parts availability and req
 
 #### Related repairs
 
+- [RADIANT+ diode laser cooling system repair in Warsaw](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)
 - [Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)
 - [Apolo HS-810N Diode Laser Handpiece Repair in Myślenice](https://lasertechservice.pl/en/case-studies/apolo-hs-810n-laser-handpiece-repair-myslenice/)
 - [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
@@ -7013,6 +7085,38 @@ Laser Tech Service выполняет профессиональную диаг�
 
 #### Пример выполненных работ
 
+![Ремонт системы охлаждения диодного лазера RADIANT+ в Варшаве](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+Выездной сервисРемонт завершён
+
+RADIANT+ · Варшава, Польша
+
+##### RADIANT+ — ремонт охлаждения в Варшаве
+
+**Симптом:** Нарушение охлаждения, самопроизвольное отключение лазера и периодически неработающая кнопка манипулы.
+
+**Причина:** Внутри манипулы обнаружена выраженная коррозия соединений шлангов охлаждения у лазерного модуля.
+
+**Результат:** После выполнения работ аппарат снова функционировал; ремонт завершён.
+
+Дата завершения
+
+29.12.2026
+
+Время выполнения
+
+2 часа
+
+Гарантия
+
+3 месяца
+
+Стоимость работ
+
+1 500 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)* Стоимость указана для этого ремонта.
+
 ![Ремонт охлаждения манипулы лазера во Вроцлаве](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
 
 Ремонт в сервисеРемонт завершён
@@ -7199,6 +7303,7 @@ ESTETECH / ARAGON PLUS · Вроцлав, Польша
 #### Связанные работы
 
 - [Ремонт системы охлаждения диодного лазера ML в Ополе](https://lasertechservice.pl/ru/realizacje/remont-pompy-bloka-pitaniya-lazera-opole/)
+- [Ремонт системы охлаждения диодного лазера RADIANT+ в Варшаве](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)
 - [Ремонт охлаждения манипулы лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)
 - [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
 - [Ремонт двух диодных лазеров ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
@@ -8617,6 +8722,38 @@ Nd:YAG-лазер · Вроцлав, Польша
 
 [Ремонт блоков питания и электроники лазерных аппаратов](https://lasertechservice.pl/ru/uslugi/remont-blokov-pitaniya-i-elektroniki/) — условия ремонта от 600 zł.
 
+![Ремонт системы охлаждения диодного лазера RADIANT+ в Варшаве](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+Выездной сервисРемонт завершён
+
+RADIANT+ · Варшава, Польша
+
+##### RADIANT+ — ремонт охлаждения в Варшаве
+
+**Симптом:** Нарушение охлаждения, самопроизвольное отключение лазера и периодически неработающая кнопка манипулы.
+
+**Причина:** Внутри манипулы обнаружена выраженная коррозия соединений шлангов охлаждения у лазерного модуля.
+
+**Результат:** После выполнения работ аппарат снова функционировал; ремонт завершён.
+
+Дата завершения
+
+29.12.2026
+
+Время выполнения
+
+2 часа
+
+Гарантия
+
+3 месяца
+
+Стоимость работ
+
+1 500 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)* Стоимость указана для этого ремонта.
+
 ![Ремонт охлаждения манипулы лазера во Вроцлаве](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
 
 Ремонт в сервисеРемонт завершён
@@ -8900,6 +9037,7 @@ ESTETECH · Познань, Польша
 
 #### Связанные работы
 
+- [Ремонт системы охлаждения диодного лазера RADIANT+ в Варшаве](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)
 - [Ремонт охлаждения манипулы лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)
 - [Ремонт манипулы диодного лазера Apolo HS-810N — Мысленице](https://lasertechservice.pl/ru/realizacje/remont-manipuly-lazera-apolo-hs-810n-myslenice/)
 - [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
@@ -10192,6 +10330,38 @@ Kontrola przepływu, szczelności i temperatury po naprawie.
 
 #### Przykład wykonanych prac
 
+![Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+RADIANT+ · Warszawa, Polska
+
+##### RADIANT+ — naprawa chłodzenia w Warszawie
+
+**Objaw:** Niesprawne chłodzenie, samoczynne wyłączanie się lasera oraz okresowo niedziałający przycisk głowicy.
+
+**Przyczyna:** Wewnątrz głowicy stwierdzono silną korozję złączy przewodów chłodzących przy module laserowym.
+
+**Rezultat:** Po wykonaniu prac urządzenie ponownie działało; naprawę zakończono.
+
+Data zakończenia
+
+29.12.2026
+
+Czas realizacji
+
+2 godziny
+
+Gwarancja
+
+3 miesiące
+
+Koszt prac
+
+1 500 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)* Koszt dotyczy tej konkretnej naprawy.
+
 ![Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
 
 Serwis stacjonarnyNaprawa zakończona
@@ -10378,6 +10548,7 @@ Diagnostyka jest bezpłatna przy zleceniu naprawy lub obsługi przez specjalist�
 #### Powiązane realizacje
 
 - [Naprawa układu chłodzenia lasera diodowego ML w Opolu](https://lasertechservice.pl/realizacje/naprawa-pompy-zasilacza-lasera-diodowego-opole/)
+- [Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)
 - [Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)
 - [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
 - [Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/)
@@ -11130,6 +11301,38 @@ Weryfikujemy działanie naprawionych układów przed przekazaniem sprzętu.
 
 [Naprawa zasilaczy i elektroniki urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-zasilaczy-i-elektroniki/) — warunki naprawy od 600 zł.
 
+![Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+Serwis mobilnyNaprawa zakończona
+
+RADIANT+ · Warszawa, Polska
+
+##### RADIANT+ — naprawa chłodzenia w Warszawie
+
+**Objaw:** Niesprawne chłodzenie, samoczynne wyłączanie się lasera oraz okresowo niedziałający przycisk głowicy.
+
+**Przyczyna:** Wewnątrz głowicy stwierdzono silną korozję złączy przewodów chłodzących przy module laserowym.
+
+**Rezultat:** Po wykonaniu prac urządzenie ponownie działało; naprawę zakończono.
+
+Data zakończenia
+
+29.12.2026
+
+Czas realizacji
+
+2 godziny
+
+Gwarancja
+
+3 miesiące
+
+Koszt prac
+
+1 500 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)* Koszt dotyczy tej konkretnej naprawy.
+
 ![Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/img/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/glowica-laserowa-serwis.webp)
 
 Serwis stacjonarnyNaprawa zakończona
@@ -11413,6 +11616,7 @@ Od wyniku diagnostyki, zakresu uszkodzeń, dostępności kompatybilnych części
 
 #### Powiązane realizacje
 
+- [Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)
 - [Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)
 - [Naprawa głowicy lasera diodowego Apolo HS-810N – Myślenice](https://lasertechservice.pl/realizacje/naprawa-glowicy-lasera-apolo-hs-810n-myslenice/)
 - [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
@@ -20356,6 +20560,103 @@ Further reading – [Aesthetic Laser Software Failures](https://lasertechservice
 - [Aesthetic Laser Software Failures: Why an Unauthorised Update Can Brick Your Equipment](https://lasertechservice.pl/en/blog/aesthetic-laser-software-failures/)
 - [Cosmetic Laser Powers On but Does Not Work: Control Board Voltage Regulator Failure](https://lasertechservice.pl/en/blog/cosmetic-laser-voltage-regulator-failure/)
 
+### RADIANT+ diode laser cooling system repair in Warsaw
+
+HTML source: [RADIANT+ diode laser cooling system repair in Warsaw](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/), [Русский](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)
+
+> On-site RADIANT+ diode laser repair in Warsaw: corroded cooling fittings, hose, thermal paste and button replacement. PLN 1,500 plus travel.
+
+Publication date: 2026-12-29
+
+Case facts: {"country_code": "PL", "service_type": "onsite", "status": "repair", "service_date": "2026-12-29", "completion_date": "2026-12-29", "duration_minutes": 120, "duration_days": null, "duration_basis": "documented", "duration_display": {"pl": "2 godziny", "ru": "2 часа", "en": "2 hours"}, "warranty_status": "confirmed", "warranty_months": 3, "price_pln": 1500, "price_basis": "actual", "price_display": {"pl": "1500 PLN", "ru": "1500 PLN", "en": "1 500 PLN"}, "parts_included": true, "travel_included": false, "brand": "RADIANT+", "model": null, "equipment_type": "Diode laser"}
+
+RADIANT+ diode laser · Warsaw
+
+A customer in Warsaw reported inadequate cooling, device shutdowns and intermittent problems with the handpiece button. Laser Tech Service carried out an on-site repair.
+
+Poor cooling, unexpected laser shutdowns and an intermittently unresponsive handpiece button.
+
+![RADIANT+ unit during an on-site service visit in Warsaw](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+#### Repair details
+
+- Equipment: RADIANT+ diode laser
+
+- Work: The cooling connections were restored, and the hoses, thermal paste and handpiece button were replaced
+
+- Location: On-site service · Warsaw
+
+- Service date: 29.12.2026
+
+- Duration: 2 hours
+
+- Repair cost: PLN 1,500 + travel
+
+- Warranty: 3 months
+
+- Status: Repair completed
+
+![Close-up of cooling connections inside the handpiece](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-zlacza-chlodzenia.webp)
+
+#### What did handpiece diagnostics reveal?
+
+Corroded cooling hose fittings at the laser module were found inside the handpiece.
+
+The device appeared intact from the outside. Inspection inside the handpiece revealed visibly corroded fittings connecting the cooling hoses to the laser module. The problem was not apparent during a routine external inspection.
+
+![Inside the disassembled RADIANT+ handpiece](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-wnetrze-glowicy.webp)
+
+#### Work performed
+
+The cooling connections were restored, and the hoses, thermal paste and handpiece button were replaced.
+
+The cooling connections were restored and the hoses replaced. The thermal paste and faulty button were also replaced.
+
+#### Repair result
+
+The device operated again after the work; the repair was completed.
+
+The repair took 2 hours and cost PLN 1,500 plus travel. The completed work carries a 3-month warranty.
+
+#### What should you do if a laser shuts down?
+
+Do not continue treatments when cooling is unreliable or the device repeatedly shuts down. The cause requires professional diagnostics; never bypass equipment protection.
+
+[Laser cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
+
+[Laser handpiece repair and regeneration](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+
+[Corroded cooling fittings in diode laser handpieces: symptoms, risks and diagnostics](https://lasertechservice.pl/en/blog/laser-handpiece-cooling-fitting-corrosion/)
+
+[View current service pricing](https://lasertechservice.pl/en/services/#ceny)
+
+#### Service photographs
+
+![Side view of the RADIANT+ device](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-widok-boczny.webp)
+
+![RADIANT+ handpiece contact surface and button](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-glowica-przycisk.webp)
+
+![RADIANT+ handpiece housing](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-obudowa-glowicy.webp)
+
+![Hose fittings at the laser module](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-zlacza-modulu.webp)
+
+![RADIANT+ device powered on after repair](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-po-naprawie.webp)
+
+#### Service offerings
+
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
+- [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+
+#### Related articles
+
+- [Corroded cooling fittings in diode laser handpieces: symptoms, risks and diagnostics](https://lasertechservice.pl/en/blog/laser-handpiece-cooling-fitting-corrosion/)
+
 ### Urgent RSL massage device repair in Warsaw — cable repair and connector replacement
 
 HTML source: [Urgent RSL massage device repair in Warsaw — cable repair and connector replacement](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)
@@ -23200,6 +23501,103 @@ Więcej na ten temat – [Awarie oprogramowania laserów kosmetycznych](https://
 
 - [Awarie oprogramowania laserów kosmetycznych: dlaczego samodzielna aktualizacja może unieruchomić urządzenie?](https://lasertechservice.pl/blog/awarie-oprogramowania-laserow-kosmetycznych/)
 - [Laser kosmetyczny włącza się, ale nie działa – awaria stabilizatora zasilania płyty sterującej](https://lasertechservice.pl/blog/laser-nie-dziala-stabilizator-zasilania/)
+
+### Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie
+
+Źródło HTML: [Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/), [English](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)
+
+> Naprawa lasera RADIANT+ z dojazdem do Warszawy: uszkodzone złącza obiegu chłodzenia, wymiana przewodów, pasty termoprzewodzącej i przycisku. Koszt 1500 PLN + dojazd.
+
+Data publikacji: 2026-12-29
+
+Dane realizacji: {"country_code": "PL", "service_type": "onsite", "status": "repair", "service_date": "2026-12-29", "completion_date": "2026-12-29", "duration_minutes": 120, "duration_days": null, "duration_basis": "documented", "duration_display": {"pl": "2 godziny", "ru": "2 часа", "en": "2 hours"}, "warranty_status": "confirmed", "warranty_months": 3, "price_pln": 1500, "price_basis": "actual", "price_display": {"pl": "1500 PLN", "ru": "1500 PLN", "en": "1 500 PLN"}, "parts_included": true, "travel_included": false, "brand": "RADIANT+", "model": null, "equipment_type": "Diode laser"}
+
+Laser diodowy RADIANT+ · Warszawa
+
+Klient z Warszawy zgłosił nieprawidłowe chłodzenie, wyłączanie się urządzenia i sporadyczne problemy z przyciskiem głowicy. Laser Tech Service wykonał naprawę na miejscu u klienta.
+
+Niesprawne chłodzenie, samoczynne wyłączanie się lasera oraz okresowo niedziałający przycisk głowicy.
+
+![Urządzenie RADIANT+ podczas wizyty serwisowej w Warszawie](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+#### Informacje o naprawie
+
+- Urządzenie: Laser diodowy RADIANT+
+
+- Rodzaj prac: Zregenerowano złącza obiegu chłodzenia, wymieniono przewody, pastę termoprzewodzącą oraz przycisk głowicy
+
+- Miejsce: Serwis mobilny · Warszawa
+
+- Data wykonania: 29.12.2026
+
+- Czas realizacji: 2 godziny
+
+- Koszt naprawy: 1 500 PLN + koszt dojazdu
+
+- Gwarancja: 3 miesiące
+
+- Status: Naprawa zakończona
+
+![Zbliżenie połączeń chłodzenia wewnątrz głowicy](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-zlacza-chlodzenia.webp)
+
+#### Co wykazała diagnostyka głowicy?
+
+Wewnątrz głowicy stwierdzono silną korozję złączy przewodów chłodzących przy module laserowym.
+
+Z zewnątrz urządzenie wyglądało na sprawne. Dopiero kontrola wnętrza głowicy ujawniła wyraźnie zdegradowane przez korozję złącza, do których dochodziły przewody obiegu chłodzenia. Problem nie był widoczny podczas zwykłej kontroli obudowy.
+
+![Wnętrze rozebranej głowicy RADIANT+](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-wnetrze-glowicy.webp)
+
+#### Zakres wykonanych prac
+
+Zregenerowano złącza obiegu chłodzenia, wymieniono przewody, pastę termoprzewodzącą oraz przycisk głowicy.
+
+Serwis odtworzył połączenia obiegu chłodzenia i wymienił przewody. Wymieniono również pastę termoprzewodzącą oraz niesprawny przycisk.
+
+#### Rezultat naprawy
+
+Po wykonaniu prac urządzenie ponownie działało; naprawę zakończono.
+
+Naprawa trwała 2 godziny. Koszt wyniósł 1500 PLN plus dojazd. Gwarancja na wykonane prace: 3 miesiące.
+
+#### Co zrobić, jeśli laser się wyłącza?
+
+Nie należy kontynuować zabiegów przy niesprawnym chłodzeniu ani powtarzających się wyłączeniach. Przyczyna wymaga profesjonalnej diagnostyki; nie należy omijać zabezpieczeń urządzenia.
+
+[Naprawa układów chłodzenia](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
+
+[Regeneracja głowic i manipulatorów](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+
+[Korozja złączy chłodzenia w głowicy lasera diodowego – objawy, ryzyko i diagnostyka](https://lasertechservice.pl/blog/korozja-zlaczy-chlodzenia-glowicy-lasera/)
+
+[Zobacz aktualny cennik usług](https://lasertechservice.pl/uslugi/#ceny)
+
+#### Zdjęcia z realizacji
+
+![Widok boczny urządzenia RADIANT+](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-widok-boczny.webp)
+
+![Powierzchnia głowicy RADIANT+ i przycisk](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-glowica-przycisk.webp)
+
+![Obudowa głowicy RADIANT+](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-obudowa-glowicy.webp)
+
+![Złącza przewodów przy module laserowym](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-zlacza-modulu.webp)
+
+![Uruchomione urządzenie RADIANT+ po naprawie](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-po-naprawie.webp)
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
+- [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+
+#### Powiązane artykuły
+
+- [Korozja złączy chłodzenia w głowicy lasera diodowego – objawy, ryzyko i diagnostyka](https://lasertechservice.pl/blog/korozja-zlaczy-chlodzenia-glowicy-lasera/)
 
 ### Naprawa lasera Soprano Titanium Quattro 3D – Śmigiel
 
@@ -31790,6 +32188,103 @@ Laser Tech Service выполняет выездную диагностику и
 
 - [Программные неисправности лазерных аппаратов: почему самостоятельное обновление может превратить лазер в кирпич](https://lasertechservice.pl/ru/blog/programmnye-neispravnosti-lazernyh-apparatov/)
 - [Косметологический лазер включается, но не работает: неисправность стабилизатора питания платы управления](https://lasertechservice.pl/ru/blog/lazer-ne-rabotaet-stabilizator-pitaniya/)
+
+### Ремонт системы охлаждения диодного лазера RADIANT+ в Варшаве
+
+Источник HTML: [Ремонт системы охлаждения диодного лазера RADIANT+ в Варшаве](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/), [English](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)
+
+> Выездной ремонт лазера RADIANT+ в Варшаве: коррозия соединений охлаждения, замена шлангов, термопасты и кнопки. Стоимость 1500 PLN + выезд.
+
+Дата публикации: 2026-12-29
+
+Данные реализации: {"country_code": "PL", "service_type": "onsite", "status": "repair", "service_date": "2026-12-29", "completion_date": "2026-12-29", "duration_minutes": 120, "duration_days": null, "duration_basis": "documented", "duration_display": {"pl": "2 godziny", "ru": "2 часа", "en": "2 hours"}, "warranty_status": "confirmed", "warranty_months": 3, "price_pln": 1500, "price_basis": "actual", "price_display": {"pl": "1500 PLN", "ru": "1500 PLN", "en": "1 500 PLN"}, "parts_included": true, "travel_included": false, "brand": "RADIANT+", "model": null, "equipment_type": "Diode laser"}
+
+Диодный лазер RADIANT+ · Варшава
+
+Клиент из Варшавы сообщил о плохом охлаждении, отключениях аппарата и периодически неработающей кнопке манипулы. Специалисты Laser Tech Service выехали к клиенту.
+
+Нарушение охлаждения, самопроизвольное отключение лазера и периодически неработающая кнопка манипулы.
+
+![Аппарат RADIANT+ во время выездного ремонта в Варшаве](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
+
+#### Информация о ремонте
+
+- Оборудование: Диодный лазер RADIANT+
+
+- Вид работ: Восстановлены соединения контура охлаждения, заменены шланги, термопаста и кнопка манипулы
+
+- Место: Выездной сервис · Варшава
+
+- Дата выполнения: 29.12.2026
+
+- Время выполнения: 2 часа
+
+- Стоимость ремонта: 1 500 PLN + стоимость выезда
+
+- Гарантия: 3 месяца
+
+- Статус: Ремонт завершён
+
+![Соединения охлаждения внутри манипулы крупным планом](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-zlacza-chlodzenia.webp)
+
+#### Что показала диагностика манипулы?
+
+Внутри манипулы обнаружена выраженная коррозия соединений шлангов охлаждения у лазерного модуля.
+
+Внешне аппарат выглядел исправным. Только при осмотре внутренней части манипулы были обнаружены заметно повреждённые коррозией соединения шлангов у лазерного модуля. При обычном внешнем осмотре проблема была незаметна.
+
+![Внутренняя часть разобранной манипулы RADIANT+](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-wnetrze-glowicy.webp)
+
+#### Выполненные работы
+
+Восстановлены соединения контура охлаждения, заменены шланги, термопаста и кнопка манипулы.
+
+Специалисты восстановили соединения контура охлаждения и заменили шланги. Также заменены термопаста и неисправная кнопка.
+
+#### Результат ремонта
+
+После выполнения работ аппарат снова функционировал; ремонт завершён.
+
+Ремонт занял 2 часа. Стоимость составила 1500 PLN плюс выезд. Гарантия на выполненные работы: 3 месяца.
+
+#### Что делать, если лазер отключается?
+
+При неисправном охлаждении и повторных отключениях проводить процедуры не следует. Причину необходимо установить при профессиональной диагностике; обходить защиту аппарата нельзя.
+
+[Ремонт систем охлаждения](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
+
+[Восстановление головок и манипул](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+
+[Коррозия соединений охлаждения в манипуле диодного лазера: симптомы, риски и диагностика](https://lasertechservice.pl/ru/blog/korroziya-soedineniy-ohlazhdeniya-manipuly-lazera/)
+
+[Актуальный прайс услуг](https://lasertechservice.pl/ru/uslugi/#ceny)
+
+#### Фотографии ремонта
+
+![Вид аппарата RADIANT+ сбоку](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-widok-boczny.webp)
+
+![Рабочая поверхность манипулы RADIANT+ и кнопка](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-glowica-przycisk.webp)
+
+![Корпус манипулы RADIANT+](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-obudowa-glowicy.webp)
+
+![Соединения шлангов у лазерного модуля](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-zlacza-modulu.webp)
+
+![Включённый аппарат RADIANT+ после ремонта](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-po-naprawie.webp)
+
+#### Услуги сервиса
+
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
+- [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+
+#### Связанные статьи
+
+- [Коррозия соединений охлаждения в манипуле диодного лазера: симптомы, риски и диагностика](https://lasertechservice.pl/ru/blog/korroziya-soedineniy-ohlazhdeniya-manipuly-lazera/)
 
 ### Ремонт лазера Soprano Titanium Quattro 3D — Шмигель
 
@@ -41271,6 +41766,116 @@ Laser Tech Service — diagnostyka, serwis i naprawa laserów kosmetycznych w Po
 - [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
 - [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
 - [Diagnostyka laserów diodowych](https://lasertechservice.pl/uslugi/diagnostyka-laserow-diodowych/)
+
+### Korozja złączy chłodzenia w głowicy lasera diodowego – objawy, ryzyko i diagnostyka
+
+Źródło HTML: [Korozja złączy chłodzenia w głowicy lasera diodowego – objawy, ryzyko i diagnostyka](https://lasertechservice.pl/blog/korozja-zlaczy-chlodzenia-glowicy-lasera/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/korroziya-soedineniy-ohlazhdeniya-manipuly-lazera/), [English](https://lasertechservice.pl/en/blog/laser-handpiece-cooling-fitting-corrosion/)
+
+> Dlaczego korodują złącza chłodzenia lasera diodowego? Objawy: przegrzewanie, wyłączenia, nieszczelność. Diagnostyka i profilaktyka na przykładzie RADIANT+.
+
+Autor: Dmitrij Zajcew
+
+Data publikacji: 2026-12-29
+
+Laser diodowy może wyglądać na sprawny, choć w jego głowicy rozwija się korozja złączy obiegu chłodzenia. Utrata szczelności, pogorszenie przepływu lub odprowadzania ciepła mogą powodować niestabilną pracę urządzenia i przerwy w zabiegach. Wyjaśniamy, dlaczego warto zwrócić uwagę na te elementy podczas przeglądu technicznego.
+
+#### Czym różni się korozja złącza od pęknięcia przewodu?
+
+Przewód może pozostać elastyczny i nie mieć widocznych pęknięć, a mimo to punkt jego połączenia z modułem laserowym ulega degradacji. Złącze narażone jest na kontakt z cieczą, wilgocią i obciążenia mechaniczne. Korozja metalu, uszkodzenie powierzchni uszczelniającej lub zużycie elementu mogą z czasem pogorszyć szczelność. Sama obecność osadu nie wystarcza do ustalenia rozmiaru uszkodzenia.
+
+![Zbliżenie połączeń chłodzenia wewnątrz głowicy](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-zlacza-chlodzenia.webp)
+
+Zbliżenie połączeń chłodzenia wewnątrz głowicy
+
+[Dlaczego przewody chłodzenia głowicy przeciekają?](https://lasertechservice.pl/blog/dlaczego-przewody-chlodzenia-glowicy-przeciekaja/)
+
+#### Dlaczego złącza chłodzenia mogą korodować?
+
+Możliwe przyczyny obejmują ciecz niezgodną z wymaganiami producenta, długotrwałą obecność wilgoci, zanieczyszczenia obiegu i niekorzystne oddziaływanie różnych materiałów w kontakcie z cieczą. Nie każda korozja oznacza niewłaściwy płyn: jej mechanizm zależy od konstrukcji i historii eksploatacji. W przypadku RADIANT+ potwierdzono korozję złączy, ale przyczyny chemicznej nie ustalono.
+
+#### Jakie objawy mogą wystąpić?
+
+Słabsze chłodzenie głowicy, nagrzewanie się urządzenia, powtarzające się wyłączenia, ślady wilgoci lub osadu i ubytek chłodziwa są sygnałami do kontroli. Wyłączenie lasera nie potwierdza samo w sobie awarii pompy, modułu Peltiera ani złącza. Podobny objaw może wynikać z filtra, czujnika, zasilania lub innego elementu. Sporadycznie niedziałający przycisk również wymaga odrębnej diagnostyki.
+
+#### Dlaczego problem nie powinien czekać do następnego przeglądu?
+
+Jeżeli obieg nie odprowadza ciepła w sposób przewidziany przez producenta, urządzenie może przegrzewać się lub ograniczać pracę. Wyciek wewnątrz głowicy stwarza dodatkowo ryzyko kontaktu chłodziwa z elektroniką. Prawidłowy wygląd obudowy i pojedyncze udane uruchomienie nie potwierdzają stanu wewnętrznych połączeń. Przy powtarzających się wyłączeniach lub niesprawnym chłodzeniu należy wstrzymać zabiegi i zlecić ocenę techniczną.
+
+#### Co obejmuje profesjonalna diagnostyka?
+
+Serwis ocenia stan obiegu chłodzenia, przewodów, połączeń przy module, szczelność i zdolność odprowadzania ciepła w zakresie właściwym dla konkretnej konstrukcji. Osobno ocenia działanie elementów sterowania, w tym przycisku głowicy. W zależności od usterek może być uzasadniona regeneracja połączeń, wymiana zużytych elementów i kontrola działania po naprawie. Dobór materiałów, płynu i procedur zależy od dokumentacji urządzenia.
+
+[Naprawa układów chłodzenia](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/) · [Regeneracja głowic i manipulatorów](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+
+#### Przykład z serwisu RADIANT+ w Warszawie
+
+Podczas wyjazdu do klienta nasi specjaliści znaleźli wewnątrz głowicy skorodowane złącza przewodów chłodzenia. Złącza zregenerowano, wymieniono przewody i pastę termoprzewodzącą oraz przycisk. Urządzenie po naprawie działało. Koszt tej realizacji wyniósł 1500 PLN plus dojazd; nie jest to uniwersalna cena naprawy głowic.
+
+![Uruchomione urządzenie RADIANT+ po naprawie](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-po-naprawie.webp)
+
+Uruchomione urządzenie RADIANT+ po naprawie
+
+[Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)
+
+#### Jak ograniczyć ryzyko podobnej awarii?
+
+Kontrolować stan urządzenia w granicach czynności dopuszczonych dla operatora, odnotowywać wyłączenia i komunikaty oraz przestrzegać harmonogramu konserwacji producenta. Nie mieszać płynów ani nie stosować dodatków bez potwierdzenia ich zgodności z dokumentacją. Podczas profesjonalnego przeglądu warto uwzględnić nie tylko wymianę filtra i chłodziwa, lecz też stan połączeń, przewodów i głowicy. Laser Tech Service wykonuje diagnostykę w centrum we Wrocławiu oraz z dojazdem na terenie Polski, w tym w Warszawie.
+
+#### Najczęściej zadawane pytania
+
+##### Czy korozja złączy zawsze powoduje wyciek?
+
+Nie. W początkowej fazie nie musi występować zauważalny wyciek. Stan połączeń wymaga oceny serwisowej.
+
+##### Dlaczego laser diodowy sam się wyłącza?
+
+Możliwe są m.in. zaburzenia chłodzenia, czujników, zasilania lub sterowania. Sam objaw nie pozwala wskazać uszkodzonego podzespołu.
+
+##### Czy wymiana przewodów wystarczy, gdy złącza są skorodowane?
+
+Nie zawsze. Należy ocenić także stan złączy i całego połączenia; zakres prac ustala serwis.
+
+##### Czy należy dalej wykonywać zabiegi przy niedziałającym chłodzeniu?
+
+Nie. Należy wstrzymać użytkowanie do czasu profesjonalnej diagnostyki i przywrócenia prawidłowego działania.
+
+##### Czy można używać dowolnego płynu chłodzącego?
+
+Nie. Płyn musi być zgodny z wymaganiami producenta konkretnego urządzenia.
+
+##### Ile kosztowała naprawa RADIANT+ w Warszawie?
+
+W opisanej realizacji cena wyniosła 1500 PLN plus koszt dojazdu. Inne naprawy wymagają indywidualnej oceny.
+
+##### Czy Laser Tech Service dojeżdża do salonów w Warszawie?
+
+Tak. Laser Tech Service świadczy usługi mobilne na terenie Polski oraz prowadzi centrum serwisowe we Wrocławiu.
+
+#### Powiązane usługi i materiały
+
+1. [Naprawa układów chłodzenia](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
+2. [Regeneracja głowic i manipulatorów](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+3. [Konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Naprawa układów chłodzenia urządzeń laserowych](https://lasertechservice.pl/uslugi/naprawa-ukladow-chlodzenia/)
+- [Naprawa i regeneracja głowic laserowych](https://lasertechservice.pl/uslugi/regeneracja-glowic-i-manipulatorow/)
+- [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
+
+#### Powiązane artykuły
+
+- [Dlaczego przewody chłodzenia w głowicy lasera pękają i zaczynają przeciekać?](https://lasertechservice.pl/blog/dlaczego-przewody-chlodzenia-glowicy-przeciekaja/)
+
+#### Powiązane realizacje
+
+- [Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)
 
 ### Ile kosztuje przestój lasera kosmetycznego? Kiedy serwis z dojazdem jest bardziej opłacalny?
 
@@ -55520,6 +56125,116 @@ Laser Tech Service provides laser handpiece diagnostics, repairs and maintenance
 
 - [Diode Laser Servicing at PURE STUDIO Wrocław – Handpiece Housing Replacement and Power Verification](https://lasertechservice.pl/en/case-studies/diode-laser-service-pure-studio-wroclaw/)
 
+### Corroded cooling fittings in diode laser handpieces: symptoms, risks and diagnostics
+
+HTML source: [Corroded cooling fittings in diode laser handpieces: symptoms, risks and diagnostics](https://lasertechservice.pl/en/blog/laser-handpiece-cooling-fitting-corrosion/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/blog/korozja-zlaczy-chlodzenia-glowicy-lasera/), [Русский](https://lasertechservice.pl/ru/blog/korroziya-soedineniy-ohlazhdeniya-manipuly-lazera/)
+
+> Why do diode laser cooling fittings corrode? Overheating, shutdowns and leaks, plus professional diagnostics and prevention illustrated by a RADIANT+ repair.
+
+Author: Dmitry Zaytsev
+
+Publication date: 2026-12-29
+
+A diode laser may look intact even while cooling fittings corrode inside its handpiece. Deteriorating seals, restricted circulation or impaired heat transfer may lead to unstable operation and interrupted treatments. Here is why these components deserve attention during technical maintenance.
+
+#### How is fitting corrosion different from a cracked hose?
+
+A hose can remain flexible and show no visible cracks even while its connection to the laser module deteriorates. Fittings may be exposed to coolant, moisture and mechanical loads. Metal corrosion, damaged sealing surfaces or wear can eventually compromise a connection. Deposits alone do not establish the extent of damage.
+
+![Close-up of cooling connections inside the handpiece](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-zlacza-chlodzenia.webp)
+
+Close-up of cooling connections inside the handpiece
+
+[Why handpiece cooling tubes leak](https://lasertechservice.pl/en/blog/why-handpiece-cooling-tubes-leak/)
+
+#### Why can cooling fittings corrode?
+
+Possible contributors include coolant that does not meet manufacturer requirements, prolonged moisture exposure, contamination and adverse interactions between materials in contact with liquid. Corrosion does not invariably prove that the wrong coolant was used: its mechanism depends on design and operating history. In the RADIANT+ case, corrosion was confirmed, but its chemical cause was not established.
+
+#### What symptoms should an operator notice?
+
+Reduced handpiece cooling, rising equipment temperature, repeated shutdowns, traces of moisture or deposits, and loss of coolant warrant inspection. A laser shutting down does not by itself prove a pump, Peltier module or fitting failure. Filters, sensors, power supplies and other components may cause similar behaviour. An intermittently unresponsive button also deserves separate diagnostics.
+
+#### Why is waiting until the next maintenance visit risky?
+
+If the cooling circuit cannot remove heat as intended by the manufacturer, equipment may overheat or restrict operation. An internal leak also risks coolant coming into contact with electronics. An intact housing and one successful start do not establish the condition of internal connections. Stop treatments if shutdowns recur or cooling is unreliable, and arrange a technical assessment.
+
+#### What does professional diagnosis cover?
+
+A service technician assesses the cooling circuit, hoses, module connections, sealing and heat removal as appropriate for the equipment design. Controls, including the handpiece button, are assessed separately. Depending on the findings, work may involve restoring connections, replacing worn components and checking operation after repair. Materials, coolant and procedures must be selected according to the device documentation.
+
+[Laser cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/) · [Laser handpiece repair and regeneration](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+
+#### A RADIANT+ repair in Warsaw
+
+During an on-site visit, Laser Tech Service technicians found corrosion at cooling hose connections inside the handpiece. The connections were restored, and the hoses, thermal paste and button replaced. The device operated after repair. This particular repair cost PLN 1,500 plus travel; it is not a universal handpiece repair tariff.
+
+![RADIANT+ device powered on after repair](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-po-naprawie.webp)
+
+RADIANT+ device powered on after repair
+
+[RADIANT+ diode laser cooling system repair in Warsaw](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)
+
+#### How can the risk of a similar fault be reduced?
+
+Observe equipment condition within the scope of permitted operator checks, record shutdowns and messages, and follow the manufacturer's maintenance schedule. Do not mix fluids or add unapproved additives. A professional maintenance visit should consider the condition of fittings, hoses and handpiece, rather than only the filter and coolant. Laser Tech Service provides diagnostics in Wrocław and on-site servicing throughout Poland, including Warsaw.
+
+#### Frequently asked questions
+
+##### Does fitting corrosion always cause a leak?
+
+No. Early deterioration may not produce a noticeable leak. The condition of the connections requires professional assessment.
+
+##### Why does a diode laser shut itself down?
+
+Cooling, sensor, power supply or control problems are among the possible causes. The symptom alone does not identify a failed component.
+
+##### Is replacing the hoses enough when fittings have corroded?
+
+Not necessarily. The fittings and complete connection must also be assessed; the service technician determines the scope of work.
+
+##### Can treatments continue when cooling is faulty?
+
+No. Stop using the device until professional diagnostics and restoration of correct operation.
+
+##### Can any coolant be used?
+
+No. Coolant must meet the requirements of the particular device manufacturer.
+
+##### How much did the RADIANT+ repair in Warsaw cost?
+
+This documented repair cost PLN 1,500 plus travel. Other repairs require an individual assessment.
+
+##### Does Laser Tech Service visit salons in Warsaw?
+
+Yes. Laser Tech Service offers on-site service throughout Poland and operates a service centre in Wrocław.
+
+#### Related services and articles
+
+1. [Laser cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
+2. [Laser handpiece repair and regeneration](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+3. [Aesthetic equipment maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
+
+#### Service offerings
+
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Laser equipment cooling system repair](https://lasertechservice.pl/en/services/laser-cooling-system-repair/)
+- [Laser handpiece repair and refurbishment](https://lasertechservice.pl/en/services/laser-handpiece-repair/)
+- [Aesthetic equipment cleaning and maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
+
+#### Related articles
+
+- [Why Do Cooling Tubes Inside Laser Handpieces Deteriorate and Leak?](https://lasertechservice.pl/en/blog/why-handpiece-cooling-tubes-leak/)
+
+#### Related repairs
+
+- [RADIANT+ diode laser cooling system repair in Warsaw](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)
+
 ### Laser Handpiece Optics: Cleaning, Inspection and Protective Window Replacement
 
 HTML source: [Laser Handpiece Optics: Cleaning, Inspection and Protective Window Replacement](https://lasertechservice.pl/en/blog/laser-handpiece-optics-maintenance/)
@@ -64906,6 +65621,116 @@ Laser Tech Service занимается диагностикой, обслужи
 #### Связанные работы
 
 - [Перегрев диодного лазера в Гливице — срочная замена водяного фильтра](https://lasertechservice.pl/ru/realizacje/peregrev-diodnogo-lazera-glivitse-zamena-filtra/)
+
+### Коррозия соединений охлаждения в манипуле диодного лазера: симптомы, риски и диагностика
+
+Источник HTML: [Коррозия соединений охлаждения в манипуле диодного лазера: симптомы, риски и диагностика](https://lasertechservice.pl/ru/blog/korroziya-soedineniy-ohlazhdeniya-manipuly-lazera/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/blog/korozja-zlaczy-chlodzenia-glowicy-lasera/), [English](https://lasertechservice.pl/en/blog/laser-handpiece-cooling-fitting-corrosion/)
+
+> Почему корродируют соединения охлаждения диодного лазера? Перегрев, отключения и протечки. Диагностика и профилактика на примере ремонта RADIANT+.
+
+Автор: Дмитрий Зайцев
+
+Дата публикации: 2026-12-29
+
+Внешне исправный диодный лазер может иметь коррозию соединений контура охлаждения внутри манипулы. Нарушение герметичности, циркуляции или отвода тепла способно привести к нестабильной работе и перерывам в процедурах. Объясняем, почему при техническом обслуживании важно уделять внимание этим элементам.
+
+#### Чем коррозия соединения отличается от трещины в шланге?
+
+Шланг может оставаться гибким и не иметь видимых трещин, но место его соединения с лазерным модулем постепенно разрушается. Соединения подвергаются воздействию жидкости, влаги и механической нагрузки. Коррозия металла, повреждение уплотняемой поверхности или износ детали могут нарушить герметичность. Наличие отложений само по себе не определяет степень повреждения.
+
+![Соединения охлаждения внутри манипулы крупным планом](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-zlacza-chlodzenia.webp)
+
+Соединения охлаждения внутри манипулы крупным планом
+
+[Почему протекают трубки охлаждения манипулы?](https://lasertechservice.pl/ru/blog/pochemu-protekayut-trubki-ohlazhdeniya-manipuly/)
+
+#### Почему соединения охлаждения могут корродировать?
+
+Возможные факторы — охлаждающая жидкость, не соответствующая требованиям производителя, длительное воздействие влаги, загрязнение контура и неблагоприятное взаимодействие материалов при контакте с жидкостью. Коррозия не всегда свидетельствует о неправильном выборе жидкости: механизм зависит от конструкции и истории эксплуатации. В случае RADIANT+ коррозия соединений подтверждена, но её химическая причина не установлена.
+
+#### Какие симптомы могут возникать?
+
+Ослабление охлаждения манипулы, нагрев аппарата, повторные отключения, следы влаги или отложений и уменьшение количества охлаждающей жидкости требуют проверки. Отключение лазера само по себе не подтверждает неисправность насоса, элемента Пельтье или соединения. Похожий симптом возможен при проблемах с фильтром, датчиком, питанием или другим узлом. Периодически неработающая кнопка также требует отдельной диагностики.
+
+#### Почему нельзя ждать очередного ТО?
+
+Если контур отводит тепло не так, как предусмотрено производителем, аппарат может перегреваться или ограничивать работу. Внутренняя протечка дополнительно создаёт риск контакта жидкости с электроникой. Исправный внешний вид и единичный успешный запуск не подтверждают состояние внутренних соединений. При повторных отключениях или неисправном охлаждении следует прекратить процедуры и организовать техническую проверку.
+
+#### Что включает профессиональная диагностика?
+
+Сервис оценивает состояние контура охлаждения, шлангов, соединений у модуля, герметичность и отвод тепла с учётом конструкции конкретного аппарата. Отдельно проверяется управление, включая кнопку манипулы. В зависимости от выявленных дефектов могут потребоваться восстановление соединений, замена изношенных деталей и проверка работы после ремонта. Выбор материалов, жидкости и процедур зависит от документации аппарата.
+
+[Ремонт систем охлаждения](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/) · [Восстановление головок и манипул](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+
+#### Пример ремонта RADIANT+ в Варшаве
+
+При выезде к клиенту специалисты обнаружили внутри манипулы коррозию соединений шлангов охлаждения. Соединения восстановили, заменили шланги, термопасту и кнопку. После ремонта аппарат функционировал. Стоимость конкретного ремонта составила 1500 PLN плюс выезд; это не универсальный тариф на ремонт манипул.
+
+![Включённый аппарат RADIANT+ после ремонта](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-po-naprawie.webp)
+
+Включённый аппарат RADIANT+ после ремонта
+
+[Ремонт системы охлаждения диодного лазера RADIANT+ в Варшаве](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)
+
+#### Как снизить риск подобной неисправности?
+
+Следить за состоянием аппарата в пределах допустимых для оператора действий, фиксировать отключения и сообщения, соблюдать график обслуживания производителя. Не смешивать жидкости и не добавлять присадки без подтверждения совместимости с документацией. При профессиональном ТО важно оценивать не только фильтр и жидкость, но и состояние соединений, шлангов и манипулы. Laser Tech Service проводит диагностику во Вроцлаве и выезжает по Польше, в том числе в Варшаву.
+
+#### Часто задаваемые вопросы
+
+##### Всегда ли коррозия соединений приводит к протечке?
+
+Нет. На начальной стадии заметного вытекания жидкости может не быть. Состояние соединений требует оценки сервисом.
+
+##### Почему диодный лазер сам отключается?
+
+Возможны нарушения охлаждения, работы датчиков, питания или управления. По одному симптому нельзя определить неисправный узел.
+
+##### Достаточно ли заменить шланги при коррозии соединений?
+
+Не всегда. Нужно оценить и сами соединения; объём работ определяет сервис.
+
+##### Можно ли продолжать процедуры при неисправном охлаждении?
+
+Нет. Использование следует прекратить до профессиональной диагностики и восстановления нормальной работы.
+
+##### Можно ли использовать любую охлаждающую жидкость?
+
+Нет. Жидкость должна соответствовать требованиям производителя конкретного аппарата.
+
+##### Сколько стоил ремонт RADIANT+ в Варшаве?
+
+В описанном случае цена составила 1500 PLN плюс выезд. Другие ремонты оцениваются индивидуально.
+
+##### Выезжает ли Laser Tech Service в салоны Варшавы?
+
+Да. Laser Tech Service выезжает по Польше и работает в сервисном центре во Вроцлаве.
+
+#### Связанные услуги и материалы
+
+1. [Ремонт систем охлаждения](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
+2. [Восстановление головок и манипул](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+3. [Техническое обслуживание оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)
+
+#### Услуги сервиса
+
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Ремонт систем охлаждения лазерного оборудования](https://lasertechservice.pl/ru/uslugi/remont-sistem-ohlazhdeniya/)
+- [Ремонт и восстановление лазерных головок](https://lasertechservice.pl/ru/uslugi/vosstanovlenie-golovok-i-manipul/)
+- [Чистка и техническое обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)
+
+#### Связанные статьи
+
+- [Почему стареют и протекают трубки охлаждения внутри лазерной манипулы?](https://lasertechservice.pl/ru/blog/pochemu-protekayut-trubki-ohlazhdeniya-manipuly/)
+
+#### Связанные работы
+
+- [Ремонт системы охлаждения диодного лазера RADIANT+ в Варшаве](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)
 
 ### Laser Tech Service получил награду Złota Firma 2026
 
@@ -99160,6 +99985,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/): Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław
 - [Naprawa lasera diodowego ESTETECH ARAGON PLUS w Zielonej Górze](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/): Zielona Góra
 - [Naprawa lasera Professional Beauty Ultimate w Warszawie – przywrócenie oprogramowania Android](https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/): Warszawa
+- [Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/): Warszawa
 - [Naprawa lasera Soprano Titanium Quattro 3D – Śmigiel](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/): Śmigiel
 - [Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/): Wrocław
 - [Naprawa lasera diodowego LUMENIX PRO Very Beauty we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-lumenix-pro-very-beauty-wroclaw/): LokalizacjaWarsztat Laser Tech Service, Wrocław
@@ -99229,6 +100055,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Polski: Jaka woda do lasera diodowego? Woda destylowana, dejonizowana i przewodność elektryczna](https://lasertechservice.pl/blog/jaka-woda-do-lasera-diodowego/) — [Русский](https://lasertechservice.pl/ru/blog/kakuyu-vodu-zalivat-v-diodnyy-lazer/) — [English](https://lasertechservice.pl/en/blog/diode-laser-cooling-water-guide/)
 - [Polski: Konserwacja laserów kosmetycznych: kompletny poradnik i interaktywna lista kontrolna](https://lasertechservice.pl/blog/konserwacja-laserow-kosmetycznych/) — [Русский](https://lasertechservice.pl/ru/blog/obsluzhivanie-kosmetologicheskih-lazerov/) — [English](https://lasertechservice.pl/en/blog/aesthetic-laser-maintenance/)
 - [Polski: Kupujesz używany laser kosmetyczny? Sprawdź, ile może kosztować pozorna oszczędność](https://lasertechservice.pl/blog/kontrola-uzywanego-lasera-przed-zakupem/) — [Русский](https://lasertechservice.pl/ru/blog/proverka-bu-lazera-pered-pokupkoy/) — [English](https://lasertechservice.pl/en/blog/used-aesthetic-laser-pre-purchase-inspection/)
+- [Polski: Korozja złączy chłodzenia w głowicy lasera diodowego – objawy, ryzyko i diagnostyka](https://lasertechservice.pl/blog/korozja-zlaczy-chlodzenia-glowicy-lasera/) — [Русский](https://lasertechservice.pl/ru/blog/korroziya-soedineniy-ohlazhdeniya-manipuly-lazera/) — [English](https://lasertechservice.pl/en/blog/laser-handpiece-cooling-fitting-corrosion/)
 - [Polski: Ile kosztuje przestój lasera kosmetycznego? Kiedy serwis z dojazdem jest bardziej opłacalny?](https://lasertechservice.pl/blog/koszt-przestoju-lasera-serwis-z-dojazdem/) — [Русский](https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/) — [English](https://lasertechservice.pl/en/blog/cosmetic-laser-downtime-cost-on-site-repair/)
 - [Polski: Laser CO₂ nie reaguje na pedał? Objaw to jeszcze nie diagnoza](https://lasertechservice.pl/blog/laser-co2-nie-reaguje-na-pedal-diagnostyka/) — [Русский](https://lasertechservice.pl/ru/blog/co2-lazer-ne-reagiruet-na-pedal-diagnostika/) — [English](https://lasertechservice.pl/en/blog/co2-laser-not-responding-to-foot-pedal/)
 - [Polski: Laser diodowy przestaje emitować impulsy podczas zabiegu – przyczyny i diagnostyka](https://lasertechservice.pl/blog/laser-diodowy-przestaje-emitowac-impulsy/) — [Русский](https://lasertechservice.pl/ru/blog/diodnyj-lazer-perestaet-izluchat-impulsy/) — [English](https://lasertechservice.pl/en/blog/diode-laser-stops-emitting-pulses/)
@@ -99292,6 +100119,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Polski: Naprawa lasera diodowego w Zielonej Górze. Wymiana czujnika przepływu wody](https://lasertechservice.pl/realizacje/naprawa-lasera-diodowego-zielona-gora/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-diodnogo-lazera-zelena-gura/) — [English](https://lasertechservice.pl/en/case-studies/diode-laser-repair-zielona-gora/)
 - [Polski: Naprawa lasera diodowego ESTETECH ARAGON PLUS w Zielonej Górze](https://lasertechservice.pl/realizacje/naprawa-lasera-estetech-aragon-plus-zielona-gora/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-lazera-estetech-aragon-plus-zielona-gora/) — [English](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-laser-repair-zielona-gora/)
 - [Polski: Naprawa lasera Professional Beauty Ultimate w Warszawie – przywrócenie oprogramowania Android](https://lasertechservice.pl/realizacje/naprawa-lasera-professional-beauty-ultimate-warszawa/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-lazera-professional-beauty-ultimate-warszawa/) — [English](https://lasertechservice.pl/en/case-studies/professional-beauty-ultimate-laser-repair-warsaw/)
+- [Polski: Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/) — [English](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)
 - [Polski: Naprawa lasera Soprano Titanium Quattro 3D – Śmigiel](https://lasertechservice.pl/realizacje/naprawa-lasera-soprano-titanium-smigiel/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-lazera-soprano-titanium-smigiel/) — [English](https://lasertechservice.pl/en/case-studies/soprano-titanium-laser-repair-smigiel/)
 - [Polski: Naprawa dwóch laserów diodowych ESTETECH i ARAGON PLUS we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-laserow-diodowych-estetech-aragon-plus-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/estetech-aragon-plus-diode-laser-repair-wroclaw/)
 - [Polski: Naprawa Lumenis LightSheer DESIRE w Oleśnicy – wyciek płynu i awaria układu chłodzenia](https://lasertechservice.pl/realizacje/naprawa-lumenis-lightsheer-desire-olesnica/) — [Русский](https://lasertechservice.pl/ru/realizacje/remont-lumenis-lightsheer-desire-olesnica/) — [English](https://lasertechservice.pl/en/case-studies/lumenis-lightsheer-desire-cooling-repair-olesnica/)
