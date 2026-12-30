@@ -138,6 +138,38 @@ Cena od 600 zł nie oznacza, że w tej kwocie zawiera się dowolny nowy zasilacz
 
 Naprawa zasilania 3000 NAIN oraz naprawa przewodu i złącza aparatu do masażu RSL pokazują dwa różne zakresy serwisu. Przykład RSL dotyczy urządzenia kosmetologicznego, nie lasera.
 
+![Diagnostyka lasera BY BEAUTY YOU 2 w 1 – brak impulsów Nd:YAG](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Serwis stacjonarnyOdmowa naprawy
+
+BY BEAUTY YOU · Wrocław, Polska
+
+### BY BEAUTY YOU — diagnostyka Nd:YAG
+
+**Objaw:** Licznik zliczał wyzwolenia, lecz w trybie Nd:YAG nie następowała emisja impulsu laserowego.
+
+**Przyczyna:** Diagnostyka wykazała uszkodzenie elementów logicznych na płycie sterującej modułem Nd:YAG.
+
+**Rezultat:** Diagnostyka zakończona. Urządzenia nie naprawiono: nie znaleziono odpowiedniej płyty zamiennej, a konstrukcja wykluczała zastosowanie zweryfikowanego zamiennika.
+
+Data publikacji
+
+30.12.2026
+
+Czas realizacji
+
+Nie podano
+
+Gwarancja
+
+Nie dotyczy
+
+Szacowany koszt prac
+
+600 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
+
 ![3000 NAIN — naprawa bloku zasilania](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-elektroniki-3000-nain.webp)
 
 SerwisNaprawa zakończona
@@ -265,6 +297,7 @@ Dojazd specjalisty i koszty transportu płatne osobno — również przy zleceni
 
 ## Powiązane realizacje
 
+- [Diagnostyka lasera BY BEAUTY YOU 2 w 1 – brak impulsów Nd:YAG](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/)
 - [3000 NAIN — diagnostyka i naprawa bloku zasilania](https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/)
 - [Pilna naprawa urządzenia do masażu RSL w Warszawie – naprawa przewodu i wymiana złącza](https://lasertechservice.pl/realizacje/naprawa-rsl-masaz-warszawa/)
 

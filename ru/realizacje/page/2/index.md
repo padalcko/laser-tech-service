@@ -16,6 +16,36 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Ремонт CO₂-лазера ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
+
+Ремонт в сервисеРемонт завершён
+
+ADSS FG900B-S · Wrocław, Польша
+
+### [Ремонт CO₂ ADSS FG900B-S](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
+
+Замена неподходящего оптического компонента, регулировка оптического тракта и калибровка CO₂-лазера после опасной неисправности, возникшей при предыдущем ремонте.
+
+Дата завершения
+
+11.12.2026
+
+Время выполнения
+
+4 часа
+
+Гарантия
+
+6 месяцев
+
+Стоимость работ
+
+2 200 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
+
+Ожидание запчасти: около 14 дней* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Внутренние компоненты косметологического аппарата при оценке состояния](https://lasertechservice.pl/img/realizacje/technical-inspection-repair-declined/05-wnetrze-urzadzenia-kosmetycznego.webp)
 
 Выездной сервисОтказ от ремонта
@@ -324,34 +354,6 @@ LONGER · Вроцлав, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
-![Сервис лазера Primelase во Вроцлаве](https://lasertechservice.pl/img/realizacje/primelase-hr-excellence/primelase-laser-service-wroclaw.webp)
-
-СервисРемонт завершён
-
-Primelase HR Excellence · Вроцлав, Польша
-
-### [Primelase HR Excellence — ремонт вентилятора](https://lasertechservice.pl/ru/realizacje/remont-ventilyatora-primelase-hr-excellence-wroclaw/)
-
-Замена подшипника вентилятора Primelase HR Excellence, очистка радиатора и полное техническое обслуживание лазера во Вроцлаве.
-
-Дата публикации
-
-25.11.2026
-
-Ориентировочное время
-
-1 день
-
-Гарантия
-
-6 месяцев
-
-Расчётная стоимость работ
-
-1 300 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-ventilyatora-primelase-hr-excellence-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
-
 ## Ремонтируем оборудование, не заменяя его без необходимости
 
 Каждый ремонт начинаем с технической диагностики. Она позволяет точно определить причину неисправности и объём необходимых работ.
@@ -373,6 +375,7 @@ Primelase HR Excellence · Вроцлав, Польша
 
 ## Связанные работы
 
+- [Ремонт фракционного CO₂-лазера ADSS FG900B-S после неправильной замены оптики — Вроцлав](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
 - [Технический осмотр косметологического аппарата — почему мы отказались от ремонта?](https://lasertechservice.pl/ru/realizacje/tehnicheskiy-osmotr-kosmetologicheskogo-apparata-otkaz-ot-remonta/)
 - [Замена сгоревшего диодного модуля в манипуле лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/zamena-diodnogo-modulya-manipuly-lazera-wroclaw/)
 - [Ремонт двух диодных лазеров ESTETECH и ARAGON PLUS во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-diodnyh-lazerov-estetech-aragon-plus-wroclaw/)
@@ -384,4 +387,3 @@ Primelase HR Excellence · Вроцлав, Польша
 - [Ремонт платы управления и манипулы IPL E-Light 10 во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ipl-elight-10-wroclaw/)
 - [Ремонт манипулы диодного лазера 1200 Вт в Познани](https://lasertechservice.pl/ru/realizacje/remont-manipuly-diodnogo-lazera-poznan/)
 - [Калибровка лазерного гравера LONGER для резки и гравировки](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/)
-- [Ремонт вентилятора Primelase HR Excellence и замена подшипника во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ventilyatora-primelase-hr-excellence-wroclaw/)

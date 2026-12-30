@@ -138,6 +138,38 @@ The price from EUR 165 does not include any new power supply or all replacement 
 
 The 3000 NAIN power supply repair and RSL massage device cable and connector repair illustrate two different service scopes. The RSL example concerns aesthetic equipment, not a laser.
 
+![BY BEAUTY YOU 2-in-1 laser diagnosis: Nd:YAG pulses absent](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Workshop serviceRepair declined
+
+BY BEAUTY YOU · Wrocław, Poland
+
+### BY BEAUTY YOU — Nd:YAG diagnostics
+
+**Symptom:** The pulse counter registered triggers, but the Nd:YAG mode produced no laser pulses.
+
+**Cause:** Diagnostics identified damaged logic components on the Nd:YAG module controller board.
+
+**Result:** Diagnostics completed. The device was not repaired: no suitable replacement board was available, and the construction did not permit a verified substitute.
+
+Publication date
+
+30.12.2026
+
+Service duration
+
+Not recorded
+
+Warranty
+
+Not applicable
+
+Estimated service cost
+
+600 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
+
 ![3000 NAIN — power supply unit repair](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-elektroniki-3000-nain.webp)
 
 ServiceRepair completed
@@ -265,6 +297,7 @@ Engineer travel and transport costs are charged separately, including when you c
 
 ## Related repairs
 
+- [BY BEAUTY YOU 2-in-1 laser diagnosis: Nd:YAG pulses absent](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)
 - [3000 NAIN — power supply diagnostics and repair](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)
 - [Urgent RSL massage device repair in Warsaw — cable repair and connector replacement](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)
 

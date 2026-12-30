@@ -460,9 +460,9 @@ Real service case: Professional Beauty Ultimate, Warsaw, 23.12.2026
 
 **2024**Laser Tech Service founded
 
-**59**Published case studies
+**60**Published case studies
 
-**70**Expert articles
+**71**Expert articles
 
 **PL + EU**Workshop and on-site service
 
@@ -538,6 +538,34 @@ We explain the work performed and the warranty conditions applicable to the spec
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![BY BEAUTY YOU screen during diagnostics](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Workshop serviceRepair declined
+
+BY BEAUTY YOU · Wrocław, Poland
+
+##### [BY BEAUTY YOU — Nd:YAG diagnostics](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)
+
+The pulse counter registered triggers, but the Nd:YAG mode produced no laser pulses. Diagnostics identified damaged logic components on the Nd:YAG module controller board. Diagnostics completed. The device was not repaired: no suitable replacement board was available, and the construction did not permit a verified substitute. PLN 600 (diagnostics, according to price list).
+
+Publication date
+
+30.12.2026
+
+Service duration
+
+Not recorded
+
+Warranty
+
+Not applicable
+
+Estimated service cost
+
+600 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
+
 ![RADIANT+ unit during an on-site service visit in Warsaw](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
 
 On-site serviceRepair completed
@@ -593,34 +621,6 @@ Estimated service cost
 from 800 PLN*
 
 [View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
-
-![CO₂ laser scanning pattern test](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
-
-Workshop serviceRepair completed
-
-CO₂ laser · Wrocław, Poland
-
-##### [CO₂ Laser Aiming Beam Calibration](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
-
-On 24 December 2026, Laser Tech Service completed the aiming beam calibration of a professional CO₂ laser at its service centre in Wrocław.
-
-Completion date
-
-24.12.2026
-
-Service duration
-
-2 hours
-
-Warranty
-
-3 months
-
-Service cost
-
-1 200 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
@@ -727,9 +727,9 @@ Warranty terms depend on the work and parts involved. [Warranty Terms](https://l
 
 #### Related repairs
 
+- [BY BEAUTY YOU 2-in-1 laser diagnosis: Nd:YAG pulses absent](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)
 - [RADIANT+ diode laser cooling system repair in Warsaw](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)
 - [Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)
-- [CO₂ Laser Aiming Beam Calibration in Wrocław](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
 
 #### Related articles
 
@@ -759,9 +759,9 @@ Autentyczna realizacja serwisowa: Professional Beauty Ultimate, Warszawa, 23.12.
 
 **2024**Początek Laser Tech Service
 
-**59**Opublikowane realizacje
+**60**Opublikowane realizacje
 
-**70**Artykuły eksperckie
+**71**Artykuły eksperckie
 
 **PL + UE**Serwis stacjonarny i wyjazdowy
 
@@ -837,6 +837,34 @@ Informujemy klienta o wykonanych pracach oraz warunkach gwarancji właściwych d
 
 Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczne. Zobacz wybrane realizacje Laser Tech Service.
 
+![Ekran urządzenia BY BEAUTY YOU podczas diagnostyki](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Serwis stacjonarnyOdmowa naprawy
+
+BY BEAUTY YOU · Wrocław, Polska
+
+##### [BY BEAUTY YOU — diagnostyka Nd:YAG](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/)
+
+Licznik zliczał wyzwolenia, lecz w trybie Nd:YAG nie następowała emisja impulsu laserowego. Diagnostyka wykazała uszkodzenie elementów logicznych na płycie sterującej modułem Nd:YAG. Diagnostyka zakończona. Urządzenia nie naprawiono: nie znaleziono odpowiedniej płyty zamiennej, a konstrukcja wykluczała zastosowanie zweryfikowanego zamiennika. 600 PLN (diagnostyka według cennika).
+
+Data publikacji
+
+30.12.2026
+
+Czas realizacji
+
+Nie podano
+
+Gwarancja
+
+Nie dotyczy
+
+Szacowany koszt prac
+
+600 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
+
 ![Urządzenie RADIANT+ podczas wizyty serwisowej w Warszawie](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
 
 Serwis mobilnyNaprawa zakończona
@@ -892,34 +920,6 @@ Szacowany koszt prac
 od 800 PLN*
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
-
-![Test wzoru skanowania lasera CO₂](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
-
-Serwis stacjonarnyNaprawa zakończona
-
-Laser CO₂ · Wrocław, Polska
-
-##### [Kalibracja wiązki celowniczej lasera CO₂](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
-
-24 grudnia 2026 roku w centrum serwisowym Laser Tech Service we Wrocławiu wykonano kalibrację wiązki celowniczej profesjonalnego lasera CO₂.
-
-Data zakończenia
-
-24.12.2026
-
-Czas realizacji
-
-2 godziny
-
-Gwarancja
-
-3 miesiące
-
-Koszt prac
-
-1 200 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
@@ -1026,9 +1026,9 @@ Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gw
 
 #### Powiązane realizacje
 
+- [Diagnostyka lasera BY BEAUTY YOU 2 w 1 – brak impulsów Nd:YAG](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/)
 - [Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)
 - [Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)
-- [Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
 
 #### Powiązane artykuły
 
@@ -1274,9 +1274,9 @@ LASER TECH SERVICE · ВРОЦЛАВ
 
 **2024**Основание Laser Tech Service
 
-**59**Опубликованные реализации
+**60**Опубликованные реализации
 
-**70**Экспертные статьи
+**71**Экспертные статьи
 
 **PL + ЕС**Стационарный и выездной сервис
 
@@ -1352,6 +1352,34 @@ Laser Tech Service появился в 2024 году благодаря опыт
 
 Каждый ремонт — отдельная техническая задача. Посмотрите реальные примеры неисправностей и выполненных работ.
 
+![Экран BY BEAUTY YOU во время диагностики](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Ремонт в сервисеОтказ от ремонта
+
+BY BEAUTY YOU · Вроцлав, Польша
+
+##### [BY BEAUTY YOU — диагностика Nd:YAG](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)
+
+Счётчик регистрировал срабатывания, но в режиме Nd:YAG лазерные импульсы отсутствовали. Диагностика выявила повреждённые логические элементы платы управления модулем Nd:YAG. Диагностика завершена. Аппарат не отремонтирован: подходящую плату найти не удалось, а конструкция не позволяла применить проверенный аналог. 600 PLN (диагностика по прайсу).
+
+Дата публикации
+
+30.12.2026
+
+Время выполнения
+
+Не указано
+
+Гарантия
+
+Не применяется
+
+Расчётная стоимость работ
+
+600 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Аппарат RADIANT+ во время выездного ремонта в Варшаве](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
 
 Выездной сервисРемонт завершён
@@ -1407,34 +1435,6 @@ RADIANT+ · Варшава, Польша
 от 800 PLN*
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
-
-![Проверка рисунка сканирования CO₂-лазера](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
-
-Ремонт в сервисеРемонт завершён
-
-CO₂-лазер · Вроцлав, Польша
-
-##### [Калибровка прицельного луча CO₂-лазера](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
-
-24 декабря 2026 года в сервисном центре Laser Tech Service во Вроцлаве была выполнена калибровка прицельного луча профессионального CO₂-лазера.
-
-Дата завершения
-
-24.12.2026
-
-Время выполнения
-
-2 часа
-
-Гарантия
-
-3 месяца
-
-Стоимость работ
-
-1 200 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
@@ -1541,9 +1541,9 @@ Polska
 
 #### Связанные работы
 
+- [Диагностика лазера BY BEAUTY YOU 2 в 1: отсутствие импульсов Nd:YAG](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)
 - [Ремонт системы охлаждения диодного лазера RADIANT+ в Варшаве](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)
 - [Ремонт охлаждения манипулы лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)
-- [Калибровка прицельного луча CO₂-лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
 
 #### Связанные статьи
 
@@ -4257,6 +4257,38 @@ Pulse energy measurement and stability checks within the capabilities available 
 
 #### An example of our work
 
+![BY BEAUTY YOU 2-in-1 laser diagnosis: Nd:YAG pulses absent](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Workshop serviceRepair declined
+
+BY BEAUTY YOU · Wrocław, Poland
+
+##### BY BEAUTY YOU — Nd:YAG diagnostics
+
+**Symptom:** The pulse counter registered triggers, but the Nd:YAG mode produced no laser pulses.
+
+**Cause:** Diagnostics identified damaged logic components on the Nd:YAG module controller board.
+
+**Result:** Diagnostics completed. The device was not repaired: no suitable replacement board was available, and the construction did not permit a verified substitute.
+
+Publication date
+
+30.12.2026
+
+Service duration
+
+Not recorded
+
+Warranty
+
+Not applicable
+
+Estimated service cost
+
+600 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
+
 ![Two faults in one device — Peltier and Nd:YAG](https://lasertechservice.pl/img/realizacje/peltier-nd-yag/serwis-manipuly-nd-yag.webp)
 
 ServiceRepair completed
@@ -4343,6 +4375,7 @@ Diagnostics are free when you commission repair or maintenance from Laser Tech S
 
 #### Related repairs
 
+- [BY BEAUTY YOU 2-in-1 laser diagnosis: Nd:YAG pulses absent](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)
 - [One device, two faults — Peltier module replacement and Nd:YAG laser repair](https://lasertechservice.pl/en/case-studies/peltier-replacement-nd-yag-laser-repair/)
 
 ### Picosecond laser servicing and repair
@@ -4831,6 +4864,38 @@ The price from EUR 165 does not include any new power supply or all replacement 
 
 The 3000 NAIN power supply repair and RSL massage device cable and connector repair illustrate two different service scopes. The RSL example concerns aesthetic equipment, not a laser.
 
+![BY BEAUTY YOU 2-in-1 laser diagnosis: Nd:YAG pulses absent](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Workshop serviceRepair declined
+
+BY BEAUTY YOU · Wrocław, Poland
+
+##### BY BEAUTY YOU — Nd:YAG diagnostics
+
+**Symptom:** The pulse counter registered triggers, but the Nd:YAG mode produced no laser pulses.
+
+**Cause:** Diagnostics identified damaged logic components on the Nd:YAG module controller board.
+
+**Result:** Diagnostics completed. The device was not repaired: no suitable replacement board was available, and the construction did not permit a verified substitute.
+
+Publication date
+
+30.12.2026
+
+Service duration
+
+Not recorded
+
+Warranty
+
+Not applicable
+
+Estimated service cost
+
+600 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
+
 ![3000 NAIN — power supply unit repair](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-elektroniki-3000-nain.webp)
 
 ServiceRepair completed
@@ -4958,6 +5023,7 @@ Engineer travel and transport costs are charged separately, including when you c
 
 #### Related repairs
 
+- [BY BEAUTY YOU 2-in-1 laser diagnosis: Nd:YAG pulses absent](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)
 - [3000 NAIN — power supply diagnostics and repair](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)
 - [Urgent RSL massage device repair in Warsaw — cable repair and connector replacement](https://lasertechservice.pl/en/case-studies/rsl-massage-device-repair-warsaw/)
 
@@ -6366,6 +6432,38 @@ Laser Tech Service выполняет профессиональную диаг�
 
 Ремонт питания 3000 NAIN и ремонт кабеля с заменой разъёма массажного аппарата RSL показывают два разных направления сервиса. Пример RSL относится к косметологическому оборудованию, а не к лазеру.
 
+![Диагностика лазера BY BEAUTY YOU 2 в 1: отсутствие импульсов Nd:YAG](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Ремонт в сервисеОтказ от ремонта
+
+BY BEAUTY YOU · Вроцлав, Польша
+
+##### BY BEAUTY YOU — диагностика Nd:YAG
+
+**Симптом:** Счётчик регистрировал срабатывания, но в режиме Nd:YAG лазерные импульсы отсутствовали.
+
+**Причина:** Диагностика выявила повреждённые логические элементы платы управления модулем Nd:YAG.
+
+**Результат:** Диагностика завершена. Аппарат не отремонтирован: подходящую плату найти не удалось, а конструкция не позволяла применить проверенный аналог.
+
+Дата публикации
+
+30.12.2026
+
+Время выполнения
+
+Не указано
+
+Гарантия
+
+Не применяется
+
+Расчётная стоимость работ
+
+600 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![3000 NAIN — ремонт блока питания](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-elektroniki-3000-nain.webp)
 
 СервисРемонт завершён
@@ -6493,6 +6591,7 @@ Laser Tech Service выполняет профессиональную диаг�
 
 #### Связанные работы
 
+- [Диагностика лазера BY BEAUTY YOU 2 в 1: отсутствие импульсов Nd:YAG](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)
 - [3000 NAIN — диагностика и ремонт блока питания](https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/)
 - [Срочный ремонт аппарата для RSL-массажа в Варшаве — ремонт кабеля и замена разъёма](https://lasertechservice.pl/ru/realizacje/naprawa-rsl-masaz-warszawa/)
 
@@ -7995,6 +8094,38 @@ CO₂-лазер · Познань, Польша
 
 #### Пример выполненных работ
 
+![Диагностика лазера BY BEAUTY YOU 2 в 1: отсутствие импульсов Nd:YAG](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Ремонт в сервисеОтказ от ремонта
+
+BY BEAUTY YOU · Вроцлав, Польша
+
+##### BY BEAUTY YOU — диагностика Nd:YAG
+
+**Симптом:** Счётчик регистрировал срабатывания, но в режиме Nd:YAG лазерные импульсы отсутствовали.
+
+**Причина:** Диагностика выявила повреждённые логические элементы платы управления модулем Nd:YAG.
+
+**Результат:** Диагностика завершена. Аппарат не отремонтирован: подходящую плату найти не удалось, а конструкция не позволяла применить проверенный аналог.
+
+Дата публикации
+
+30.12.2026
+
+Время выполнения
+
+Не указано
+
+Гарантия
+
+Не применяется
+
+Расчётная стоимость работ
+
+600 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Две неисправности аппарата — Пельтье и Nd:YAG](https://lasertechservice.pl/img/realizacje/peltier-nd-yag/serwis-manipuly-nd-yag.webp)
 
 СервисРемонт завершён
@@ -8081,6 +8212,7 @@ Nd:YAG-лазер · Вроцлав, Польша
 
 #### Связанные работы
 
+- [Диагностика лазера BY BEAUTY YOU 2 в 1: отсутствие импульсов Nd:YAG](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)
 - [Один аппарат — две неисправности: замена элемента Пельтье и ремонт лазера ND](https://lasertechservice.pl/ru/realizacje/zamena-pelte-remont-lazera-nd-yag/)
 
 ### Сервис оборудования для криотерапии и криолиполиза
@@ -11024,6 +11156,38 @@ Cena od 600 zł nie oznacza, że w tej kwocie zawiera się dowolny nowy zasilacz
 
 Naprawa zasilania 3000 NAIN oraz naprawa przewodu i złącza aparatu do masażu RSL pokazują dwa różne zakresy serwisu. Przykład RSL dotyczy urządzenia kosmetologicznego, nie lasera.
 
+![Diagnostyka lasera BY BEAUTY YOU 2 w 1 – brak impulsów Nd:YAG](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Serwis stacjonarnyOdmowa naprawy
+
+BY BEAUTY YOU · Wrocław, Polska
+
+##### BY BEAUTY YOU — diagnostyka Nd:YAG
+
+**Objaw:** Licznik zliczał wyzwolenia, lecz w trybie Nd:YAG nie następowała emisja impulsu laserowego.
+
+**Przyczyna:** Diagnostyka wykazała uszkodzenie elementów logicznych na płycie sterującej modułem Nd:YAG.
+
+**Rezultat:** Diagnostyka zakończona. Urządzenia nie naprawiono: nie znaleziono odpowiedniej płyty zamiennej, a konstrukcja wykluczała zastosowanie zweryfikowanego zamiennika.
+
+Data publikacji
+
+30.12.2026
+
+Czas realizacji
+
+Nie podano
+
+Gwarancja
+
+Nie dotyczy
+
+Szacowany koszt prac
+
+600 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
+
 ![3000 NAIN — naprawa bloku zasilania](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-elektroniki-3000-nain.webp)
 
 SerwisNaprawa zakończona
@@ -11151,6 +11315,7 @@ Dojazd specjalisty i koszty transportu płatne osobno — również przy zleceni
 
 #### Powiązane realizacje
 
+- [Diagnostyka lasera BY BEAUTY YOU 2 w 1 – brak impulsów Nd:YAG](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/)
 - [3000 NAIN — diagnostyka i naprawa bloku zasilania](https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/)
 - [Pilna naprawa urządzenia do masażu RSL w Warszawie – naprawa przewodu i wymiana złącza](https://lasertechservice.pl/realizacje/naprawa-rsl-masaz-warszawa/)
 
@@ -12318,6 +12483,38 @@ Pomiar energii impulsów i kontrola stabilności w zakresie dostępnym dla model
 
 #### Przykład wykonanych prac
 
+![Diagnostyka lasera BY BEAUTY YOU 2 w 1 – brak impulsów Nd:YAG](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Serwis stacjonarnyOdmowa naprawy
+
+BY BEAUTY YOU · Wrocław, Polska
+
+##### BY BEAUTY YOU — diagnostyka Nd:YAG
+
+**Objaw:** Licznik zliczał wyzwolenia, lecz w trybie Nd:YAG nie następowała emisja impulsu laserowego.
+
+**Przyczyna:** Diagnostyka wykazała uszkodzenie elementów logicznych na płycie sterującej modułem Nd:YAG.
+
+**Rezultat:** Diagnostyka zakończona. Urządzenia nie naprawiono: nie znaleziono odpowiedniej płyty zamiennej, a konstrukcja wykluczała zastosowanie zweryfikowanego zamiennika.
+
+Data publikacji
+
+30.12.2026
+
+Czas realizacji
+
+Nie podano
+
+Gwarancja
+
+Nie dotyczy
+
+Szacowany koszt prac
+
+600 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
+
 ![Dwie usterki aparatu — Peltier i Nd:YAG](https://lasertechservice.pl/img/realizacje/peltier-nd-yag/serwis-manipuly-nd-yag.webp)
 
 SerwisNaprawa zakończona
@@ -12404,6 +12601,7 @@ Diagnostyka jest bezpłatna przy zleceniu naprawy lub obsługi przez specjalist�
 
 #### Powiązane realizacje
 
+- [Diagnostyka lasera BY BEAUTY YOU 2 w 1 – brak impulsów Nd:YAG](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/)
 - [Jeden aparat, dwie usterki — wymiana modułu Peltiera i naprawa lasera Nd:YAG](https://lasertechservice.pl/realizacje/wymiana-peltiera-naprawa-lasera-nd-yag/)
 
 ### Serwis i naprawa laserów pikosekundowych
@@ -15459,6 +15657,91 @@ Following the diode replacement, the laser handpiece was operational again.
 
 - [Burned-Out Laser Diode: Do You Need to Replace the Entire Handpiece?](https://lasertechservice.pl/en/blog/burned-out-laser-diode-handpiece-repair/)
 - [How Much Does Laser Handpiece Repair Cost? Repair or Replacement?](https://lasertechservice.pl/en/blog/laser-handpiece-repair-cost/)
+
+### BY BEAUTY YOU 2-in-1 laser diagnosis: Nd:YAG pulses absent
+
+HTML source: [BY BEAUTY YOU 2-in-1 laser diagnosis: Nd:YAG pulses absent](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/), [Русский](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)
+
+> BY BEAUTY YOU 2-in-1 laser: the counter registered triggers but Nd:YAG output was absent. Controller fault; diagnosis completed without repair. List price PLN 600.
+
+Publication date: 2026-12-30
+
+Case facts: {"country_code": "PL", "service_type": "workshop", "status": "declined", "service_date": null, "completion_date": null, "duration_minutes": null, "duration_days": null, "duration_basis": "standard_estimate", "duration_display": {"pl": "Nie podano", "ru": "Не указано", "en": "Not recorded"}, "duration_label": {"pl": "Czas realizacji", "ru": "Время выполнения", "en": "Service duration"}, "warranty_status": "not_applicable", "warranty_months": null, "price_pln": 600, "price_basis": "price_list_estimate", "price_display": {"pl": "600 PLN", "ru": "600 PLN", "en": "600 PLN"}, "parts_included": false, "travel_included": false, "brand": "BY BEAUTY YOU", "model": null, "equipment_type": "Picosecond / Nd:YAG laser"}
+
+BY BEAUTY YOU – 2-in-1 picosecond and Nd:YAG laser · Wrocław
+
+A 2-in-1 device bearing the BY BEAUTY YOU name arrived at the Laser Tech Service workshop. The report describes picosecond and Nd:YAG modes. The exact model and pulse duration were not verified.
+
+The pulse counter registered triggers, but the Nd:YAG mode produced no laser pulses.
+
+![BY BEAUTY YOU screen during diagnostics](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+#### Diagnostic information
+
+- Equipment: BY BEAUTY YOU – 2-in-1 picosecond and Nd:YAG laser
+
+- Scope of work: Technical condition assessment and electronic controller diagnostics
+
+- Service location: Workshop service · Wrocław
+
+- Publication date: 30.12.2026
+
+- Service duration: Not recorded
+
+- Diagnostic list price: PLN 600 (diagnostics, according to price list)
+
+- Repair warranty: Not applicable
+
+- Status: Diagnostics completed – not repaired
+
+![BY BEAUTY YOU 2-in-1 equipment in workshop](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-aparat.webp)
+
+#### Why did the counter work without laser pulses?
+
+Diagnostics identified damaged logic components on the Nd:YAG module controller board.
+
+Significant contamination was also observed inside the unit. It was not established whether this directly caused the controller failure.
+
+#### Scope of diagnostics
+
+Technical condition assessment and electronic controller diagnostics.
+
+No board replacement or speculative repair was carried out. A technically justified and safe restoration was not possible in this case.
+
+#### Outcome: no repair
+
+Diagnostics completed. The device was not repaired: no suitable replacement board was available, and the construction did not permit a verified substitute.
+
+Current diagnostic list price: PLN 600. Duration was not recorded; repair warranty does not apply because no repair was carried out.
+
+#### Why regular maintenance matters
+
+Do not use a malfunctioning laser for treatments or bypass safety mechanisms. Professional maintenance about every six months, following manufacturer requirements, helps identify certain problems early but cannot guarantee that every failure is prevented.
+
+[Nd:YAG laser service](https://lasertechservice.pl/en/services/nd-yag-laser-service/)
+
+[Picosecond laser service](https://lasertechservice.pl/en/services/picosecond-laser-service/)
+
+[Picosecond and Nd:YAG laser maintenance: how to prevent critical failures](https://lasertechservice.pl/en/blog/picosecond-nd-yag-laser-preventive-maintenance/)
+
+[View current service pricing](https://lasertechservice.pl/en/services/#ceny)
+
+#### Equipment photographs during diagnosis
+
+#### Service offerings
+
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Nd:YAG laser servicing and repair](https://lasertechservice.pl/en/services/nd-yag-laser-service/)
+- [Picosecond laser servicing and repair](https://lasertechservice.pl/en/services/picosecond-laser-service/)
+
+#### Related articles
+
+- [Picosecond and Nd:YAG laser maintenance: how to prevent critical failures](https://lasertechservice.pl/en/blog/picosecond-nd-yag-laser-preventive-maintenance/)
 
 ### Cavi Shape Advanced servicing — RF, infrared and ultrasound repair
 
@@ -21278,6 +21561,91 @@ Potrzebna jest naprawa manipuły lub diagnostyka podobnego objawu? Sprawdź nasz
 #### Powiązane realizacje
 
 - [Naprawa Beauty Planet 3D Contour – vacuum i RF](https://lasertechservice.pl/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/)
+
+### Diagnostyka lasera BY BEAUTY YOU 2 w 1 – brak impulsów Nd:YAG
+
+Źródło HTML: [Diagnostyka lasera BY BEAUTY YOU 2 w 1 – brak impulsów Nd:YAG](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/), [English](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)
+
+> Laser BY BEAUTY YOU 2 w 1: licznik impulsów działał, ale Nd:YAG nie emitował impulsów. Uszkodzona elektronika sterująca; diagnostyka bez naprawy. Cena z cennika 600 zł.
+
+Data publikacji: 2026-12-30
+
+Dane realizacji: {"country_code": "PL", "service_type": "workshop", "status": "declined", "service_date": null, "completion_date": null, "duration_minutes": null, "duration_days": null, "duration_basis": "standard_estimate", "duration_display": {"pl": "Nie podano", "ru": "Не указано", "en": "Not recorded"}, "duration_label": {"pl": "Czas realizacji", "ru": "Время выполнения", "en": "Service duration"}, "warranty_status": "not_applicable", "warranty_months": null, "price_pln": 600, "price_basis": "price_list_estimate", "price_display": {"pl": "600 PLN", "ru": "600 PLN", "en": "600 PLN"}, "parts_included": false, "travel_included": false, "brand": "BY BEAUTY YOU", "model": null, "equipment_type": "Picosecond / Nd:YAG laser"}
+
+BY BEAUTY YOU – laser pikosekundowy i Nd:YAG 2 w 1 · Wrocław
+
+Do warsztatu Laser Tech Service trafił aparat 2 w 1 oznaczony BY BEAUTY YOU. Zgodnie ze zgłoszeniem łączył tryb pikosekundowy i Nd:YAG. Nie potwierdzono dokładnego modelu ani czasu trwania impulsów.
+
+Licznik zliczał wyzwolenia, lecz w trybie Nd:YAG nie następowała emisja impulsu laserowego.
+
+![Ekran urządzenia BY BEAUTY YOU podczas diagnostyki](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+#### Informacje o diagnostyce
+
+- Urządzenie: BY BEAUTY YOU – laser pikosekundowy i Nd:YAG 2 w 1
+
+- Rodzaj prac: Ocena stanu technicznego i diagnostyka elektroniki sterującej
+
+- Miejsce serwisu: Serwis stacjonarny · Wrocław
+
+- Data publikacji: 30.12.2026
+
+- Czas realizacji: Nie podano
+
+- Koszt diagnostyki według cennika: 600 PLN (diagnostyka według cennika)
+
+- Gwarancja na naprawę: Nie dotyczy
+
+- Status: Diagnostyka zakończona – bez naprawy
+
+![Aparat BY BEAUTY YOU 2 w 1 w warsztacie](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-aparat.webp)
+
+#### Dlaczego licznik działał, ale laser nie emitował impulsów?
+
+Diagnostyka wykazała uszkodzenie elementów logicznych na płycie sterującej modułem Nd:YAG.
+
+Podczas oceny stwierdzono także znaczne zanieczyszczenie wnętrza aparatu. Nie ustalono, czy było ono bezpośrednią przyczyną uszkodzenia elektroniki.
+
+#### Zakres diagnostyki
+
+Ocena stanu technicznego i diagnostyka elektroniki sterującej.
+
+Nie przeprowadzono wymiany płyty ani naprawy metodą prób i błędów. W tym przypadku nie można było przywrócić sprawności w bezpieczny, technicznie uzasadniony sposób.
+
+#### Rezultat: bez naprawy
+
+Diagnostyka zakończona. Urządzenia nie naprawiono: nie znaleziono odpowiedniej płyty zamiennej, a konstrukcja wykluczała zastosowanie zweryfikowanego zamiennika.
+
+Cena samej diagnostyki według aktualnego cennika: 600 PLN. Czas prac nie został podany; gwarancja na naprawę nie dotyczy, ponieważ naprawy nie wykonano.
+
+#### Znaczenie regularnego przeglądu
+
+Nie należy wykonywać zabiegów niesprawnym laserem ani omijać zabezpieczeń. Regularny przegląd co około sześć miesięcy, zgodnie z wymaganiami producenta, pozwala wcześniej wykrywać niektóre nieprawidłowości. Nie gwarantuje jednak uniknięcia każdej awarii.
+
+[Serwis laserów Nd:YAG](https://lasertechservice.pl/uslugi/serwis-laserow-nd-yag/)
+
+[Serwis laserów pikosekundowych](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/)
+
+[Przegląd lasera pikosekundowego i Nd:YAG – jak zapobiegać krytycznym awariom?](https://lasertechservice.pl/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/)
+
+[Zobacz aktualny cennik usług](https://lasertechservice.pl/uslugi/#ceny)
+
+#### Zdjęcia urządzenia podczas diagnostyki
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Serwis i naprawa laserów Nd:YAG](https://lasertechservice.pl/uslugi/serwis-laserow-nd-yag/)
+- [Serwis i naprawa laserów pikosekundowych](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/)
+
+#### Powiązane artykuły
+
+- [Przegląd lasera pikosekundowego i Nd:YAG – jak zapobiegać krytycznym awariom?](https://lasertechservice.pl/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/)
 
 ### Kalibracja plotera laserowego LONGER do cięcia i grawerowania
 
@@ -28578,6 +28946,91 @@ Beauty Planet 3D Contour в studio Tiamo во Вроцлаве включалс�
 #### Связанные работы
 
 - [Ремонт Beauty Planet 3D Contour — вакуум и RF](https://lasertechservice.pl/ru/realizacje/naprawa-beauty-planet-3d-contour-wroclaw/)
+
+### Диагностика лазера BY BEAUTY YOU 2 в 1: отсутствие импульсов Nd:YAG
+
+Источник HTML: [Диагностика лазера BY BEAUTY YOU 2 в 1: отсутствие импульсов Nd:YAG](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/), [English](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)
+
+> Лазер BY BEAUTY YOU 2 в 1: счётчик работал, но импульсы Nd:YAG отсутствовали. Неисправность платы управления, диагностика без ремонта. Цена по прайсу 600 PLN.
+
+Дата публикации: 2026-12-30
+
+Данные реализации: {"country_code": "PL", "service_type": "workshop", "status": "declined", "service_date": null, "completion_date": null, "duration_minutes": null, "duration_days": null, "duration_basis": "standard_estimate", "duration_display": {"pl": "Nie podano", "ru": "Не указано", "en": "Not recorded"}, "duration_label": {"pl": "Czas realizacji", "ru": "Время выполнения", "en": "Service duration"}, "warranty_status": "not_applicable", "warranty_months": null, "price_pln": 600, "price_basis": "price_list_estimate", "price_display": {"pl": "600 PLN", "ru": "600 PLN", "en": "600 PLN"}, "parts_included": false, "travel_included": false, "brand": "BY BEAUTY YOU", "model": null, "equipment_type": "Picosecond / Nd:YAG laser"}
+
+BY BEAUTY YOU — пикосекундный и Nd:YAG лазер 2 в 1 · Вроцлав
+
+В мастерскую Laser Tech Service поступил аппарат 2 в 1 с обозначением BY BEAUTY YOU. По описанию он объединял пикосекундный режим и Nd:YAG. Точная модель и длительность импульса не подтверждены.
+
+Счётчик регистрировал срабатывания, но в режиме Nd:YAG лазерные импульсы отсутствовали.
+
+![Экран BY BEAUTY YOU во время диагностики](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+#### Информация о диагностике
+
+- Аппарат: BY BEAUTY YOU — пикосекундный и Nd:YAG лазер 2 в 1
+
+- Вид работ: Оценка технического состояния и диагностика управляющей электроники
+
+- Место обслуживания: Стационарный сервис · Вроцлав
+
+- Дата публикации: 30.12.2026
+
+- Время выполнения: Не указано
+
+- Стоимость диагностики по прайсу: 600 PLN (диагностика по прайсу)
+
+- Гарантия на ремонт: Не применяется
+
+- Статус: Диагностика завершена — без ремонта
+
+![Аппарат BY BEAUTY YOU 2 в 1 в мастерской](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-aparat.webp)
+
+#### Почему счётчик работал, а импульсов не было?
+
+Диагностика выявила повреждённые логические элементы платы управления модулем Nd:YAG.
+
+Внутри аппарата также обнаружены значительные загрязнения. Не установлено, что именно они стали непосредственной причиной повреждения электроники.
+
+#### Объём диагностики
+
+Оценка технического состояния и диагностика управляющей электроники.
+
+Плату не заменяли и не ремонтировали методом проб и ошибок. Безопасное технически обоснованное восстановление работоспособности оказалось невозможным.
+
+#### Результат: без ремонта
+
+Диагностика завершена. Аппарат не отремонтирован: подходящую плату найти не удалось, а конструкция не позволяла применить проверенный аналог.
+
+Цена диагностики по актуальному прайсу: 600 PLN. Время работ не указано; гарантия на ремонт не применяется, так как ремонт не выполнен.
+
+#### Значение регулярного обслуживания
+
+Нельзя проводить процедуры неисправным лазером или обходить его защиту. Профессиональный осмотр примерно каждые шесть месяцев с учётом требований производителя позволяет раньше выявить некоторые отклонения, но не гарантирует предотвращения всех поломок.
+
+[Сервис лазеров Nd:YAG](https://lasertechservice.pl/ru/uslugi/servis-lazerov-nd-yag/)
+
+[Сервис пикосекундных лазеров](https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/)
+
+[ТО пикосекундного и Nd:YAG лазера: как предотвратить критические поломки?](https://lasertechservice.pl/ru/blog/to-pikosekundnogo-lazera-nd-yag-profilaktika-polomok/)
+
+[Актуальный прайс услуг](https://lasertechservice.pl/ru/uslugi/#ceny)
+
+#### Фотографии аппарата при диагностике
+
+#### Услуги сервиса
+
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Сервис и ремонт лазеров ND:YAG](https://lasertechservice.pl/ru/uslugi/servis-lazerov-nd-yag/)
+- [Сервис и ремонт пикосекундных лазеров](https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/)
+
+#### Связанные статьи
+
+- [ТО пикосекундного и Nd:YAG лазера: как предотвратить критические поломки?](https://lasertechservice.pl/ru/blog/to-pikosekundnogo-lazera-nd-yag-profilaktika-polomok/)
 
 ### Калибровка лазерного гравера LONGER для резки и гравировки
 
@@ -45530,6 +45983,116 @@ Sprawdź również [nasze realizacje](https://lasertechservice.pl/realizacje/), 
 
 - [Jak dbać o optykę głowicy laserowej? Czyszczenie, kontrola i wymiana szybki ochronnej](https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/)
 
+### Przegląd lasera pikosekundowego i Nd:YAG – jak zapobiegać krytycznym awariom?
+
+Źródło HTML: [Przegląd lasera pikosekundowego i Nd:YAG – jak zapobiegać krytycznym awariom?](https://lasertechservice.pl/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/)
+
+Język: Polski
+
+Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/to-pikosekundnogo-lazera-nd-yag-profilaktika-polomok/), [English](https://lasertechservice.pl/en/blog/picosecond-nd-yag-laser-preventive-maintenance/)
+
+> Regularny serwis laserów pikosekundowych i Nd:YAG: chłodzenie, elektronika, optyka, brak impulsów i koszty przestoju. Praktyka Laser Tech Service.
+
+Autor: Oleksandr Padalko
+
+Data publikacji: 2026-12-30
+
+Laser kosmetologiczny może uruchamiać się, wyświetlać parametry i zliczać impulsy, a mimo to nie działać prawidłowo. Właściciel gabinetu nie widzi stanu elektroniki ani elementów układu chłodzenia. Dlatego przegląd techniczny lasera nie powinien być wykonywany dopiero wtedy, kiedy urządzenie przestaje działać. Z doświadczenia naszego serwisu wynika, że wczesne rozpoznanie nieprawidłowości może ograniczyć ryzyko kosztownej wymiany całego podzespołu.
+
+#### Dwa tryby, jeden aparat – różne obszary diagnostyki
+
+Określenie Nd:YAG odnosi się do ośrodka laserowego, a pikosekundowy do czasu trwania impulsu. Technologie nie są wzajemnie wykluczające; urządzenia wielofunkcyjne różnią się konstrukcją. Sam napis na ekranie nie potwierdza parametrów optycznych ani stanu wszystkich modułów. Serwis uwzględnia dokumentację konkretnego modelu.
+
+![Aparat BY BEAUTY YOU 2 w 1 w warsztacie](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-aparat.webp)
+
+Aparat BY BEAUTY YOU 2 w 1 w warsztacie
+
+[Dlaczego laser pikosekundowy traci moc?](https://lasertechservice.pl/blog/dlaczego-laser-pikosekundowy-traci-moc/)
+
+#### Chłodzenie i zabrudzenia: zagrożenia, których nie widać
+
+Kurz na elementach wentylacji i zanieczyszczenia w obiegu chłodzenia mogą pogarszać odprowadzanie ciepła. Przy długotrwałym obciążeniu termicznym rośnie ryzyko awarii zasilania oraz elektroniki. Osady, nieszczelności i zużyte materiały eksploatacyjne to powody, by nie odkładać przeglądu. Specjalista dobiera czynności do konstrukcji urządzenia i zaleceń producenta.
+
+#### Elektronika sterująca i zasilanie – ograniczenie skutków awarii
+
+Licznik impulsów może rejestrować polecenie wyzwolenia niezależnie od rzeczywistej emisji. Niestabilne uruchamianie, resetowanie, przerwy w pracy lub brak impulsów wymagają oceny zasilania, sterowania, czujników i modułu laserowego. Nie każda usterka ma tę samą przyczynę; nie powinno się zastępować płyty przypadkowym podzespołem. Wczesne wykrycie objawów bywa szansą na naprawę węższego zakresu, gdy zgodne części są dostępne.
+
+#### Optyka i głowica: moc wskazywana a dostarczana
+
+Wartość energii na ekranie nie jest niezależnym pomiarem energii wiązki. Zanieczyszczenia, degradacja elementów optycznych lub niestabilna emisja mogą wpływać na działanie urządzenia. Kontrola optyki, pomiary emisji i weryfikacja zabezpieczeń należą do profesjonalnego serwisu, w zakresie przewidzianym dla modelu. Nie wolno samodzielnie otwierać toru optycznego ani zwiększać parametrów, aby kompensować spadek skuteczności.
+
+#### Kiedy umówić przegląd i co powinien obejmować?
+
+Zalecamy planowanie profesjonalnego przeglądu co sześć miesięcy, o ile instrukcja producenta lub intensywność pracy nie wymagają krótszego odstępu. Przegląd obejmuje ocenę stanu urządzenia, chłodzenia, połączeń, elektroniki i głowicy, odpowiednią konserwację oraz kontrolę funkcjonalną przez technika. Warto prowadzić historię przeglądów, napraw i komunikatów błędów. W razie nietypowej pracy, wycieków, przegrzewania, zapachu spalenizny lub braku impulsów należy przerwać zabiegi i zgłosić problem.
+
+[Serwis laserów Nd:YAG](https://lasertechservice.pl/uslugi/serwis-laserow-nd-yag/) · [Serwis laserów pikosekundowych](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/)
+
+#### Przypadek BY BEAUTY YOU: kiedy naprawa nie jest możliwa
+
+W naszym warsztacie diagnozowaliśmy laser BY BEAUTY YOU 2 w 1, w którym licznik działał, ale Nd:YAG nie emitował impulsów. Stwierdzono uszkodzone elementy logiczne na płycie kontrolera oraz zabrudzenia wewnątrz. Z uwagi na brak zgodnej płyty i brak technicznie akceptowalnego zamiennika naprawy nie przeprowadzono. Nie dowodzi to, że zabrudzenia spowodowały awarię ani że przegląd na pewno zapobiegłby uszkodzeniu. Pokazuje jednak, dlaczego nie warto ignorować pierwszych symptomów i dlaczego dostępność części jest ważna.
+
+![Ekran urządzenia BY BEAUTY YOU podczas diagnostyki](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Ekran urządzenia BY BEAUTY YOU podczas diagnostyki
+
+[Diagnostyka lasera BY BEAUTY YOU 2 w 1 – brak impulsów Nd:YAG](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/)
+
+#### Ile kosztuje profilaktyka, a ile przestój?
+
+Według aktualnego cennika Laser Tech Service sama diagnostyka kosztuje 600 PLN, a konserwacja i profilaktyka urządzeń 800–1 300 PLN. Serwis Nd:YAG od 800 PLN i laserów pikosekundowych od 1 200 PLN; dokładny koszt zależy od stanu, konstrukcji i części, a dojazd rozliczany jest oddzielnie. Planowany przegląd można wpisać w kalendarz gabinetu; nagła awaria może wymusić odwołanie wizyt i oczekiwanie na części. Nie każda awaria jest możliwa do uniknięcia, ale zaplanowana kontrola zmniejsza niepewność.
+
+#### Najczęściej zadawane pytania
+
+##### Jak często serwisować laser pikosekundowy lub Nd:YAG?
+
+Zwykle zalecamy kontrolę co sześć miesięcy, zgodnie z instrukcją producenta i intensywnością pracy.
+
+##### Czy licznik impulsów potwierdza emisję lasera?
+
+Nie. Rejestracja wyzwolenia nie jest pomiarem rzeczywistej emisji.
+
+##### Czy zabrudzenie może uszkodzić elektronikę?
+
+Może pogorszyć warunki chłodzenia i zwiększyć ryzyko awarii, ale konkretna przyczyna wymaga diagnostyki.
+
+##### Co zrobić przy braku impulsów Nd:YAG?
+
+Przerwać zabiegi i przekazać serwisowi model, objawy oraz kody błędów. Nie omijać zabezpieczeń.
+
+##### Czy przegląd gwarantuje brak awarii?
+
+Nie. Pomaga wykrywać niektóre problemy wcześniej, lecz nie eliminuje ryzyka awarii.
+
+##### Ile kosztuje diagnostyka lasera w LTS?
+
+Według cennika 600 PLN; przy zleceniu naprawy w LTS diagnostyka jest bezpłatna.
+
+##### Czy serwis wymieni dowolną niedostępną płytę na zamiennik?
+
+Nie. Konieczna jest zgodność techniczna i możliwość bezpiecznego zweryfikowania działania.
+
+#### Powiązane usługi i materiały
+
+1. [Serwis laserów Nd:YAG](https://lasertechservice.pl/uslugi/serwis-laserow-nd-yag/)
+2. [Serwis laserów pikosekundowych](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/)
+3. [Konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
+
+#### Usługi serwisowe
+
+- [Profesjonalny serwis urządzeń kosmetycznych i laserowych](https://lasertechservice.pl/uslugi/)
+- [Serwis urządzeń kosmetycznych dla sieci salonów i klinik](https://lasertechservice.pl/uslugi/serwis-dla-sieci-salonow/)
+- [Serwis i naprawa laserów Nd:YAG](https://lasertechservice.pl/uslugi/serwis-laserow-nd-yag/)
+- [Serwis i naprawa laserów pikosekundowych](https://lasertechservice.pl/uslugi/serwis-laserow-pikosekundowych/)
+- [Czyszczenie i konserwacja urządzeń kosmetologicznych](https://lasertechservice.pl/uslugi/konserwacja-urzadzen-kosmetologicznych/)
+
+#### Powiązane artykuły
+
+- [Dlaczego laser pikosekundowy traci moc? Przyczyny, diagnostyka i serwis](https://lasertechservice.pl/blog/dlaczego-laser-pikosekundowy-traci-moc/)
+
+#### Powiązane realizacje
+
+- [Diagnostyka lasera BY BEAUTY YOU 2 w 1 – brak impulsów Nd:YAG](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/)
+
 ### Przegląd techniczny lasera diodowego. Lista kontrolna układu chłodzenia
 
 Źródło HTML: [Przegląd techniczny lasera diodowego. Lista kontrolna układu chłodzenia](https://lasertechservice.pl/blog/przeglad-techniczny-lasera-diodowego-checklista/)
@@ -58474,6 +59037,116 @@ A practical example is the [Pharaon 1470 maintenance visit at Denica clinic in W
 #### Related repairs
 
 - [Pharaon 1470 maintenance and servicing — Wrocław](https://lasertechservice.pl/en/case-studies/pharaon-1470-maintenance-wroclaw/)
+
+### Picosecond and Nd:YAG laser maintenance: how to prevent critical failures
+
+HTML source: [Picosecond and Nd:YAG laser maintenance: how to prevent critical failures](https://lasertechservice.pl/en/blog/picosecond-nd-yag-laser-preventive-maintenance/)
+
+Language: English
+
+Other language version: [Polski](https://lasertechservice.pl/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/), [Русский](https://lasertechservice.pl/ru/blog/to-pikosekundnogo-lazera-nd-yag-profilaktika-polomok/)
+
+> Preventive maintenance for picosecond and Nd:YAG lasers: cooling, electronics, optics, absent pulses and downtime costs. Laser Tech Service workshop experience.
+
+Author: Oleksandr Padalko
+
+Publication date: 2026-12-30
+
+An aesthetic laser can start, display settings and count triggers while failing to deliver the expected output. Salon owners cannot see the condition of internal electronics and cooling components. Technical maintenance should therefore not be postponed until the equipment stops working. Earlier identification of abnormal behaviour may reduce the risk of replacing an expensive assembly.
+
+#### Two modes, one machine
+
+Nd:YAG refers to the laser gain medium, whereas picosecond refers to pulse duration. These terms are not mutually exclusive and multifunctional devices vary in construction. A screen label alone does not establish optical specifications or module condition. Service assessment follows model-specific documentation.
+
+![BY BEAUTY YOU 2-in-1 equipment in workshop](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-aparat.webp)
+
+BY BEAUTY YOU 2-in-1 equipment in workshop
+
+[Why a picosecond laser loses power](https://lasertechservice.pl/en/blog/why-picosecond-laser-loses-power/)
+
+#### Cooling and contamination
+
+Dust in ventilation and contamination in the cooling circuit may compromise heat removal. Sustained thermal stress increases the risk of power supply and electronic faults. Deposits, leaks and worn consumables are reasons to arrange maintenance promptly. Technicians determine appropriate work according to the device design and manufacturer instructions.
+
+#### Controller electronics and power
+
+A pulse counter may register a trigger command independently of actual emission. Unstable start-up, resets, unexpected stops or missing pulses require professional assessment of the power supply, controller, sensors and laser module. Different faults have different causes; an arbitrary board substitute can be unsafe. Detecting symptoms early may enable a more limited repair if compatible parts exist.
+
+#### Optics and handpiece
+
+The displayed energy setting is not an independent measurement of delivered laser energy. Optical contamination, degraded components and unstable emission can affect equipment performance. Optical inspection, emission measurements and safety checks belong with trained technicians, within the scope of the model documentation. Never open the optical path or increase settings to compensate for declining performance.
+
+#### When should preventive maintenance be booked?
+
+We recommend a professional inspection approximately every six months, unless the manufacturer or workload requires a shorter interval. It includes a condition assessment of the unit, cooling, connections, electronics and handpiece, model-appropriate maintenance and functional verification by a technician. Keep a log of maintenance, repairs and errors. Stop treatments if there are leaks, overheating, a burning smell, missing pulses or other abnormal operation.
+
+[Nd:YAG laser service](https://lasertechservice.pl/en/services/nd-yag-laser-service/) · [Picosecond laser service](https://lasertechservice.pl/en/services/picosecond-laser-service/)
+
+#### BY BEAUTY YOU: when repair is not possible
+
+We diagnosed a BY BEAUTY YOU 2-in-1 device whose trigger counter increased while the Nd:YAG mode produced no pulses. Damaged controller logic components and internal contamination were identified. A compatible board was not available and a verified substitute was not feasible. The device was not repaired. This does not prove that contamination caused the fault or that a prior inspection would definitely have prevented it. The case demonstrates why early warning signs and availability of compatible parts matter.
+
+![BY BEAUTY YOU screen during diagnostics](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+BY BEAUTY YOU screen during diagnostics
+
+[BY BEAUTY YOU 2-in-1 laser diagnosis: Nd:YAG pulses absent](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)
+
+#### Preventive maintenance and downtime costs
+
+Our current price list states PLN 600 for diagnostics alone, PLN 800–1,300 for preventive maintenance, Nd:YAG service from PLN 800 and picosecond laser service from PLN 1,200. The actual scope and parts are assessed individually; travel is separate. A planned inspection can fit the clinic calendar; an unexpected fault may force appointment cancellations and parts delays.
+
+#### Frequently asked questions
+
+##### How often should a picosecond or Nd:YAG laser be serviced?
+
+Approximately every six months, subject to the manufacturer's requirements and workload.
+
+##### Does a pulse counter prove emission?
+
+No. A recorded trigger is not an emission measurement.
+
+##### Can contamination damage electronics?
+
+It can compromise cooling, but the specific cause requires diagnosis.
+
+##### What should I do if Nd:YAG does not emit pulses?
+
+Stop treatments and report the model and symptoms to the service provider. Do not bypass safeguards.
+
+##### Does maintenance guarantee no failures?
+
+No. It helps identify certain problems early.
+
+##### How much does LTS diagnostics cost?
+
+PLN 600 under the price list; free when an LTS repair is ordered.
+
+##### Can any unavailable board be replaced with a substitute?
+
+No. Technical compatibility and safe verification are essential.
+
+#### Related services and articles
+
+1. [Nd:YAG laser service](https://lasertechservice.pl/en/services/nd-yag-laser-service/)
+2. [Picosecond laser service](https://lasertechservice.pl/en/services/picosecond-laser-service/)
+3. [Aesthetic equipment maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
+
+#### Service offerings
+
+- [Professional aesthetic and laser equipment servicing](https://lasertechservice.pl/en/services/)
+- [Technical Service for Beauty Salon Chains and Aesthetic Clinics](https://lasertechservice.pl/en/services/service-for-salon-chains/)
+- [Nd:YAG laser servicing and repair](https://lasertechservice.pl/en/services/nd-yag-laser-service/)
+- [Picosecond laser servicing and repair](https://lasertechservice.pl/en/services/picosecond-laser-service/)
+- [Aesthetic equipment cleaning and maintenance](https://lasertechservice.pl/en/services/aesthetic-equipment-maintenance/)
+
+#### Related articles
+
+- [Why Does a Picosecond Laser Lose Power? Causes, Diagnostics and Repair](https://lasertechservice.pl/en/blog/why-picosecond-laser-loses-power/)
+
+#### Related repairs
+
+- [BY BEAUTY YOU 2-in-1 laser diagnosis: Nd:YAG pulses absent](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)
 
 ### Primelase HR Excellence Cooling System: Why Cooling Fan Condition Matters
 
@@ -74110,6 +74783,116 @@ Laser Tech Service выполняет технические осмотры, д�
 - [Плановое обслуживание диодного лазера — почему это важно и что оно включает?](https://lasertechservice.pl/ru/blog/planovoe-obsluzhivanie-diodnogo-lazera-pochemu-eto-vazhno/)
 - [Покупаете подержанный косметологический лазер? Узнайте, чем может обернуться экономия](https://lasertechservice.pl/ru/blog/proverka-bu-lazera-pered-pokupkoy/)
 - [Техническое обслуживание косметологических лазеров: полное руководство и интерактивный чек-лист](https://lasertechservice.pl/ru/blog/obsluzhivanie-kosmetologicheskih-lazerov/)
+
+### ТО пикосекундного и Nd:YAG лазера: как предотвратить критические поломки?
+
+Источник HTML: [ТО пикосекундного и Nd:YAG лазера: как предотвратить критические поломки?](https://lasertechservice.pl/ru/blog/to-pikosekundnogo-lazera-nd-yag-profilaktika-polomok/)
+
+Язык: Русский
+
+Версия на другом языке: [Polski](https://lasertechservice.pl/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/), [English](https://lasertechservice.pl/en/blog/picosecond-nd-yag-laser-preventive-maintenance/)
+
+> Регулярное обслуживание пикосекундных и Nd:YAG лазеров: охлаждение, электроника, оптика, отсутствие импульсов и стоимость простоя. Практика Laser Tech Service.
+
+Автор: Александр Падалко
+
+Дата публикации: 2026-12-30
+
+Косметологический лазер может включаться, показывать параметры и считать импульсы, но при этом работать неправильно. Владелец салона не видит состояния электроники и системы охлаждения. Поэтому техническое обслуживание нельзя откладывать до полной остановки оборудования. Раннее выявление отклонений иногда помогает избежать дорогостоящей замены целого узла.
+
+#### Два режима в одном аппарате
+
+Nd:YAG обозначает активную среду лазера, а пикосекундный — длительность импульса. Эти понятия не исключают друг друга. Конструкция многофункциональных аппаратов различается; надпись на экране не доказывает параметры излучения. При сервисе учитывают документацию конкретной модели.
+
+![Аппарат BY BEAUTY YOU 2 в 1 в мастерской](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-aparat.webp)
+
+Аппарат BY BEAUTY YOU 2 в 1 в мастерской
+
+[Почему пикосекундный лазер теряет мощность?](https://lasertechservice.pl/ru/blog/pochemu-pikosekundnyy-lazer-teryaet-moshchnost/)
+
+#### Охлаждение и загрязнения
+
+Пыль на вентиляционных элементах и загрязнения охлаждающего контура могут ухудшить отвод тепла. Длительная тепловая нагрузка повышает риск повреждения питания и электроники. Отложения, протечки и изношенные расходные материалы — повод не откладывать осмотр. Специалист выбирает работы по конструкции аппарата и требованиям производителя.
+
+#### Электроника управления и питание
+
+Счётчик может отмечать команду запуска независимо от реального излучения. Нестабильное включение, перезапуски, остановки или отсутствие импульсов требуют оценки питания, управления, датчиков и лазерного модуля. Причины различаются; произвольная замена платы небезопасна. Раннее обнаружение симптомов иногда позволяет ограничить объём ремонта при наличии совместимых деталей.
+
+#### Оптика и манипула
+
+Показанная на экране энергия не является независимым измерением излучения. Загрязнение и деградация оптики, нестабильность импульсов способны влиять на работу. Осмотр оптики, измерение излучения и проверка защит выполняются специалистом в пределах документации модели. Не следует открывать оптический тракт или повышать параметры для компенсации падения эффективности.
+
+#### Когда проводить ТО?
+
+Мы рекомендуем планировать профессиональный осмотр примерно каждые шесть месяцев, если инструкция производителя или нагрузка не требуют чаще. Проверяют состояние аппарата, охлаждение, соединения, электронику и манипулу; проводят предусмотренную конструкцией профилактику и функциональный контроль. Полезно хранить историю ТО, ошибок и ремонтов. При утечке, перегреве, запахе гари, отсутствии импульсов и других отклонениях процедуры прекращают.
+
+[Сервис лазеров Nd:YAG](https://lasertechservice.pl/ru/uslugi/servis-lazerov-nd-yag/) · [Сервис пикосекундных лазеров](https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/)
+
+#### BY BEAUTY YOU: когда ремонт невозможен
+
+На диагностике аппарата 2 в 1 BY BEAUTY YOU счётчик регистрировал срабатывания, однако Nd:YAG не излучал. Обнаружены повреждённые логические элементы контроллера и загрязнения внутри. Совместимой платы в продаже не нашли; проверенный аналог применить не удалось. Ремонт не выполнен. Это не доказывает, что загрязнения вызвали отказ или что ТО гарантированно предотвратило бы его. Случай показывает важность ранней реакции и доступности деталей.
+
+![Экран BY BEAUTY YOU во время диагностики](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Экран BY BEAUTY YOU во время диагностики
+
+[Диагностика лазера BY BEAUTY YOU 2 в 1: отсутствие импульсов Nd:YAG](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)
+
+#### Стоимость профилактики и простоя
+
+По актуальному прайсу LTS диагностика без заказа ремонта стоит 600 PLN, профилактика и обслуживание 800–1 300 PLN, сервис Nd:YAG от 800 PLN, пикосекундных лазеров от 1 200 PLN. Цена зависит от состояния, конструкции и деталей, выезд оплачивается отдельно. Плановый осмотр можно согласовать с графиком салона; авария может привести к отмене записей и ожиданию запчастей.
+
+#### Часто задаваемые вопросы
+
+##### Как часто обслуживать лазер?
+
+Ориентировочно раз в полгода с учётом инструкции производителя и нагрузки.
+
+##### Доказывает ли счётчик наличие импульса?
+
+Нет, команда запуска не является измерением излучения.
+
+##### Могут ли загрязнения повредить электронику?
+
+Они могут ухудшить охлаждение; конкретная причина определяется диагностикой.
+
+##### Что делать, если Nd:YAG не излучает?
+
+Прекратить процедуры, сообщить сервису модель и симптомы. Не обходить защиту.
+
+##### Гарантирует ли ТО отсутствие поломок?
+
+Нет, оно помогает раньше выявлять некоторые отклонения.
+
+##### Сколько стоит диагностика?
+
+600 PLN по прайсу; при заказе ремонта в LTS диагностика бесплатна.
+
+##### Можно ли заменить любую плату аналогом?
+
+Нет, необходимы техническая совместимость и возможность безопасной проверки.
+
+#### Связанные услуги и материалы
+
+1. [Сервис лазеров Nd:YAG](https://lasertechservice.pl/ru/uslugi/servis-lazerov-nd-yag/)
+2. [Сервис пикосекундных лазеров](https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/)
+3. [ТО косметологического оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)
+
+#### Услуги сервиса
+
+- [Профессиональный сервис косметологического и лазерного оборудования](https://lasertechservice.pl/ru/uslugi/)
+- [Сервисное обслуживание сетей салонов красоты и косметологических клиник](https://lasertechservice.pl/ru/uslugi/servis-dlya-setey-salonov/)
+- [Сервис и ремонт лазеров ND:YAG](https://lasertechservice.pl/ru/uslugi/servis-lazerov-nd-yag/)
+- [Сервис и ремонт пикосекундных лазеров](https://lasertechservice.pl/ru/uslugi/servis-pikosekundnyh-lazerov/)
+- [Чистка и техническое обслуживание косметологического оборудования](https://lasertechservice.pl/ru/uslugi/tehnicheskoe-obsluzhivanie-oborudovaniya/)
+
+#### Связанные статьи
+
+- [Почему пикосекундный лазер теряет мощность? Причины, диагностика и ремонт](https://lasertechservice.pl/ru/blog/pochemu-pikosekundnyy-lazer-teryaet-moshchnost/)
+
+#### Связанные работы
+
+- [Диагностика лазера BY BEAUTY YOU 2 в 1: отсутствие импульсов Nd:YAG](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)
 
 ### Как ухаживать за оптикой лазерной манипулы: очистка, контроль и замена защитного стекла
 
@@ -99969,6 +100752,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 ## Locations
 
 - [Beauty Planet 3D Contour — wymiana przewodu zasilającego manipułę we Wrocławiu](https://lasertechservice.pl/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/): LokalizacjaWrocław
+- [Diagnostyka lasera BY BEAUTY YOU 2 w 1 – brak impulsów Nd:YAG](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/): Wrocław
 - [Kalibracja plotera laserowego LONGER do cięcia i grawerowania](https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/): Wrocław
 - [Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/): Wrocław
 - [3000 NAIN — diagnostyka i naprawa bloku zasilania](https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/): Wrocław
@@ -100077,6 +100861,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Polski: Planowy przegląd lasera diodowego – dlaczego jest ważny i co obejmuje?](https://lasertechservice.pl/blog/planowy-przeglad-lasera-diodowego-dlaczego-to-wazne/) — [Русский](https://lasertechservice.pl/ru/blog/planovoe-obsluzhivanie-diodnogo-lazera-pochemu-eto-vazhno/) — [English](https://lasertechservice.pl/en/blog/scheduled-diode-laser-maintenance/)
 - [Polski: Jeden aparat, dwie awarie: jak nieprawidłowe podłączenie głowic prowadzi do przegrzewania i dlaczego laser Nd:YAG wymaga kalibracji](https://lasertechservice.pl/blog/podlaczenie-glowic-przegrzewanie-kalibracja-nd-yag/) — [Русский](https://lasertechservice.pl/ru/blog/podklyuchenie-manipul-peregrev-kalibrovka-nd-yag/) — [English](https://lasertechservice.pl/en/blog/handpiece-connections-overheating-nd-yag-calibration/)
 - [Polski: Ile mocy naprawdę ma Twój laser? Laser Tech Service rozszerza możliwości diagnostyczne](https://lasertechservice.pl/blog/pomiar-mocy-lasera-laserpoint/) — [Русский](https://lasertechservice.pl/ru/blog/izmerenie-moshchnosti-lazera-laserpoint/) — [English](https://lasertechservice.pl/en/blog/laser-power-measurement-laserpoint/)
+- [Polski: Przegląd lasera pikosekundowego i Nd:YAG – jak zapobiegać krytycznym awariom?](https://lasertechservice.pl/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/) — [Русский](https://lasertechservice.pl/ru/blog/to-pikosekundnogo-lazera-nd-yag-profilaktika-polomok/) — [English](https://lasertechservice.pl/en/blog/picosecond-nd-yag-laser-preventive-maintenance/)
 - [Polski: Przegląd techniczny lasera diodowego. Lista kontrolna układu chłodzenia](https://lasertechservice.pl/blog/przeglad-techniczny-lasera-diodowego-checklista/) — [Русский](https://lasertechservice.pl/ru/blog/chek-list-obsluzhivaniya-diodnogo-lasera/) — [English](https://lasertechservice.pl/en/blog/diode-laser-maintenance-checklist/)
 - [Polski: Przegląd techniczny lasera kosmetycznego – kiedy należy wycofać urządzenie z eksploatacji?](https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/) — [Русский](https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/) — [English](https://lasertechservice.pl/en/blog/aesthetic-laser-technical-inspection-when-to-stop-using-equipment/)
 - [Polski: Czy zbyt długie przewody mogą powodować przegrzewanie głowicy lasera?](https://lasertechservice.pl/blog/przegrzewanie-glowicy-lasera-zbyt-dlugie-przewody/) — [Русский](https://lasertechservice.pl/ru/blog/peregrev-lazernoy-manipuly-dlinnye-provoda/) — [English](https://lasertechservice.pl/en/blog/laser-handpiece-overheating-long-wires/)
@@ -100101,6 +100886,7 @@ ul. Marsz. Józefa Piłsudskiego 74 lok. 320
 - [Polski: Nasi partnerzy](https://lasertechservice.pl/partnerzy/) — [Русский](https://lasertechservice.pl/ru/partnerzy/) — [English](https://lasertechservice.pl/en/partners/)
 - [Polski: Nasze realizacje](https://lasertechservice.pl/realizacje/) — [Русский](https://lasertechservice.pl/ru/realizacje/) — [English](https://lasertechservice.pl/en/case-studies/)
 - [Polski: Beauty Planet 3D Contour — wymiana przewodu zasilającego manipułę we Wrocławiu](https://lasertechservice.pl/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/)
+- [Polski: Diagnostyka lasera BY BEAUTY YOU 2 w 1 – brak impulsów Nd:YAG](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/) — [Русский](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/) — [English](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)
 - [Polski: Kalibracja plotera laserowego LONGER do cięcia i grawerowania](https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/) — [Русский](https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/) — [English](https://lasertechservice.pl/en/case-studies/longer-laser-engraver-calibration/)
 - [Polski: Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/) — [Русский](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/) — [English](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
 - [Polski: 3000 NAIN — diagnostyka i naprawa bloku zasilania](https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/) — [Русский](https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/) — [English](https://lasertechservice.pl/en/case-studies/3000-nain-power-supply-repair/)

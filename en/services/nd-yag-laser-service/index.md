@@ -99,6 +99,38 @@ Pulse energy measurement and stability checks within the capabilities available 
 
 ## An example of our work
 
+![BY BEAUTY YOU 2-in-1 laser diagnosis: Nd:YAG pulses absent](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Workshop serviceRepair declined
+
+BY BEAUTY YOU · Wrocław, Poland
+
+### BY BEAUTY YOU — Nd:YAG diagnostics
+
+**Symptom:** The pulse counter registered triggers, but the Nd:YAG mode produced no laser pulses.
+
+**Cause:** Diagnostics identified damaged logic components on the Nd:YAG module controller board.
+
+**Result:** Diagnostics completed. The device was not repaired: no suitable replacement board was available, and the construction did not permit a verified substitute.
+
+Publication date
+
+30.12.2026
+
+Service duration
+
+Not recorded
+
+Warranty
+
+Not applicable
+
+Estimated service cost
+
+600 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
+
 ![Two faults in one device — Peltier and Nd:YAG](https://lasertechservice.pl/img/realizacje/peltier-nd-yag/serwis-manipuly-nd-yag.webp)
 
 ServiceRepair completed
@@ -185,4 +217,5 @@ Diagnostics are free when you commission repair or maintenance from Laser Tech S
 
 ## Related repairs
 
+- [BY BEAUTY YOU 2-in-1 laser diagnosis: Nd:YAG pulses absent](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)
 - [One device, two faults — Peltier module replacement and Nd:YAG laser repair](https://lasertechservice.pl/en/case-studies/peltier-replacement-nd-yag-laser-repair/)

@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/blog/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/" />
@@ -441,6 +441,14 @@
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/pomiar-mocy-lasera-laserpoint/" />
   </url>
   <url>
+    <loc>https://lasertechservice.pl/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/to-pikosekundnogo-lazera-nd-yag-profilaktika-polomok/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/picosecond-nd-yag-laser-preventive-maintenance/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/" />
+  </url>
+  <url>
     <loc>https://lasertechservice.pl/blog/przeglad-techniczny-lasera-diodowego-checklista/</loc>
     <lastmod>2026-12-10</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/przeglad-techniczny-lasera-diodowego-checklista/" />
@@ -594,7 +602,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/blog/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/" />
@@ -1009,6 +1017,14 @@
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/pharaon-1470-historia-technologia-lasera/" />
   </url>
   <url>
+    <loc>https://lasertechservice.pl/en/blog/picosecond-nd-yag-laser-preventive-maintenance/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/to-pikosekundnogo-lazera-nd-yag-profilaktika-polomok/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/picosecond-nd-yag-laser-preventive-maintenance/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/" />
+  </url>
+  <url>
     <loc>https://lasertechservice.pl/en/blog/primelase-hr-excellence-cooling-system/</loc>
     <lastmod>2026-11-25</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/system-chlodzenia-primelase-hr-excellence/" />
@@ -1170,7 +1186,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/" />
@@ -1271,6 +1287,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/zamena-sgorevshego-lazernogo-dioda/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/wymiana-spalonej-diody-laserowej/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/</loc>
@@ -1570,7 +1594,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/2/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/2/" />
@@ -1578,7 +1602,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/3/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/3/" />
@@ -1586,7 +1610,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/4/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/4/" />
@@ -1594,7 +1618,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/en/case-studies/page/5/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/5/" />
@@ -1898,7 +1922,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/" />
@@ -1911,6 +1935,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/</loc>
@@ -2162,7 +2194,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/2/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/2/" />
@@ -2170,7 +2202,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/3/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/3/" />
@@ -2178,7 +2210,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/4/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/4/" />
@@ -2186,7 +2218,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/realizacje/page/5/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/5/" />
@@ -2418,7 +2450,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/blog/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/" />
@@ -2929,6 +2961,14 @@
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/" />
   </url>
   <url>
+    <loc>https://lasertechservice.pl/ru/blog/to-pikosekundnogo-lazera-nd-yag-profilaktika-polomok/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/blog/to-pikosekundnogo-lazera-nd-yag-profilaktika-polomok/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/blog/picosecond-nd-yag-laser-preventive-maintenance/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/" />
+  </url>
+  <url>
     <loc>https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/</loc>
     <lastmod>2026-12-08</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/blog/ochrona-optyki-glowicy-laserowej/" />
@@ -3026,7 +3066,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/" />
@@ -3039,6 +3079,14 @@
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/" />
     <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/" />
+  </url>
+  <url>
+    <loc>https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/" />
+    <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/" />
+    <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/" />
+    <html:link rel="alternate" hreflang="x-default" href="https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/" />
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/</loc>
@@ -3146,7 +3194,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/2/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/2/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/2/" />
@@ -3154,7 +3202,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/3/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/3/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/3/" />
@@ -3162,7 +3210,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/4/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/4/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/4/" />
@@ -3170,7 +3218,7 @@
   </url>
   <url>
     <loc>https://lasertechservice.pl/ru/realizacje/page/5/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <html:link rel="alternate" hreflang="pl" href="https://lasertechservice.pl/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="ru" href="https://lasertechservice.pl/ru/realizacje/page/5/" />
     <html:link rel="alternate" hreflang="en" href="https://lasertechservice.pl/en/case-studies/page/5/" />

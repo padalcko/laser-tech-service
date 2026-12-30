@@ -18,6 +18,34 @@ Pokazujemy rzeczywiste realizacje serwisowe: zakres zlecenia, wykonane prace ora
 
 Każde urządzenie wymaga indywidualnej diagnostyki. Poniżej prezentujemy wybrane realizacje naszego serwisu.
 
+![Ekran urządzenia BY BEAUTY YOU podczas diagnostyki](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Serwis stacjonarnyOdmowa naprawy
+
+BY BEAUTY YOU · Wrocław, Polska
+
+### [BY BEAUTY YOU — diagnostyka Nd:YAG](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/)
+
+Licznik zliczał wyzwolenia, lecz w trybie Nd:YAG nie następowała emisja impulsu laserowego. Diagnostyka wykazała uszkodzenie elementów logicznych na płycie sterującej modułem Nd:YAG. Diagnostyka zakończona. Urządzenia nie naprawiono: nie znaleziono odpowiedniej płyty zamiennej, a konstrukcja wykluczała zastosowanie zweryfikowanego zamiennika. 600 PLN (diagnostyka według cennika).
+
+Data publikacji
+
+30.12.2026
+
+Czas realizacji
+
+Nie podano
+
+Gwarancja
+
+Nie dotyczy
+
+Szacowany koszt prac
+
+600 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
+
 ![Urządzenie RADIANT+ podczas wizyty serwisowej w Warszawie](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
 
 Serwis mobilnyNaprawa zakończona
@@ -326,36 +354,6 @@ Koszt prac
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
-![Naprawa lasera CO₂ ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
-
-Serwis stacjonarnyNaprawa zakończona
-
-ADSS FG900B-S · Wrocław, Polska
-
-### [Naprawa CO₂ ADSS FG900B-S](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
-
-Wymiana niewłaściwego elementu optycznego, regulacja toru optycznego i kalibracja lasera CO₂ po niebezpiecznej awarii spowodowanej wcześniejszą naprawą.
-
-Data zakończenia
-
-11.12.2026
-
-Czas realizacji
-
-4 godziny
-
-Gwarancja
-
-6 miesięcy
-
-Koszt prac
-
-2 200 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
-
-Oczekiwanie na część: około 14 dni* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
-
 ## Najczęściej zadawane pytania
 
 ### Ile kosztuje naprawa lasera kosmetycznego?
@@ -401,6 +399,7 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 
 ## Powiązane realizacje
 
+- [Diagnostyka lasera BY BEAUTY YOU 2 w 1 – brak impulsów Nd:YAG](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/)
 - [Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)
 - [Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)
 - [Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
@@ -412,4 +411,3 @@ Serwisujemy lasery diodowe, urządzenia ND:YAG, IPL, CO2 oraz inne urządzenia w
 - [Pilna regeneracja głowicy lasera diodowego w Białymstoku – naprawa chłodzenia w 1 godzinę](https://lasertechservice.pl/realizacje/regeneracja-glowicy-lasera-bialystok/)
 - [Naprawa IPL HM-IPL-B3 we Wrocławiu: czyszczenie chłodzenia i wymiana czujnika przepływu](https://lasertechservice.pl/realizacje/naprawa-ipl-hm-ipl-b3-wroclaw/)
 - [Naprawa lasera diodowego ADSS FG2000B w Katowicach – diagnostyka zasilacza](https://lasertechservice.pl/realizacje/naprawa-lasera-adss-fg2000b-katowice/)
-- [Naprawa lasera frakcyjnego CO₂ ADSS FG900B-S po nieprawidłowej wymianie optyki – Wrocław](https://lasertechservice.pl/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)

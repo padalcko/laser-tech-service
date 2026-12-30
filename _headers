@@ -276,6 +276,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/blog/pomiar-mocy-lasera-laserpoint/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /blog/przeglad-techniczny-lasera-diodowego-checklista/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -631,6 +636,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/blog/pharaon-1470-laser-history-technology/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/en/blog/picosecond-nd-yag-laser-preventive-maintenance/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/blog/picosecond-nd-yag-laser-preventive-maintenance/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /en/blog/primelase-hr-excellence-cooling-system/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -795,6 +805,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /en/case-studies/cavi-shape-advanced-service-wroclaw/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -1195,6 +1210,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /realizacje/kalibracja-plotera-laserowego-longer/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -1831,6 +1851,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
+/ru/blog/to-pikosekundnogo-lazera-nd-yag-profilaktika-polomok/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/ru/blog/to-pikosekundnogo-lazera-nd-yag-profilaktika-polomok/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
 /ru/blog/uhod-za-optikoy-lazernoy-manipuly/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -1900,6 +1925,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://lasertechservice.pl/ru/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
+
+/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/>; rel="canonical", <https://lasertechservice.pl/llms.txt>; rel="describedby"
 
 /ru/realizacje/kalibrovka-lazernogo-gravera-longer/index.md
   Content-Type: text/markdown; charset=utf-8

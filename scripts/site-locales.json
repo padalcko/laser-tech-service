@@ -8,6 +8,93 @@
   },
   "pages": [
     {
+      "id": "realizacje:diagnostyka-lasera-by-beauty-you-nd-yag",
+      "type": "case-study",
+      "x_default": "/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/",
+      "routes": {
+        "pl": {
+          "url": "/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/",
+          "status": "published"
+        }
+      },
+      "include_publication_metadata": true,
+      "related_services": [
+        "uslugi:serwis-laserow-nd-yag",
+        "uslugi:serwis-laserow-pikosekundowych",
+        "uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "uslugi"
+      ],
+      "card_equipment": "BY BEAUTY YOU",
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "declined",
+        "service_date": null,
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": null,
+        "duration_basis": "standard_estimate",
+        "duration_display": {
+          "pl": "Nie podano",
+          "ru": "Не указано",
+          "en": "Not recorded"
+        },
+        "duration_label": {
+          "pl": "Czas realizacji",
+          "ru": "Время выполнения",
+          "en": "Service duration"
+        },
+        "warranty_status": "not_applicable",
+        "warranty_months": null,
+        "price_pln": 600,
+        "price_basis": "price_list_estimate",
+        "price_display": {
+          "pl": "600 PLN",
+          "ru": "600 PLN",
+          "en": "600 PLN"
+        },
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "BY BEAUTY YOU",
+        "model": null,
+        "equipment_type": "Picosecond / Nd:YAG laser"
+      }
+    },
+    {
+      "id": "blog:przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii",
+      "type": "article",
+      "x_default": "/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/",
+      "routes": {
+        "pl": {
+          "url": "/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/",
+          "status": "published"
+        },
+        "ru": {
+          "url": "/ru/blog/to-pikosekundnogo-lazera-nd-yag-profilaktika-polomok/",
+          "status": "published"
+        },
+        "en": {
+          "url": "/en/blog/picosecond-nd-yag-laser-preventive-maintenance/",
+          "status": "published"
+        }
+      },
+      "include_publication_metadata": true,
+      "related_services": [
+        "uslugi:serwis-laserow-nd-yag",
+        "uslugi:serwis-laserow-pikosekundowych",
+        "uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "uslugi"
+      ]
+    },
+    {
       "id": "realizacje:naprawa-lasera-radiant-plus-warszawa",
       "type": "case-study",
       "x_default": "/realizacje/naprawa-lasera-radiant-plus-warszawa/",

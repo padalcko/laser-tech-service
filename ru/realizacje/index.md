@@ -18,6 +18,34 @@
 
 Каждое устройство требует индивидуальной диагностики. Ниже представлены отдельные примеры нашей работы.
 
+![Экран BY BEAUTY YOU во время диагностики](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Ремонт в сервисеОтказ от ремонта
+
+BY BEAUTY YOU · Вроцлав, Польша
+
+### [BY BEAUTY YOU — диагностика Nd:YAG](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)
+
+Счётчик регистрировал срабатывания, но в режиме Nd:YAG лазерные импульсы отсутствовали. Диагностика выявила повреждённые логические элементы платы управления модулем Nd:YAG. Диагностика завершена. Аппарат не отремонтирован: подходящую плату найти не удалось, а конструкция не позволяла применить проверенный аналог. 600 PLN (диагностика по прайсу).
+
+Дата публикации
+
+30.12.2026
+
+Время выполнения
+
+Не указано
+
+Гарантия
+
+Не применяется
+
+Расчётная стоимость работ
+
+600 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Аппарат RADIANT+ во время выездного ремонта в Варшаве](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
 
 Выездной сервисРемонт завершён
@@ -326,36 +354,6 @@ ADSS FG2000B · Katowice, Польша
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
-![Ремонт CO₂-лазера ADSS FG900B-S](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
-
-Ремонт в сервисеРемонт завершён
-
-ADSS FG900B-S · Wrocław, Польша
-
-### [Ремонт CO₂ ADSS FG900B-S](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
-
-Замена неподходящего оптического компонента, регулировка оптического тракта и калибровка CO₂-лазера после опасной неисправности, возникшей при предыдущем ремонте.
-
-Дата завершения
-
-11.12.2026
-
-Время выполнения
-
-4 часа
-
-Гарантия
-
-6 месяцев
-
-Стоимость работ
-
-2 200 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)
-
-Ожидание запчасти: около 14 дней* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
-
 ## Частые вопросы
 
 ### Сколько стоит ремонт косметологического лазера?
@@ -401,6 +399,7 @@ ADSS FG900B-S · Wrocław, Польша
 
 ## Связанные работы
 
+- [Диагностика лазера BY BEAUTY YOU 2 в 1: отсутствие импульсов Nd:YAG](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)
 - [Ремонт системы охлаждения диодного лазера RADIANT+ в Варшаве](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)
 - [Ремонт охлаждения манипулы лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)
 - [Калибровка прицельного луча CO₂-лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
@@ -412,4 +411,3 @@ ADSS FG900B-S · Wrocław, Польша
 - [Срочная регенерация манипулы диодного лазера в Белостоке — восстановление охлаждения за 1 час](https://lasertechservice.pl/ru/realizacje/regeneraciya-manipuly-lazera-bialystok/)
 - [Ремонт IPL HM-IPL-B3 во Вроцлаве: очистка охлаждения и замена датчика потока](https://lasertechservice.pl/ru/realizacje/remont-ipl-hm-ipl-b3-wroclaw/)
 - [Ремонт диодного лазера ADSS FG2000B в Катовице — диагностика блока питания](https://lasertechservice.pl/ru/realizacje/remont-lazera-adss-fg2000b-katowice/)
-- [Ремонт фракционного CO₂-лазера ADSS FG900B-S после неправильной замены оптики — Вроцлав](https://lasertechservice.pl/ru/realizacje/naprawa-lasera-co2-adss-fg900-wroclaw/)

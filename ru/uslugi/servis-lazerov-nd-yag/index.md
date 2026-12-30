@@ -99,6 +99,38 @@
 
 ## Пример выполненных работ
 
+![Диагностика лазера BY BEAUTY YOU 2 в 1: отсутствие импульсов Nd:YAG](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Ремонт в сервисеОтказ от ремонта
+
+BY BEAUTY YOU · Вроцлав, Польша
+
+### BY BEAUTY YOU — диагностика Nd:YAG
+
+**Симптом:** Счётчик регистрировал срабатывания, но в режиме Nd:YAG лазерные импульсы отсутствовали.
+
+**Причина:** Диагностика выявила повреждённые логические элементы платы управления модулем Nd:YAG.
+
+**Результат:** Диагностика завершена. Аппарат не отремонтирован: подходящую плату найти не удалось, а конструкция не позволяла применить проверенный аналог.
+
+Дата публикации
+
+30.12.2026
+
+Время выполнения
+
+Не указано
+
+Гарантия
+
+Не применяется
+
+Расчётная стоимость работ
+
+600 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Две неисправности аппарата — Пельтье и Nd:YAG](https://lasertechservice.pl/img/realizacje/peltier-nd-yag/serwis-manipuly-nd-yag.webp)
 
 СервисРемонт завершён
@@ -185,4 +217,5 @@ Nd:YAG-лазер · Вроцлав, Польша
 
 ## Связанные работы
 
+- [Диагностика лазера BY BEAUTY YOU 2 в 1: отсутствие импульсов Nd:YAG](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)
 - [Один аппарат — две неисправности: замена элемента Пельтье и ремонт лазера ND](https://lasertechservice.pl/ru/realizacje/zamena-pelte-remont-lazera-nd-yag/)

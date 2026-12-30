@@ -2519,6 +2519,33 @@
       ]
     },
     {
+      "id": "article:blog:przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii",
+      "title": "Przegląd lasera pikosekundowego i Nd:YAG – jak zapobiegać krytycznym awariom?",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/",
+      "description": "Regularny serwis laserów pikosekundowych i Nd:YAG: chłodzenie, elektronika, optyka, brak impulsów i koszty przestoju. Praktyka Laser Tech Service.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "url": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "topics": [
+        "Konserwacja i profilaktyka"
+      ],
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:serwis-laserow-nd-yag",
+        "service:uslugi:serwis-laserow-pikosekundowych"
+      ]
+    },
+    {
       "id": "article:blog:przeglad-techniczny-lasera-diodowego-checklista",
       "title": "Przegląd techniczny lasera diodowego. Lista kontrolna układu chłodzenia",
       "language": "pl",
@@ -4211,6 +4238,33 @@
       "datePublished": "2026-09-30",
       "dateModified": "2026-09-30",
       "related_services": []
+    },
+    {
+      "id": "article:en:blog:picosecond-nd-yag-laser-preventive-maintenance",
+      "title": "Picosecond and Nd:YAG laser maintenance: how to prevent critical failures",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/blog/picosecond-nd-yag-laser-preventive-maintenance/",
+      "description": "Preventive maintenance for picosecond and Nd:YAG lasers: cooling, electronics, optics, absent pulses and downtime costs. Laser Tech Service workshop experience.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+        "name": "Oleksandr Padalko",
+        "url": "https://lasertechservice.pl/en/about-us/#oleksandr-padalko",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "topics": [
+        "Maintenance and prevention"
+      ],
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:serwis-laserow-nd-yag",
+        "service:uslugi:serwis-laserow-pikosekundowych"
+      ]
     },
     {
       "id": "article:en:blog:primelase-hr-excellence-cooling-system",
@@ -6096,6 +6150,33 @@
       ]
     },
     {
+      "id": "article:ru:blog:to-pikosekundnogo-lazera-nd-yag-profilaktika-polomok",
+      "title": "ТО пикосекундного и Nd:YAG лазера: как предотвратить критические поломки?",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/blog/to-pikosekundnogo-lazera-nd-yag-profilaktika-polomok/",
+      "description": "Регулярное обслуживание пикосекундных и Nd:YAG лазеров: охлаждение, электроника, оптика, отсутствие импульсов и стоимость простоя. Практика Laser Tech Service.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lasertechservice.pl/o-nas/#oleksandr-padalko",
+        "name": "Александр Падалко",
+        "url": "https://lasertechservice.pl/ru/o-nas/#oleksandr-padalko",
+        "jobTitle": "Frontend Developer & SEO Engineer",
+        "worksFor": {
+          "@id": "https://lasertechservice.pl/#organization"
+        }
+      },
+      "topics": [
+        "Обслуживание и профилактика"
+      ],
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:serwis-laserow-nd-yag",
+        "service:uslugi:serwis-laserow-pikosekundowych"
+      ]
+    },
+    {
       "id": "article:ru:blog:uhod-za-optikoy-lazernoy-manipuly",
       "title": "Как ухаживать за оптикой лазерной манипулы: очистка, контроль и замена защитного стекла",
       "language": "ru",
@@ -6987,6 +7068,77 @@
         "model": null,
         "equipment_type": "Diode laser"
       }
+    },
+    {
+      "id": "case:en:case-studies:by-beauty-you-nd-yag-laser-diagnostics",
+      "title": "BY BEAUTY YOU 2-in-1 laser diagnosis: Nd:YAG pulses absent",
+      "language": "en",
+      "canonical_url": "https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/",
+      "description": "BY BEAUTY YOU 2-in-1 laser: the counter registered triggers but Nd:YAG output was absent. Controller fault; diagnosis completed without repair. List price PLN 600.",
+      "author": {
+        "@id": "https://lasertechservice.pl/#organization"
+      },
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "city": "Wrocław",
+      "equipment_type": "BY BEAUTY YOU – 2-in-1 picosecond and Nd:YAG laser",
+      "equipment": {
+        "@type": "Thing",
+        "name": "BY BEAUTY YOU – 2-in-1 picosecond and Nd:YAG laser"
+      },
+      "country": "PL",
+      "brand": "BY BEAUTY YOU",
+      "service_type": "workshop",
+      "repair_status": "declined",
+      "cause": "Diagnostics identified damaged logic components on the Nd:YAG module controller board.",
+      "fault": [
+        "The pulse counter registered triggers, but the Nd:YAG mode produced no laser pulses."
+      ],
+      "performed_work": [
+        "Technical condition assessment and electronic controller diagnostics."
+      ],
+      "result": [
+        "Diagnostics completed. The device was not repaired: no suitable replacement board was available, and the construction did not permit a verified substitute."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "declined",
+        "service_date": null,
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": null,
+        "duration_basis": "standard_estimate",
+        "duration_display": {
+          "pl": "Nie podano",
+          "ru": "Не указано",
+          "en": "Not recorded"
+        },
+        "duration_label": {
+          "pl": "Czas realizacji",
+          "ru": "Время выполнения",
+          "en": "Service duration"
+        },
+        "warranty_status": "not_applicable",
+        "warranty_months": null,
+        "price_pln": 600,
+        "price_basis": "price_list_estimate",
+        "price_display": {
+          "pl": "600 PLN",
+          "ru": "600 PLN",
+          "en": "600 PLN"
+        },
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "BY BEAUTY YOU",
+        "model": null,
+        "equipment_type": "Picosecond / Nd:YAG laser"
+      },
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:serwis-laserow-nd-yag",
+        "service:uslugi:serwis-laserow-pikosekundowych"
+      ]
     },
     {
       "id": "case:en:case-studies:cavi-shape-advanced-service-wroclaw",
@@ -9511,6 +9663,77 @@
         "model": "3D Contour",
         "equipment_type": "RF / vacuum aesthetic system"
       }
+    },
+    {
+      "id": "case:realizacje:diagnostyka-lasera-by-beauty-you-nd-yag",
+      "title": "Diagnostyka lasera BY BEAUTY YOU 2 w 1 – brak impulsów Nd:YAG",
+      "language": "pl",
+      "canonical_url": "https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/",
+      "description": "Laser BY BEAUTY YOU 2 w 1: licznik impulsów działał, ale Nd:YAG nie emitował impulsów. Uszkodzona elektronika sterująca; diagnostyka bez naprawy. Cena z cennika 600 zł.",
+      "author": {
+        "@id": "https://lasertechservice.pl/#organization"
+      },
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "city": "Wrocław",
+      "equipment_type": "BY BEAUTY YOU – laser pikosekundowy i Nd:YAG 2 w 1",
+      "equipment": {
+        "@type": "Thing",
+        "name": "BY BEAUTY YOU – laser pikosekundowy i Nd:YAG 2 w 1"
+      },
+      "country": "PL",
+      "brand": "BY BEAUTY YOU",
+      "service_type": "workshop",
+      "repair_status": "declined",
+      "cause": "Diagnostyka wykazała uszkodzenie elementów logicznych na płycie sterującej modułem Nd:YAG.",
+      "fault": [
+        "Licznik zliczał wyzwolenia, lecz w trybie Nd:YAG nie następowała emisja impulsu laserowego."
+      ],
+      "performed_work": [
+        "Ocena stanu technicznego i diagnostyka elektroniki sterującej."
+      ],
+      "result": [
+        "Diagnostyka zakończona. Urządzenia nie naprawiono: nie znaleziono odpowiedniej płyty zamiennej, a konstrukcja wykluczała zastosowanie zweryfikowanego zamiennika."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "declined",
+        "service_date": null,
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": null,
+        "duration_basis": "standard_estimate",
+        "duration_display": {
+          "pl": "Nie podano",
+          "ru": "Не указано",
+          "en": "Not recorded"
+        },
+        "duration_label": {
+          "pl": "Czas realizacji",
+          "ru": "Время выполнения",
+          "en": "Service duration"
+        },
+        "warranty_status": "not_applicable",
+        "warranty_months": null,
+        "price_pln": 600,
+        "price_basis": "price_list_estimate",
+        "price_display": {
+          "pl": "600 PLN",
+          "ru": "600 PLN",
+          "en": "600 PLN"
+        },
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "BY BEAUTY YOU",
+        "model": null,
+        "equipment_type": "Picosecond / Nd:YAG laser"
+      },
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:serwis-laserow-nd-yag",
+        "service:uslugi:serwis-laserow-pikosekundowych"
+      ]
     },
     {
       "id": "case:realizacje:kalibracja-plotera-laserowego-longer",
@@ -12681,6 +12904,77 @@
         "model": "3D Contour",
         "equipment_type": "RF / vacuum aesthetic system"
       }
+    },
+    {
+      "id": "case:ru:realizacje:diagnostika-lazera-by-beauty-you-nd-yag",
+      "title": "Диагностика лазера BY BEAUTY YOU 2 в 1: отсутствие импульсов Nd:YAG",
+      "language": "ru",
+      "canonical_url": "https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/",
+      "description": "Лазер BY BEAUTY YOU 2 в 1: счётчик работал, но импульсы Nd:YAG отсутствовали. Неисправность платы управления, диагностика без ремонта. Цена по прайсу 600 PLN.",
+      "author": {
+        "@id": "https://lasertechservice.pl/#organization"
+      },
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "city": "Вроцлав",
+      "equipment_type": "BY BEAUTY YOU — пикосекундный и Nd:YAG лазер 2 в 1",
+      "equipment": {
+        "@type": "Thing",
+        "name": "BY BEAUTY YOU — пикосекундный и Nd:YAG лазер 2 в 1"
+      },
+      "country": "PL",
+      "brand": "BY BEAUTY YOU",
+      "service_type": "workshop",
+      "repair_status": "declined",
+      "cause": "Диагностика выявила повреждённые логические элементы платы управления модулем Nd:YAG.",
+      "fault": [
+        "Счётчик регистрировал срабатывания, но в режиме Nd:YAG лазерные импульсы отсутствовали."
+      ],
+      "performed_work": [
+        "Оценка технического состояния и диагностика управляющей электроники."
+      ],
+      "result": [
+        "Диагностика завершена. Аппарат не отремонтирован: подходящую плату найти не удалось, а конструкция не позволяла применить проверенный аналог."
+      ],
+      "case_facts": {
+        "country_code": "PL",
+        "service_type": "workshop",
+        "status": "declined",
+        "service_date": null,
+        "completion_date": null,
+        "duration_minutes": null,
+        "duration_days": null,
+        "duration_basis": "standard_estimate",
+        "duration_display": {
+          "pl": "Nie podano",
+          "ru": "Не указано",
+          "en": "Not recorded"
+        },
+        "duration_label": {
+          "pl": "Czas realizacji",
+          "ru": "Время выполнения",
+          "en": "Service duration"
+        },
+        "warranty_status": "not_applicable",
+        "warranty_months": null,
+        "price_pln": 600,
+        "price_basis": "price_list_estimate",
+        "price_display": {
+          "pl": "600 PLN",
+          "ru": "600 PLN",
+          "en": "600 PLN"
+        },
+        "parts_included": false,
+        "travel_included": false,
+        "brand": "BY BEAUTY YOU",
+        "model": null,
+        "equipment_type": "Picosecond / Nd:YAG laser"
+      },
+      "related_services": [
+        "service:uslugi:konserwacja-urzadzen-kosmetologicznych",
+        "service:uslugi:serwis-laserow-nd-yag",
+        "service:uslugi:serwis-laserow-pikosekundowych"
+      ]
     },
     {
       "id": "case:ru:realizacje:kalibrovka-lazernogo-gravera-longer",
@@ -16266,6 +16560,7 @@
       "https://lasertechservice.pl/blog/planowy-przeglad-lasera-diodowego-dlaczego-to-wazne/": "https://lasertechservice.pl/blog/planowy-przeglad-lasera-diodowego-dlaczego-to-wazne/index.md",
       "https://lasertechservice.pl/blog/podlaczenie-glowic-przegrzewanie-kalibracja-nd-yag/": "https://lasertechservice.pl/blog/podlaczenie-glowic-przegrzewanie-kalibracja-nd-yag/index.md",
       "https://lasertechservice.pl/blog/pomiar-mocy-lasera-laserpoint/": "https://lasertechservice.pl/blog/pomiar-mocy-lasera-laserpoint/index.md",
+      "https://lasertechservice.pl/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/": "https://lasertechservice.pl/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/index.md",
       "https://lasertechservice.pl/blog/przeglad-techniczny-lasera-diodowego-checklista/": "https://lasertechservice.pl/blog/przeglad-techniczny-lasera-diodowego-checklista/index.md",
       "https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/": "https://lasertechservice.pl/blog/przeglad-techniczny-lasera-kosmetycznego-kiedy-wycofac-urzadzenie/index.md",
       "https://lasertechservice.pl/blog/przegrzewanie-glowicy-lasera-zbyt-dlugie-przewody/": "https://lasertechservice.pl/blog/przegrzewanie-glowicy-lasera-zbyt-dlugie-przewody/index.md",
@@ -16337,6 +16632,7 @@
       "https://lasertechservice.pl/en/blog/nubway-nbw-vsiii-features-maintenance/": "https://lasertechservice.pl/en/blog/nubway-nbw-vsiii-features-maintenance/index.md",
       "https://lasertechservice.pl/en/blog/peltier-module-laser-handpiece-cooling/": "https://lasertechservice.pl/en/blog/peltier-module-laser-handpiece-cooling/index.md",
       "https://lasertechservice.pl/en/blog/pharaon-1470-laser-history-technology/": "https://lasertechservice.pl/en/blog/pharaon-1470-laser-history-technology/index.md",
+      "https://lasertechservice.pl/en/blog/picosecond-nd-yag-laser-preventive-maintenance/": "https://lasertechservice.pl/en/blog/picosecond-nd-yag-laser-preventive-maintenance/index.md",
       "https://lasertechservice.pl/en/blog/primelase-hr-excellence-cooling-system/": "https://lasertechservice.pl/en/blog/primelase-hr-excellence-cooling-system/index.md",
       "https://lasertechservice.pl/en/blog/professional-aesthetic-equipment-service/": "https://lasertechservice.pl/en/blog/professional-aesthetic-equipment-service/index.md",
       "https://lasertechservice.pl/en/blog/repair-old-aesthetic-equipment-or-buy-new/": "https://lasertechservice.pl/en/blog/repair-old-aesthetic-equipment-or-buy-new/index.md",
@@ -16370,6 +16666,7 @@
       "https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/": "https://lasertechservice.pl/en/case-studies/beauty-planet-handpiece-cable-replacement-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/beauty-planet-vacuum-rf-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/": "https://lasertechservice.pl/en/case-studies/burned-out-laser-diode-replacement/index.md",
+      "https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/": "https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/index.md",
       "https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/": "https://lasertechservice.pl/en/case-studies/cavi-shape-advanced-service-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/": "https://lasertechservice.pl/en/case-studies/class-b-autoclave-repair-wroclaw/index.md",
       "https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/": "https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/index.md",
@@ -16450,6 +16747,7 @@
       "https://lasertechservice.pl/partnerzy/": "https://lasertechservice.pl/partnerzy/index.md",
       "https://lasertechservice.pl/realizacje/": "https://lasertechservice.pl/realizacje/index.md",
       "https://lasertechservice.pl/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/": "https://lasertechservice.pl/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/index.md",
+      "https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/": "https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/index.md",
       "https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/": "https://lasertechservice.pl/realizacje/kalibracja-plotera-laserowego-longer/index.md",
       "https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/": "https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/index.md",
       "https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/": "https://lasertechservice.pl/realizacje/naprawa-3000-nain-bloku-zasilania/index.md",
@@ -16577,6 +16875,7 @@
       "https://lasertechservice.pl/ru/blog/smartpuls-ipl-linux-30000-vspyshek/": "https://lasertechservice.pl/ru/blog/smartpuls-ipl-linux-30000-vspyshek/index.md",
       "https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/": "https://lasertechservice.pl/ru/blog/stoimost-prostoya-lazera-vyezdnoy-remont/index.md",
       "https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/": "https://lasertechservice.pl/ru/blog/tehnicheskiy-osmotr-kosmetologicheskogo-lazera-kogda-prekratit-ekspluataciyu/index.md",
+      "https://lasertechservice.pl/ru/blog/to-pikosekundnogo-lazera-nd-yag-profilaktika-polomok/": "https://lasertechservice.pl/ru/blog/to-pikosekundnogo-lazera-nd-yag-profilaktika-polomok/index.md",
       "https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/": "https://lasertechservice.pl/ru/blog/uhod-za-optikoy-lazernoy-manipuly/index.md",
       "https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/": "https://lasertechservice.pl/ru/blog/voda-filtry-obsluzhivanie-diodnogo-lazera/index.md",
       "https://lasertechservice.pl/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/": "https://lasertechservice.pl/ru/blog/water-flow-error-lazer-cirkulyacionnaya-pompa/index.md",
@@ -16591,6 +16890,7 @@
       "https://lasertechservice.pl/ru/partnerzy/": "https://lasertechservice.pl/ru/partnerzy/index.md",
       "https://lasertechservice.pl/ru/realizacje/": "https://lasertechservice.pl/ru/realizacje/index.md",
       "https://lasertechservice.pl/ru/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/": "https://lasertechservice.pl/ru/realizacje/beauty-planet-3d-contour-naprawa-przewodu-wroclaw/index.md",
+      "https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/": "https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/index.md",
       "https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/": "https://lasertechservice.pl/ru/realizacje/kalibrovka-lazernogo-gravera-longer/index.md",
       "https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/": "https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/index.md",
       "https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/": "https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/index.md",
@@ -17271,5 +17571,5 @@
       }
     }
   },
-  "generated_at": "2026-12-29T13:32:38Z"
+  "generated_at": "2026-12-30T08:11:15Z"
 }

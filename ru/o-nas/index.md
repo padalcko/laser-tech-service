@@ -22,9 +22,9 @@ LASER TECH SERVICE · ВРОЦЛАВ
 
 **2024**Основание Laser Tech Service
 
-**59**Опубликованные реализации
+**60**Опубликованные реализации
 
-**70**Экспертные статьи
+**71**Экспертные статьи
 
 **PL + ЕС**Стационарный и выездной сервис
 
@@ -100,6 +100,34 @@ Laser Tech Service появился в 2024 году благодаря опыт
 
 Каждый ремонт — отдельная техническая задача. Посмотрите реальные примеры неисправностей и выполненных работ.
 
+![Экран BY BEAUTY YOU во время диагностики](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Ремонт в сервисеОтказ от ремонта
+
+BY BEAUTY YOU · Вроцлав, Польша
+
+### [BY BEAUTY YOU — диагностика Nd:YAG](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)
+
+Счётчик регистрировал срабатывания, но в режиме Nd:YAG лазерные импульсы отсутствовали. Диагностика выявила повреждённые логические элементы платы управления модулем Nd:YAG. Диагностика завершена. Аппарат не отремонтирован: подходящую плату найти не удалось, а конструкция не позволяла применить проверенный аналог. 600 PLN (диагностика по прайсу).
+
+Дата публикации
+
+30.12.2026
+
+Время выполнения
+
+Не указано
+
+Гарантия
+
+Не применяется
+
+Расчётная стоимость работ
+
+600 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![Аппарат RADIANT+ во время выездного ремонта в Варшаве](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
 
 Выездной сервисРемонт завершён
@@ -155,34 +183,6 @@ RADIANT+ · Варшава, Польша
 от 800 PLN*
 
 [Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
-
-![Проверка рисунка сканирования CO₂-лазера](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
-
-Ремонт в сервисеРемонт завершён
-
-CO₂-лазер · Вроцлав, Польша
-
-### [Калибровка прицельного луча CO₂-лазера](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
-
-24 декабря 2026 года в сервисном центре Laser Tech Service во Вроцлаве была выполнена калибровка прицельного луча профессионального CO₂-лазера.
-
-Дата завершения
-
-24.12.2026
-
-Время выполнения
-
-2 часа
-
-Гарантия
-
-3 месяца
-
-Стоимость работ
-
-1 200 PLN*
-
-[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
 
 [Все наши работы](https://lasertechservice.pl/ru/realizacje/)[Блог](https://lasertechservice.pl/ru/blog/)
 
@@ -289,9 +289,9 @@ Polska
 
 ## Связанные работы
 
+- [Диагностика лазера BY BEAUTY YOU 2 в 1: отсутствие импульсов Nd:YAG](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)
 - [Ремонт системы охлаждения диодного лазера RADIANT+ в Варшаве](https://lasertechservice.pl/ru/realizacje/remont-lazera-radiant-plus-warszawa/)
 - [Ремонт охлаждения манипулы лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/remont-ohlazhdeniya-manipuly-pelte-wroclaw/)
-- [Калибровка прицельного луча CO₂-лазера во Вроцлаве](https://lasertechservice.pl/ru/realizacje/kalibrovka-pritselnogo-lucha-co2-lazera-wroclaw/)
 
 ## Связанные статьи
 

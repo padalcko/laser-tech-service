@@ -10,6 +10,12 @@ Other language version: [Polski](https://lasertechservice.pl/blog/), [Русск
 
 Practical knowledge about servicing, diagnostics, repairs and operation of laser and aesthetic equipment.
 
+Maintenance and prevention30.12.2026
+
+## [Picosecond and Nd:YAG laser maintenance](https://lasertechservice.pl/en/blog/picosecond-nd-yag-laser-preventive-maintenance/)
+
+Preventive maintenance for picosecond and Nd:YAG lasers: cooling, electronics, optics, absent pulses and downtime costs. Laser Tech Service workshop experience.
+
 Cooling systems29.12.2026
 
 ## [Corroded laser handpiece cooling fittings](https://lasertechservice.pl/en/blog/laser-handpiece-cooling-fitting-corrosion/)
@@ -437,6 +443,7 @@ Warranty, work documentation, service history, prompt on-site visits and respons
 
 ## Related articles
 
+- [Picosecond and Nd:YAG laser maintenance: how to prevent critical failures](https://lasertechservice.pl/en/blog/picosecond-nd-yag-laser-preventive-maintenance/)
 - [Corroded cooling fittings in diode laser handpieces: symptoms, risks and diagnostics](https://lasertechservice.pl/en/blog/laser-handpiece-cooling-fitting-corrosion/)
 - [Why Is CO₂ Laser Aiming Beam Calibration Important?](https://lasertechservice.pl/en/blog/why-co2-laser-aiming-beam-calibration-is-important/)
 - [Aesthetic Laser Software Failures: Why an Unauthorised Update Can Brick Your Equipment](https://lasertechservice.pl/en/blog/aesthetic-laser-software-failures/)

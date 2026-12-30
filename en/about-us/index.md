@@ -22,9 +22,9 @@ Real service case: Professional Beauty Ultimate, Warsaw, 23.12.2026
 
 **2024**Laser Tech Service founded
 
-**59**Published case studies
+**60**Published case studies
 
-**70**Expert articles
+**71**Expert articles
 
 **PL + EU**Workshop and on-site service
 
@@ -100,6 +100,34 @@ We explain the work performed and the warranty conditions applicable to the spec
 
 Every repair presents a different technical challenge. Explore real examples of equipment failures and the solutions we have delivered.
 
+![BY BEAUTY YOU screen during diagnostics](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Workshop serviceRepair declined
+
+BY BEAUTY YOU · Wrocław, Poland
+
+### [BY BEAUTY YOU — Nd:YAG diagnostics](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)
+
+The pulse counter registered triggers, but the Nd:YAG mode produced no laser pulses. Diagnostics identified damaged logic components on the Nd:YAG module controller board. Diagnostics completed. The device was not repaired: no suitable replacement board was available, and the construction did not permit a verified substitute. PLN 600 (diagnostics, according to price list).
+
+Publication date
+
+30.12.2026
+
+Service duration
+
+Not recorded
+
+Warranty
+
+Not applicable
+
+Estimated service cost
+
+600 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
+
 ![RADIANT+ unit during an on-site service visit in Warsaw](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
 
 On-site serviceRepair completed
@@ -155,34 +183,6 @@ Estimated service cost
 from 800 PLN*
 
 [View case study](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
-
-![CO₂ laser scanning pattern test](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
-
-Workshop serviceRepair completed
-
-CO₂ laser · Wrocław, Poland
-
-### [CO₂ Laser Aiming Beam Calibration](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
-
-On 24 December 2026, Laser Tech Service completed the aiming beam calibration of a professional CO₂ laser at its service centre in Wrocław.
-
-Completion date
-
-24.12.2026
-
-Service duration
-
-2 hours
-
-Warranty
-
-3 months
-
-Service cost
-
-1 200 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
 [View All Repair Cases](https://lasertechservice.pl/en/case-studies/)[Blog](https://lasertechservice.pl/en/blog/)
 
@@ -289,9 +289,9 @@ Warranty terms depend on the work and parts involved. [Warranty Terms](https://l
 
 ## Related repairs
 
+- [BY BEAUTY YOU 2-in-1 laser diagnosis: Nd:YAG pulses absent](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)
 - [RADIANT+ diode laser cooling system repair in Warsaw](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)
 - [Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)
-- [CO₂ Laser Aiming Beam Calibration in Wrocław](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
 
 ## Related articles
 

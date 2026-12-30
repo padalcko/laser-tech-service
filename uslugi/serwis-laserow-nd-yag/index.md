@@ -99,6 +99,38 @@ Pomiar energii impulsów i kontrola stabilności w zakresie dostępnym dla model
 
 ## Przykład wykonanych prac
 
+![Diagnostyka lasera BY BEAUTY YOU 2 w 1 – brak impulsów Nd:YAG](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Serwis stacjonarnyOdmowa naprawy
+
+BY BEAUTY YOU · Wrocław, Polska
+
+### BY BEAUTY YOU — diagnostyka Nd:YAG
+
+**Objaw:** Licznik zliczał wyzwolenia, lecz w trybie Nd:YAG nie następowała emisja impulsu laserowego.
+
+**Przyczyna:** Diagnostyka wykazała uszkodzenie elementów logicznych na płycie sterującej modułem Nd:YAG.
+
+**Rezultat:** Diagnostyka zakończona. Urządzenia nie naprawiono: nie znaleziono odpowiedniej płyty zamiennej, a konstrukcja wykluczała zastosowanie zweryfikowanego zamiennika.
+
+Data publikacji
+
+30.12.2026
+
+Czas realizacji
+
+Nie podano
+
+Gwarancja
+
+Nie dotyczy
+
+Szacowany koszt prac
+
+600 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
+
 ![Dwie usterki aparatu — Peltier i Nd:YAG](https://lasertechservice.pl/img/realizacje/peltier-nd-yag/serwis-manipuly-nd-yag.webp)
 
 SerwisNaprawa zakończona
@@ -185,4 +217,5 @@ Diagnostyka jest bezpłatna przy zleceniu naprawy lub obsługi przez specjalist�
 
 ## Powiązane realizacje
 
+- [Diagnostyka lasera BY BEAUTY YOU 2 w 1 – brak impulsów Nd:YAG](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/)
 - [Jeden aparat, dwie usterki — wymiana modułu Peltiera i naprawa lasera Nd:YAG](https://lasertechservice.pl/realizacje/wymiana-peltiera-naprawa-lasera-nd-yag/)

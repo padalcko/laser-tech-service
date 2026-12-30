@@ -411,6 +411,38 @@
     "cases": [
       {
         "pages": {
+          "pl": "/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/",
+          "ru": "/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/",
+          "en": "/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/"
+        },
+        "image": {
+          "src": "/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp",
+          "width": "1200",
+          "height": "1600"
+        },
+        "content": {
+          "pl": {
+            "title": "Diagnostyka lasera BY BEAUTY YOU 2 w 1 – brak impulsów Nd:YAG",
+            "symptom": "Licznik zliczał wyzwolenia, lecz w trybie Nd:YAG nie następowała emisja impulsu laserowego.",
+            "cause": "Diagnostyka wykazała uszkodzenie elementów logicznych na płycie sterującej modułem Nd:YAG.",
+            "result": "Diagnostyka zakończona. Urządzenia nie naprawiono: nie znaleziono odpowiedniej płyty zamiennej, a konstrukcja wykluczała zastosowanie zweryfikowanego zamiennika."
+          },
+          "ru": {
+            "title": "Диагностика лазера BY BEAUTY YOU 2 в 1: отсутствие импульсов Nd:YAG",
+            "symptom": "Счётчик регистрировал срабатывания, но в режиме Nd:YAG лазерные импульсы отсутствовали.",
+            "cause": "Диагностика выявила повреждённые логические элементы платы управления модулем Nd:YAG.",
+            "result": "Диагностика завершена. Аппарат не отремонтирован: подходящую плату найти не удалось, а конструкция не позволяла применить проверенный аналог."
+          },
+          "en": {
+            "title": "BY BEAUTY YOU 2-in-1 laser diagnosis: Nd:YAG pulses absent",
+            "symptom": "The pulse counter registered triggers, but the Nd:YAG mode produced no laser pulses.",
+            "cause": "Diagnostics identified damaged logic components on the Nd:YAG module controller board.",
+            "result": "Diagnostics completed. The device was not repaired: no suitable replacement board was available, and the construction did not permit a verified substitute."
+          }
+        }
+      },
+      {
+        "pages": {
           "pl": "/realizacje/naprawa-3000-nain-bloku-zasilania/",
           "ru": "/ru/realizacje/naprawa-3000-nain-bloku-zasilania/"
         },
@@ -848,6 +880,38 @@
       "ru": "/ru/uslugi/servis-lazerov-nd-yag/"
     },
     "cases": [
+      {
+        "pages": {
+          "pl": "/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/",
+          "ru": "/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/",
+          "en": "/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/"
+        },
+        "image": {
+          "src": "/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp",
+          "width": "1200",
+          "height": "1600"
+        },
+        "content": {
+          "pl": {
+            "title": "Diagnostyka lasera BY BEAUTY YOU 2 w 1 – brak impulsów Nd:YAG",
+            "symptom": "Licznik zliczał wyzwolenia, lecz w trybie Nd:YAG nie następowała emisja impulsu laserowego.",
+            "cause": "Diagnostyka wykazała uszkodzenie elementów logicznych na płycie sterującej modułem Nd:YAG.",
+            "result": "Diagnostyka zakończona. Urządzenia nie naprawiono: nie znaleziono odpowiedniej płyty zamiennej, a konstrukcja wykluczała zastosowanie zweryfikowanego zamiennika."
+          },
+          "ru": {
+            "title": "Диагностика лазера BY BEAUTY YOU 2 в 1: отсутствие импульсов Nd:YAG",
+            "symptom": "Счётчик регистрировал срабатывания, но в режиме Nd:YAG лазерные импульсы отсутствовали.",
+            "cause": "Диагностика выявила повреждённые логические элементы платы управления модулем Nd:YAG.",
+            "result": "Диагностика завершена. Аппарат не отремонтирован: подходящую плату найти не удалось, а конструкция не позволяла применить проверенный аналог."
+          },
+          "en": {
+            "title": "BY BEAUTY YOU 2-in-1 laser diagnosis: Nd:YAG pulses absent",
+            "symptom": "The pulse counter registered triggers, but the Nd:YAG mode produced no laser pulses.",
+            "cause": "Diagnostics identified damaged logic components on the Nd:YAG module controller board.",
+            "result": "Diagnostics completed. The device was not repaired: no suitable replacement board was available, and the construction did not permit a verified substitute."
+          }
+        }
+      },
       {
         "pages": {
           "pl": "/realizacje/wymiana-peltiera-naprawa-lasera-nd-yag/",

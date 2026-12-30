@@ -18,6 +18,34 @@ Actual service work: the job scope, completed repairs and photographic and video
 
 Every device needs individual diagnostics. Explore selected examples of our service work below.
 
+![BY BEAUTY YOU screen during diagnostics](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Workshop serviceRepair declined
+
+BY BEAUTY YOU · Wrocław, Poland
+
+### [BY BEAUTY YOU — Nd:YAG diagnostics](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)
+
+The pulse counter registered triggers, but the Nd:YAG mode produced no laser pulses. Diagnostics identified damaged logic components on the Nd:YAG module controller board. Diagnostics completed. The device was not repaired: no suitable replacement board was available, and the construction did not permit a verified substitute. PLN 600 (diagnostics, according to price list).
+
+Publication date
+
+30.12.2026
+
+Service duration
+
+Not recorded
+
+Warranty
+
+Not applicable
+
+Estimated service cost
+
+600 PLN*
+
+[View case study](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
+
 ![RADIANT+ unit during an on-site service visit in Warsaw](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
 
 On-site serviceRepair completed
@@ -326,36 +354,6 @@ Service cost
 
 [View case study](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
 
-![ADSS FG900B-S CO₂ laser repair](https://lasertechservice.pl/img/realizacje/adss-fg900b-s/IMG_9142.webp)
-
-Workshop serviceRepair completed
-
-ADSS FG900B-S · Wrocław, Poland
-
-### [ADSS FG900B-S CO₂ repair](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
-
-Replacement of an incompatible optical component, optical path adjustment and calibration following a hazardous fault caused by a previous repair.
-
-Completion date
-
-11.12.2026
-
-Service duration
-
-4 hours
-
-Warranty
-
-6 months
-
-Service cost
-
-2 200 PLN*
-
-[View case study](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)
-
-Parts delivery: approximately 14 days* The price does not include spare parts or [specialist travel costs](https://lasertechservice.pl/en/services/#ceny).
-
 ## Frequently asked questions
 
 ### How much does cosmetic laser repair cost?
@@ -401,6 +399,7 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 
 ## Related repairs
 
+- [BY BEAUTY YOU 2-in-1 laser diagnosis: Nd:YAG pulses absent](https://lasertechservice.pl/en/case-studies/by-beauty-you-nd-yag-laser-diagnostics/)
 - [RADIANT+ diode laser cooling system repair in Warsaw](https://lasertechservice.pl/en/case-studies/radiant-plus-diode-laser-repair-warsaw/)
 - [Laser handpiece cooling repair in Wrocław](https://lasertechservice.pl/en/case-studies/laser-handpiece-peltier-cooling-repair-wroclaw/)
 - [CO₂ Laser Aiming Beam Calibration in Wrocław](https://lasertechservice.pl/en/case-studies/co2-laser-aiming-beam-calibration-wroclaw/)
@@ -412,4 +411,3 @@ We service diode lasers, Nd:YAG, IPL, CO₂ and other equipment used in aestheti
 - [Urgent Diode Laser Handpiece Refurbishment in Białystok – Cooling Restored in 1 Hour](https://lasertechservice.pl/en/case-studies/laser-handpiece-refurbishment-bialystok/)
 - [HM-IPL-B3 IPL repair in Wrocław: cooling system cleaning and flow sensor replacement](https://lasertechservice.pl/en/case-studies/hm-ipl-b3-cooling-repair-wroclaw/)
 - [ADSS FG2000B diode laser repair in Katowice: power supply diagnostics](https://lasertechservice.pl/en/case-studies/adss-fg2000b-laser-repair-katowice/)
-- [ADSS FG900B-S Fractional CO₂ Laser Repair After Incorrect Optical Component Replacement – Wrocław](https://lasertechservice.pl/en/case-studies/adss-fg900b-s-co2-laser-repair-wroclaw/)

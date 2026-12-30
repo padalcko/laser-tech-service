@@ -22,9 +22,9 @@ Autentyczna realizacja serwisowa: Professional Beauty Ultimate, Warszawa, 23.12.
 
 **2024**Początek Laser Tech Service
 
-**59**Opublikowane realizacje
+**60**Opublikowane realizacje
 
-**70**Artykuły eksperckie
+**71**Artykuły eksperckie
 
 **PL + UE**Serwis stacjonarny i wyjazdowy
 
@@ -100,6 +100,34 @@ Informujemy klienta o wykonanych pracach oraz warunkach gwarancji właściwych d
 
 Każda naprawa to inna historia, inna usterka i konkretne rozwiązanie techniczne. Zobacz wybrane realizacje Laser Tech Service.
 
+![Ekran urządzenia BY BEAUTY YOU podczas diagnostyki](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Serwis stacjonarnyOdmowa naprawy
+
+BY BEAUTY YOU · Wrocław, Polska
+
+### [BY BEAUTY YOU — diagnostyka Nd:YAG](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/)
+
+Licznik zliczał wyzwolenia, lecz w trybie Nd:YAG nie następowała emisja impulsu laserowego. Diagnostyka wykazała uszkodzenie elementów logicznych na płycie sterującej modułem Nd:YAG. Diagnostyka zakończona. Urządzenia nie naprawiono: nie znaleziono odpowiedniej płyty zamiennej, a konstrukcja wykluczała zastosowanie zweryfikowanego zamiennika. 600 PLN (diagnostyka według cennika).
+
+Data publikacji
+
+30.12.2026
+
+Czas realizacji
+
+Nie podano
+
+Gwarancja
+
+Nie dotyczy
+
+Szacowany koszt prac
+
+600 PLN*
+
+[Zobacz realizację](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
+
 ![Urządzenie RADIANT+ podczas wizyty serwisowej w Warszawie](https://lasertechservice.pl/img/realizacje/radiant-plus-warszawa/radiant-plus-aparat.webp)
 
 Serwis mobilnyNaprawa zakończona
@@ -155,34 +183,6 @@ Szacowany koszt prac
 od 800 PLN*
 
 [Zobacz realizację](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
-
-![Test wzoru skanowania lasera CO₂](https://lasertechservice.pl/img/realizacje/co2-calibration-wroclaw/co2-fractional-pattern-test.webp)
-
-Serwis stacjonarnyNaprawa zakończona
-
-Laser CO₂ · Wrocław, Polska
-
-### [Kalibracja wiązki celowniczej lasera CO₂](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
-
-24 grudnia 2026 roku w centrum serwisowym Laser Tech Service we Wrocławiu wykonano kalibrację wiązki celowniczej profesjonalnego lasera CO₂.
-
-Data zakończenia
-
-24.12.2026
-
-Czas realizacji
-
-2 godziny
-
-Gwarancja
-
-3 miesiące
-
-Koszt prac
-
-1 200 PLN*
-
-[Zobacz realizację](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)* Cena nie obejmuje części zamiennych ani [dojazdu specjalisty](https://lasertechservice.pl/uslugi/#ceny).
 
 [Zobacz wszystkie realizacje](https://lasertechservice.pl/realizacje/)[Blog](https://lasertechservice.pl/blog/)
 
@@ -289,9 +289,9 @@ Szczegółowe warunki gwarancji zależą od zakresu prac i części. [Warunki gw
 
 ## Powiązane realizacje
 
+- [Diagnostyka lasera BY BEAUTY YOU 2 w 1 – brak impulsów Nd:YAG](https://lasertechservice.pl/realizacje/diagnostyka-lasera-by-beauty-you-nd-yag/)
 - [Naprawa układu chłodzenia lasera diodowego RADIANT+ w Warszawie](https://lasertechservice.pl/realizacje/naprawa-lasera-radiant-plus-warszawa/)
 - [Naprawa chłodzenia głowicy laserowej we Wrocławiu](https://lasertechservice.pl/realizacje/naprawa-chlodzenia-glowicy-peltier-wroclaw/)
-- [Kalibracja wiązki celowniczej lasera CO₂ we Wrocławiu](https://lasertechservice.pl/realizacje/kalibracja-wiazki-celowniczej-lasera-co2-wroclaw/)
 
 ## Powiązane artykuły
 

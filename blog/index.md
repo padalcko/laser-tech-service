@@ -10,6 +10,12 @@ Inna wersja językowa: [Русский](https://lasertechservice.pl/ru/blog/), [
 
 Praktyczna wiedza o serwisie, diagnostyce, naprawach i eksploatacji urządzeń laserowych oraz kosmetycznych.
 
+Konserwacja i profilaktyka30.12.2026
+
+## [Przegląd lasera pikosekundowego i Nd:YAG](https://lasertechservice.pl/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/)
+
+Regularny serwis laserów pikosekundowych i Nd:YAG: chłodzenie, elektronika, optyka, brak impulsów i koszty przestoju. Praktyka Laser Tech Service.
+
 Układ chłodzenia29.12.2026
 
 ## [Korozja złączy chłodzenia w głowicy lasera](https://lasertechservice.pl/blog/korozja-zlaczy-chlodzenia-glowicy-lasera/)
@@ -437,6 +443,7 @@ Gwarancja, dokumentacja wykonanych prac, historia serwisowa, możliwość szybki
 
 ## Powiązane artykuły
 
+- [Przegląd lasera pikosekundowego i Nd:YAG – jak zapobiegać krytycznym awariom?](https://lasertechservice.pl/blog/przeglad-lasera-pikosekundowego-nd-yag-profilaktyka-awarii/)
 - [Korozja złączy chłodzenia w głowicy lasera diodowego – objawy, ryzyko i diagnostyka](https://lasertechservice.pl/blog/korozja-zlaczy-chlodzenia-glowicy-lasera/)
 - [Dlaczego kalibracja wiązki celowniczej lasera CO₂ jest tak ważna?](https://lasertechservice.pl/blog/dlaczego-kalibracja-wiazki-celowniczej-lasera-co2-jest-wazna/)
 - [Awarie oprogramowania laserów kosmetycznych: dlaczego samodzielna aktualizacja może unieruchomić urządzenie?](https://lasertechservice.pl/blog/awarie-oprogramowania-laserow-kosmetycznych/)

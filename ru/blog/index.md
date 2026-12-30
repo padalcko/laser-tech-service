@@ -10,6 +10,12 @@
 
 Пишем о том, с чем сталкиваемся каждый день: ремонте лазеров, диагностике неисправностей, обслуживании косметологического оборудования и обычных проблемах, которые возникают у владельцев салонов и кабинетов.
 
+Обслуживание и профилактика30.12.2026
+
+## [ТО пикосекундного и Nd:YAG лазера](https://lasertechservice.pl/ru/blog/to-pikosekundnogo-lazera-nd-yag-profilaktika-polomok/)
+
+Регулярное обслуживание пикосекундных и Nd:YAG лазеров: охлаждение, электроника, оптика, отсутствие импульсов и стоимость простоя. Практика Laser Tech Service.
+
 Система охлаждения29.12.2026
 
 ## [Коррозия соединений охлаждения манипулы](https://lasertechservice.pl/ru/blog/korroziya-soedineniy-ohlazhdeniya-manipuly-lazera/)
@@ -437,6 +443,7 @@ Pharaon 1470, LSO Medical и OSYRIS: история обозначений, ос
 
 ## Связанные статьи
 
+- [ТО пикосекундного и Nd:YAG лазера: как предотвратить критические поломки?](https://lasertechservice.pl/ru/blog/to-pikosekundnogo-lazera-nd-yag-profilaktika-polomok/)
 - [Коррозия соединений охлаждения в манипуле диодного лазера: симптомы, риски и диагностика](https://lasertechservice.pl/ru/blog/korroziya-soedineniy-ohlazhdeniya-manipuly-lazera/)
 - [Почему калибровка прицельного луча CO₂-лазера так важна?](https://lasertechservice.pl/ru/blog/pochemu-vazhna-kalibrovka-pritselnogo-lucha-co2-lazera/)
 - [Программные неисправности лазерных аппаратов: почему самостоятельное обновление может превратить лазер в кирпич](https://lasertechservice.pl/ru/blog/programmnye-neispravnosti-lazernyh-apparatov/)

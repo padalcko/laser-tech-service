@@ -138,6 +138,38 @@ Laser Tech Service выполняет профессиональную диаг�
 
 Ремонт питания 3000 NAIN и ремонт кабеля с заменой разъёма массажного аппарата RSL показывают два разных направления сервиса. Пример RSL относится к косметологическому оборудованию, а не к лазеру.
 
+![Диагностика лазера BY BEAUTY YOU 2 в 1: отсутствие импульсов Nd:YAG](https://lasertechservice.pl/img/realizacje/by-beauty-you-nd-yag/by-beauty-you-ekran.webp)
+
+Ремонт в сервисеОтказ от ремонта
+
+BY BEAUTY YOU · Вроцлав, Польша
+
+### BY BEAUTY YOU — диагностика Nd:YAG
+
+**Симптом:** Счётчик регистрировал срабатывания, но в режиме Nd:YAG лазерные импульсы отсутствовали.
+
+**Причина:** Диагностика выявила повреждённые логические элементы платы управления модулем Nd:YAG.
+
+**Результат:** Диагностика завершена. Аппарат не отремонтирован: подходящую плату найти не удалось, а конструкция не позволяла применить проверенный аналог.
+
+Дата публикации
+
+30.12.2026
+
+Время выполнения
+
+Не указано
+
+Гарантия
+
+Не применяется
+
+Расчётная стоимость работ
+
+600 PLN*
+
+[Смотреть реализацию](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)* В стоимость не включены запасные части и [выезд специалиста](https://lasertechservice.pl/ru/uslugi/#ceny).
+
 ![3000 NAIN — ремонт блока питания](https://lasertechservice.pl/img/realizacje/3000-nain/naprawa-elektroniki-3000-nain.webp)
 
 СервисРемонт завершён
@@ -265,6 +297,7 @@ Laser Tech Service выполняет профессиональную диаг�
 
 ## Связанные работы
 
+- [Диагностика лазера BY BEAUTY YOU 2 в 1: отсутствие импульсов Nd:YAG](https://lasertechservice.pl/ru/realizacje/diagnostika-lazera-by-beauty-you-nd-yag/)
 - [3000 NAIN — диагностика и ремонт блока питания](https://lasertechservice.pl/ru/realizacje/naprawa-3000-nain-bloku-zasilania/)
 - [Срочный ремонт аппарата для RSL-массажа в Варшаве — ремонт кабеля и замена разъёма](https://lasertechservice.pl/ru/realizacje/naprawa-rsl-masaz-warszawa/)
 
